@@ -19,7 +19,7 @@
 
 ההורים: האב [[Mered|מרד]] והאם [[Bityah|בתיה]].
 
-האחים והאחיות: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
+האחים והאחיות: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Yishbaḥ|ישבח]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
 
 ## אותו השם
 

@@ -24,7 +24,7 @@ Esa mujer se llama [[Sarai|Sāřay]] (*Sāřay* / שָׂרַי). Pon las dos pal
 
 - En [[Mitsrayim|Mitsřayim]], unos años más tarde: «*pusieron sobre él **sāřīm** de trabajo forzado*» (*wa-yāsīmū ʿālāw sāřé missīm* / וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים), *Éxodo* 1:11. «Él» es el pueblo.
 
-- Un hebreo le suelta a [[Mosheh|Moshèh]]: «*¿quién te ha puesto, **ʾīsh** **sař** y **shofét**, sobre nosotros?*» (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Éxodo* 2:14.
+- [[L-ʿIvri-qui-repond-a-Mosheh|Un hebreo]] le suelta a [[Mosheh|Moshèh]]: «*¿quién te ha puesto, **ʾīsh** **sař** y **shofét**, sobre nosotros?*» (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Éxodo* 2:14.
 
 - [[Yitro|Yithřō]] le aconseja a [[Mosheh|Moshèh]]: «*pon sobre ellos **sāřīm** de mil, **sāřīm** de cien, **sāřīm** de cincuenta y **sāřīm** de diez*» (*wə-samtā ʿăléhèm sāřé ʾălāfīm* / וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים), *Éxodo* 18:21.
 
@@ -40,7 +40,7 @@ En acadio, la lengua de Babilonia y de Asiria, *šarru* es ==la palabra corrient
 
 Jefe de cocina, jefe de estación, jefe de obra. Al jefe le sigue un *de*. Con **sař** pasa casi siempre: de sus 421 empleos, ==323 van unidos a otra palabra o llevan un posesivo==. **Sař** de algo, **sař** de alguien. No preguntes quién es **sař**; pregunta ==de qué==.
 
-En el relato de [[Yosef-fils-de-Yaʿaqov|Yōséf]] desfila toda una corte. El **sař** de los degolladores, que compra a [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Génesis* 37:36. El **sař** de la cárcel, *Génesis* 39:21. El **sař** de los coperos y el **sař** de los panaderos, *Génesis* 40:2. El **sař** del ejército de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Génesis* 21:22.
+En el relato de [[Yosef-fils-de-Yaʿaqov|Yōséf]] desfila toda una corte. El **sař** de los degolladores, que compra a [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Génesis* 37:36. El **sař** [[Le-chef-de-la-prison-de-Yosef|de la cárcel]], *Génesis* 39:21. El **sař** de los coperos y el **sař** de los panaderos, *Génesis* 40:2. El **sař** del ejército de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Génesis* 21:22.
 
 La palabra no dice, pues, una altura. Dice ==un dominio, y alguien que responde de él==. El dominio puede ser un horno de pan o un ejército: la palabra no cambia.
 
@@ -77,6 +77,10 @@ Quedan abiertas dos lecturas. Pueden ser los **sāřīm** de la historia, que ca
 El mismo versículo da después unos nombres, y el último es *sař shālōm* (*sař shālōm* / שַׂר שָׁלוֹם). El siguiente añade: «*para el crecimiento de la* misřāh *y del **shālōm**, no hay fin*», *Isaías* 9:6 (9:7).
 
 Muchos lo conocen como «Príncipe de paz», y cada palabra corre algo de su sitio. «Príncipe» habla de un nacimiento; «paz», de una ausencia: que no haya guerra. El hebreo dice ==el que responde de un dominio==, y ese dominio es el **shālōm**: el estado en que ya no falta nada. El versículo empieza con un nacimiento y termina con un cargo. El niño nace, pero la *misřāh* se la ponen sobre el hombro.
+
+## El plural
+
+En plural: **sāřīm**.
 
 ## Cómo lo sabemos
 

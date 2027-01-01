@@ -38,7 +38,7 @@ Fuera de estos libros, 1 Henoc lo cuenta entre los santos que velan. Tiene allí
 
 Cuando lees [[ʾAvraham|ʾAvřāhām]], hay un hombre detrás del nombre: tuvo miedo, rio, envejeció. De GavřīʾÉl, ninguno de estos textos cuenta nada parecido. Está ahí cuando lo envían, habla, y el relato no lo sigue después.
 
-Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos nombre fijo; nuestros nombres cambian, todo sigue el servicio para el que nos envían*». Es Rashi quien hace hablar así a aquel a quien [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] interroga (Génesis 32:30 (32:29)). Su **shém** sería, pues, ==el nombre de un cargo==. Un **nāvīʾ** lleva también un **dāvāř**, pero tiene una vida entre dos palabras, y su **bāsāř** envejece. Del **malʾākh**, el texto solo muestra la misión.
+Los antiguos lectores judíos lo dijeron de los **malʾākhīm**: «*no tenemos nombre fijo; nuestros nombres cambian, todo sigue el servicio para el que nos envían*». Es Rashi quien hace hablar así a [[L-homme-qui-lutte-avec-Yaʿaqov|aquel]] a quien [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] interroga (Génesis 32:30 (32:29)). Su **shém** sería, pues, ==el nombre de un cargo==. Un **nāvīʾ** lleva también un **dāvāř**, pero tiene una vida entre dos palabras, y su **bāsāř** envejece. Del **malʾākh**, el texto solo muestra la misión.
 
 Otro relato va en ese sentido. [[Manoaḥ|Mānōaḥ]] pregunta su nombre al **malʾākh** de **YHWH**, y oye que le responde: «*¿Por qué preguntas mi* **shém**? *Es* pèlīʾ», fuera de lo que se puede captar (Jueces 13:17-18). Aquel se guarda su nombre. GavřīʾÉl, en cambio, lleva el mismo en Daniel y en Lucas; dice el suyo, y ==ese nombre habla de **ʾÉl**==.
 

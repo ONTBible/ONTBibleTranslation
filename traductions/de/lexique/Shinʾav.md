@@ -27,7 +27,7 @@ Seine Stadt wird eine tiefere Spur hinterlassen als er. *Deuteronomium* 29:22 (2
 
 Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und der König von [[Bèlaʿ]].
+Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und [[Le-roi-de-Belaʿ|der König]] von [[Bèlaʿ]].
 
 ## Woher wir das wissen
 

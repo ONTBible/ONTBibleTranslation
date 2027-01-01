@@ -23,7 +23,7 @@ El niño se convierte en un pueblo, instalado al oriente del mar de la Sal. Con 
 
 - **YHWH** prohíbe atacarlo, porque ha dado ese país «*a los hijos de [[Lōt]]*» (*Deuteronomio* 2:9);
 - un rey de Mōʾāv domina a [[Yisraʾel|YisřāʾÉl]] dieciocho años (*Jueces* 3:14);
-- [[Dawid|Dāwid]], cuando huye, confía a su padre y a su madre al rey de Mōʾāv (*1 Samuel* 22:3).
+- [[Dawid|Dāwid]], cuando huye, confía a su padre y a [[La-mere-de-Dawid|su madre]] al [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|rey de Mōʾāv]] (*1 Samuel* 22:3).
 
 Mōʾāv también habló, con su propia voz. ==Una gran piedra grabada por su rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== cuenta cómo le recuperó sus ciudades a [[Yisraʾel|YisřāʾÉl]], en el siglo IX antes de nuestra era. Está en el Louvre. Su lengua es pariente cercana del hebreo.
 

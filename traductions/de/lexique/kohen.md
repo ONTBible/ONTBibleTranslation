@@ -47,6 +47,10 @@ Das deutsche „Priester“ hat einen ganz anderen Weg hinter sich. Es geht auf 
 
 Der Plural heißt **kohănīm**. Der *kohén gādōl*, der „große kohén“, hat das höchste Amt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **kohănīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 750-mal.

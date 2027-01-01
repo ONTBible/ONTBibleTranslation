@@ -9,9 +9,9 @@
 
 ## El **Shém**
 
-Una noche, en el vado del [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha hecho pasar al otro lado a su casa, sus rebaños, todo lo que tiene. Él se queda atrás, ==solo== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Y un **ʾīsh** lucha con él hasta que sube el alba.
+Una noche, en el vado del [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] ha hecho pasar al otro lado a su casa, sus rebaños, todo lo que tiene. Él se queda atrás, ==solo== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Y [[L-homme-qui-lutte-avec-Yaʿaqov|un]] **ʾīsh** lucha con él hasta que sube el alba.
 
-El verbo de la lucha es *wa-yéʾāvéq* (וַיֵּאָבֵק) — de *ʾāvāq*, el polvo: se agarran a ras del suelo, ruedan. Y el texto hace sonar juntas tres palabras: [[Yabboq|Yabboq]] el vado, *yéʾāvéq* él lucha, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] el hombre.
+El verbo de la lucha es *wa-yéʾāvéq* (וַיֵּאָבֵק) — quizá de *ʾāvāq*, el polvo: se agarran a ras del suelo, ruedan. Y el texto hace sonar juntas tres palabras: [[Yabboq|Yabboq]] el vado, *yéʾāvéq* él lucha, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] el hombre.
 
 El **ʾīsh** no vence. Toca el hueco de la cadera, y la cadera se disloca. Pide irse, porque sube el alba; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se niega: «*no te dejaré ir si no me has dotado*».
 

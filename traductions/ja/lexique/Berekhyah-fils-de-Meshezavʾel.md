@@ -14,11 +14,11 @@
 
 ## 三度挙げられ、いつも息子のために
 
-BèřèkhYāh（ベレッㇸヤー）の名は、息子[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の名のそばにしか読まれません。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）が魚の門の近くで[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を直すとき、彼は「[[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]（メ˘シェーザヴエーㇽ゚）*の子Bèřèkhyāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:4）。自分の部屋の前で、別の部分を直すときも、やはり「*BèřèkhYāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:30）。
+BèřèkhYāh（ベレッㇸヤー）の名は、息子[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の名のそばにしか読まれません。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）が魚の門の近くで[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を直すとき、彼は「[[Meshezavʾel-grand-pere-de-Meshullam|MəshézavʾÉl]]（メ˘シェーザヴエーㇽ゚）*の子BèřèkhYāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:4）。自分の部屋の前で、別の部分を直すときも、やはり「*BèřèkhYāh（ベレッㇸヤー）の子*」です（*ネヘミヤ記* 3:30）。
 
 ## 敵の家に嫁いだ孫娘
 
-三度目は、結婚の話です。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の娘は、[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の息子[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）と結婚しました（*ネヘミヤ記* 6:18）。ところが[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は、工事をやめさせようとしている人です。つまりBèřèkhyāh（ベレッㇸヤー）の孫娘は、自分の父が城壁の上で敵に回している男の家族の中で暮らしているのです。そのときBèřèkhyāh（ベレッㇸヤー）がまだ生きていたのかどうか、書は語っていません。
+三度目は、結婚の話です。[[Meshullam-fils-de-Berekhyah|Məshullām]]（メ˘シュッラ゚ーㇺ）の娘は、[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の息子[[Yehoḥanan-fils-de-Toviyyah|Yəhōḥānān]]（イェ˘ホーʿハーナーン）と結婚しました（*ネヘミヤ記* 6:18）。ところが[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は、工事をやめさせようとしている人です。つまりBèřèkhYāh（ベレッㇸヤー）の孫娘は、自分の父が城壁の上で敵に回している男の家族の中で暮らしているのです。そのときBèřèkhYāh（ベレッㇸヤー）がまだ生きていたのかどうか、書は語っていません。
 
 ## あわせて読む
 

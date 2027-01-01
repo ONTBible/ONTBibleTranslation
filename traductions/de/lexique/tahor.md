@@ -41,6 +41,10 @@ In der Erzählung ist dieser Unterschied älter als der Sinai. Vor den Wassern s
 
 Die **kohănīm** haben die Aufgabe, zu „*trennen zwischen… dem tāméʾ und dem tāhōř*“ und es dem Volk beizubringen (Levitikus 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] sagt es viel später noch einmal (Ezechiel 44:23). Zwei Dinge auseinanderhalten, die sich berühren: Genau das leistet die **bīnāh**.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **təhōřīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Adjektiv *tāhōř* steht dort 93-mal und *tāméʾ* 88-mal. „*tāhōř*-Gold“ kommt 27-mal vor.

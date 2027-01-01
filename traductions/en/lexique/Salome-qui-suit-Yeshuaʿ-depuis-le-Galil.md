@@ -22,11 +22,11 @@ The stone is already rolled away. A young man in a white robe tells them that [[
 
 ## The mother of the sons of Zavday?
 
-In the same place, *Matthew* mentions a third woman without giving her name: the mother of the sons of [[Zavday]] (*Matthew* 27:56). She is the one who had asked, for her two sons, for the places at the right and at the left of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 20:20-21). Many think that she is Salōmē. No verse says so.
+In the same place, *Matthew* mentions a third woman without giving her name: [[La-mere-des-fils-de-Zavday|the mother of the sons]] of [[Zavday]] (*Matthew* 27:56). She is the one who had asked, for her two sons, for the places at the right and at the left of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Matthew* 20:20-21). Many think that she is Salōmē. No verse says so.
 
 ## See also
 
-**ʾīsh**: [[Zavday]].
+**ʾīsh**, perhaps: [[Zavday]].
 
 ## The same name
 

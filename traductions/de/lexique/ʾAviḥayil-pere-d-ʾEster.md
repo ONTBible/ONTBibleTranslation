@@ -14,9 +14,9 @@
 
 ## Der Vater, den sie verloren hat
 
-ʾĂvīḥayil ist schon tot, als die Geschichte beginnt, und seine Frau auch. Ihre Tochter [[ʾEster|ʾÈstéř]] ist Waise. Ihr Vetter [[Mordekhai|Mořdŏkhay]] hat sie als seine Tochter zu sich genommen (*Ester* 2:7).
+ʾĂvīḥayil ist schon tot, als die Geschichte beginnt, und [[La-mere-d-ʾEster|seine Frau]] auch. Ihre Tochter [[ʾEster|ʾÈstéř]] ist Waise. Ihr Vetter [[Mordekhai|Mořdŏkhay]] hat sie als seine Tochter zu sich genommen (*Ester* 2:7).
 
-Trotzdem wird ʾĂvīḥayil in zwei wichtigen Augenblicken genannt. An dem Tag, an dem [[ʾEster|ʾÈstéř]] zum König hineingeht, ist sie „*Tochter von ʾĂvīḥayil*“ (*Ester* 2:15). Und als sie, inzwischen **malkāh**, ihrem Volk schreibt, um das Fest Fūřīm festzulegen, ist sie es noch immer (*Ester* 9:29). ==Die Königin von [[Paras|Pāřas]] trägt den Namen ihres Vaters.==
+Trotzdem wird ʾĂvīḥayil in zwei wichtigen Augenblicken genannt. An dem Tag, an dem [[ʾEster|ʾÈstéř]] zum König hineingeht, ist sie „*Tochter von ʾĂvīḥayil*“ (*Ester* 2:15). Und als sie, inzwischen **malkāh**, ihrem Volk schreibt, um das Fest Pūřīm festzulegen, ist sie es noch immer (*Ester* 9:29). ==Die Königin von [[Paras|Pāřas]] trägt den Namen ihres Vaters.==
 
 ## Siehe auch
 

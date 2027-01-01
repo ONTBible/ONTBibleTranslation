@@ -21,7 +21,7 @@ El libro acaba de hablar de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. Continú
 
 ## Ver también
 
-Su casa: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], su padre.
+Su padre: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] o [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Sus hermanos: [[Refaḥ|Řèfaḥ]] y [[Reshef|Řèshèf]].
 

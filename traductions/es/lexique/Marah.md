@@ -39,7 +39,7 @@ El versículo siguiente los lleva a [[ʾElim|ʾÉlim]], ==doce fuentes y setenta
 
 ## Un nombre que una mujer se dará
 
-Mucho más tarde, una viuda vuelve a [[Beit-Leḥem|Béth Lèḥèm]] y dice a las mujeres: «*no me llamen más [[Naʿomi|Noʿŏmī]]; llámenme [[Naʿomi|Māřāʾ]], porque Shadday me ha vuelto muy amarga*» (*Rut* 1:20). Es [[Naʿomi|Noʿŏmī]]. La palabra es la misma, escrita de otra manera — con una alef. ==Lo que Māřāh era para un pueblo al tercer día, ella lo dice de sí misma a la vuelta.==
+Mucho más tarde, una viuda vuelve a [[Beit-Leḥem|Béth Lèḥèm]] y dice a las mujeres: «*no me llamen más [[Naʿomi|Noʿŏmī]]; llámenme [[Naʿomi|Māřāʾ]], porque* **Shadday** *me ha vuelto muy amarga*» (*Rut* 1:20). Es [[Naʿomi|Noʿŏmī]]. La palabra es la misma, escrita de otra manera — con una alef. ==Lo que Māřāh era para un pueblo al tercer día, ella lo dice de sí misma a la vuelta.==
 
 ## Ver también
 

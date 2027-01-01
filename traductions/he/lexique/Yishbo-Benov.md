@@ -22,7 +22,7 @@
 
 הבית: האב [[Rafah-l-ancêtre-des-guerriers-de-Gat|רפה]].
 
-האחים: [[Golyat|גלית]], [[Saf]] ו־[[Laḥmi|לחמי]].
+האחים: [[Golyat|גלית]], [[Saf|סף]] ו־[[Laḥmi|לחמי]].
 
 ## מניין אנחנו יודעים
 

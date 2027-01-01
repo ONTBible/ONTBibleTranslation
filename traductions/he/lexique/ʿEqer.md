@@ -22,7 +22,7 @@
 
 הבית: האב [[Ram-fils-de-Yeraḥmeʾel|רם]].
 
-האחים: [[Maʿats]] ו־[[Yamin-fils-de-Ram|ימין]].
+האחים: [[Maʿats|מעץ]] ו־[[Yamin-fils-de-Ram|ימין]].
 
 ## מניין אנחנו יודעים
 

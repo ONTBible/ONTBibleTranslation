@@ -14,7 +14,7 @@
 
 ## Lo que su madre le enseña
 
-LəmūʾÉl es **mèlèkh**. Las palabras que llevan su nombre vienen sin embargo de su madre: ella «*lo instruyó*» (*Proverbios* 31:1). ¿De qué país es rey? La palabra *massāʾ*, escrita justo después, es quizá una tribu de Arabia. También puede significar simplemente «palabra pronunciada».
+LəmūʾÉl es **mèlèkh**. Las palabras que llevan su nombre vienen sin embargo de [[La-mere-de-Lemuʾel|su madre]]: ella «*lo instruyó*» (*Proverbios* 31:1). ¿De qué país es rey? La palabra *massāʾ*, escrita justo después, es quizá una tribu de Arabia. También puede significar simplemente «palabra pronunciada».
 
 Ella le desaconseja el vino. Un rey que bebe olvida la ley y tuerce el derecho de los desdichados (*Proverbios* 31:4-5). Le dice sobre todo para qué sirve su voz: «*Abre tu boca por el mudo*» (*Proverbios* 31:8).
 

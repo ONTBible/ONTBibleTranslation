@@ -13,7 +13,7 @@
 
 ## Un hilo rojo en la mano
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] espera gemelos. Su padre es [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Durante el parto, uno de los dos niños saca una mano. La partera le ata un hilo rojo, para reconocerlo: «*Este salió primero*» (*Génesis* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] espera gemelos. Su padre es [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Durante el parto, uno de los dos niños saca una mano. [[L-accoucheuse-de-Tamar|La partera]] le ata un hilo rojo, para reconocerlo: «*Este salió primero*» (*Génesis* 38:28).
 
 Pero el niño retira la mano, y su hermano pasa delante. A ese hermano lo llaman [[Perets-fils-de-Yehudah|Pèřèts]], «brecha», por el paso que se abrió. Zèřaḥ nace después, con el hilo rojo todavía en la mano (*Génesis* 38:30).
 

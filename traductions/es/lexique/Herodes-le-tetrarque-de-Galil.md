@@ -24,7 +24,7 @@ Hērōdēs gobierna el [[Galil|Gālīl]] con el título de tetrarca: un pequeño
 
 Por su cumpleaños, Hērōdēs ofrece una comida a los grandes de [[Galil|Gālīl]]. La hija de [[Herodias|Hērōdias]] baila. Él queda encantado y jura darle lo que ella quiera, «*hasta la mitad de mi reino*» (*Marcos* 6:23).
 
-La joven va a consultar a su madre, y vuelve a toda prisa. Quiere la cabeza de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], enseguida, en una bandeja. Hērōdēs se pone muy triste. ==Pero ha jurado, y sus invitados lo han oído.== Envía a un guardia, y [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] es decapitado en la cárcel.
+La joven va a consultar a su madre, y vuelve a toda prisa. Quiere la cabeza de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], enseguida, en una bandeja. Hērōdēs se pone muy triste. ==Pero ha jurado, y sus invitados lo han oído.== Envía a [[Le-garde-qui-decapite-Yoḥanan|un guardia]], y [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] es decapitado en la cárcel.
 
 ## El muerto habría vuelto
 

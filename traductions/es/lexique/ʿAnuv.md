@@ -22,7 +22,7 @@ Su padre se llama [[Qots|Qōts]], «espina». Él, su hijo, tiene un nombre cerc
 
 Su casa: [[Qots|Qōts]], su padre.
 
-Sus hermanos: [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
+Su hermano o hermana: [[Tsovevah|Tsovévāh]]. Quizá sus hermanos: [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
 
 ## Cómo lo sabemos
 

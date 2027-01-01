@@ -37,7 +37,7 @@ Luego, una frase que el español no puede dar de una sola pieza: *ʾim loʾ taʾ
 
 Va a [[Dammeseq|Dammèsèq]] a encontrarse con su nuevo señor. Ve allí un altar, y envía al **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]] ==el modelo y el plano== — la palabra es *tavnīth*, la del plano del Mishkān mostrado a [[Moshèh]] (*Éxodo* 25:9). El altar se construye antes de la vuelta del rey (*2 Reyes* 16:10-11), y el altar de bronce que estaba delante de **YHWH** es empujado a un lado, al septentrión (16:14).
 
-Hace pasar a su hijo por el fuego, según las abominaciones de los **gōyim** (16:3) — en el valle de [[Hinnom|Bèn-Hinnom]], precisa *2 Crónicas* 28:3, que dice «*sus hijos*».
+Hace pasar a [[Le-fils-d-ʾAḥaz-passe-par-le-feu|su hijo]] por el fuego, según las abominaciones de los **gōyim** (16:3) — en el valle de [[Hinnom|Bèn-Hinnom]], precisa *2 Crónicas* 28:3, que dice «*sus hijos*».
 
 ## Lo que deja
 

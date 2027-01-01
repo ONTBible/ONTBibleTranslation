@@ -28,9 +28,9 @@ Or *ʾāvad* couvre le même terrain. Les ânesses de [[Qish|Qīsh]] se sont ég
 
 ==Ce qui est perdu ainsi, on peut encore le chercher.== [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] parle de même chez [[Zakkay-le-chef-des-collecteurs-d-impôts|Zakkay]] : le fils de l'homme est venu « *chercher et délivrer ce qui est* apolōlos » (*Luc* 19:10).
 
-### Perdre son **nèfèsh**
+### Perdre sa **nèfèsh**
 
-« *Celui qui voudra sauver son* **nèfèsh** l'apolesei ; *mais celui qui* apolesē *son* **nèfèsh** *à cause de moi le trouvera* » (*Matthieu* 16:25). Le **nèfèsh** est la vie d'un être qui respire.
+« *Celui qui voudra sauver sa* **nèfèsh** l'apolesei ; *mais celui qui* apolesē *sa* **nèfèsh** *à cause de moi la trouvera* » (*Matthieu* 16:25). La **nèfèsh** est la vie d'un être qui respire.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] oppose les *apollumenoi* et ceux qui sont délivrés (*1 Corinthiens* 1:18). Le grec y met une action en cours : on peut entendre « ceux qui se perdent » ou « ceux qui périssent ».
 

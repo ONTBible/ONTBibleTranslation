@@ -32,7 +32,7 @@ Un altar de **YHWH** se encontraba ya en esa montaña, ==y lo habían derribado=
 
 A la hora en que sube la *minḥāh* de la tarde, habla. El fuego de **YHWH** cae, y devora la **ʿolāh**, la leña, ==las piedras, el polvo==, y lame el agua de la zanja. El pueblo cae rostro en tierra: «*YHWH hūʾ hā-ʾĔlohīm* — ==¡**YHWH**, él es el **ʾĔlohīm**==!» Dos veces.
 
-Luego [[ʾEliyyahu|ʾÉliYYāhū]] vuelve a subir a la cumbre. Se inclina hacia la tierra, el rostro entre las rodillas, y envía a su servidor a mirar ==hacia el lado del mar==. Siete veces. A la séptima, una nube pequeña sube del mar, ==grande como la palma de una mano==. Llega la lluvia.
+Luego [[ʾEliyyahu|ʾÉliYYāhū]] vuelve a subir a la cumbre. Se inclina hacia la tierra, el rostro entre las rodillas, y envía a [[Le-serviteur-d-ʾEliyyahu|su servidor]] a mirar ==hacia el lado del mar==. Siete veces. A la séptima, una nube pequeña sube del mar, ==grande como la palma de una mano==. Llega la lluvia.
 
 [[ʾĔlīshāʿ]] está allí después. Es al Kařmèl adonde la mujer de [[Shunem|Shūném]] viene a buscarlo cuando su hijo ha muerto (*2 Reyes* 4:25).
 

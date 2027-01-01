@@ -10,7 +10,7 @@
 
 ## **Shém** — השם
 
-השם (*Məřāyāh* / מְרָיָה): לא ידוע מה פירושו. איש מלבדו אינו נושא אותו במקרא.
+השם (*Məřāyāh* / מְרָיָה): פירושו אינו בטוח. יש ששומעים בו את הפועל "להתנגד", ויש שרואים בו צורה מקוצרת של *אֲמַרְיָה*, "יה הבטיח". אחת הגרסאות היווניות אכן כותבת *Amarias*. איש מלבדו אינו נושא אותו במקרא.
 
 ## הראשון של הדור החדש
 
@@ -21,6 +21,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך מְרָיָה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 4811.
+- [צ'יין ובלק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, הערך "Meraiah", לשני ההסברים. השני הוא של ג'ורג' ביוקנן גריי.
 
 ## Source
 

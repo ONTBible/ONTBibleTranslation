@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Məřāyāh* / מְרָיָה）（默喇¯雅¯°）。我们不知道这个名字是什么意思。圣经里没有别的人叫这个名字。
+（*Məřāyāh* / מְרָיָה）（默喇¯雅¯°）。这个名字的意思不确定。有人从中听出动词“反抗”，有人认为它是 *ʾĂmařYāh*（阿˘玛尔雅¯°）的简短形式，意思是“Yāh 许诺了”。有一种希腊文译本写的正是 *Amarias*。圣经里没有别的人叫这个名字。
 
 ## 新一代的第一个
 
@@ -21,6 +21,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 מְרָיָה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 4811。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Meraiah”条：这两种解释。第二种是 George Buchanan Gray 提出的。
 
 ## Source
 

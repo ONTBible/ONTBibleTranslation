@@ -30,7 +30,7 @@ Sacrifices were still being offered there much later. [[ʿAmos-naviʾ-venu-de-Te
 
 ## More than one Gilgāl
 
-Several places had this name. [[ʾEliyyahu|ʾÉliYYāhū]] and [[ʾElishaʿ|ʾĔlīshāʿ]] set out from a Gilgāl and *go down* to [[Bet-ʾEl|Béth-ʾÉl]] (*2 Kings* 2:1-2): it is probably not the one by the [[Yarden|Yařdén]], which lies much lower. *Joshua* 12:23 speaks of a “*king of gōyim, at Gilgāl*”. That may be a third place.
+Several places had this name. [[ʾEliyyahu|ʾÉliYYāhū]] and [[ʾElishaʿ|ʾĔlīshāʿ]] set out from a Gilgāl and *go down* to [[Bet-ʾEl|Béth-ʾÉl]] (*2 Kings* 2:1-2): it is probably not the one by the [[Yarden|Yařdén]], which lies much lower. *Joshua* 12:23 speaks of a “[[Le-roi-des-Goyim-de-Gilgal|king]] *of gōyim, at Gilgāl*”. That may be a third place.
 
 For the Gilgāl by the [[Yarden|Yařdén]], a site has been proposed about five kilometres from ancient [[Yeriḥo|Yəřīḥō]], near a pool with a similar name, Jiljuliyeh. It is not proven.
 

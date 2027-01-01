@@ -31,7 +31,7 @@ Al verla llorar, y llorar con ella a los que la han seguido, [[Yeshuaʿ-de-Natsr
 
 Seis días antes del Pèsaḥ, en [[Beit-Anyah|Béth-ʿAnyāh]], se da una comida para [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Miřyām toma ==una libra de un perfume de nardo puro, muy caro==, unge con él los pies de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], y los seca con sus cabellos; ==y la casa se llena del olor del perfume== (*Juan* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], el que lo entregará, protesta por el gasto (*Juan* 12:4-5). La respuesta la defiende: ella lo ha guardado para el día de su sepultura (*Juan* 12:7).
 
-*Marcos* y *Mateo* cuentan una unción en [[Beit-Anyah|Béth-ʿAnyāh]], en la casa de [[Shimʿon-le-lepreux|Shimʿōn]] el leproso, por una mujer a la que no nombran, sobre la cabeza y no sobre los pies (*Marcos* 14:3-9; *Mateo* 26:6-13). *Juan* nombra a la suya, y la anuncia desde el comienzo del relato: Miřyām es la que ungió a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] con perfume y le secó los pies con sus cabellos (*Juan* 11:2).
+*Marcos* y *Mateo* cuentan una unción en [[Beit-Anyah|Béth-ʿAnyāh]], en la casa de [[Shimʿon-le-lepreux|Shimʿōn]] el leproso, por [[La-femme-au-nard-de-Beit-ʿAnyah|una mujer]] a la que no nombran, sobre la cabeza y no sobre los pies (*Marcos* 14:3-9; *Mateo* 26:6-13). *Juan* nombra a la suya, y la anuncia desde el comienzo del relato: Miřyām es la que ungió a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] con perfume y le secó los pies con sus cabellos (*Juan* 11:2).
 
 ## Lo que el texto no dice
 

@@ -45,6 +45,10 @@ English has to choose. “Poor” is a misfortune, and “humble” is a virtue.
 
 **ʿānāh**, the verb: to bend down. **ʿānī**, the one who has been bent down. **ʿŏnī**, the burden that bends one down. **ʿănāwāh**, that way of standing. **gāvah**, to rise high, the opposite movement.
 
+## The plural
+
+In the plural: **ʿănāwīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: 20 uses, 11 of them in the *Psalms*. In *Numbers* 12:3, the consonants are ענו, and the margin asks for עָנָיו to be read: the same pronunciation, with one more letter.

@@ -21,7 +21,7 @@ NəthanʾÉl closes the list of the leaders of the **kohănīm** in the time of 
 
 Ten other people bear it.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Qānāh in Gālīl]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, leader under Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, son of Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, son of Yishay]]

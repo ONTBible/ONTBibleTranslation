@@ -13,9 +13,9 @@
 
 ## The hand with the red thread
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] is expecting twins. Their father is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], her father-in-law. During the birth, one of the two puts out a hand. The midwife ties a red thread on it: “*This one came out first*” (*Genesis* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] is expecting twins. Their father is [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], her father-in-law. During the birth, one of the two puts out a hand. [[L-accoucheuse-de-Tamar|The midwife]] ties a red thread on it: “*This one came out first*” (*Genesis* 38:28).
 
-But the child pulls back his hand, and it is his brother who comes out. The midwife cries: “*What a breach you have opened for yourself!*” (*Genesis* 38:29). ==So he is called Pèřèts, Breach.== The child with the red thread arrives next, and he is named [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+But the child pulls back his hand, and it is his brother who comes out. The midwife cries out, or perhaps [[Tamar-belle-fille-de-Yehudah|Tāmāř]] does, for the Hebrew says only “she”: “*What a breach you have opened for yourself!*” (*Genesis* 38:29). ==So he is called Pèřèts, Breach.== The child with the red thread arrives next, and he is named [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 A birth of twins had already been a contest in this family: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]'s father, was born holding his brother's heel.
 

@@ -19,9 +19,9 @@ Timnāh is in the valley of [[Soreq|Sořéq]], between the hills of [[Yehudah|Y�
 
 [[Shimshon|Shimshōn]] goes down to Timnāh. There he sees a woman and says to his father: “*Get her for me, for I like her*” (*Judges* 14:3). On the way, near the vineyards, a young lion roars in front of him. He tears it apart. When he passes that way again, bees have made honey in the carcass (*Judges* 14:5-9).
 
-He makes a riddle out of it for the wedding. The guests put pressure on his **ʾishshāh** to get the answer. He loses, he leaves in a rage, and his **ʾishshāh** is given to another man (*Judges* 14:20).
+He makes a riddle out of it for the wedding. The guests put pressure on his **ʾishshāh** to get the answer. He loses, he leaves in a rage, and his **ʾishshāh** is given to [[Le-compagnon-de-noces-de-Shimshon|another man]] (*Judges* 14:20).
 
-Then he burns the fields. The [[Pelishtim|Pəlishtīm]] ask who did this. The answer comes: “[[Shimshon|Shimshōn]], *the son-in-law of the Timnī*”, the man from Timnāh. ==They burn the young woman and her father== (*Judges* 15:6).
+Then he burns the fields. The [[Pelishtim|Pəlishtīm]] ask who did this. The answer comes: “[[Shimshon|Shimshōn]], *the son-in-law of the Timnī*”, the man from Timnāh. ==They burn the young woman and [[Le-pere-de-la-femme-de-Timnah|her father]]== (*Judges* 15:6).
 
 ## The road of Tāmāř
 

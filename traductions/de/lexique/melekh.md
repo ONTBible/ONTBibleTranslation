@@ -48,6 +48,10 @@ Das Deuteronomium hatte die Grenze vorher gezogen. Der *mèlèkh* soll ==ein Bru
 
 **tsèdèq**, die gerechte Ordnung. **kohén**, das andere Amt, das [[Malkī-Tsèdèq]] zugleich innehat. *māshal* und *řādāh*, die beiden Verben für „herrschen“.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **məlākhīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008: 2.522 Stellen, das Aramäische von Daniel und Esra mitgezählt.

@@ -21,7 +21,7 @@
 
 ## ראו גם
 
-הבית: האב [[Beriʿah-fils-d-ʾEfrayim|בריעה]].
+האב: [[Beriʿah-fils-d-ʾEfrayim|בריעה]] או [[ʾEfrayim-fils-de-Yosef|אפרים]].
 
 האחים: [[Refaḥ|רפח]] ו־[[Reshef|רשף]].
 

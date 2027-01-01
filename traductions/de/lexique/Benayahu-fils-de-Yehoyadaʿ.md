@@ -18,7 +18,7 @@ BənāYāhū, Sohn von [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], kommt aus
 
 Er hat die beiden ʾĂřiʾÉl von [[Moʾav|Mōʾāv]] erschlagen; man weiß nicht genau, was dieses Wort bezeichnet. An einem Schneetag ist er in eine Zisterne hinabgestiegen und hat dort einen Löwen getötet (*2. Samuel* 23:20).
 
-Er hat sich auch einem Mann aus [[Mitsrayim|Mitsřayim]] gestellt, einem Riesen von fünf Ellen, mehr als zwei Metern, mit einem gewaltigen Speer bewaffnet (*1. Chronik* 11:23). BənāYāhū hatte nur einen Stock. ==Er hat ihm den Speer aus den Händen gerissen und ihn damit getötet.==
+Er hat sich auch [[Le-Mitsri-tue-par-Benayahu|einem Mann]] aus [[Mitsrayim|Mitsřayim]] gestellt, einem Riesen von fünf Ellen, mehr als zwei Metern, mit einem gewaltigen Speer bewaffnet (*1. Chronik* 11:23). BənāYāhū hatte nur einen Stock. ==Er hat ihm den Speer aus den Händen gerissen und ihn damit getötet.==
 
 ## Der Befehlshaber der Leibwache
 

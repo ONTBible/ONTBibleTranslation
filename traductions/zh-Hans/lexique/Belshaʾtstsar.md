@@ -35,7 +35,7 @@ Bélshaʾtstsař（贝勒沙′茨察尔）是 [[Bavel|Bāvèl]]（巴¯苇勒�
 
 ## 我们从哪里知道
 
-- ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现八次。
+- ==文本==：列宁格勒抄本，约公元 1008 年；*但以理书* 5 和 7 是阿拉米语，*但以理书* 8 是希伯来语。这个人的名字在其中出现八次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בֵּלְשַׁאצַּר 条。
 - [“Belshazzar”，*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html)：Bāvèl（巴¯苇勒）的泥板怎样说到他。
 

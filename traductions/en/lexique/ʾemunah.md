@@ -18,7 +18,7 @@ It is the first time the word appears in the Bible, and it does not speak of any
 
 ## What the root carries
 
-Everything that comes from the same root as ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) carries or holds. The woman who looks after [[Yehonatan|Yəhōnāthān]]'s little boy and carries him off as she flees is his *ʾomèneth*, his nurse (*2 Samuel* 4:4). The posts of the door of the Temple are *ʾomənōth* (*2 Kings* 18:16). And the peg driven into a *nèʾĕmān* place will not be torn out: the whole weight of a house can be hung on it (*Isaiah* 22:23).
+Everything that comes from the same root as ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) carries or holds. The woman who looks after [[Yehonatan|Yəhōnāthān]]'s little boy and carries him off as she flees is his *ʾomèneth*, [[La-nourrice-de-Mefivoshet|his nurse]] (*2 Samuel* 4:4). The posts of the door of the Temple are *ʾomənōth* (*2 Kings* 18:16). And the peg driven into a *nèʾĕmān* place will not be torn out: the whole weight of a house can be hung on it (*Isaiah* 22:23).
 
 From it also comes a word that you have probably said yourself, *ʾāmén*: ==it is solid, I lean on it==.
 

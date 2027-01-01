@@ -15,7 +15,7 @@
 
 Sīḥōn es un [[ʾEmori|ʾĔmořī]]. Es **mèlèkh**, es decir, reina, a oriente del [[Yarden|Yařdén]]. Su ciudad se llama [[Ḥeshbon|Ḥèshbōn]].
 
-No la recibió de sus padres. Hizo la guerra a un **mèlèkh** de [[Moʾav|Mōʾāv]] y le tomó toda esa tierra, hasta el torrente del [[ʾArnon|ʾAřnōn]] (*Números* 21:26). Los poetas hicieron con ello un canto, en el que un fuego sale de [[Ḥeshbon|Ḥèshbōn]] y devora [[Moʾav|Mōʾāv]] (*Números* 21:28).
+No la recibió de sus padres. Hizo la guerra a [[Le-roi-de-Moʾav-vaincu-par-Siḥon|un]] **mèlèkh** de [[Moʾav|Mōʾāv]] y le tomó toda esa tierra, hasta el torrente del [[ʾArnon|ʾAřnōn]] (*Números* 21:26). Los poetas hicieron con ello un canto, en el que un fuego sale de [[Ḥeshbon|Ḥèshbōn]] y devora [[Moʾav|Mōʾāv]] (*Números* 21:28).
 
 ## «Déjame pasar»
 

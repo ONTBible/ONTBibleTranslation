@@ -14,7 +14,7 @@
 
 ## 町の鍵
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は立ち、門も取り付けられました。今度は、町を守る人が要ります。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は二人を選びます。兄弟の[[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（ʿハ˘ナーニー）と、とりでの**sař**（サㇽ）、つまり指揮をとるḤănanyāh（ʿハ˘ナンヤー）です。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁は立ち、門も取り付けられました。今度は、町を守る人が要ります。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）は二人を選びます。兄弟の[[Ḥanani-frere-de-Neḥemyah|Ḥănānī]]（ʿハ˘ナーニー）と、とりでの**sař**（サㇽ）、つまり指揮をとるḤănanYāh（ʿハ˘ナンヤー）です。
 
 理由も言っています。真実の人で、「*多くの人にまさって*」**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）をおそれるからです（*ネヘミヤ記* 7:2）。指示はこまかいものです。日が暑くなるまで門を開けないこと。住民はそれぞれ自分の家の前で見張りに立つこと（*ネヘミヤ記* 7:3）。
 
@@ -22,7 +22,7 @@
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanYāh（ʿハ˘ナンヤー）]]
 - [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]

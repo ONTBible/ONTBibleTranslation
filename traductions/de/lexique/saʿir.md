@@ -69,6 +69,10 @@ Auch die ersten griechischen Übersetzer haben gewählt, und jedes Mal anders. I
 
 Deshalb übersetzt die ONT den Bock, der ein Tier ist, und behält **sāʿīř** auf Hebräisch ==dort, wo das Wort diese Wesen meint und nicht das Tier==.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **səʿīřīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 59-mal: 2-mal für den behaarten Mann, 53-mal für den Bock, 4-mal für diese Wesen (*Levitikus* 17:7, *2. Chronik* 11:15, *Jesaja* 13:21 und 34:14).

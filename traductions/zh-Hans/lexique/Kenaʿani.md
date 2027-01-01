@@ -35,7 +35,7 @@
 
 在希腊文里，[[Kenaʿan|Kənaʿan]]（柯纳亚恩）的居民是（*Khananaios* / Χαναναῖος）。*k* 变成了 *kh*，*ʿ* 不见了。词尾 *-aios* 是希腊文的：*Galilaios*，[[Galil|Gālīl]]（加¯利¯勒）人，词尾也是这个。
 
-*马太福音* 15:22 用的是阴性形式 *Khananaia*（Χαναναία），说的是一个来为女儿求助的女人。
+*马太福音* 15:22 用的是阴性形式 *Khananaia*（Χαναναία），说的是一个来为[[La-fille-de-la-femme-syro-phenicienne|女儿]]求助的女人。
 
 ## 另见
 

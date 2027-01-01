@@ -20,7 +20,7 @@ Llueve y hace frío. La gente de la isla enciende un gran fuego y acoge a todos.
 
 «*Seguro que este hombre es un asesino*», se dicen los de la isla (*Hechos de los Apóstoles* 28:4). Él sacude al animal en el fuego. Esperan que se hinche o que caiga. No pasa nada. ==Entonces cambian de opinión, y dicen que es un dios== (*Hechos de los Apóstoles* 28:6).
 
-[[Poplios|Poplios]], el primero de la isla, aloja a los náufragos tres días. Su padre tiene fiebre; [[Shaʾul-de-Tarsos|Shāʾūl]] ora, pone las manos sobre él, y se cura. Vienen otros enfermos. Al cabo de tres meses, los viajeros salen de nuevo en otro barco, que había pasado allí el invierno (*Hechos de los Apóstoles* 28:7-11).
+[[Poplios|Poplios]], el primero de la isla, aloja a los náufragos tres días. [[Le-pere-de-Poplios|Su padre]] tiene fiebre; [[Shaʾul-de-Tarsos|Shāʾūl]] ora, pone las manos sobre él, y se cura. Vienen otros enfermos. Al cabo de tres meses, los viajeros salen de nuevo en otro barco, que había pasado allí el invierno (*Hechos de los Apóstoles* 28:7-11).
 
 ## Dónde está
 

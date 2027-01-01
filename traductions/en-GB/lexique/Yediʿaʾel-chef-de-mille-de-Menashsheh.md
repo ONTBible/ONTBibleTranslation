@@ -14,7 +14,7 @@
 
 ## Every day, more men
 
-YədīʿăʾÉl is the commander of a thousand men in the tribe of [[Menashsheh|Mənashshèh]]. He goes over to [[Dawid|Dāwid]]'s side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, [[Shaʾul-fils-de-Qish|Shāʾūl]] dies in battle.
+YədīʿăʾÉl is the leader of a thousand men in the tribe of [[Menashsheh|Mənashshèh]]. He goes over to [[Dawid|Dāwid]]'s side with [[ʿAdnaḥ]] and five others (*1 Chronicles* 12:21 (12:20)). Shortly after, [[Shaʾul-fils-de-Qish|Shāʾūl]] dies in battle.
 
 The story shows the troop growing: “*day after day, people came to [[Dawid|Dāwid]] to help him*”, until they formed a huge camp (*1 Chronicles* 12:23 (12:22)). One of [[Dawid|Dāwid]]'s strong men is also called [[Yediʿaʾel-fils-de-Shimri|YədīʿăʾÉl]]. It may be he.
 

@@ -14,7 +14,7 @@
 
 ## «Un solo hombre»
 
-[[Gidʿon|Gidʿōn]] tiene setenta hijos, nacidos de varias mujeres. ʾĂvīmèlèkh, por su parte, nació de una concubina que vive en [[Shekhem|Shəkhèm]] (*Jueces* 8:31). Cuando muere el padre, va a ver a la familia de su madre y hace plantear una pregunta a toda la ciudad: ¿vale más que los gobiernen setenta hombres, o uno solo? «*Acuérdense de que soy hueso de ustedes y carne de ustedes*» (*Jueces* 9:2).
+[[Gidʿon|Gidʿōn]] tiene setenta hijos, nacidos de varias mujeres. ʾĂvīmèlèkh, por su parte, nació de [[La-concubine-de-Gidʿon|una concubina]] que vive en [[Shekhem|Shəkhèm]] (*Jueces* 8:31). Cuando muere el padre, va a ver a la familia de su madre y hace plantear una pregunta a toda la ciudad: ¿vale más que los gobiernen setenta hombres, o uno solo? «*Acuérdense de que soy hueso de ustedes y carne de ustedes*» (*Jueces* 9:2).
 
 ## Una sola piedra
 

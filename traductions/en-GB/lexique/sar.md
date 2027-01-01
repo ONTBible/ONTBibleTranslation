@@ -24,7 +24,7 @@ Here are four verses of the *Tōřāh*. Look at the verb that makes the **sař**
 
 - In [[Mitsrayim|Mitsřayim]], some years later: “*they placed over it **sāřīm** of forced labour*” (*wa-yāsīmū ʿālāw sāřé missīm* / וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים), *Exodus* 1:11. “It” is the people.
 
-- A Hebrew throws at [[Mosheh|Moshèh]]: “*who placed you, **ʾīsh** **sař** and **shofét**, over us?*” (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exodus* 2:14.
+- [[L-ʿIvri-qui-repond-a-Mosheh|A Hebrew]] throws at [[Mosheh|Moshèh]]: “*who placed you, **ʾīsh** **sař** and **shofét**, over us?*” (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exodus* 2:14.
 
 - [[Yitro|Yithřō]] advises [[Mosheh|Moshèh]]: “*place over them **sāřīm** of thousands, **sāřīm** of hundreds, **sāřīm** of fifties and **sāřīm** of tens*” (*wə-samtā ʿăléhèm sāřé ʾălāfīm* / וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים), *Exodus* 18:21.
 
@@ -40,7 +40,7 @@ In Akkadian, the language of Babylon and Assyria, *šarru* is ==the ordinary wor
 
 The word almost always leans on another. Of its 421 occurrences, ==323 are in the construct state or carry a suffix==: **sař** of something, **sař** of someone. English does much the same with “in charge”. Hear that someone is in charge, and you ask: ==in charge of what?==
 
-The story of [[Yosef-fils-de-Yaʿaqov|Yōséf]] lines up a whole court of them. The **sař** of the slaughterers, who buys [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genesis* 37:36. The **sař** of the house of detention, *Genesis* 39:21. The **sař** of the cupbearers and the **sař** of the bakers, *Genesis* 40:2. The **sař** of the army of [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genesis* 21:22.
+The story of [[Yosef-fils-de-Yaʿaqov|Yōséf]] lines up a whole court of them. The **sař** of the slaughterers, who buys [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genesis* 37:36. The **sař** [[Le-chef-de-la-prison-de-Yosef|of the house of detention]], *Genesis* 39:21. The **sař** of the cupbearers and the **sař** of the bakers, *Genesis* 40:2. The **sař** of the army of [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genesis* 21:22.
 
 So the word does not tell you how high someone stands. It tells you that there is ==a domain, and someone who answers for it==. The domain can be a bread oven or an army. The word stays the same.
 
@@ -79,6 +79,10 @@ The same verse then gives names, and the last one is *sař shālōm* (*sař shā
 You have probably heard it as “Prince of Peace”. It is a lovely phrase, and each word in it shifts something. “Prince” hears a birth. “Peace” hears an absence, the end of war or noise. Hebrew says ==the one who answers for a domain==, and that domain is **shālōm**: the state in which nothing is missing any more.
 
 The verse begins with a birth and ends with a charge. The child is born, but the *misřāh* is placed on his shoulder.
+
+## The plural
+
+In the plural: **sāřīm**.
 
 ## How we know this
 

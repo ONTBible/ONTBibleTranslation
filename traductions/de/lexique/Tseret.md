@@ -20,7 +20,7 @@ Die Liste gibt [[ʾAshḥur|ʾAshḥūř]] zwei Frauen und trennt ihre Kinder so
 
 Die Eltern: [[ʾAshḥur|ʾAshḥūř]], der Vater, und [[Ḥelʾah|Ḥèlʾāh]], die Mutter.
 
-Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] und [[Qots|Qōts]].
+Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]] und [[ʾEtnan|ʾÈthnan]]; vielleicht auch [[Qots|Qōts]].
 
 ## Woher wir das wissen
 

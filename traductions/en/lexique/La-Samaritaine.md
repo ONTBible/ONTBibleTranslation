@@ -14,7 +14,7 @@ He says that whoever drinks of his water will never be thirsty again. She takes 
 
 ## Five husbands
 
-He tells her to go and get her husband. “*I have no husband*”, she answers. He tells her that this is true: she has had five, and the man she lives with is not her husband (*John* 4:17-18). The text does not say why five. They may have died, they may have sent her away. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] does not reproach her at all.
+He tells her to go and get her husband. “*I have no husband*”, she answers. He tells her that this is true: she has had five, and [[L-homme-que-la-Samaritaine-a-maintenant|the man she has now]] is not her husband (*John* 4:17-18). The text does not say why five. They may have died, they may have sent her away. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] does not reproach her at all.
 
 She sees that he is a **nāvīʾ**, a man who carries the word of **YHWH**. So she asks him the question that divides their two peoples: where should one bow down? On the mountain here, like her fathers, or in [[Yerushalayim|Yəřūshālayim]]? He answers that the hour is coming when it will be neither here nor there, but “*in **řūaḥ** and in truth*” (*John* 4:23).
 

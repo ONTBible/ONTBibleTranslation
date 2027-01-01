@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-In [[Efesos]] macht sich ein Silberschmied Sorgen. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] stellt silberne Tempel her, und [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, die **ʾĕlohīm**, die mit Händen gemacht sind, seien keine. Der Silberschmied warnt seine Kollegen: Ihr Handwerk ist bedroht und mit ihm „*der Tempel der großen* theas [[Artemis|Artémis]]“ (*Apostelgeschichte* 19:27).
+In [[Efesos]] macht sich ein Silberschmied Sorgen. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] stellt silberne Tempel her, und [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, die **ʾĕlohīm**, die mit Händen gemacht sind, seien keine. Der Silberschmied warnt seine Kollegen: Ihr Handwerk ist bedroht und mit ihm „*der Tempel der großen* theas [[Artemis|Artemis]]“ (*Apostelgeschichte* 19:27).
 
 (*thea* / θεά) ist die Göttin, die weibliche Form von *theos*. Hier steht das Wort nur dieses eine Mal.
 

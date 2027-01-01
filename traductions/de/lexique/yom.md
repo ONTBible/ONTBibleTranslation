@@ -39,6 +39,10 @@ Danach geht es weiter mit „zweiter“, „dritter“, „vierter“ Tag. Nur d
 
 In der Mehrzahl, *yāmīm*, meint das Wort die Dauer eines Lebens: „*alle Tage von* [[Noaḥ]]“ (Genesis 9:29).
 
+## Die Mehrzahl
+
+In der Mehrzahl: **yāmīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 2.303-mal.

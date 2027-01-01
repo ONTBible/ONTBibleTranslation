@@ -17,7 +17,7 @@
 
 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] has just lost sons, killed by the men of [[Gat|Gath]]. He mourns them for a long time. His brothers come to comfort him.
 
-Then he goes to his **ʾishshāh**. She conceives and gives birth to a son. His father calls him Bəřīʿāh, “*because misfortune was in his house*” (*1 Chronicles* 7:23). ==The child who is born carries his father's sorrow in his name.==
+Then he goes to [[La-femme-d-ʾEfrayim|his]] **ʾishshāh**. She conceives and gives birth to a son. His father calls him Bəřīʿāh, “*because misfortune was in his house*” (*1 Chronicles* 7:23). ==The child who is born carries his father's sorrow in his name.==
 
 In other families, three men are also called Bəřīʿāh. No story explains their name.
 
@@ -27,7 +27,7 @@ House: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], the father.
 
 Brothers: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], [[Bekher-fils-d-ʾEfrayim|Bèkhèř]], [[Taḥan-fils-d-ʾEfrayim|Taḥan]], [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] and [[ʾElʿad|ʾÈlʿād]].
 
-Children: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] and [[Reshef|Řèshèf]].
+Children, perhaps: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] and [[Reshef|Řèshèf]].
 
 ## The same name
 

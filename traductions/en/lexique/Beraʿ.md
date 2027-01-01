@@ -21,7 +21,7 @@ The scene is woven with that of [[Malkī-Tsèdèq]]. The king of [[Sedom|Sədom]
 
 ## See also
 
-The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. The five kings who rebelled: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and the king of [[Bèlaʿ]].
+The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. The five kings who rebelled: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Bèlaʿ]].
 
 ## How we know this
 

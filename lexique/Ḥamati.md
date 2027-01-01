@@ -32,7 +32,7 @@ Sa maison : [[Kenaʿan|Kənaʿan]] son père, [[Ḥam|Ḥām]] son grand-père ;
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom du peuple y paraît deux fois, en *Genèse* 10:18 et *1 Chroniques* 1:16. La ville y est nommée plus de trente fois.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée חֲמָת : Ḥama, sur l'Oronte, et les passages qui la nomment.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/H/hamath.html), éd. James Orr, 1939, à l'article « Hamath » : l'histoire de la ville, ses grandes roues, et la recherche de « l'entrée de Ḥămāth ».
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les habitants l'appellent encore Amathe, les Macédoniens l'avaient nommée Épiphanie.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les habitants l'appellent encore Amathe, les Macédoniens l'avaient nommée Épiphanie.
 
 ## Source
 

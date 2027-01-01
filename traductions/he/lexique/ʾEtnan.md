@@ -20,7 +20,7 @@
 
 ההורים: האב [[ʾAshḥur|אשחור]] והאם [[Ḥelʾah|חלאה]].
 
-האחים: [[ʾAḥuzzam|אחזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[Temeni|תימני]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]], [[Yitsḥar|יצחר]] ו־[[Qots|קוץ]].
+האחים: [[ʾAḥuzzam|אחזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[Temeni|תימני]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]] ו[[Yitsḥar|יצחר]]; אולי גם [[Qots|קוץ]].
 
 ## מניין אנחנו יודעים
 

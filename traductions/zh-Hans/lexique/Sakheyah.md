@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Sākhəyāh* / שָׂכְיָה）（萨¯活雅¯°）。我们不知道这个名字是什么意思。它在圣经里只写过一次。
+（*Sākhəyāh* / שָׂכְיָה）（萨¯活雅¯°）。这个名字在圣经里只写过一次，第二个字母各抄本拿不准：是 *kh*，还是 *v*。所以我们不知道它是什么意思。有人提出“Yāh 忘记了”，但不能确定。Yāh 是 **YHWH** 的简短形式。
 
 ## 在两兄弟之间
 
@@ -27,6 +27,7 @@ Sākhəyāh（萨¯活雅¯°）的名字排在 [[Yeʿuts|Yəʿūts]]（耶伍¯
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 שָׂכְיָה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 7634。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Shachia”条：不同的写法，以及这种读法。
 
 ## Source
 

@@ -50,6 +50,10 @@ The ONT counts its units as the scribe did. A **pāřāshāh** closes when somet
 
 The usual reference stays next to it on the page, so that you can find “Genesis 9” when you want it.
 
+## The plural
+
+In the plural: **pāřāshiyyōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. Its blanks have been recorded one by one: 1,181 open and 1,981 closed.

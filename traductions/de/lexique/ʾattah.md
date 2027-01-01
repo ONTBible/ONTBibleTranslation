@@ -32,7 +32,7 @@ Im Hebräischen geht das mit jeder Form des Verbs. *Tishmoř* bedeutet „du wir
 
 Manchmal hat das Wort einen einfacheren Grund. Jemand soll mit den Seinen hineingehen, aber das Verb sagt nur „du“. Also kommt das „du“ noch einmal, und die anderen hängen sich daran. Das machen wir genauso: „Komm vorbei, du und deine Kinder.“
 
-> „*Du wirst in die Arche gehen, du und deine Söhne und deine **ʾishshāh** und die **nəshé** deiner Söhne mit dir.*“
+> „*Du wirst in die Arche gehen, du, deine Söhne, deine **ʾishshāh** und die **nāshīm** deiner Söhne mit dir.*“
 
 Der Vers ist *Genesis* 6:18. Ebenso heißt es, als sie hineingerufen werden (7:1) und als sie wieder hinausgehen (8:16). [[Noaḥ]] ist der Erste in der Reihe.
 

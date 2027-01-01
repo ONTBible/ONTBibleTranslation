@@ -21,7 +21,7 @@ Un diccionario clasifica este nombre bajo *būs* (*būs* / בּוּס), ==«piso
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] pasa, y los Yəvūsī se quedan. Los hijos de [[Yehudah|Yəhūdāh]] no pueden expulsarlos (*Josué* 15:63). Los de [[Binyamin|Binyāmin]] tampoco (*Jueces* 1:21). El texto añade las dos veces: viven allí «*hasta el día de hoy*».
 
-Una tarde, un viajero llega ante sus muros. Cae la noche, y su sirviente quiere detenerse. Él se niega: es «*una ciudad de extranjeros*» (*Jueces* 19:12).
+Una tarde, un viajero llega ante sus muros. Cae la noche, y [[Le-serviteur-du-Lewi|su sirviente]] quiere detenerse. Él se niega: es «*una ciudad de extranjeros*» (*Jueces* 19:12).
 
 Luego viene [[Dawid|Dāwid]], y toma la ciudad. Sus habitantes se habían burlado de él: hasta los ciegos y los cojos bastarían para rechazarte (*2 Samuel* 5:6-7).
 

@@ -28,7 +28,7 @@
 
 妻子：[[Ḥelʾah|Ḥèlʾāh]]（鹤勒阿¯°）和 [[Naʿarah|Naʿăřāh]]（纳亚˘喇¯°）。
 
-他的孩子：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）、[[ʾEtnan|ʾÈthnan]]（艾思纳恩）和 [[Qots|Qōts]]（廓¯茨）。
+他的孩子：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）和 [[ʾEtnan|ʾÈthnan]]（艾思纳恩）；也许还有 [[Qots|Qōts]]（廓¯茨）。
 
 ## 我们从哪里知道
 

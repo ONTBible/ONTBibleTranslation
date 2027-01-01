@@ -13,7 +13,7 @@
 
 Une troupe descend d'une hauteur. Devant elle, on joue de la harpe, du tambourin, de la flûte et de la lyre (*1 Samuel* 10:5). Ce sont des *nəvīʾīm* (*nəvīʾīm* / נְבִיאִים). Shāʾūl les croise, la **řūaḥ** d'**ʾĔlohīm** fond sur lui, et il se met à faire comme eux, « *au milieu d'eux* » (10:10).
 
-Le texte connaît aussi « *les fils des* nəvīʾīm ». L'expression revient onze fois, toujours dans les livres des *Rois*. Un jour de famine, ils sont assis devant ʾĔlīshāʿ, et il leur fait cuire une soupe (*2 Rois* 4:38).
+Le texte connaît aussi « *les fils des* nəvīʾīm ». L'expression revient onze fois, toujours dans les livres des *Rois*. Un jour de famine, ils sont assis devant ʾĔlīshāʿ, et il demande à son serviteur de leur cuire une soupe (*2 Rois* 4:38).
 
 *Nəvīʾīm* est enfin le nom d'une partie de la Bible hébraïque : les livres qui vont de *Josué* à *Malachie*.
 

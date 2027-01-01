@@ -13,7 +13,7 @@
 
 ## 七人のうちの六番目
 
-[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族は大きく、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、2 172人の男がいます（*エズラ記* 2:3）。後に、そのうち七人が、よその国の女性と結婚したために名を書きとめられます。このMalkiyyāh（マㇽ゚キッヤー）は六番目で、[[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）と[[Benayah-de-la-famille-de-Parʿosh|BənāYāh]]（ベ˘ナーヤー）のあいだにいます（*エズラ記* 10:25）。三つ上の名に、もう一人の[[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh]]（マㇽ゚キッヤー）がすでに出ています。[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|三人目]]は、もっと先、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の中に出てきます（*エズラ記* 10:31）。つまりこの名は、この時代にはよくある名だったのです。
+[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族は大きく、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還のとき、2 172人の男がいます（*エズラ記* 2:3）。後に、そのうち七人が、よその国の女性と結婚したために名を書きとめられます。このMalkiYYāh（マㇽ゚キッヤー）は六番目で、[[ʾElʿazar-de-la-famille-de-Parʿosh|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）と[[Benayah-de-la-famille-de-Parʿosh|BənāYāh]]（ベ˘ナーヤー）のあいだにいます（*エズラ記* 10:25）。三つ上の名に、もう一人の[[Malkiyyah-premier-du-nom-chez-Parʿosh|MalkiYYāh]]（マㇽ゚キッヤー）がすでに出ています。[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|三人目]]は、もっと先、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の中に出てきます（*エズラ記* 10:31）。つまりこの名は、この時代にはよくある名だったのです。
 
 ## 同じ名の人
 

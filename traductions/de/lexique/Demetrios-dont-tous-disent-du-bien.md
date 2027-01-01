@@ -13,7 +13,7 @@
 
 ## Drei Zeugnisse
 
-Ein Ältester schreibt an [[Gaios-à-qui-ecrit-l-ancien|Gaios]] und rät ihm, sich an dem ein Beispiel zu nehmen, was **tōv** ist. Gleich darauf nennt er Dēmētrios: „*Alle geben ihm Zeugnis, und die Wahrheit selbst; und auch wir*“ (*3. Johannes* 1:12).
+[[L-ancien-qui-ecrit-a-Gaios|Ein Ältester]] schreibt an [[Gaios-à-qui-ecrit-l-ancien|Gaios]] und rät ihm, sich an dem ein Beispiel zu nehmen, was **tōv** ist. Gleich darauf nennt er Dēmētrios: „*Alle geben ihm Zeugnis, und die Wahrheit selbst; und auch wir*“ (*3. Johannes* 1:12).
 
 Vielleicht ist er der Überbringer des Briefes. Dann würden diese Worte dazu dienen, ihn zu empfehlen, damit man ihm die Tür öffnet. Das steht nicht da. Ein anderer [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], Hersteller von Silberwaren in [[Efesos]], bringt die Stadt gegen [[Shaʾul-de-Tarsos|Shāʾūl]] auf (*Apostelgeschichte* 19:24). Nichts sagt, dass es derselbe Mann ist.
 

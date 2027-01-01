@@ -10,7 +10,7 @@
 
 Herabziehen, wieder in Ordnung bringen: eine Haarsträhne, die man zurechtstreicht, ein Kleid, das man richtet, eine Bewegung, die man zurückhält. All das tun die Griechen mit (*katastellō* / καταστέλλω). Geht es um Leute, dann heißt das Verb, sie zur Ruhe zu bringen.
 
-In [[Efesos]] schreit die Menge seit etwa zwei Stunden: „*Groß ist* [[Artemis|Artémis]] *der* [[Efesos|Efesioi]]*!*“ Der Stadtschreiber greift ein, „*nachdem er die Menge beruhigt hatte*“ (*Apostelgeschichte* 19:35). Das ist unser Verb.
+In [[Efesos]] schreit die Menge seit etwa zwei Stunden: „*Groß ist* [[Artemis|Artemis]] *der* [[Efesos|Efesioi]]*!*“ Der Stadtschreiber greift ein, „*nachdem er die Menge beruhigt hatte*“ (*Apostelgeschichte* 19:35). Das ist unser Verb.
 
 In seiner Rede greift er es gleich wieder auf. Da niemand der Stadt ihre Ehre bestreiten kann, sagt er, „*müsst ihr* katestalmenous *bleiben und nichts Übereiltes tun*“ (*Apostelgeschichte* 19:36). ==Das Wort nennt erst, was er gerade erreicht hat, dann, was er verlangt.== Dagegen stellt er die übereilte Tat, die man kopfüber begeht.
 

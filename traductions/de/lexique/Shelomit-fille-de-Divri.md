@@ -14,7 +14,7 @@
 
 ## Die einzige Frau, die das Buch mit Namen nennt
 
-Shəlomīth ist aus dem Stamm [[Dan|Dān]]. Sie hat einen Sohn von einem Mann aus [[Mitsrayim|Mitsřayim]]. Eines Tages schlägt sich dieser Sohn im Lager mit einem Mann aus [[Yisraʾel|YisřāʾÉl]]. Er spricht den **shém** von **YHWH** aus und flucht (*Levitikus* 24:11).
+Shəlomīth ist aus dem Stamm [[Dan|Dān]]. Sie hat einen Sohn von [[Le-pere-Mitsri-du-fils-de-Shelomit|einem Mann]] aus [[Mitsrayim|Mitsřayim]]. Eines Tages schlägt sich dieser Sohn im Lager mit [[Le-Yisreʾeli-qui-se-bat-au-camp|einem Mann]] aus [[Yisraʾel|YisřāʾÉl]]. Er spricht den **shém** von **YHWH** aus und flucht (*Levitikus* 24:11).
 
 Man hält ihn eingesperrt, bis man weiß, was **YHWH** entscheidet. Dann führt man ihn aus dem Lager hinaus, und das Volk tötet ihn mit Steinwürfen (*Levitikus* 24:23). Die Erzählung verschweigt den Namen des Sohnes und gibt den der Mutter an. Sie sagt nicht, was aus ihr wird.
 

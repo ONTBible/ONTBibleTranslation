@@ -2,6 +2,8 @@
 
 ## Pronunciación
 
+El manuscrito más antiguo escribe ==фанданꙑ== (*fandany*), «de Fandana».
+
 *fan-da-na* — el texto no dice en qué sílaba va el acento.
 
 - *n*: se oye: se dice *a* y luego *n*, con la punta de la lengua, como en «mano».
@@ -20,7 +22,7 @@ Ningún otro libro conoce un país llamado Fandana. Los traductores del libro pi
 
 [[Paddan-ʾAram|Paddan-ʾĂřām]] está en el *Génesis*, y la familia de [[ʾAvřāhām]] tiene un vínculo estrecho con él. De allí viene [[Rivqah|Řivqāh]], la mujer de [[Yitsḥāq]] (*Génesis* 25:20). Allí irá [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] a buscar esposa, y servirá allí veinte años (*Génesis* 28:2 y 31:41).
 
-La ONT conserva, sin embargo, *Fandana*, porque es lo que escriben los manuscritos.
+La ONT conserva, sin embargo, *Fandana*, porque es lo que escribe el manuscrito más antiguo: ѿ фанданꙑ сурьскꙑꙗ (*ot fandany surĭskyja*), «de Fandana la siria». La copia de Volokolamsk tiene фондалы (*fondaly*).
 
 ## Un camino que el *Génesis* conoce
 
@@ -34,6 +36,7 @@ El libro sitúa, pues, su historia ==en un camino corriente, en medio de los neg
 
 ## Cómo lo sabemos
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tomo 1, 1863, página 33 y página 55. Es la edición del texto eslavo, a partir de dos manuscritos: la recopilación de Silvestre, del siglo XIV, y una copia de Volokolamsk, del siglo XV. La ONT la transcribió.
 - [*Apocalipsis de Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulo 2, para todo el relato. Kulik escribe directamente *Paddan Aram*.
 - [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página 37, nota: Fandana es «*probablemente*» *Paddan-ʾĂřām*.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para *Génesis* 25:20, 28:2, 31:41 y 37:25-28.

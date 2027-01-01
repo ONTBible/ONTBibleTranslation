@@ -21,7 +21,7 @@ The voice is a case of its own, because it comes back so often: a *fōnē megal�
 
 ### Who is the greatest?
 
-Finally, the word speaks of rank. In [[Efesos]], the crowd shouts for about two hours: “Megalē *is the* [[Artemis|Artémis]] *of the Ephesians!*” (*Acts of the Apostles* 19:34). This was a common title for the gods.
+Finally, the word speaks of rank. In [[Efesos]], the crowd shouts for about two hours: “Megalē *is the* [[Artemis|Artemis]] *of the Ephesians!*” (*Acts of the Apostles* 19:34). This was a common title for the gods.
 
 The disciples, for their part, compare themselves with one another. “*Who then is* meizōn *in the reign of the* **shāmayim**?” (*Matthew* 18:1). *Meizōn*, “greater”, is the comparative form of *megas*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers elsewhere: “*the one who is smallest among you all, he is the one who is* megas” (*Luke* 9:48).
 

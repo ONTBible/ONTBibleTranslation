@@ -13,7 +13,7 @@
 
 ## Three testimonies
 
-An elder writes to [[Gaios-à-qui-ecrit-l-ancien|Gaios]] and advises him to follow the example of what is **tōv**. Right away he names Dēmētrios: “*All bear witness to him, and the truth itself; and we do too*” (*3 John* 1:12).
+[[L-ancien-qui-ecrit-a-Gaios|An elder]] writes to [[Gaios-à-qui-ecrit-l-ancien|Gaios]] and advises him to follow the example of what is **tōv**. Right away he names Dēmētrios: “*All bear witness to him, and the truth itself; and we do too*” (*3 John* 1:12).
 
 He is perhaps the one carrying the letter. These words would then serve to recommend him, so that the door may be opened to him. It is not written. Another [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], who makes silver objects in [[Efesos]], stirs up the city against [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 19:24). Nothing says that it is the same man.
 

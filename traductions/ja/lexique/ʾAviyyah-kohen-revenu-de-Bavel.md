@@ -17,11 +17,11 @@
 
 [[Dawid|Dāwid]]（ダーウィㇳ゙）の下で、**kohănīm**（コハ˘ニーㇺ）は二十四の組に分けられ、かわるがわる務めました。八番目の組は、[[ʾAviyyah-kohen-du-huitieme-tour|ʾĂviYYāh]]（ア˘ヴィッヤー）という人の名で呼ばれました（*歴代誌上* 24:10）。
 
-数百年後、最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た**kohănīm**（コハ˘ニーㇺ）の長たちの中に、一人のʾĂviyyāh（ア˘ヴィッヤー）がいます。十二番目です（*ネヘミヤ記* 12:4）。先の人の子孫なのかどうか、本文は語っていません。彼の後は、[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（ズィッㇶリー）が家族を率います（*ネヘミヤ記* 12:17）。
+数百年後、最初の帰還で[[Bavel|Bāvèl]]（バーヴェㇽ゚）から上って来た**kohănīm**（コハ˘ニーㇺ）の長たちの中に、一人のʾĂviYYāh（ア˘ヴィッヤー）がいます。十二番目です（*ネヘミヤ記* 12:4）。先の人の子孫なのかどうか、本文は語っていません。彼の後は、[[Zikhri-de-la-famille-d-ʾAviyyah|Zikhřī]]（ズィッㇶリー）が家族を率います（*ネヘミヤ記* 12:17）。
 
 ## 民の誓約の上に
 
-[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、民が自分たちの約束を書いた文書に、一人のʾĂviyyāh（ア˘ヴィッヤー）が印を押します。[[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）のあいだです（*ネヘミヤ記* 10:8 (10:7)）。帰還の一覧でも、[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）は彼のすぐ後にいました。つまり家族の順はあまり動いていません。人のほうは、おそらく入れかわっているのですが。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代、民が自分たちの約束を書いた文書に、一人のʾĂviYYāh（ア˘ヴィッヤー）が印を押します。[[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（メ˘シュッラ゚ーㇺ）と[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）のあいだです（*ネヘミヤ記* 10:8 (10:7)）。帰還の一覧でも、[[Miyyamin-kohen-revenu-de-Bavel|Miyyāmin]]（ミッヤーミン）は彼のすぐ後にいました。つまり家族の順はあまり動いていません。人のほうは、おそらく入れかわっているのですが。
 
 ## 同じ名の人
 

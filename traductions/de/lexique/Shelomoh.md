@@ -12,7 +12,7 @@
 
 (*Shəlomoh* / שְׁלֹמֹה) — gebaut auf der Wurzel ש־ל־ם, der von **shālōm**: was ganz ist, wem nichts fehlt. Das Korpus liest den Namen selbst so. Vor der Geburt sagt **YHWH** zu [[Dāwid]]: Sein Sohn wird ein **ʾīsh** der Ruhe sein, ==denn Shəlomoh wird sein Name sein, und ich werde [[Yisraʾel|YisřāʾÉl]] in seinen Tagen **shālōm** und Stille geben== (*1. Chronik* 22:9).
 
-Eine andere Lesart wurde vorgeschlagen, ausgehend vom Verb derselben Wurzel, *shillém* — ==zurückgeben, ersetzen==. Das Kind kommt nach dem Tod des ersten Sohnes von [[Bat-Shevaʿ|Bath-Shèvaʿ]] zur Welt, und sein Name würde sagen, ==was diesen Verlust ersetzt==. Die Erzählung von der Geburt sagt es nicht.
+Eine andere Lesart wurde vorgeschlagen, ausgehend vom Verb derselben Wurzel, *shillém* — ==zurückgeben, ersetzen==. Das Kind kommt nach dem Tod des [[Le-premier-fils-de-Bat-Shevaʿ|ersten Sohnes]] von [[Bat-Shevaʿ|Bath-Shèvaʿ]] zur Welt, und sein Name würde sagen, ==was diesen Verlust ersetzt==. Die Erzählung von der Geburt sagt es nicht.
 
 ## Zwei Namen, und wer sie gibt
 
@@ -26,7 +26,7 @@ Dann der kürzeste Satz: ==und **YHWH** liebte ihn==. **YHWH** schickt [[Natan-l
 
 Er ist jung, und er ist König. In [[Givʿōn]] spricht **YHWH** nachts im Traum zu ihm: „*Bitte, was soll ich dir geben?*“ (*1. Könige* 3:5). Er bittet nicht um Jahre, nicht um Reichtum, nicht um den Tod seiner Feinde. Er bittet um ==einen **lév**, der zuhört== — *lév shoméaʿ* —, um das Volk zu richten und ==zwischen **tōv** und **řaʿ** zu unterscheiden== (3:9). Das Verb ist *lə-hāvīn*, das von **bīnāh**: zwischen zweien trennen.
 
-Zwei Frauen kommen zu ihm, mit einem lebenden und einem toten Kind. Jede sagt: Das lebende ist meins. Er verlangt ein Schwert und befiehlt, das Kind in zwei Teile zu schneiden. Die eine schreit auf, weil ==ihr Innerstes für ihren Sohn brennt==: Gebt es ihr, aber tötet es nicht (3:26).
+Zwei Frauen kommen zu ihm, mit [[L-enfant-vivant-que-deux-femmes-reclament|einem lebenden Kind]] und [[L-enfant-mort-dans-la-nuit|einem toten Kind]]. Jede sagt: Das lebende ist meins. Er verlangt ein Schwert und befiehlt, das Kind in zwei Teile zu schneiden. Die eine schreit auf, weil ==ihr Innerstes für ihren Sohn brennt==: Gebt es ihr, aber tötet es nicht (3:26).
 
 Ganz [[Yisraʾel|YisřāʾÉl]] erfährt davon und sieht, ==dass die **ḥokhmāh** von **ʾĔlohīm** in ihm ist, um den **mishpāt** zu tun== (3:28). Die **ḥokhmāh** ist hier kein Wissen: Sie ist ==das, was ein Urteil ans Ziel bringt==.
 

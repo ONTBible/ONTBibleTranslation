@@ -64,6 +64,10 @@ People have compared it with the verb *bānāh*, to build: the son would be the 
 
 *bath*, its exact feminine counterpart. *ʾāv*, which does the same work from the other end. *yèlèd*, the one who was born. *bayith*, the house you are the *bén* of. *tōlədoth*, the formula that structures the lists. **shém**, which makes what the list names exist.
 
+## The plural
+
+In the plural: **bānīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it nearly 5,000 times. For the uses in the list: *Ecclesiastes* 2:7 and *Genesis* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, then *Jonah* 4:10.

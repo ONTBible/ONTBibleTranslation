@@ -22,7 +22,7 @@ Als [[ʾAvshālōm]] sich erhebt, macht er ʿĂmāsāʾ zum Befehlshaber seines 
 
 Bei dem großen Stein von [[Givʿōn]] kommt [[Yoʾav|Yōʾāv]] ihm entgegen. Sein Schwert, am Gürtel befestigt, gleitet heraus und fällt, als er vorangeht. Er fragt: „*Bist du in **shālōm**, mein Bruder?*“, und mit der rechten Hand fasst er den Bart von ʿĂmāsāʾ, um ihn zu küssen. ʿĂmāsāʾ ==achtet nicht auf das Schwert==, das [[Yoʾav|Yōʾāv]] hält. Ein einziger Stoß (*2. Samuel* 20:8-10).
 
-Er bleibt liegen und wälzt sich in seinem Blut, mitten auf der Straße, und alle, die vorbeikommen, bleiben stehen. Ein Mann zieht ihn vom Weg weg, auf das Feld, und wirft ein Kleidungsstück über ihn; da geht das Volk vorbei (*2. Samuel* 20:12). ==Es ist dasselbe Verb wie beim Tod von [[ʿĂsāhʾÉl]]==: Die ankamen, blieben stehen (*2. Samuel* 2:23). Die Erzählung zeigt zweimal denselben Halt um einen Toten, und [[Yoʾav|Yōʾāv]] steht am Ende von beiden: Den ersten rächt er, den zweiten tötet er.
+Er bleibt liegen und wälzt sich in seinem Blut, mitten auf der Straße, und alle, die vorbeikommen, bleiben stehen. [[Le-garcon-de-Yoʾav-pres-de-ʿAmasaʾ|Ein Mann]] zieht ihn vom Weg weg, auf das Feld, und wirft ein Kleidungsstück über ihn; da geht das Volk vorbei (*2. Samuel* 20:12). ==Es ist dasselbe Verb wie beim Tod von [[ʿĂsāhʾÉl]]==: Die ankamen, blieben stehen (*2. Samuel* 2:23). Die Erzählung zeigt zweimal denselben Halt um einen Toten, und [[Yoʾav|Yōʾāv]] steht am Ende von beiden: Den ersten rächt er, den zweiten tötet er.
 
 [[Dawid|Dāwid]] erinnert sich am Ende daran. [[Yoʾav|Yōʾāv]] hat [[ʾAvner|ʾAvnéř]] und ʿĂmāsāʾ getötet, „*und er hat das Blut des Krieges in den **shālōm** gebracht*“ (*1. Könige* 2:5).
 

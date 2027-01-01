@@ -14,7 +14,7 @@
 
 ## Ein Spitzname, der zum Namen wurde?
 
-Dasselbe Verb, hinken, steht in der Erzählung vom Unfall von [[Mefivoshet|Məfīvoshèth]], dem Enkel von [[Shaʾul-fils-de-Qish|Shāʾūl]]: Mit fünf Jahren fällt er seiner Amme aus den Armen (*2. Samuel* 4:4). Von Pāséaḥ weiß man nicht, ob er hinkte. Man kennt seinen Sohn, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], der das Tor der Yəshānāh in [[Yerushalayim|Yəřūshālayim]] erneuert (*Nehemia* 3:6). Eine Familie von Dienern des Tempels heißt auch [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esra* 2:49).
+Dasselbe Verb, hinken, steht in der Erzählung vom Unfall von [[Mefivoshet|Məfīvoshèth]], dem Enkel von [[Shaʾul-fils-de-Qish|Shāʾūl]]: Mit fünf Jahren fällt er, während [[La-nourrice-de-Mefivoshet|seine Amme]] mit ihm flieht (*2. Samuel* 4:4). Von Pāséaḥ weiß man nicht, ob er hinkte. Man kennt seinen Sohn, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], der das Tor der Yəshānāh in [[Yerushalayim|Yəřūshālayim]] erneuert (*Nehemia* 3:6). Eine Familie von Dienern des Tempels heißt auch [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esra* 2:49).
 
 ## Siehe auch
 

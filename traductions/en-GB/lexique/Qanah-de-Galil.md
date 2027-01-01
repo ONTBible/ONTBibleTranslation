@@ -23,13 +23,13 @@ A village in the hills of lower [[Gālīl]], north of [[Natsrat|Nātsəřath]]. 
 
 A wedding is being celebrated there. The mother of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is there, and so is he, with those close to him. ==The wine runs out== — an embarrassment for the house that is receiving the guests.
 
-There are six stone jars there, ==“for the purification of the [[Ioudaioi|Yəhūdīm]]”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the master of the meal.”
+There are six stone jars there, ==“for the purification of the [[Ioudaioi|Yəhūdīm]]”==. Stone, because stone ==does not take on impurity==, unlike clay: the water it holds can be used for purifying oneself. Excavations in the country have brought up many of these stone vessels, carved at the very time of the story. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “fill the jars with water”. They are filled to the brim. “Now draw some, and take it to the [[Le-maitre-du-repas-de-Kana|master of the meal]].”
 
-This man tastes it, does not know where it comes from, and calls the bridegroom: ==“everyone serves the good wine first; you have kept the good one until now.”== *John* concludes: ==“this was the beginning of the signs”==, and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] showed his **kāvōd** there (*John* 2:1-11).
+This man tastes it, does not know where it comes from, and calls [[Le-marie-de-Kana|the bridegroom]]: ==“everyone serves the good wine first; you have kept the good one until now.”== *John* concludes: ==“this was the beginning of the signs”==, and [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] showed his **kāvōd** there (*John* 2:1-11).
 
 ### The second sign, from a distance
 
-He comes back to Qānāh. An officer of the king arrives from [[Kefar-Naḥum|Kəfař-Naḥūm]], where his son is dying, and begs him to ==go down== — Qānāh is in the hills, the lake is below. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] does not go down. He says: “go, your son lives”. The man believes him, and goes back down; his servants come to meet him: the son is healed, ==at the very hour when the word was spoken== (*John* 4:46-54).
+He comes back to Qānāh. An officer of the king arrives from [[Kefar-Naḥum|Kəfař-Naḥūm]], where [[Le-fils-de-l-officier-du-roi|his son]] is dying, and begs him to ==go down== — Qānāh is in the hills, the lake is below. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] does not go down. He says: “go, your son lives”. The man believes him, and goes back down; his servants come to meet him: the son is healed, ==at the very hour when the word was spoken== (*John* 4:46-54).
 
 ## See also
 

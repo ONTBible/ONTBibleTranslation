@@ -60,6 +60,10 @@ Seis versículos más arriba, en el mismo canto, la palabra aparece otra vez: «
 
 Un canto, dos usos: lo que escapa a la mirada de un hombre sobre sí mismo, y lo que no escapa al recorrido de la luz. ==El **nistāř** es siempre relativo a una mirada.== La cosa no se ha movido.
 
+## El plural
+
+En plural: **nistāřōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado: los 81 usos de la raíz, contados forma por forma. Solo tres dan la palabra como un nombre: Deuteronomio 7:20 y 29:28 (29:29), Salmos 19:13 (19:12). El manuscrito lleva los diez puntos, sobre las palabras «de nosotros y de nuestros hijos».

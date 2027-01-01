@@ -57,6 +57,10 @@ Another word is written almost the same: *tsī* (צִי), ==the ship==. It appea
 
 In *Daniel* 11:30, its plural is written ==exactly like ours==, same letters and same vowels: “*ships of [[Kittīm]] will come against him*” (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). Nothing in the letters separates the two words. Only the meaning does.
 
+## The plural
+
+In the plural: **tsiyyīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it six times: *Isaiah* 13:21, 23:13 and 34:14, *Jeremiah* 50:39, *Psalms* 72:9 and 74:14. The dry land, *tsiyyāh*, appears in it sixteen times.

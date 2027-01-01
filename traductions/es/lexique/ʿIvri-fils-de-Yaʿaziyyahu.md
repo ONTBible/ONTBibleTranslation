@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*ʿIvřī* / עִבְרִי) significa «hebreo». Es la palabra que designa a [[ʾAvram|ʾAvřām]] cuando un fugitivo viene a buscarlo (*Génesis* 14:13).
+(*ʿIvřī* / עִבְרִי) significa «hebreo». Es la palabra que designa a [[ʾAvram|ʾAvřām]] cuando [[Le-rescape-qui-previent-ʾAvram|un fugitivo]] viene a buscarlo (*Génesis* 14:13).
 
 ## Un hebreo llamado Hebreo
 

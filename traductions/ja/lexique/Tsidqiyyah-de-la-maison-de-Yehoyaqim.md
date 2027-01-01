@@ -15,7 +15,7 @@
 
 ## 「その息子」とは、誰の息子か
 
-とても短い節です。「[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）*の息子たち：その息子[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）、その息子Tsidqiyyāh*（ツィㇳ゙ʿキッヤー）」（*歴代誌上* 3:16）。二つ目の「その」は、[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）を指すとも、[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）を指すとも取れます。[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）は、王[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）の別の名です。
+とても短い節です。「[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）*の息子たち：その息子[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）、その息子TsidqiYYāh*（ツィㇳ゙ʿキッヤー）」（*歴代誌上* 3:16）。二つ目の「その」は、[[Yehoyaqim|Yəhōyāqīm]]（イェ˘ホーヤーʿキーㇺ）を指すとも、[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）を指すとも取れます。[[Yehoyakhin|YəkhonYāh]]（イェ˘ッホンヤー）は、王[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）の別の名です。
 
 [[Yehudah|Yəhūdāh]]（イェ˘フーダー）の最後の王も[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（ツィㇳ゙ʿキッヤーフー）という名です。一つの書は彼を[[Yehoyakhin|Yəhōyākhīn]]（イェ˘ホーヤーッヒーン）のおじとし（*列王記下* 24:17）、もう一つの書は兄弟とします（*歴代誌下* 36:10）。「兄弟」が正しければ、ここにいるのは彼かもしれません。そうでなければ、何も分かっていない王子です。
 

@@ -35,7 +35,7 @@ Bélshaʾtstsař（ベーㇽ゚シャʾッツァㇽ）は[[Bavel|Bāvèl]]（バ
 
 ## どうして分かるのか
 
-- レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は8回現れます。
+- レニングラード写本（1008年頃）の==本文==。*ダニエル書* 5章と7章ではアラム語、8章ではヘブライ語です。この人の名は8回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、בֵּלְשַׁאצַּרの項。
 - [「Belshazzar」、*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html)：Bāvèl（バーヴェㇽ゚）の粘土板が彼について言っていること。
 

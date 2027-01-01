@@ -40,7 +40,7 @@
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子Ḥănanyāh（ʿハ˘ナンヤー）]]。くびきを砕く[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）です。[[Ḥananyah-compagnon-de-Daniyyeʾl|DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間Ḥănanyāh（ʿハ˘ナンヤー）]]。[[Bāvèl]]（バーヴェㇽ゚）で[[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]]（シャㇳ゙ラッㇵ）と名を変えられます。==ギリシア語は名を保ちました。同じ名なのです。==
+同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子ḤănanYāh（ʿハ˘ナンヤー）]]。くびきを砕く[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）です。[[Ḥananyah-compagnon-de-Daniyyeʾl|DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間ḤănanYāh（ʿハ˘ナンヤー）]]。[[Bāvèl]]（バーヴェㇽ゚）で[[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]]（シャㇳ゙ラッㇵ）と名を変えられます。==ギリシア語は名を保ちました。同じ名なのです。==
 
 彼と向かい合う人：[[Kéfāʾ]]（ケーファーʾ）。名の短い形：[[Ḥănānī]]（ʿハ˘ナーニー）。
 
@@ -50,7 +50,7 @@
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanYāh（ʿハ˘ナンヤー）]]
 - [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
@@ -77,6 +77,6 @@
 — · חֲנַנְיָה
 G367 · Ἁνανίας
 
-この人は、ヘブライ語のどの節にも現れません。ギリシア語のἉνανίαςからしか伝わっていません。ヘブライ語の名の番号は2608 aで、ʿAzzūřの息子Ḥănanyāhに付けられたものです。
+この人は、ヘブライ語のどの節にも現れません。ギリシア語のἉνανίαςからしか伝わっていません。ヘブライ語の名の番号は2608 aで、ʿAzzūřの息子ḤănanYāhに付けられたものです。
 
 Nature : personne

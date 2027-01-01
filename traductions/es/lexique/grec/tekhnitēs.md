@@ -11,7 +11,7 @@
 
 El (*tekhnitēs* / τεχνίτης) tiene un oficio en las manos: es alfarero u orfebre. Conoce las reglas de su trabajo, a diferencia del que improvisa. Los griegos daban también este nombre a la gente de teatro, actores y músicos.
 
-En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de [[Artemis|Artémis]] en plata y «*les procuraba a los* tekhnitais *una ganancia nada pequeña*» (*Hechos de los Apóstoles* 19:24). Es él quien los reúne contra el Camino, la senda de los discípulos.
+En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de [[Artemis|Artemis]] en plata y «*les procuraba a los* tekhnitais *una ganancia nada pequeña*» (*Hechos de los Apóstoles* 19:24). Es él quien los reúne contra el Camino, la senda de los discípulos.
 
 La carta a los Hebreos le da este título a **ʾĔlohīm**. [[ʾAvraham|ʾAvřāhām]], que vive en tiendas, espera «*la ciudad que tiene los cimientos, cuyo* tekhnitēs *y constructor es* **ʾĔlohīm**» (*Hebreos* 11:10).
 

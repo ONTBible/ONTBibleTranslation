@@ -12,13 +12,13 @@
 
 ## Der **Shém**
 
-(*Tsūřīshaddāy* / צוּרִישַׁדָּי). Der Name bedeutet „mein Fels ist Shadday“. Shadday ist einer der Namen Gottes.
+(*Tsūřīshaddāy* / צוּרִישַׁדָּי). Der Name bedeutet „mein Fels ist **Shadday**“. **Shadday** ist einer der Namen Gottes.
 
 ## Ein Wort oder zwei
 
 Die Bibel nennt ihn fünfmal, immer auf dieselbe Weise: „[[Shelumiʾel|ShəlumīʾÉl]]*, Sohn von Tsūřīshaddāy*“. Diese fünf Sätze sprechen von seinem Sohn. Von ihm selbst kennt man weder das Alter noch den Beruf, und man weiß nicht einmal, ob er noch lebte.
 
-Sein Name hat trotzdem eine kleine Geschichte im hebräischen Text. Dreimal ist er in einem einzigen Wort geschrieben (*Numeri* 1:6; 7:36; 7:41). Zweimal ist er in zwei Teile getrennt: *Tsūřī Shaddāy* (*Numeri* 2:12; 10:19). Dann sieht man sehr gut, woraus er besteht: „mein Fels“, dann „Shadday“.
+Sein Name hat trotzdem eine kleine Geschichte im hebräischen Text. Dreimal ist er in einem einzigen Wort geschrieben (*Numeri* 1:6; 7:36; 7:41). Zweimal ist er in zwei Teile getrennt: *Tsūřī Shaddāy* (*Numeri* 2:12; 10:19). Dann sieht man sehr gut, woraus er besteht: „mein Fels“, dann „**Shadday**“.
 
 ## Der Vater eines Anführers
 

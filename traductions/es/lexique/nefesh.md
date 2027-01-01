@@ -48,6 +48,10 @@ Ahí no ama solo la parte más elevada de ti. ==Ama todo lo que en ti necesita a
 
 **nəshāmāh**, el soplo recibido en las narices. **řūaḥ**, el viento y el soplo. *tsèlèm*, lo que distingue al **ʾādām**. **bāsāř**, la carne.
 
+## El plural
+
+En plural: **nəfāshōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 754 usos, 144 de ellos en los *Salmos*.

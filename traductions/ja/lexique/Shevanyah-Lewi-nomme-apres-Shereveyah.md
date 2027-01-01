@@ -18,7 +18,7 @@
 
 民の誓約には、ShəvanYāh（シェ˘ヴァンヤー）という名が三度書かれています。[[Shevanyah-kohen-chef-de-famille|一人目]]は**kohén**（コヘーン）です（*ネヘミヤ記* 10:5 (10:4)）。[[Shevanyah-Lewi-sur-les-marches|二人目]]は[[Lewi|Léwī]]（レ゚ーウィー）の人で、断食の日に、すでに段の上に出てきた人です（*ネヘミヤ記* 10:11 (10:10)）。
 
-こちらのShəvanyāh（シェ˘ヴァンヤー）は二節先、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（ザックーㇽ）と[[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（シェーレーヴェ˘ヤー）の後に来ます。やはり[[Lewi|Léwī]]（レ゚ーウィー）の人で、十七人の十四番目です（*ネヘミヤ記* 10:13 (10:12)）。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の二人を見分けるための父の名は、記されていません。最後のShəvanyāh（シェ˘ヴァンヤー）は、この一行でしか知られていません。
+こちらのShəvanYāh（シェ˘ヴァンヤー）は二節先、[[Zakkur-Lewi-qui-scelle-l-engagement|Zakkūř]]（ザックーㇽ）と[[Shereveyah-Lewi-qui-scelle-l-engagement|ShéřévəYāh]]（シェーレーヴェ˘ヤー）の後に来ます。やはり[[Lewi|Léwī]]（レ゚ーウィー）の人で、十七人の十四番目です（*ネヘミヤ記* 10:13 (10:12)）。[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の二人を見分けるための父の名は、記されていません。最後のShəvanYāh（シェ˘ヴァンヤー）は、この一行でしか知られていません。
 
 ## 同じ名の人
 

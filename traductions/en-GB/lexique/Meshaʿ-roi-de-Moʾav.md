@@ -15,7 +15,7 @@
 
 Méshaʿ is **mèlèkh** of [[Moʾav|Mōʾāv]], east of the Dead Sea, and he raises sheep. He is under the **mèlèkh** of [[Yisraʾel|YisřāʾÉl]]. So he has to deliver to him a hundred thousand lambs and the wool of a hundred thousand rams (*2 Kings* 3:4).
 
-When [[ʾAḥʾav|ʾAḥʾāv]] dies, he rebels. Three kings march against him, destroy his cities and stop up his springs. Shut up in his last city, he tries to break out with seven hundred men, and he fails. Then he takes his eldest son, the one who was to reign after him, and offers him as an **ʿolāh**, burned on the wall. The besiegers go away (*2 Kings* 3:27).
+When [[ʾAḥʾav|ʾAḥʾāv]] dies, he rebels. Three kings march against him, destroy his cities and stop up his springs. Shut up in his last city, he tries to break out with seven hundred men, and he fails. Then he takes [[Le-fils-premier-ne-de-Meshaʿ|his eldest son]], the one who was to reign after him, and offers him as an **ʿolāh**, burned on the wall. The besiegers go away (*2 Kings* 3:27).
 
 ## The same name
 

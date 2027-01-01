@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*NəmūʾÉl* / נְמוּאֵל)（ネ˘ムーエーㇽ゚）。この名の意味は分かっていません。
+(*NəmūʾÉl* / נְמוּאֵל)（ネ˘ムーエーㇽ゚）。名の終わりは**ʾÉl**（エーㇽ゚）、神です。初めの部分の意味は分かっていません。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（シㇺʿオーン）の長子もこの名を持ち、ほかの二つの一覧は彼を[[Yemuʾel|YəmūʾÉl]]（イェ˘ムーエーㇽ゚）と呼びます。二つの形で違うのは、最初の文字だけです。
 
 ## 姿の見えない兄弟
 
@@ -28,6 +28,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נְמוּאֵלの項。
+- [Cheyne et Black（編）, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Nemuel」の項。二つの名のつながりについて。
 
 ## Source
 

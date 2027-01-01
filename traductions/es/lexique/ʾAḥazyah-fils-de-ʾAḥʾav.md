@@ -28,7 +28,7 @@ En el camino, otro envío se cruza con ellos. El **malʾākh** de **YHWH** hace 
 
 Los mensajeros vuelven sin haber ido hasta el final. El rey pregunta cómo era el hombre. Ellos dicen: *ʾīsh baʿal séʿāř*, ==un hombre «de pelo»==, con un cinturón de cuero en la cintura. El hebreo no dice si es el hombre o su manto el que es velludo; la Septuaginta entendió el hombre. El rey, por su parte, ha comprendido: «*Es ʾÉliYYāh, el [[Tishbi|Tishbī]]*» (1:8).
 
-Envía a un jefe de cincuenta para hacerlo bajar de su montaña; el fuego cae de los **shāmayim** (1:10). A un segundo; el fuego vuelve a caer (1:12). El tercero ==se arrodilla== y pide que su **nèfèsh** sea preciosa a sus ojos (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] baja con él, y repite al rey, a la cara, lo que había dicho en el camino (1:15-16).
+Envía a [[Le-premier-chef-de-cinquante|un jefe de cincuenta]] para hacerlo bajar de su montaña; el fuego cae de los **shāmayim** (1:10). A [[Le-deuxieme-chef-de-cinquante|un segundo]]; el fuego vuelve a caer (1:12). [[Le-troisieme-chef-de-cinquante|El tercero]] ==se arrodilla== y pide que su **nèfèsh** sea preciosa a sus ojos (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] baja con él, y repite al rey, a la cara, lo que había dicho en el camino (1:15-16).
 
 ʾĂḥazYāh muere ==según el **dāvāř** de **YHWH**==. No tiene hijo; su hermano [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] reina en su lugar (*2 Reyes* 1:17).
 

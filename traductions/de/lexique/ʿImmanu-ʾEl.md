@@ -17,7 +17,7 @@
 
 Zwei Könige marschieren auf [[Yerushalayim|Yəřūshālayim]] zu: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** von [[ʾAram|ʾĂřām]], und [[Peqaḥ|Pèqaḥ]], **mèlèkh** von [[Yisraʾel|YisřāʾÉl]] (*Jesaja* 7:1). Der **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] hat Angst, und sein ganzes Volk zittert mit ihm „*wie die Bäume des Waldes vor dem Wind*“ (*Jesaja* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] bietet ihm ein Zeichen an. [[ʾAḥaz|ʾĀḥāz]] weigert sich, um eines zu bitten.
 
-Das Zeichen kommt trotzdem: „*Siehe, die junge Frau ist schwanger, sie bringt einen Sohn zur Welt, und sie nennt ihn ʿImmānū-ʾÉl*“ (*Jesaja* 7:14). Noch bevor dieser Junge es versteht, den **řaʿ** zu verwerfen und den **tōv** zu wählen, wird das Land der beiden Könige, die [[ʾAḥaz|ʾĀḥāz]] Angst machen, verlassen sein (*Jesaja* 7:16).
+Das Zeichen kommt trotzdem: „*Siehe,* [[La-ʿalmah-de-Yeshaʿyahu|die junge Frau]] *ist schwanger, sie bringt einen Sohn zur Welt, und sie nennt ihn ʿImmānū-ʾÉl*“ (*Jesaja* 7:14). Noch bevor dieser Junge es versteht, den **řaʿ** zu verwerfen und den **tōv** zu wählen, wird das Land der beiden Könige, die [[ʾAḥaz|ʾĀḥāz]] Angst machen, verlassen sein (*Jesaja* 7:16).
 
 ## Der gerufene Name
 

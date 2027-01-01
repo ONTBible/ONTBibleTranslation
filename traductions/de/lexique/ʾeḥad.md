@@ -42,6 +42,10 @@ Aus der Wahl des Wortes lässt sich allein nichts beweisen, denn **ʾèḥād** 
 
 **bāsāř ʾèḥād**, das eine Fleisch.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʾăḥādīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. **ʾÈḥād** steht dort 970-mal und *yāḥīd* 12-mal, einzeln gezählt.

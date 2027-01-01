@@ -14,7 +14,7 @@ En español, *ver* y *mirar* no son lo mismo. Se ve sin querer: pasa alguien y l
 
 El hebreo también tiene más de un verbo. Está *řāʾāh*, ver. Y está el nuestro, ==el de la mirada que no se aparta hasta que la cosa se abre==.
 
-**Ḥozèh** (חֹזֶה) viene de ese verbo, *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contemplar, percibir en la visión==. En arameo se usa todos los días para decir «ver». En hebreo es bastante más raro, y casi siempre sale en poemas o en visiones. [[Bilʿam|Bilʿām]] dice de sí mismo que «*contempla la visión de Shadday*» (*Números* 24:4).
+**Ḥozèh** (חֹזֶה) viene de ese verbo, *ḥāzāh* (*ḥāzāh* / חָזָה) — ==contemplar, percibir en la visión==. En arameo se usa todos los días para decir «ver». En hebreo es bastante más raro, y casi siempre sale en poemas o en visiones. [[Bilʿam|Bilʿām]] dice de sí mismo que «*contempla la visión de* **Shadday**» (*Números* 24:4).
 
 También puede servir para elegir a alguien con cuidado. [[Yitro|Yithřō]] le dice a [[Moshèh]] que «*discierna entre todo el pueblo*» hombres de valor (*Éxodo* 18:21). ==No es un vistazo. Es una mirada que se queda.==
 
@@ -44,6 +44,10 @@ La Septuaginta empieza el trabajo y no lo termina. Al **nāvīʾ** lo llama casi
 ¿Qué conserva esa única palabra? ==Un portavoz==, alguien que lleva un mensaje. ¿Y qué pierde? ==La diferencia entre las miradas.== Al leer, ya no hay manera de saber si se habla de quién es un hombre, de alguien que ve, o de alguien que contempla lo que está velado. Los tres van vestidos igual.
 
 > Pocas veces se mide tan bien una pérdida: ==entran tres palabras, sale una sola==, y a la que sale no se le nota que se ha tragado otras dos.
+
+## El plural
+
+En plural: **ḥozīm**.
 
 ## Cómo lo sabemos
 

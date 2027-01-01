@@ -21,7 +21,7 @@ Unterwegs berührt eine Frau, die seit ==zwölf Jahren== Blut verliert, das Gewa
 
 ### Das Haus
 
-Man weint und schreit. „*Das Kind ist nicht tot, es schläft*“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — und man lacht über ihn. Er schickt alle hinaus. Er behält nur ==den Vater und die Mutter== bei sich und drei von den Seinen: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Markus* 5:37-40).
+Man weint und schreit. „*Das Kind ist nicht tot, es schläft*“, sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — und man lacht über ihn. Er schickt alle hinaus. Er behält nur ==den Vater und [[La-mere-de-la-fille-de-Yaʾir|die Mutter]]== bei sich und drei von den Seinen: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Markus* 5:37-40).
 
 Er nimmt die Hand des Kindes und spricht ==auf Aramäisch== zu ihm. Der griechische Text behält das Aramäische, wie es ist, bevor er es übersetzt: *talitaʾ qūm* (ταλιθα κουμ), ==Mädchen, steh auf== — das Verb ist **qūm**, aufstehen, aufrecht stehen.
 

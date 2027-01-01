@@ -13,7 +13,7 @@
 
 ## “Come and see”
 
-Andreas is first a disciple of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses people in water. One day, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sees [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passing by and says: “*Look, the lamb of God*” (*John* 1:36). Andreas and another disciple start following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Andreas is first a disciple of [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], the one who immerses people in water. One day, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sees [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] passing by and says: “*Look, the lamb* of **ʾĔlohīm**” (*John* 1:36). Andreas and [[Le-disciple-venu-avec-ʾAndreas|another disciple]] start following [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 He turns around: “*What are you looking for?*” They ask where he lives. “*Come and you will see.*” They stay with him that day. It was about the tenth hour, in the middle of the afternoon.
 

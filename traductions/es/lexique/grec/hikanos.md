@@ -25,7 +25,7 @@ Dicha de una persona, la palabra habla de capacidad. «*No soy* hikanos *para ll
 
 ### El «bastante» hebreo
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la usa poco. Seis de las catorce veces traduce (*day* / דַּי | *hikanos* / ἱκανός), lo que basta. Tres veces, en *Job*, está puesta por *Shadday*, uno de los nombres de **ʾĔlohīm**: el griego dice entonces «el Suficiente».
+La Septuaginta, la traducción griega de la Biblia hebrea, la usa poco. Seis de las catorce veces traduce (*day* / דַּי | *hikanos* / ἱκανός), lo que basta. Tres veces, en *Job*, está puesta por **Shadday**, uno de los nombres de **ʾĔlohīm**: el griego dice entonces «el Suficiente».
 
 ## Cómo lo sabemos
 

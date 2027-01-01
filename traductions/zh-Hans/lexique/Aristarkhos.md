@@ -14,7 +14,7 @@
 
 ## 被拖进剧场
 
-Aristarkhos（娅喱斯塔洱霍斯）是 [[Makedonia]]（玛凯˘多尼娅）的 [[Thessalonike|Thessalonikē]]（协˘斯萨罗尼凯¯）人。他和 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）一起旅行。在 [[Efesos]]（皑˘费˘索斯），银匠们煽动全城反对他们这一伙人。人群抓住 Aristarkhos（娅喱斯塔洱霍斯）和 [[Gaios-de-Makedonia|Gaios]]（加怡欧斯），把他们拖进剧场（*使徒行传* 19:29）。最后，城里的书记官让大家平静下来，并承认这些人没有偷过什么，也没有侮辱那位女神（*使徒行传* 19:37）。
+Aristarkhos（娅喱斯塔洱霍斯）是 [[Makedonia]]（玛凯˘多尼娅）的 [[Thessalonike|Thessalonikē]]（协˘斯萨罗尼凯¯）人。他和 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）一起旅行。在 [[Efesos]]（皑˘费˘索斯），银匠们煽动全城反对他们这一伙人。人群抓住 Aristarkhos（娅喱斯塔洱霍斯）和 [[Gaios-de-Makedonia|Gaios]]（加怡欧斯），把他们拖进剧场（*使徒行传* 19:29）。最后，[[Le-secretaire-d-Efesos|城里的书记官]]让大家平静下来，并承认这些人没有偷过什么，也没有侮辱那位女神（*使徒行传* 19:37）。
 
 ## 在囚犯的船上
 

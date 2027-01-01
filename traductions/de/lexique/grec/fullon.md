@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Das Blatt eines Baumes ist ein (*fullon* / φύλλον). Das Griechische spricht auch von den Blättern einer Blüte, ihren Blütenblättern. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 11 von 12 verglichenen Stellen (*ʿālèh* / עָלֶה | *fullon* / φύλλον) wieder, „Blatt“: Es ist das Wort für den Feigenbaum in *Genesis* 3:7 und für den Olivenzweig in *Genesis* 8:11.
+Das Blatt eines Baumes ist ein (*fullon* / φύλλον). Das Griechische spricht auch von den Blättern einer Blüte, ihren Blütenblättern. In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, gibt das Wort an 11 von 12 verglichenen Stellen (*ʿālèh* / עָלֶה | *fullon* / φύλλον) wieder, „Blatt“: Es ist das Wort für den Feigenbaum in *Genesis* 3:7 und für das Olivenblatt in *Genesis* 8:11.
 
 Fünf von sechs Stellen handeln von einem Feigenbaum. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat Hunger. Von weitem sieht er einen, „*der* fulla *hatte*“; er geht hin, und „*er fand nichts als* fulla, *denn es war nicht die Zeit der Feigen*“ (*Markus* 11:13). Anderswo kündigen dieselben Blätter eine Jahreszeit an: Wenn sie herauskommen, „*wisst ihr, dass der Sommer nahe ist*“ (*Matthäus* 24:32).
 

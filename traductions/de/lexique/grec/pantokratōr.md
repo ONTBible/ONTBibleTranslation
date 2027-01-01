@@ -14,7 +14,7 @@ Der Name ist aus *pas*, „alles“, und *krateō*, „herrschen, in seiner Gewa
 
 ### Die Heere
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht es oft: Verglichen sind 136 Stellen. An 117 davon hat das Hebräische *tsāvāʾ*, „das Heer“, vor allem in der Wendung „**YHWH** *der Heere*“, (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). An fünfzehn weiteren steht der Name *Shadday*. Das Hebräische lässt aufgestellte Truppen sehen. Das Griechische behält nur den, der sie befehligt.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, gebraucht es oft: Verglichen sind 136 Stellen. An 117 davon hat das Hebräische *tsāvāʾ*, „das Heer“, vor allem in der Wendung „**YHWH** *der Heere*“, (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). An fünfzehn weiteren steht der Name **Shadday**. Das Hebräische lässt aufgestellte Truppen sehen. Das Griechische behält nur den, der sie befehligt.
 
 ### In der Offenbarung
 

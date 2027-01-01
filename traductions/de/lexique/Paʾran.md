@@ -18,7 +18,7 @@ Wo beginnt sie, wo hört sie auf? Der Text zieht ihre Ränder nicht. Er nennt si
 
 Sie kommt zuerst in einem Ortsnamen vor, [[ʾÉl Pāʾřān]], wo das Heer der Könige haltmacht (*Genesis* 14:6). Dann kommen Menschen, um dort zu leben.
 
-[[Hāgāř]] wird mit ihrem Sohn fortgeschickt. Das Wasser fehlt, das Kind ist dem Tod nahe, und eine Quelle zeigt sich. So wächst [[YishmāʿÉʾl]] dort auf, ein Bogenschütze. „*Er wohnte in der Wüste Pāʾřān, und seine Mutter nahm für ihn eine **ʾishshāh** aus dem Land [[Mitsřayim]]*“ (*Genesis* 21:21).
+[[Hāgāř]] wird mit ihrem Sohn fortgeschickt. Das Wasser fehlt, das Kind ist dem Tod nahe, und eine Quelle zeigt sich. So wächst [[YishmāʿÉʾl]] dort auf, ein Bogenschütze. „*Er wohnte in der Wüste Pāʾřān, und seine Mutter nahm für ihn* [[La-femme-de-Yishmaʿeʾl|eine]] **ʾishshāh** *aus dem Land [[Mitsřayim]]*“ (*Genesis* 21:21).
 
 Andere kommen nach ihm dort vorbei:
 

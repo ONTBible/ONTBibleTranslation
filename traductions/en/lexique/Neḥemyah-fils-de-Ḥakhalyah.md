@@ -21,7 +21,7 @@ The text gives him two titles from the government of [[Pāřas]]: *ha-tiřshāth
 
 ## The news
 
-He is in [[Shushan|Shūshan]], the citadel of the king of [[Paras|Pāřas]], in the month of Kisləw. Some men arrive from [[Yehudah|Yəhūdāh]], and among them [[Ḥănānī]], his brother. He asks them how those who stayed are doing, and how the city is.
+He is in [[Shushan|Shūshan]], the citadel of the king of [[Paras|Pāřas]], in the month of Kisléw. Some men arrive from [[Yehudah|Yəhūdāh]], and among them [[Ḥănānī]], his brother. He asks them how those who stayed are doing, and how the city is.
 
 ==The wall of [[Yerushalayim|Yəřūshālayim]] is broken open, and its gates are burned with fire== (1:3).
 

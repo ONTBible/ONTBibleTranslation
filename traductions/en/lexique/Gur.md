@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+The oldest manuscript writes ==гуръ== (*gurŭ*).
+
 *GOOŘ* — a single syllable.
 
 - *oo*: as in “moon”.
@@ -9,9 +11,9 @@
 
 ## The river where you throw what does not come back up
 
-Three gods broke when they fell from a donkey. The merchants paid the same price for the pieces as for the whole ones. The child still has to get rid of them.
+Three gods broke when they fell from a donkey. The merchants took only the two whole ones, and they paid enough for them to cover the other three. The child still has to get rid of the pieces.
 
-He throws them into the waters of the ==Gūř==, which flows in that place. The story insists: “*they sank into the depths, and there was nothing left of them*”.
+He throws them into the waters of the ==Gūř==, which flows in that place. The story insists: “*they sank into the depths, and they were no more*”.
 
 ## Why it insists
 
@@ -35,6 +37,7 @@ The book has reached us only in Slavonic. We do not know the name the river had 
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, page 34. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [G. H. Box, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, chapters II and III, pages 37 and 38. The note there gives the reading of manuscript K, the one with the Dead Sea.
 - [*Mishnah*, *ʿAvodah Zarah* 3:3](https://www.sefaria.org/Mishnah_Avodah_Zarah.3.3), for the objects to be taken to the Salt Sea.
 

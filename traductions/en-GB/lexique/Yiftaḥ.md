@@ -12,7 +12,7 @@
 
 ## Driven out by his brothers
 
-Yiftāḥ is from [[Gilʿad|Gilʿād]], east of the river [[Yarden|Yařdén]]. He is a **gibbōř**, a powerful fighter, and the son of a prostitute. His father is also called [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], like the land. His other sons throw Yiftāḥ out, so that he will inherit nothing (*Judges* 11:2).
+Yiftāḥ is from [[Gilʿad|Gilʿād]], east of the river [[Yarden|Yařdén]]. He is a **gibbōř**, a powerful fighter, and the son of [[La-mere-de-Yiftaḥ|a prostitute]]. His father is also called [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], like the land. His other sons throw Yiftāḥ out, so that he will inherit nothing (*Judges* 11:2).
 
 He flees to the land of Tōv. Men with no ties gather around him and go out raiding with him.
 
@@ -24,7 +24,7 @@ He negotiates. If he wins, he will be their leader. The elders swear it before *
 
 ## Messengers before the sword
 
-Yiftāḥ first sends messengers to the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]]: “*What is there between you and me, that you come to me to fight in my land?*” (*Judges* 11:12). The other man claims lands. [[Yisraʾel|YisřāʾÉl]], he says, took them when it came up from [[Mitsrayim|Mitsřayim]].
+Yiftāḥ first sends messengers to the **mèlèkh** of the sons of [[ʿAmmon|ʿAmmōn]]: “*What is there between you and me, that you come to me to fight in my land?*” (*Judges* 11:12). [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|The other man]] claims lands. [[Yisraʾel|YisřāʾÉl]], he says, took them when it came up from [[Mitsrayim|Mitsřayim]].
 
 Yiftāḥ tells him the history of the land, point by point. [[Yisraʾel|YisřāʾÉl]] has lived there for three hundred years, he adds; why was nothing taken back in all that time? He concludes: may **YHWH**, the judge, judge today between us (*Judges* 11:27). The **mèlèkh** does not listen.
 

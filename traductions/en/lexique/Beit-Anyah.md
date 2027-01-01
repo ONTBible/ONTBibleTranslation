@@ -33,7 +33,7 @@ The stone is rolled away. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] cries out in a loud
 
 ### The perfume
 
-Shortly before Pèsaḥ, a meal is offered to him at Béth-ʿAnyāh. *Mark* tells how a woman breaks a flask of pure nard and pours it on his head (*Mark* 14:3-9). *John* names her — it is [[Miryam-de-Beit-Anyah|Miřyām]] — and says that she anoints his feet and wipes them with her hair. ==The house is filled with the smell of the perfume== (*John* 12:1-8).
+Shortly before Pèsaḥ, a meal is offered to him at Béth-ʿAnyāh. *Mark* tells how [[La-femme-au-nard-de-Beit-ʿAnyah|a woman]] breaks a flask of pure nard and pours it on his head (*Mark* 14:3-9). *John* tells of a similar meal and names the woman: it is [[Miryam-de-Beit-Anyah|Miřyām]]. He says that she anoints his feet and wipes them with her hair. ==The house is filled with the smell of the perfume== (*John* 12:1-8).
 
 And *Luke* ends his *bəsōřāh* there (*Luke* 24:50): [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] leads his people ==“as far as Béth-ʿAnyāh”==, lifts his hands, and parts from them.
 

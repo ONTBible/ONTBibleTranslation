@@ -10,7 +10,7 @@
 
 ## Two men are fighting
 
-[[Mosheh|Moshèh]] goes out, and he sees two Hebrews fighting. He turns to the one who is in the wrong, and the text needs only one word for that man: “*He said to the **řāshāʿ**: why are you striking your companion?*” (*Exodus* 2:13)
+[[Mosheh|Moshèh]] goes out, and he sees two Hebrews fighting. He turns to [[L-ʿIvri-qui-repond-a-Mosheh|the one who is in the wrong]], and the text needs only one word for that man: “*He said to the **řāshāʿ**: why are you striking* [[L-ʿIvri-frappe-par-son-compagnon|your companion]]*?*” (*Exodus* 2:13)
 
 That is where the word begins. **Řāshāʿ** (רָשָׁע) ==is the one who is in the wrong==. He is no monster. He is a man who has raised his hand against another.
 
@@ -53,6 +53,10 @@ The ONT keeps this image of the path. ==The **řāshāʿ** is a man walking the 
 ## See also
 
 **tsaddīq**, his counterpart. **mishpāt**, the decision that settles between them. **shofét**, the one who gives it. *shūv*, to come back.
+
+## The plural
+
+In the plural: **řəshāʿīm**.
 
 ## How we know this
 

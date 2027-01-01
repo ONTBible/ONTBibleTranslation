@@ -25,7 +25,7 @@ Los hijos de [[YisřāʾÉl]] acaban de cruzar el mar y acampan en [[Refidim|Ř�
 
 Luego **YHWH** manda escribir en un libro, para memoria: «*borrar, borraré de debajo de los **shāmayim** el recuerdo de ʿĂmāléq*» (17:14). [[Moshèh]] construye un altar (*mizbéaḥ*).
 
-Y dice una frase difícil: *kī-yād ʿal-kés Yāh* — ==una mano sobre el *kés* de *Yāh*== (17:16). *Kés* solo aparece aquí. Se suele reconocer en él *kissēʾ*, el trono, sin su última letra. Rashi deduce que **YHWH** jura, con la mano sobre su trono, y que ni el trono ni el Nombre estarán enteros mientras no se haya borrado el nombre de ʿĂmāléq.
+Y dice una frase difícil: *kī-yād ʿal-kés Yāh* — ==una mano sobre el *kés* de *Yāh*== (17:16). *Kés* solo aparece aquí. Se suele reconocer en él *kisséʾ*, el trono, sin su última letra. Rashi deduce que **YHWH** jura, con la mano sobre su trono, y que ni el trono ni el Nombre estarán enteros mientras no se haya borrado el nombre de ʿĂmāléq.
 
 Otros leen *nés*, el estandarte: las dos letras iniciales, *k* y *n*, se parecen en hebreo, y [[Moshèh]] acaba de llamar a su altar «**YHWH** *es mi estandarte*» (17:15). La mano sería entonces la de [[YisřāʾÉl]].
 
@@ -54,7 +54,7 @@ Los que se enfrentan a él: [[Moshèh]], [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre aparece allí treinta y nueve veces. *Génesis* 36:12-16; *Éxodo* 17:8-16; *Números* 24:20; *Deuteronomio* 25:17-19; *1 Samuel* 15.
-- [Rashi sobre *Éxodo* 17:16](https://www.sefaria.org/Rashi_on_Exodus.17.16), y [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada כֵּס: probablemente una forma abreviada de *kissēʾ*. [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כִּסֵּא, señala a los que leen *nés*.
+- [Rashi sobre *Éxodo* 17:16](https://www.sefaria.org/Rashi_on_Exodus.17.16), y [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary), 1987, en la entrada כֵּס: probablemente una forma abreviada de *kisséʾ*. [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada כִּסֵּא, señala a los que leen *nés*.
 - [Flavio Josefo, *Antigüedades judías*, XI, 6, 5](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XI): Hāmān, «*by birth an Amalekite*», «amalecita de nacimiento»; y 6, 12, en la carta del rey.
 - [«Amalekites», *Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/amalekites): el nombre no está atestiguado en ningún texto antiguo fuera de la Biblia.
 

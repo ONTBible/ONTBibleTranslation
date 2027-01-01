@@ -15,7 +15,7 @@
 
 ## 書く仕事をする二人の兄弟
 
-[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）のまわりの重い役の人々の一覧に、二人の書記がいます。「[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（シーシャーʾ）*の息子*」の[[ʾEliḥoref|ʾĔlīḥořèf]]（エ˘リ゚ーʿホレㇷ）とʾĂḥiyyāh（ア˘ʿヒッヤー）です（*列王記上* 4:3）。書記は、王の手紙を書き、王の帳簿をつけます。
+[[Shelomoh|Shəlomoh]]（シェ˘ロ゚モ）のまわりの重い役の人々の一覧に、二人の書記がいます。「[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（シーシャーʾ）*の息子*」の[[ʾEliḥoref|ʾĔlīḥořèf]]（エ˘リ゚ーʿホレㇷ）とʾĂḥiYYāh（ア˘ʿヒッヤー）です（*列王記上* 4:3）。書記は、王の手紙を書き、王の帳簿をつけます。
 
 父も、おそらくこの仕事をしていました。[[Dawid|Dāwid]]（ダーウィㇳ゙）の書記は、ある一覧では[[Serayah-le-secretaire-de-Dawid|SəřāYāh]]（セ˘ラーヤー）、別の一覧では[[Serayah-le-secretaire-de-Dawid|Shawshāʾ]]（シャゥシャーʾ）と呼ばれています（*歴代誌上* 18:16）。[[Serayah-le-secretaire-de-Dawid|Shīshāʾ]]（シーシャーʾ）は、その名の別の形と見てほぼ間違いありません。王は変わりましたが、家族はその役目を保ったのです。
 
@@ -29,7 +29,7 @@
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiYYāh（ア˘ʿヒッヤー）]]
 - [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh（ア˘ʿヒッヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
 - [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]

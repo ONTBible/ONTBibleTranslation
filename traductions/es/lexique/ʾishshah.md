@@ -35,7 +35,7 @@ Antes de ella, **YHWH** **ʾĔlohīm** había dicho: «*Le haré un* ʿézèř k
 
 El versículo juega con dos sonidos que se parecen. Las Biblias antiguas quisieron salvar el juego: «*será llamada Varona, porque del varón fue tomada*». Al leerlo, uno creería que una palabra es el femenino de la otra, como *varona* de *varón*.
 
-==Los estudiosos dicen que no==: las dos palabras no tienen el mismo origen. *ʾIshshāh* tiene por primas *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe.
+==Los estudiosos dicen que no==: las dos palabras no tienen el mismo origen. *ʾIshshāh* tiene por primas *aššatu* en acadio, *ʾittəthāʾ* en arameo, *ʾunthā* en árabe.
 
 El juego es, pues, a propósito. El texto acerca dos palabras que no eran de la misma familia, como acerca a dos seres. La ONT conserva las dos en hebreo para que se sigan oyendo.
 
@@ -46,6 +46,10 @@ El juego es, pues, a propósito. El texto acerca dos palabras que no eran de la 
 En plural, la palabra cambia: *nāshīm*. Y sirve además para decir «cada una»: en el desierto se unen las cortinas «**ʾishshāh** *a su hermana*», la una con la otra (Éxodo 26:6).
 
 La ONT escribe «la **ʾishshāh**», «esta **ʾishshāh**», siempre con el femenino delante, para que no se olvide quién está ahí.
+
+## El plural
+
+En plural: **nāshīm**.
 
 ## Cómo lo sabemos
 

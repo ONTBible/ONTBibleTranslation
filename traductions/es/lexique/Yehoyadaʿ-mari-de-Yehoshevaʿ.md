@@ -34,7 +34,7 @@ Luego concluye una **bəřīth** entre **YHWH**, el **mèlèkh** y el pueblo. La
 
 Ya adulto, [[Yoʾash|Yōʾāsh]] quiere reparar la casa de **YHWH**. El dinero entra, pero los trabajos no se hacen. Convoca a Yəhōyādāʿ y a los otros **kohănīm**: «*¿Por qué no reparan?*» (*2 Reyes* 12:8 (12:7)).
 
-==Yəhōyādāʿ toma un cofre, abre un agujero en la tapa y lo coloca al lado del altar.== Cada moneda que traen cae en él. Cuando está lleno, se cuenta el dinero y se paga a los carpinteros, a los albañiles y a los canteros. *2 Crónicas* 24:8 pone ese cofre afuera, en la puerta.
+==Yəhōyādāʿ toma un cofre, abre un agujero en la tapa y lo coloca al lado del altar.== Cada moneda que traen cae en él. Cuando está lleno, se cuenta el dinero y se paga a los carpinteros, a los albañiles y a los canteros. En *2 Crónicas* 24:8, es el **mèlèkh** quien manda hacer ese cofre, y lo colocan afuera, en la puerta.
 
 ## Ciento treinta años
 

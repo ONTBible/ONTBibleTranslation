@@ -44,6 +44,10 @@ La palabra elegida no prueba nada por sí sola, porque **ʾèḥād** es el «un
 
 **bāsāř ʾèḥād**, la carne una.
 
+## El plural
+
+En plural: **ʾăḥādīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. **ʾÈḥād** aparece allí 970 veces y *yāḥīd* 12 veces, contadas una por una.

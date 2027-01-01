@@ -16,7 +16,7 @@
 
 ## Called back from the siege
 
-The army of [[Dawid|Dāwid]] is besieging [[Rabbah|Řabbāh]], the city of the sons of [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh is in the fighting. [[Dawid|Dāwid]], for his part, has stayed in [[Yerushalayim|Yəřūshālayim]]. He has slept with [[Bat-Shevaʿ|Bath-Shèvaʿ]], the **ʾishshāh** of ʾŪřiYYāh, and she is expecting a child.
+The army of [[Dawid|Dāwid]] is besieging [[Rabbah|Řabbāh]], the city of the sons of [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh is in the fighting. [[Dawid|Dāwid]], for his part, has stayed in [[Yerushalayim|Yəřūshālayim]]. He has slept with [[Bat-Shevaʿ|Bath-Shèvaʿ]], the **ʾishshāh** of ʾŪřiYYāh, and she is expecting [[Le-premier-fils-de-Bat-Shevaʿ|a child]].
 
 [[Dawid|Dāwid]] has ʾŪřiYYāh brought back. He asks him for news of the war, then he tells him to go down to his house and wash his feet. If he sleeps in his own house, people will believe that the child is his.
 
@@ -34,7 +34,7 @@ In the morning, [[Dawid|Dāwid]] writes to [[Yoʾav|Yōʾāv]], the commander of
 
 [[Yoʾav|Yōʾāv]] sends him to the place where the defenders are the best. The men of the city come out. Some of [[Dawid|Dāwid]]'s soldiers fall, “*and ʾŪřiYYāh the [[Ḥitti|Ḥittī]] died too*” (*2 Samuel* 11:17).
 
-A messenger brings the news. [[Dawid|Dāwid]] sends word to [[Yoʾav|Yōʾāv]] not to worry, because the sword devours now one, now another. [[Bat-Shevaʿ|Bath-Shèvaʿ]] weeps for her husband. When the mourning is over, [[Dawid|Dāwid]] takes her into his house.
+[[Le-messager-de-Yoʾav-vers-Dawid|A messenger]] brings the news. [[Dawid|Dāwid]] sends word to [[Yoʾav|Yōʾāv]] not to worry, because the sword devours now one, now another. [[Bat-Shevaʿ|Bath-Shèvaʿ]] weeps for her husband. When the mourning is over, [[Dawid|Dāwid]] takes her into his house.
 
 ## His name remains
 

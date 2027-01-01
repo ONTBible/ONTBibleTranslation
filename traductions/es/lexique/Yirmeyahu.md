@@ -43,7 +43,7 @@ Es él quien dice: «*miren, vienen días… y cortaré con la casa* de [[Yisř�
 
 Después de la caída, se lo llevan a la fuerza a [[Mitsřayim]], con [[Bāřūkh]] (*Jeremías* 43:6). El texto se detiene ahí. ==No dice ni dónde ni cómo muere.==
 
-Pero no lo olvidan. [[DāniyyÉʾl]] lee en los libros ==los setenta años== que él había anunciado (*Daniel* 9:2). Ben Sira se acuerda de un **nāvīʾ** consagrado desde el vientre de su madre (*Eclesiástico* 49:7). Y *Mateo* 2:17-18 retoma a su [[Řāḥél]] que llora a sus hijos (*Jeremías* 31:15).
+Pero no lo olvidan. [[DāniyyÉʾl]] lee en los libros ==los setenta años== que él había anunciado (*Daniel* 9:2). Ben Sira se acuerda de un **nāvīʾ** consagrado desde el vientre de [[La-mere-de-Yirmeyahu|su madre]] (*Eclesiástico* 49:7). Y *Mateo* 2:17-18 retoma a su [[Řāḥél]] que llora a sus hijos (*Jeremías* 31:15).
 
 ## El libro que lleva su nombre
 

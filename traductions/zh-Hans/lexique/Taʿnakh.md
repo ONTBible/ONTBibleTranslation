@@ -17,7 +17,7 @@ Taʿnakh（塔鄂纳赫）在一座土丘上，在 [[Yizreʿeʾl|YizřəʿÈʾl]
 
 ## 王败了，城还在
 
-[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）打败了三十一个王，Taʿnakh（塔鄂纳赫）的 **mèlèkh**（麦列赫）就在名单上（*约书亚记* 12:21-24）。这座城归了 [[Menashsheh|Mənashshèh]]（默纳什榭°）支派。可是 [[Menashsheh|Mənashshèh]]（默纳什榭°）没能把城里的人赶出去：“[[Kenaʿani|Kənaʿănī]]（柯纳亚˘尼¯）*仍旧住在这地*”（*约书亚记* 17:12）。后来，他们被派去做苦工（*士师记* 1:27-28）。
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]（耶荷¯舒娅鄂）打败了三十一个王，[[Le-roi-de-Taʿnakh|Taʿnakh（塔鄂纳赫）的 mèlèkh（麦列赫）]]就在名单上（*约书亚记* 12:21-24）。这座城归了 [[Menashsheh|Mənashshèh]]（默纳什榭°）支派。可是 [[Menashsheh|Mənashshèh]]（默纳什榭°）没能把城里的人赶出去：“[[Kenaʿani|Kənaʿănī]]（柯纳亚˘尼¯）*仍旧住在这地*”（*约书亚记* 17:12）。后来，他们被派去做苦工（*士师记* 1:27-28）。
 
 ## Dəvōřāh（得沃¯喇¯°）的歌
 

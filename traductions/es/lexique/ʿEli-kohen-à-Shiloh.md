@@ -20,7 +20,7 @@ Una mujer reza, y solo se mueven sus labios. Él la cree ebria y la regaña: «*
 
 Sus dos hijos, [[Ḥofni|Ḥofnī]] y [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], son también **kohănīm**. Toman por la fuerza la carne de los sacrificios y se acuestan con las mujeres que sirven a la entrada de la tienda. ʿÉlī, muy anciano, les habla: «*¿Por qué hacen ustedes tales cosas?*» (*1 Samuel* 2:23). Ellos no lo escuchan.
 
-Un hombre de **ʾĔlohīm** viene entonces a verlo. ʿÉlī, dice, ha honrado a sus hijos más que a **YHWH**. Su familia perderá su lugar, y sus dos hijos morirán el mismo día.
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|Un hombre]] de **ʾĔlohīm** viene entonces a verlo. ʿÉlī, dice, ha honrado a sus hijos más que a **YHWH**. Su familia perderá su lugar, y sus dos hijos morirán el mismo día.
 
 ## La voz en la noche
 

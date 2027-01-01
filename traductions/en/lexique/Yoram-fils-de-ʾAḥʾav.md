@@ -9,11 +9,11 @@
 
 ## The **Shém**
 
-(*Yōřām* / יוֹרָם) — the brief form of [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). At the beginning, *Yəhō-*, the form that **YHWH** takes at the start of names; then *řūm* (רוּם), ==to be exalted==: ==**YHWH** is exalted==. The Hebrew text names him in both ways, sometimes a few verses apart: thirteen times *Yōřām*, thirteen times [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==It is a single name==, and a single man.
+(*Yōřām* / יוֹרָם) — the brief form of *Yəhōřām* (יְהוֹרָם). At the beginning, *Yəhō-*, the form that **YHWH** takes at the start of names; then *řūm* (רוּם), ==to be exalted==: ==**YHWH** is exalted==. The Hebrew text names him in both ways, sometimes a few verses apart: thirteen times *Yōřām*, thirteen times *Yəhōřām*. ==It is a single name==, and a single man.
 
 ## Two kings at the same time
 
-He is king of [[YisřāʾÉl]], in [[Shomron|Shoməřōn]]: son of [[ʾAḥʾāv]], brother of [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], whom he succeeds because that brother has no son (*2 Kings* 1:17). He reigns twelve years. And ==during that time, another [[Yoram-fils-de-Yehoshafat|Yōřām]] reigns in [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], king of [[Yehudah|Yəhūdāh]], married to a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]]. The text names them ==in the same verse==: in the fifth year of Yōřām son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
+He is king of [[YisřāʾÉl]], in [[Shomron|Shoməřōn]]: son of [[ʾAḥʾāv]], brother of [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], whom he succeeds because that brother has no son (*2 Kings* 1:17). He reigns twelve years. And ==during that time, another [[Yoram-fils-de-Yehoshafat|Yōřām]] reigns in [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], king of [[Yehudah|Yəhūdāh]], married to a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]]. The text names them ==in the same verse==: in the fifth year of Yōřām son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], [[Yoram-fils-de-Yehoshafat|Yəhōřām]] son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
 
 ## The king of Shoməřōn
 
@@ -29,7 +29,7 @@ He turns back, shouting to [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]: *treason
 
 ## A stone that perhaps names him
 
-At [[Dan|Dān]], the pieces of a stele in Aramaic were found in 1993 and 1994. A king boasts on it of having killed a king of [[Yisraʾel|YisřāʾÉl]], “*…řam, son of…*”, and a king of the house of [[Dāwid]]. The beginning of the first name and the name of the father are lost. Many complete it: “[[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, son of [[ʾAḥʾav|ʾAḥʾāv]]*”. If this is right, the stele says something other than *2 Kings*: on the stele, it is the king of [[ʾAram|ʾĂřām]] who killed him; in *2 Kings*, it is [[Yehuʾ|Yéhūʾ]].
+At [[Dan|Dān]], the pieces of a stele in Aramaic were found in 1993 and 1994. A king boasts on it of having killed a king of [[Yisraʾel|YisřāʾÉl]], “*…řam, son of…*”, and a king of the house of [[Dāwid]]. The beginning of the first name and the name of the father are lost. Many complete it: “*Yəhōřām, son of [[ʾAḥʾav|ʾAḥʾāv]]*”. If this is right, the stele says something other than *2 Kings*: on the stele, it is the king of [[ʾAram|ʾĂřām]] who killed him; in *2 Kings*, it is [[Yehuʾ|Yéhūʾ]].
 
 ## See also
 

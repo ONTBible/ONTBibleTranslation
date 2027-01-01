@@ -25,7 +25,7 @@ Der Text sagt nicht, was er herstellte. Jüdische Weise haben an Waffen gedacht:
 
 ## Direkt vor dem Lied
 
-Im nächsten Vers ergreift sein Vater [[Lamekh-fils-de-Metoushael|Lèmèkh]] das Wort: „*Ich habe einen **ʾīsh** getötet für meine Wunde*“ (*Genesis* 4:23). Der Text stellt die Schmiede und das Lied nebeneinander. Er sagt nicht, dass das eine das andere erklärt.
+Im nächsten Vers ergreift sein Vater [[Lamekh-fils-de-Metoushael|Lèmèkh]] das Wort: „*Ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde*“ (*Genesis* 4:23). Der Text stellt die Schmiede und das Lied nebeneinander. Er sagt nicht, dass das eine das andere erklärt.
 
 ==Das Zelt, die Musik, das Metall==: Diese drei Anfänge kommen aus dem Haus von [[Qayin]]. Der Text verurteilt sie nicht. Er erzählt von ihnen, und er erzählt auch vom Blut.
 

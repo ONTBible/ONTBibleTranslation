@@ -20,13 +20,13 @@
 
 El nombre aparece dos veces, al principio y en medio de la misma guerra (*Génesis* 14:1 y 14:9). Cuatro reyes bajan contra cinco. Tres vienen de países que el texto llama por su nombre. El cuarto reina sobre «pueblos».
 
-La expresión vuelve a encontrarse mucho más tarde: *Josué* 12:23 cuenta, entre los reyes vencidos, a un «*rey de gōyim, en Gilgāl*». ¿Es el mismo sentido? Tampoco ahí lo explica el texto.
+La expresión vuelve a encontrarse mucho más tarde: *Josué* 12:23 cuenta, entre los reyes vencidos, a un «[[Le-roi-des-Goyim-de-Gilgal|rey]] *de gōyim, en Gilgāl*». ¿Es el mismo sentido? Tampoco ahí lo explica el texto.
 
 ## Ver también
 
 Los cuatro reyes: [[ʾAmrafel|ʾAmřāfèl]], [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] y [[Tidʿal|Tidʿāl]].
 
-Los cinco que se rebelaron: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], y el rey de [[Belaʿ|Bèlaʿ]].
+Los cinco que se rebelaron: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], y [[Le-roi-de-Belaʿ|el rey]] de [[Belaʿ|Bèlaʿ]].
 
 ## Cómo lo sabemos
 

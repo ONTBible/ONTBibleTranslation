@@ -4,7 +4,7 @@
 
 Es centurión: manda a un centenar de soldados. Vive en [[Kefar-Naḥum|Kəfař-Naḥūm]], a orillas del lago de [[Galil|Gālīl]]. No es de [[Yisraʾel|YisřāʾÉl]], pero mandó construir la sinagoga de la ciudad (*Lucas* 7:5). Ninguno de los dos relatos dice su nombre.
 
-En su casa, alguien está acostado y va a morir. *Lucas* 7:2 dice que es un servidor, y que el centurión lo aprecia mucho. *Mateo* 8:6 emplea una palabra griega, *pais*, que significa «niño» o «servidor». Está paralizado y sufre mucho.
+En su casa, [[Le-serviteur-du-centurion-de-Kefar-Naḥum|alguien]] está acostado y va a morir. *Lucas* 7:2 dice que es un servidor, y que el centurión lo aprecia mucho. *Mateo* 8:6 emplea una palabra griega, *pais*, que significa «niño» o «servidor». Está paralizado y sufre mucho.
 
 ## Dos maneras de contar
 

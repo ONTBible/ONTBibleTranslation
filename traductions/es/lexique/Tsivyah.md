@@ -16,7 +16,7 @@
 
 Tsivyāh viene de [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], la ciudad del desierto, en el extremo mediodía de [[Yehudah|Yəhūdāh]]. Es la madre de [[Yoʾash|Yōʾāsh]], que llega a ser **mèlèkh** a los siete años (*2 Reyes* 12:1-2 (11:21-12:1)). Su reinado dura cuarenta años.
 
-Antes de eso, el niño pasó seis años escondido. Su abuela mandaba matar a toda la familia real, y fue su tía quien lo salvó, junto con su nodriza. Durante esa huida, el texto no habla de Tsivyāh. No se sabe si vivía todavía. Su nombre solo aparece al comienzo del reinado, aquí y en *2 Crónicas* 24:1.
+Antes de eso, el niño pasó seis años escondido. Su abuela mandaba matar a toda la familia real, y fue su tía quien lo salvó, junto con [[La-nourrice-de-Yoʾash|su nodriza]]. Durante esa huida, el texto no habla de Tsivyāh. No se sabe si vivía todavía. Su nombre solo aparece al comienzo del reinado, aquí y en *2 Crónicas* 24:1.
 
 ## Ver también
 

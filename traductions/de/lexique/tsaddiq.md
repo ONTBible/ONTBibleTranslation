@@ -36,6 +36,10 @@ Ein Sprichwort sagt: „*Siebenmal fällt der **tsaddīq**, und er steht wieder 
 
 Später tritt er selbst für andere ein, und zwar mit diesem Wort. Es geht um [[Sedom|Sədom]]: „*Willst du den **tsaddīq** wegraffen mit dem **řāshāʿ**?*“, *Genesis* 18:23. Siebenmal fällt das Wort, während er verhandelt. An diesen wenigen hängt alles: ==Zehn Menschen im Lot, und die Stadt wäre stehen geblieben==.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **tsaddīqīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 206-mal. Die hier angeführten Verse wurden dort einzeln nachgelesen.

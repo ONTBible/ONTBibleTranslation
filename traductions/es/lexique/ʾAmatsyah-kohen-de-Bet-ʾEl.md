@@ -24,7 +24,7 @@ Luego se vuelve hacia el propio [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]], y lo
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] responde diciendo de dónde viene: ==no soy **nāvīʾ**, ni hijo de **nāvīʾ**; soy boyero, y punzo los higos de los sicómoros== (7:14). ==Y **YHWH** me tomó de detrás del rebaño==, y **YHWH** me dijo: ve, profetiza a mi pueblo [[Yisraʾel|YisřāʾÉl]] (7:15). El verbo es **lāqaḥ**, la toma que no se negocia. *2 Samuel* 7:8 dice casi lo mismo de [[Dāwid]]: ==tomado de detrás de las ovejas==, con el mismo verbo.
 
-Luego le devuelve sus propias palabras: ==tú dices: no profetices contra [[Yisraʾel|YisřāʾÉl]]== (7:16). Y viene la palabra para ʾĂmatsYāh. Cae sobre todo lo que tiene: su **ʾishshāh**, sus hijos y sus hijas, su **ʾădāmāh** repartida a cordel; ==y tú morirás en una **ʾădāmāh** impura==. [[Yisraʾel|YisřāʾÉl]] irá al exilio lejos de su **ʾădāmāh** (7:17).
+Luego le devuelve sus propias palabras: ==tú dices: no profetices contra [[Yisraʾel|YisřāʾÉl]]== (7:16). Y viene la palabra para ʾĂmatsYāh. Cae sobre todo lo que tiene: [[La-femme-d-ʾAmatsyah-kohen-de-Bet-ʾEl|su]] **ʾishshāh**, sus hijos y sus hijas, su **ʾădāmāh** repartida a cordel; ==y tú morirás en una **ʾădāmāh** impura==. [[Yisraʾel|YisřāʾÉl]] irá al exilio lejos de su **ʾădāmāh** (7:17).
 
 El texto se detiene ahí. ==No se sabe qué fue de ʾĂmatsYāh.==
 

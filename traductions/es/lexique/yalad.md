@@ -24,7 +24,7 @@ La lista no cuenta nacimientos. Sigue un hilo, de padre a hijo, desde el **ʾĀd
 
 ## Lo que nace del verbo
 
-- *Yèlèd* (יֶלֶד), ==el niño==, el que ha nacido. Su primer empleo es terrible: [[Lamekh-fils-de-Metoushael|Lèmèkh]] se jacta de haber matado a «*un **ʾīsh** por mi herida, y a un yèlèd por mi moretón*» (Génesis 4:23).
+- *Yèlèd* (יֶלֶד), ==el niño==, el que ha nacido. Su primer empleo es terrible: [[Lamekh-fils-de-Metoushael|Lèmèkh]] se jacta de haber matado a «[[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida, y a un yèlèd por mi moretón*» (Génesis 4:23).
 - *Məyallèdèth*, ==la partera==, la que ayuda a nacer. Dos de ellas, en [[Mitsrayim|Mitsřayim]], desobedecen a un rey y dejan vivir a los niños varones (Éxodo 1:15-17).
 - *Tōlədōth* (תּוֹלְדוֹת), ==los engendramientos==, la palabra que abre las grandes secciones del Génesis. Hasta los cielos y la tierra tienen los suyos (Génesis 2:4).
 

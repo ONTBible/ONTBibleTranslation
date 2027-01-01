@@ -11,7 +11,7 @@
 
 Der (*tekhnitēs* / τεχνίτης) hat ein Handwerk gelernt: Er ist Töpfer oder Goldschmied. Anders als einer, der nur bastelt, kennt er die Regeln seiner Arbeit. Die Griechen nannten auch die Leute vom Theater so, Schauspieler und Musiker.
 
-In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] silberne Tempel von [[Artemis|Artémis]] her und „*verschaffte den* tekhnitais *einen Gewinn, der nicht klein war*“ (*Apostelgeschichte* 19:24). Er ist es, der sie gegen „den Weg“ zusammenruft, den Weg der Jünger.
+In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] silberne Tempel von [[Artemis|Artemis]] her und „*verschaffte den* tekhnitais *einen Gewinn, der nicht klein war*“ (*Apostelgeschichte* 19:24). Er ist es, der sie gegen „den Weg“ zusammenruft, den Weg der Jünger.
 
 Der Brief an die Hebräer gibt diesen Titel **ʾĔlohīm**. [[ʾAvraham|ʾAvřāhām]] lebt in Zelten und wartet auf „*die Stadt mit den Fundamenten, deren* tekhnitēs *und Erbauer* **ʾĔlohīm** *ist*“ (*Hebräer* 11:10).
 

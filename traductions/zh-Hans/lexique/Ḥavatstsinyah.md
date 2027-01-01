@@ -13,7 +13,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Ḥăvatstsinyāh* / חֲבַצִּנְיָה）（海˘瓦茨齐恩雅¯°）。这个名字是什么意思，我们不知道。
+（*Ḥăvatstsinyāh* / חֲבַצִּנְיָה）（海˘瓦茨齐恩雅¯°）。这个名字是什么意思，我们不知道。有一位学者认为这是个抄错的名字，本来是 [[Qavtseʾel|QavtsəʾÉl]]（喀弗策埃勒）城的名字。
 
 ## 住帐篷的一家人
 
@@ -30,6 +30,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 חֲבַצִּנְיָה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 2262。
+- [Cheyne、Black（主编），*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Habaziniah”条，这个推测在那里。
 
 ## Source
 

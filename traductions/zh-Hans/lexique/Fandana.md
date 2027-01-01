@@ -2,6 +2,8 @@
 
 ## 读音
 
+现存最古老的抄本写作 ==фанданꙑ==（*fandany*），“从 Fandana（法恩达纳）来”。
+
 *fan-da-na*——文本没有说重音落在哪个音节上。
 
 - *n*：要发出来：先发 *a*，再用舌尖抵住上齿龈发 *n*，“安”(ān)就是这样。
@@ -20,7 +22,7 @@
 
 [[Paddan-ʾAram|Paddan-ʾĂřām]]（帕德达恩-阿˘喇¯姆）见于 *创世记*，和 [[ʾAvřāhām]]（阿弗喇¯哈¯姆）一家关系很近。[[Yitsḥāq]]（易茨海¯刻）的妻子 [[Rivqah|Řivqāh]]（哩弗喀¯°）就是从那里来的（*创世记* 25:20）。[[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）后来也到那里去娶妻，在那里做了二十年工（*创世记* 28:2 和 31:41）。
 
-但 ONT 还是保留 *Fandana*（法恩达纳），因为抄本上就是这样写的。
+但 ONT 还是保留 *Fandana*（法恩达纳），因为最古老的抄本就是这样写的：ѿ фанданꙑ сурьскꙑꙗ（*ot fandany surĭskyja*），“从叙利亚的 Fandana（法恩达纳）来”。沃洛科拉姆斯克抄本写作 фондалы（*fondaly*）。
 
 ## *创世记* 也知道的一条路
 
@@ -34,6 +36,7 @@
 
 ## 我们从哪里知道
 
+- [N. Tikhonravov，*Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb)，第 1 卷，1863 年，第 33 页和第 55 页。这是教会斯拉夫语文本的刊印本，依据两份抄本：十四世纪的西尔韦斯特文集，和十五世纪的一份沃洛科拉姆斯克抄本。ONT 已把它转录下来。
 - [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 2 章，整个故事都在那里。Kulik 直接写作 *Paddan Aram*。
 - [G. H. Box 和 J. I. Landsman，*The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)，1918 年，第 37 页，注释：Fandana（法恩达纳）“*很可能*”就是 *Paddan-ʾĂřām*（帕德达恩-阿˘喇¯姆）。
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年，查阅了 *创世记* 25:20、28:2、31:41 和 37:25-28。

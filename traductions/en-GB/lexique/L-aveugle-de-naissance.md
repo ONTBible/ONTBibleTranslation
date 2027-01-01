@@ -14,7 +14,7 @@ He is then brought to the *Farisaioi*, a group that wants to keep the *tōřāh*
 
 ## His parents are afraid
 
-His parents are sent for. They say that he is their son and that he was born blind. As for the rest: “*Ask him, he is old enough*” (*John* 9:21). They are protecting themselves. Anyone who said that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One would be driven out of the synagogue (*John* 9:22).
+His parents, [[Le-pere-de-l-aveugle-de-naissance|his father]] and [[La-mere-de-l-aveugle-de-naissance|his mother]], are sent for. They say that he is their son and that he was born blind. As for the rest: “*Ask him, he is old enough*” (*John* 9:21). They are protecting themselves. Anyone who said that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is the Anointed One would be driven out of the synagogue (*John* 9:22).
 
 ## “I know only one thing”
 

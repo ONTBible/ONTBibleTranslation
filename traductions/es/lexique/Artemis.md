@@ -25,7 +25,7 @@ Se ponen a gritar: «*¡Grande es la Artemis de los [[Efesos|Efesioi]]!*» Los [
 
 ## El hombre que calma a la multitud
 
-El secretario de la ciudad toma la palabra. Todo el mundo sabe, dice, que [[Efesos]] guarda el templo de la gran Artemis «*y lo que cayó del cielo*» (*Hechos de los Apóstoles* 19:35). Era probablemente su imagen, que se creía venida de lo alto.
+[[Le-secretaire-d-Efesos|El secretario de la ciudad]] toma la palabra. Todo el mundo sabe, dice, que [[Efesos]] guarda el templo de la gran Artemis «*y lo que cayó del cielo*» (*Hechos de los Apóstoles* 19:35). Era probablemente su imagen, que se creía venida de lo alto.
 
 Luego defiende a los compañeros de [[Shaʾul-de-Tarsos|Shāʾūl]]: no han saqueado un templo, «*ni han insultado a nuestra diosa*» (*Hechos de los Apóstoles* 19:37). Y manda a la multitud a su casa.
 

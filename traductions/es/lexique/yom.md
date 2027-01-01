@@ -43,6 +43,10 @@ Los judíos que imprimieron en Ferrara su Biblia en castellano lo escribieron ta
 
 En plural, *yāmīm*, la palabra dice lo que dura una vida: «*todos los días de* [[Noaḥ]]» (Génesis 9:29).
 
+## El plural
+
+En plural: **yāmīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 2303 veces.

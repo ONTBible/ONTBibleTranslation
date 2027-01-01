@@ -11,7 +11,7 @@
 
 Un templo griego tenía su guardián, encargado de cuidarlo: el (*neōkoros* / νεωκόρος). En su origen, era probablemente el que barre.
 
-Bajo los emperadores, algunas ciudades de [[Asia]] hicieron de la palabra un título de honor, cuando habían construido un templo a su dios o al emperador. En [[Efesos]], la multitud acaba de gritar durante dos horas. El secretario de la ciudad la calma: «*¿Qué hombre no sabe que la ciudad de los* [[Efesos|Efesioi]] *es* neōkoron *de la gran* [[Artemis|Artémis]] […]*?*» (*Hechos de los Apóstoles* 19:35).
+Bajo los emperadores, algunas ciudades de [[Asia]] hicieron de la palabra un título de honor, cuando habían construido un templo a su dios o al emperador. En [[Efesos]], la multitud acaba de gritar durante dos horas. El secretario de la ciudad la calma: «*¿Qué hombre no sabe que la ciudad de los* [[Efesos|Efesioi]] *es* neōkoron *de la gran* [[Artemis|Artemis]] […]*?*» (*Hechos de los Apóstoles* 19:35).
 
 ## Cómo lo sabemos
 

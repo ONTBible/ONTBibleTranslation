@@ -14,7 +14,7 @@ Los otros relatos dicen solamente que tienen cinco panes y dos peces (*Mateo* 14
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toma los panes, da gracias a **ʾĔlohīm** y los reparte, luego los peces, «*tanto como querían*» (*Juan* 6:11). Después se recogen los pedazos para que nada se pierda. ==Hay doce cestas de ellos, «*de los cinco panes de cebada*»== (*Juan* 6:13). El muchacho está en alguna parte entre la multitud. No se vuelve a hablar de él.
 
-Mucho antes, un hombre había llevado veinte panes de cebada al **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]]. Cien personas habían comido de ellos, y había sobrado (*2 Reyes* 4:42-44).
+Mucho antes, [[L-homme-de-Baʿal-Shalishah|un hombre]] había llevado veinte panes de cebada al **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]]. Cien personas habían comido de ellos, y había sobrado (*2 Reyes* 4:42-44).
 
 ## Cómo lo sabemos
 

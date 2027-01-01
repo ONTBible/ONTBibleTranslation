@@ -22,7 +22,7 @@ His father is called [[Qots|Qōts]], “thorn”. He, the son, has a name close 
 
 House: [[Qots|Qōts]], the father.
 
-Brothers: [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] and [[Yaʿbets|Yaʿbéts]].
+Brother or sister: [[Tsovevah|Tsovévāh]]. Perhaps brothers: [[Harum|Hāřūm]] and [[Yaʿbets|Yaʿbéts]].
 
 ## How we know this
 

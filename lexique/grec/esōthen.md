@@ -24,7 +24,7 @@ Le contraste sert à démasquer. Des hommes qui se disent **nəvīʾīm** vienne
 
 ### Du côté de la maison
 
-Sous ce mot, la Septante, la traduction grecque de la Bible hébraïque, a 8 fois sur 18 (*bayith* / בַּיִת | *esōthen* / ἔσωθεν), la maison. L'hébreu dit en effet *mi-bayith*, « ==du côté de la maison== », pour « à l'intérieur ». Même un coffre a sa « maison » : l'arche doit être couverte d'or *mi-bayith ū-mi-ḥūts*, au-dedans et au-dehors (*Exode* 25:11).
+Sous ce mot, la Septante, la traduction grecque de la Bible hébraïque, a 8 fois sur 18 (*bayith* / בַּיִת | *esōthen* / ἔσωθεν), la maison. L'hébreu dit en effet *mi-bayith*, « ==du côté de la maison== », pour « à l'intérieur ». Même un coffre a sa « maison » : celui de la **bəřīth** doit être couvert d'or *mi-bayith ū-mi-ḥūts*, au-dedans et au-dehors (*Exode* 25:11).
 
 ## D'où nous le savons
 

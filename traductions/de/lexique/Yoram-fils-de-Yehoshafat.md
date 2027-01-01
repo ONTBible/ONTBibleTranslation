@@ -11,11 +11,11 @@
 
 ## Der **Shém**
 
-(*Yōřām* / יוֹרָם) — die Kurzform von [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). Vorn *Yəhō-*, die Form, die **YHWH** am Anfang von Namen annimmt; dann *řūm* (רוּם), ==erhaben sein==: ==**YHWH** ist erhaben==. Der Text nennt ihn auf beide Arten: fünfzehnmal [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], fünfmal *Yōřām*. ==Es ist ein einziger Name== und ein einziger Mann.
+(*Yōřām* / יוֹרָם) — die Kurzform von *Yəhōřām* (יְהוֹרָם). Vorn *Yəhō-*, die Form, die **YHWH** am Anfang von Namen annimmt; dann *řūm* (רוּם), ==erhaben sein==: ==**YHWH** ist erhaben==. Der Text nennt ihn auf beide Arten: fünfzehnmal *Yəhōřām*, fünfmal *Yōřām*. ==Es ist ein einziger Name== und ein einziger Mann.
 
 ## Zwei Könige zur selben Zeit
 
-Er ist König von [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: Sohn von [[Yehoshafat|Yəhōshāfāt]], acht Jahre auf dem Thron. Und ==zur selben Zeit herrscht ein anderer [[Yoram-fils-de-ʾAḥʾav|Yōřām]] in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], König von [[YisřāʾÉl]]. Sie sind Schwäger: Der König von [[Yehudah|Yəhūdāh]] hat [[ʿAtalyah|ʿĂthalYāh]] geheiratet, eine Tochter des Hauses von [[ʾAḥʾav|ʾAḥʾāv]] — „*Tochter von [[ʾAḥʾav|ʾAḥʾāv]]*“ in *2. Könige* 8:18, „*Tochter von [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*“, dem Vater von [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. Der Text nennt sie ==im selben Vers==: Im fünften Jahr von [[Yoram-fils-de-ʾAḥʾav|Yōřām]], Sohn von [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], wird [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]] (*2. Könige* 8:16). Der Leser hat nur die Väter, um sie auseinanderzuhalten.
+Er ist König von [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: Sohn von [[Yehoshafat|Yəhōshāfāt]], acht Jahre auf dem Thron. Und ==zur selben Zeit herrscht ein anderer [[Yoram-fils-de-ʾAḥʾav|Yōřām]] in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], König von [[YisřāʾÉl]]. Sie sind Schwäger: Der König von [[Yehudah|Yəhūdāh]] hat [[ʿAtalyah|ʿĂthalYāh]] geheiratet, eine Tochter des Hauses von [[ʾAḥʾav|ʾAḥʾāv]] — „*Tochter von [[ʾAḥʾav|ʾAḥʾāv]]*“ in *2. Könige* 8:18, „*Tochter von [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*“, dem Vater von [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. Der Text nennt sie ==im selben Vers==: Im fünften Jahr von [[Yoram-fils-de-ʾAḥʾav|Yōřām]], Sohn von [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], wird Yəhōřām, Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]] (*2. Könige* 8:16). Der Leser hat nur die Väter, um sie auseinanderzuhalten.
 
 ## Der König von Yəřūshālayim
 

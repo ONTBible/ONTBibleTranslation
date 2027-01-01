@@ -53,6 +53,10 @@ The letter to the Ephesians, written in Greek, gives a list. English Bibles have
 
 It is also why the ONT gives the name *Gəvūřōth ha-Nəvīʾīm* to the book usually called “Acts of the Apostles”. The **gəvūřōth**, the mighty acts, are those of **YHWH**. He does them ==through== the people he sends.
 
+## The plural
+
+In the plural: **nəvīʾīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 316 times, including 95 in YiřməYāhū; *nəvīʾāh*, 6 times.

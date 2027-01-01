@@ -13,7 +13,7 @@
 
 In [[Lustra]], a crippled man has just stood up, and he is walking. The crowd shouts in Lycaonian: “*The* theoi, *made like human beings, have come down to us*” (*Acts of the Apostles* 14:11). They call [[Barnabas]] [[Zeus]], and [[Shaʾul-de-Tarsos|Shāʾūl]] [[Hermes-dieu-des-Grecs|Hermēs]].
 
-(*theos* / θεός) is the name the Greeks gave to their gods. It is used in the singular, in the plural, and even in the feminine: [[Artemis|Artémis]] is called “*our* theon” (*Acts of the Apostles* 19:37). It was also given to kings and emperors. Where does the word come from? We do not know.
+(*theos* / θεός) is the name the Greeks gave to their gods. It is used in the singular, in the plural, and even in the feminine: [[Artemis|Artemis]] is called “*our* theon” (*Acts of the Apostles* 19:37). It was also given to kings and emperors. Where does the word come from? We do not know.
 
 ### Beneath the Greek, ʾĔlohīm
 

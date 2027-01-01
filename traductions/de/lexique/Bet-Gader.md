@@ -17,7 +17,7 @@ Eine Liste von [[Yehudah|Yəhūdāh]] ordnet Dörfer wie Kinder. [[Shoval-fils-d
 
 Vater bedeutet hier wohl: der, von dem die Einwohner abstammen, oder der, der den Ort gegründet hat.
 
-Man weiß nicht, wo Béth Gādéř lag. Man hat an [[Geder|Gèdèř]] gedacht, dessen König unter denen genannt wird, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt hat (*Josua* 12:13). Nichts beweist es.
+Man weiß nicht, wo Béth Gādéř lag. Man hat an [[Geder|Gèdèř]] gedacht, dessen [[Le-roi-de-Geder|König]] unter denen genannt wird, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt hat (*Josua* 12:13). Nichts beweist es.
 
 ## Woher wir das wissen
 

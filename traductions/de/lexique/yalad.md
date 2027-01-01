@@ -22,7 +22,7 @@ Von Geburten erzählt die Liste nicht. Sie folgt einem Faden, von Vater zu Sohn,
 
 ## Was aus dem Verb entsteht
 
-- *Yèlèd* (יֶלֶד), ==das Kind==, der Geborene. Die erste Stelle ist schrecklich: [[Lamekh-fils-de-Metoushael|Lèmèkh]] prahlt damit, er habe „*einen **ʾīsh** für meine Wunde und einen yèlèd für meine Strieme*“ getötet (Genesis 4:23).
+- *Yèlèd* (יֶלֶד), ==das Kind==, der Geborene. Die erste Stelle ist schrecklich: [[Lamekh-fils-de-Metoushael|Lèmèkh]] prahlt damit, er habe „[[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *für meine Wunde und einen yèlèd für meine Strieme*“ getötet (Genesis 4:23).
 - *Məyallèdèth*, ==die Hebamme==, die bei der Geburt hilft. Zwei von ihnen, in [[Mitsrayim|Mitsřayim]], widersetzen sich einem König und lassen die Jungen am Leben (Exodus 1:15-17).
 - *Tōlədōth* (תּוֹלְדוֹת), ==wer von wem kommt, was woraus hervorgeht==. Mit diesem Wort beginnen die großen Abschnitte der Genesis. Sogar Himmel und Erde haben ihre *tōlədōth* (Genesis 2:4); deutsche Bibeln schreiben dort „Geschichte“ oder „Entstehungsgeschichte“.
 

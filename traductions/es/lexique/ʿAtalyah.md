@@ -22,7 +22,7 @@ La dan por mujer a [[Yoram-fils-de-Yehoshafat|Yōřām]], hijo de [[Yehoshafat|Y
 
 Luego [[Yéhūʾ]] golpea a su hijo. El versículo cabe en tres verbos: ==ella vio que su hijo había muerto, se levantó, e hizo perecer a toda la semilla de la **mamlākhāh**==. Sus propios nietos.
 
-Solo uno escapa. [[Yehoshevaʿ|Yəhōshèvaʿ]], hermana del rey muerto, ==roba al niño [[Yōʾāsh]]== de entre los hijos a los que están dando muerte, y lo esconde con su nodriza en el cuarto de las camas. Durante seis años crece escondido en la casa de **YHWH**, mientras ʿĂthalYāh ==reina sobre el país==.
+Solo uno escapa. [[Yehoshevaʿ|Yəhōshèvaʿ]], hermana del rey muerto, ==roba al niño [[Yōʾāsh]]== de entre los hijos a los que están dando muerte, y lo esconde con [[La-nourrice-de-Yoʾash|su nodriza]] en el cuarto de las camas. Durante seis años crece escondido en la casa de **YHWH**, mientras ʿĂthalYāh ==reina sobre el país==.
 
 El texto no le da lo que da a cada rey: ni la edad al subir al trono, ni la duración anunciada, ni el juicio, ni la tumba. ==Su reinado no tiene marco.== Es solo lo que pasa mientras un niño crece.
 

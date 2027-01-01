@@ -22,7 +22,7 @@ Der nächste Vers beginnt mit [[Qots|Qōts]], ohne zu sagen, wessen Sohn er ist.
 
 Der **ʾīsh**: [[ʾAshḥur|ʾAshḥūř]].
 
-Die Kinder: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] und [[Qots|Qōts]].
+Die Kinder: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] und [[ʾEtnan|ʾÈthnan]]; vielleicht auch [[Qots|Qōts]].
 
 ## Woher wir das wissen
 

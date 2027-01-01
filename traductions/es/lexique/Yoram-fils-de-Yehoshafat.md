@@ -11,11 +11,11 @@
 
 ## El **Shém**
 
-(*Yōřām* / יוֹרָם) — la forma breve de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto lo nombra de las dos maneras: quince veces [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], cinco veces *Yōřām*. ==Es un solo nombre==, y un solo hombre.
+(*Yōřām* / יוֹרָם) — la forma breve de *Yəhōřām* (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto lo nombra de las dos maneras: quince veces *Yəhōřām*, cinco veces *Yōřām*. ==Es un solo nombre==, y un solo hombre.
 
 ## Dos reyes al mismo tiempo
 
-Es rey de [[Yehudah|Yəhūdāh]], en [[Yerushalayim|Yəřūshālayim]]: hijo de [[Yehoshafat|Yəhōshāfāt]], ocho años en el trono. Y ==durante ese tiempo, otro [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reina en [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[YisřāʾÉl]]. Son cuñados: el rey de [[Yehudah|Yəhūdāh]] se casó con [[ʿAtalyah|ʿĂthalYāh]], una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]] — «*hija de [[ʾAḥʾav|ʾAḥʾāv]]*» en *2 Reyes* 8:18, «*hija de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*», el padre de [[ʾAḥʾav|ʾAḥʾāv]], en 8:26. El texto los nombra ==en el mismo versículo==: en el quinto año de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
+Es rey de [[Yehudah|Yəhūdāh]], en [[Yerushalayim|Yəřūshālayim]]: hijo de [[Yehoshafat|Yəhōshāfāt]], ocho años en el trono. Y ==durante ese tiempo, otro [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reina en [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], rey de [[YisřāʾÉl]]. Son cuñados: el rey de [[Yehudah|Yəhūdāh]] se casó con [[ʿAtalyah|ʿĂthalYāh]], una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]] — «*hija de [[ʾAḥʾav|ʾAḥʾāv]]*» en *2 Reyes* 8:18, «*hija de [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*», el padre de [[ʾAḥʾav|ʾAḥʾāv]], en 8:26. El texto los nombra ==en el mismo versículo==: en el quinto año de [[Yoram-fils-de-ʾAḥʾav|Yōřām]] hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], Yəhōřām hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
 
 ## El rey de Yəřūshālayim
 

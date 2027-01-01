@@ -13,7 +13,7 @@ There is seeing, and there is ==keeping your eyes on something until it opens==.
 
 You know the difference already. You can look at a face and learn nothing. You can look at it another way, and read in it what it is not telling you. Your eyesight has not improved in between. ==You are looking differently.==
 
-Hebrew has a verb for that second way, and a title for the person who does it. **Ḥozèh** (חֹזֶה) comes from *ḥāzāh* (*ḥāzāh* / חָזָה), ==to gaze, to see in a vision==. In Aramaic, this verb is the everyday word for “to see”. In Hebrew it is much rarer, and it lives mostly in poems and visions. [[Bilʿam|Bilʿām]] says of himself that he “*contemplates the vision of Shadday*” (*Numbers* 24:4).
+Hebrew has a verb for that second way, and a title for the person who does it. **Ḥozèh** (חֹזֶה) comes from *ḥāzāh* (*ḥāzāh* / חָזָה), ==to gaze, to see in a vision==. In Aramaic, this verb is the everyday word for “to see”. In Hebrew it is much rarer, and it lives mostly in poems and visions. [[Bilʿam|Bilʿām]] says of himself that he “*contemplates the vision of* **Shadday**” (*Numbers* 24:4).
 
 It can also be used for a choice that takes discernment. [[Yitro|Yithřō]] tells [[Mosheh|Moshèh]] to “*discern among all the people*” men of worth (*Exodus* 18:21). ==A glance will not do. This is a look that stays.==
 
@@ -45,6 +45,10 @@ The Septuagint begins to melt the three together, and does not finish. In it the
 Look at what that single word keeps: ==a spokesman==, someone who passes on a message. And look at what it loses: ==the different ways of looking==. A reader who meets it can no longer tell whether the text means who the man is, what he saw with his eyes, or what he contemplated of things that are hidden. All three wear the same clothes.
 
 > Nowhere is the loss easier to measure: ==three words go in, one comes out==, and nothing in it tells you that it has swallowed the other two.
+
+## The plural
+
+In the plural: **ḥozīm**.
 
 ## How we know this
 

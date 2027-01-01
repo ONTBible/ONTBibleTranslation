@@ -26,7 +26,7 @@ Zavday（ザヴダィ）は、[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の海
 
 その後、Zavday（ザヴダィ）の名は、家族を指すためにしか出てきません。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は二人の兄弟に*Boanērges*、「*雷の息子たち*」というあだ名をつけます（*マルコ福音書* 3:17）。それでも人々は、二人をZavday（ザヴダィ）の息子たちと呼び続けます。
 
-ある日、「*Zavday（ザヴダィ）の息子たちの母*」が[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の前に来てひれ伏します。彼の国で、自分の二人の息子を右と左に座らせてほしいのです（*マタイ福音書* 20:20-21）。この女は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が死ぬとき、遠くから見守る女たちの中にもいます（*マタイ福音書* 27:56）。
+ある日、「*Zavday（ザヴダィ）の息子たちの母*」が[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）の前に来てひれ伏します。彼の国で、自分の二人の息子を右と左に座らせてほしいのです（*マタイ福音書* 20:20-21）。[[La-mere-des-fils-de-Zavday|この女]]は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）が死ぬとき、遠くから見守る女たちの中にもいます（*マタイ福音書* 27:56）。
 
 *マルコ福音書*は、物語の同じところで、[[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（サロ゚ーメー′）という人の名を挙げます（*マルコ福音書* 15:40）。それが彼女、Zavday（ザヴダィ）の**ʾishshāh**（イッシャー）なのかもしれませんが、そう言っている節はありません。
 
@@ -42,7 +42,7 @@ Zavday（ザヴダィ）は、[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の海
 
 ## あわせて読む
 
-この人の**ʾishshāh**（イッシャー）：[[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（サロ゚ーメー′）。
+この人の**ʾishshāh**（イッシャー）：[[La-mere-des-fils-de-Zavday|息子たちの母]]。[[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（サロ゚ーメー′）かもしれません。
 
 子ども：[[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]]（ヤʿア˘ʿコヴ）、[[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（ヨーʿハーナーン）。
 

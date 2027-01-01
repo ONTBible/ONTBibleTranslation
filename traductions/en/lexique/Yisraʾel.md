@@ -9,9 +9,9 @@
 
 ## The **Shém**
 
-One night, at the ford of the [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has taken his house across to the other side, his flocks, everything he has. He himself stays behind, ==alone== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). And an **ʾīsh** wrestles with him until the dawn comes up.
+One night, at the ford of the [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] has taken his house across to the other side, his flocks, everything he has. He himself stays behind, ==alone== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). And [[L-homme-qui-lutte-avec-Yaʿaqov|an]] **ʾīsh** wrestles with him until the dawn comes up.
 
-The verb for the struggle is *wa-yéʾāvéq* (וַיֵּאָבֵק) — from *ʾāvāq*, dust: they grab each other close to the ground, they roll. And the text makes three words ring together: [[Yabboq|Yabboq]] the ford, *yéʾāvéq* he wrestles, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] the man.
+The verb for the struggle is *wa-yéʾāvéq* (וַיֵּאָבֵק) — perhaps from *ʾāvāq*, dust: they grab each other close to the ground, they roll. And the text makes three words ring together: [[Yabboq|Yabboq]] the ford, *yéʾāvéq* he wrestles, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] the man.
 
 The **ʾīsh** does not win. He touches the hollow of the hip, and the hip goes out of joint. He asks to leave, because the dawn is coming up; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] refuses: “*I will not let you go unless you have endowed me*”.
 

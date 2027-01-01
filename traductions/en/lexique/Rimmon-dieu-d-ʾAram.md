@@ -18,7 +18,7 @@ You can still hear it in the name of [[Tavrimmon|Tavřimmon]], father of a king 
 
 [[Naʿaman|Naʿămān]] commands the army of [[ʾAram|ʾĂřām]]. [[ʾElishaʿ|ʾĔlīshāʿ]] has just healed him of his skin disease. He no longer wants to offer sacrifices to anyone but **YHWH**.
 
-But he is about to go home, and he thinks of something. His king bows down in the house of Řimmōn, and leans on [[Naʿaman|Naʿămān]]'s arm. When the king bends down, [[Naʿaman|Naʿămān]] must bend down too. “*May* **YHWH** *forgive your servant in this matter*” (*2 Kings* 5:18).
+But he is about to go home, and he thinks of something. [[Le-roi-d-ʾAram-maitre-de-Naʿaman|His king]] bows down in the house of Řimmōn, and leans on [[Naʿaman|Naʿămān]]'s arm. When the king bends down, [[Naʿaman|Naʿămān]] must bend down too. “*May* **YHWH** *forgive your servant in this matter*” (*2 Kings* 5:18).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] answers only: “*Go in* **shālōm**” (5:19). He says neither yes nor no.
 

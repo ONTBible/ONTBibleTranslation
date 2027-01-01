@@ -4,13 +4,13 @@
 
 He is a man of the tribe of [[Lewi|Léwī]], settled deep in the mountains of [[ʾEfrayim|ʾÈfřayim]]. There is not yet a king in [[Yisraʾel|YisřāʾÉl]]. This chapter gives no one's name, not even his.
 
-He took [[La-femme-du-Lewi|a wife of second rank]], from [[Beit-Leḥem|Béth Lèḥèm]]. She left him and went back to her father's house. Four months later, he sets out to find her, “*to speak to her **lév***” (*Judges* 19:3). The **lév**, the heart, is the place where one decides. He wants to persuade her to come back.
+He took [[La-femme-du-Lewi|a wife of second rank]], from [[Beit-Leḥem|Béth Lèḥèm]]. She left him and went back to the house of [[Le-pere-de-la-femme-du-Lewi|her father]]. Four months later, he sets out to find her, “*to speak to her **lév***” (*Judges* 19:3). The **lév**, the heart, is the place where one decides. He wants to persuade her to come back.
 
 The father is glad to see him. He keeps him three days, then four, then five: eat some more, sleep some more. Nowhere do we read that the man spoke to the woman.
 
 ## The night at Givʿāh
 
-On the fifth day, he leaves too late. His servant suggests sleeping among the people of [[Yevousi|Yəvūs]]. He refuses: they are foreigners. He prefers to go to [[Givʿah-de-Binyamin|Givʿāh]], a town of [[Binyamin|Binyāmin]], among people of his own nation (*Judges* 19:12).
+On the fifth day, he leaves too late. [[Le-serviteur-du-Lewi|His servant]] suggests sleeping among the people of [[Yevousi|Yəvūs]]. He refuses: they are foreigners. He prefers to go to [[Givʿah-de-Binyamin|Givʿāh]], a town of [[Binyamin|Binyāmin]], among people of his own nation (*Judges* 19:12).
 
 There, no one lets them in. At last [[Le-vieil-homme-de-Givʿah|an old man]] takes them in. In the night, men of the town surround the house and demand that the visitor be handed over to them. The old man argues. Then “*the man seized his wife and made her go out to them, outside*” (*Judges* 19:25). They rape her all night long.
 

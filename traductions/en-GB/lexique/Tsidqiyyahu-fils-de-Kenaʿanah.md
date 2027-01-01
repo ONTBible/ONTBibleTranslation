@@ -20,7 +20,7 @@ The text always names him by his father: *bén [[Kenaʿanah-pere-de-Tsidqiyyahu|
 
 At the gate of [[Shomron|Shoməřōn]], on the threshing floor, two kings are sitting, each on his throne, dressed in their robes: [[ʾAḥʾāv]] of [[Yisraʾel|YisřāʾÉl]] and [[Yehoshafat|Yəhōshāfāt]] of [[Yehudah|Yəhūdāh]]. Four hundred **nəvīʾīm** prophesy before them: go up to [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]], **ʾĂdonāy** will deliver it into the king's hand (*1 Kings* 22:6, 10).
 
-TsidqiYYāhū, son of [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], has made himself ==iron horns==. And he says: “*Thus speaks **YHWH**: with these you will gore [[ʾAram|ʾĂřām]] until it is finished*” (22:11). *To gore*: the verb is *naggāḥ* (*tənaggaḥ* / תְּנַגַּח). It is, in another form, the verb for the ox that strikes with its horn, in the law of the *Tōřāh* (*Exodus* 21:28). *Finished*: **kālāh**, to bring to its end. The action is a sign, and the sentence bears the name of **YHWH**.
+TsidqiYYāhū, son of [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], has made himself ==iron horns==. And he says: “*Thus speaks **YHWH**: with these you will gore [[ʾAram|ʾĂřām]] until it is finished*” (22:11). *To gore*: the verb is *nāgaḥ* (*tənaggaḥ* / תְּנַגַּח). It is, in another form, the verb for the ox that strikes with its horn, in the law of the *Tōřāh* (*Exodus* 21:28). *Finished*: **kālāh**, to bring to its end. The action is a sign, and the sentence bears the name of **YHWH**.
 
 Right after, the others change their word. The four hundred were saying **ʾĂdonāy** (22:6); after his horns, ==all of them say **YHWH**==: go up, and succeed, **YHWH** will deliver it (22:12).
 

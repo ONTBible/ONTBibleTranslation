@@ -14,7 +14,7 @@ The name is built on *pas*, “all”, and on *krateō*, “to rule, to hold in 
 
 ### The armies
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it a great deal: 136 uses compared. In 117 of them, the Hebrew has *tsāvāʾ*, “the army”, mostly in the phrase “**YHWH** *of armies*”, (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Fifteen other times, it is the name *Shadday*. The Hebrew makes you see troops drawn up in ranks. The Greek keeps only the one who commands them.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it a great deal: 136 uses compared. In 117 of them, the Hebrew has *tsāvāʾ*, “the army”, mostly in the phrase “**YHWH** *of armies*”, (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Fifteen other times, it is the name **Shadday**. The Hebrew makes you see troops drawn up in ranks. The Greek keeps only the one who commands them.
 
 ### In the book of Revelation
 

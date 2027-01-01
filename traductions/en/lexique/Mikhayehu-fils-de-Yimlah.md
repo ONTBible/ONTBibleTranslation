@@ -24,7 +24,7 @@ He is ==son of [[Yimlah|Yimlāh]]==, a **nāvīʾ** in the northern kingdom, in 
 
 ### The nāvīʾ who imitates the others
 
-They go to fetch him, and the messenger advises him to speak like everyone else. He answers: ==what **YHWH** tells me, I will say==.
+They go to fetch him, and [[Le-saris-envoye-chercher-Mikhayehu|the messenger]] advises him to speak like everyone else. He answers: ==what **YHWH** tells me, I will say==.
 
 In front of the two kings, he first says… ==exactly what the four hundred say==: go up, and succeed. The king can hear that it is false. “*How many times must I make you swear to tell me nothing but the truth?*”
 
@@ -46,7 +46,7 @@ His last words: “*if you come back in* **shālōm**, **YHWH** *has not spoken 
 
 ### The arrow
 
-At the battle, [[ʾAḥʾav|ʾAḥʾāv]] disguises himself. But ==a man draws his bow, at random== — *lə-thummō*, in his simplicity —, and the arrow goes in ==between the *dəvāqīm* and the breastplate==, where two pieces join (*1 Kings* 22:34). The king dies in the evening. The text says nothing more of Mīkhāyhū.
+At the battle, [[ʾAḥʾav|ʾAḥʾāv]] disguises himself. But ==[[L-archer-qui-tire-au-hasard|a man]] draws his bow, at random== — *lə-thummō*, in his simplicity —, and the arrow goes in ==between the *dəvāqīm* and the breastplate==, where two pieces join (*1 Kings* 22:34). The king dies in the evening. The text says nothing more of Mīkhāyhū.
 
 ## See also
 

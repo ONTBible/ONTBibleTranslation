@@ -19,11 +19,11 @@ Just after comes the story of [[Yaʿbets|Yaʿbéts]], “*more honored than his 
 
 ## See also
 
-Parents: [[ʾAshḥur|ʾAshḥūř]], the father, and [[Ḥelʾah|Ḥèlʾāh]], the mother.
+Parents, perhaps: [[ʾAshḥur|ʾAshḥūř]], the father, and [[Ḥelʾah|Ḥèlʾāh]], the mother.
 
-Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]].
+Brothers, perhaps: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]].
 
-Children: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] and [[Yaʿbets|Yaʿbéts]].
+Children: [[ʿAnuv|ʿĀnūv]] and [[Tsovevah|Tsovévāh]]; perhaps also [[Harum|Hāřūm]] and [[Yaʿbets|Yaʿbéts]].
 
 ## How we know this
 

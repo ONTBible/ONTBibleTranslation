@@ -2,9 +2,9 @@
 
 ## A quarrel in the camp
 
-We know the name of his mother, [[Shelomit-fille-de-Divri|Shəlomīth]], daughter of [[Divri|Divřī]], of the tribe of [[Dan|Dān]]. We know that his father is a man of [[Mitsrayim|Mitsřayim]]. As for him, the text does not give his name.
+We know the name of his mother, [[Shelomit-fille-de-Divri|Shəlomīth]], daughter of [[Divri|Divřī]], of the tribe of [[Dan|Dān]]. We know that [[Le-pere-Mitsri-du-fils-de-Shelomit|his father]] is a man of [[Mitsrayim|Mitsřayim]]. As for him, the text does not give his name.
 
-The people are in the desert. He goes out among the sons of [[Yisraʾel|YisřāʾÉl]] and fights in the camp with a man of [[Yisraʾel|YisřāʾÉl]] (*Leviticus* 24:10). We do not know what the quarrel is about.
+The people are in the desert. He goes out among the sons of [[Yisraʾel|YisřāʾÉl]] and fights in the camp with [[Le-Yisreʾeli-qui-se-bat-au-camp|a man]] of [[Yisraʾel|YisřāʾÉl]] (*Leviticus* 24:10). We do not know what the quarrel is about.
 
 ## The **Shém**
 

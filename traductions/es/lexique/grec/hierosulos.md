@@ -11,9 +11,9 @@
 
 ## Lo que dice la palabra
 
-En [[Efesos]], la multitud ha arrastrado al teatro a dos compañeros de [[Shaʾul-de-Tarsos|Shāʾūl]] gritando el nombre de [[Artemis|Artémis]]. El secretario de la ciudad la calma y sale en defensa de ellos: «*Han traído a estos hombres, que no son ni* hierosulous *ni blasfemos contra nuestra diosa*» (*Hechos de los Apóstoles* 19:37).
+En [[Efesos]], la multitud ha arrastrado al teatro a dos compañeros de [[Shaʾul-de-Tarsos|Shāʾūl]] gritando el nombre de [[Artemis|Artemis]]. El secretario de la ciudad la calma y sale en defensa de ellos: «*Han traído a estos hombres, que no son ni* hierosulous *ni blasfemos contra nuestra diosa*» (*Hechos de los Apóstoles* 19:37).
 
-El (*hierosulos* / ἱερόσυλος) es el saqueador de templos. La palabra se extiende a cualquiera que ataque lo que está consagrado. La ciudad se llama a sí misma guardiana del templo de [[Artemis|Artémis]], recuerda el secretario (*Hechos de los Apóstoles* 19:35). Y aun así descarta la acusación delante de todos.
+El (*hierosulos* / ἱερόσυλος) es el saqueador de templos. La palabra se extiende a cualquiera que ataque lo que está consagrado. La ciudad se llama a sí misma guardiana del templo de [[Artemis|Artemis]], recuerda el secretario (*Hechos de los Apóstoles* 19:35). Y aun así descarta la acusación delante de todos.
 
 ## Cómo lo sabemos
 

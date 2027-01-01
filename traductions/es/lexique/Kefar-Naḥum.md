@@ -22,7 +22,7 @@ Una aldea de pescadores ==en la orilla septentrional del lago de [[Kinneret|Kinn
 
 Es allí donde [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] se establece al dejar [[Natsrat|Nātsəřath]] (*Mateo* 4:13). Las Bəsōřōth la llaman ==«su ciudad»== (*Mateo* 9:1), y cuando vuelve a ella, se dice que está ==«en casa»== (*Marcos* 2:1).
 
-Todo empieza allí. Un shabbath, en la casa de reunión, un hombre dominado por un espíritu impuro se pone a gritar; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice que se calle, y el espíritu sale (*Marcos* 1:21-28). Al salir, entra en casa de [[Kéfāʾ]], cuya suegra está acostada con fiebre; la toma de la mano y la levanta (*Marcos* 1:29-31). Por la noche, ==toda la ciudad está reunida ante la puerta==.
+Todo empieza allí. Un shabbath, en la casa de reunión, [[L-homme-possede-de-la-synagogue-de-Kefar-Naḥum|un hombre]] dominado por una **řūaḥ** que no es **tāhōř** se pone a gritar; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le dice que se calle, y ella sale (*Marcos* 1:21-28). Al salir, entra en casa de [[Kéfāʾ]], cuya suegra está acostada con fiebre; la toma de la mano y la levanta (*Marcos* 1:29-31). Por la noche, ==toda la ciudad está reunida ante la puerta==.
 
 Luego la multitud es tanta que ya no se puede entrar: cuatro hombres abren el techo y bajan a un paralítico en su camilla (*Marcos* 2:1-12). Un centurión, que construyó la casa de reunión de la aldea (*Lucas* 7:5), pide solo ==una palabra==, de lejos (*Lucas* 7:1-10).
 

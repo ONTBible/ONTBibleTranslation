@@ -22,7 +22,7 @@
 
 家：父[[Qots|Qōts]]（ʿコーツ）。
 
-兄弟：[[Tsovevah|Tsovévāh]]（ツォヴェーヴァー）、[[Harum|Hāřūm]]（ハールーㇺ）、[[Yaʿbets|Yaʿbéts]]（ヤʿァベーツ）。
+兄弟か姉妹：[[Tsovevah|Tsovévāh]]（ツォヴェーヴァー）。もしかすると兄弟：[[Harum|Hāřūm]]（ハールーㇺ）、[[Yaʿbets|Yaʿbéts]]（ヤʿァベーツ）。
 
 ## どうして分かるのか
 

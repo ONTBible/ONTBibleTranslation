@@ -13,7 +13,7 @@
 
 ## El que se escondió
 
-[[Gidʿon|Gidʿōn]], a quien llaman también [[Gidʿon|Yəřubbaʿal]], deja setenta hijos. Tiene otro, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], nacido de una mujer de [[Shekhem|Shəkhèm]]. Este quiere reinar solo. Paga a hombres sin escrúpulos, va a [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] y mata a sus hermanos sobre una misma piedra. ==Yōthām, el más joven, se salva porque se escondió== (*Jueces* 9:5).
+[[Gidʿon|Gidʿōn]], a quien llaman también [[Gidʿon|Yəřubbaʿal]], deja setenta hijos. Tiene otro, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], nacido de [[La-concubine-de-Gidʿon|una mujer]] de [[Shekhem|Shəkhèm]]. Este quiere reinar solo. Paga a hombres sin escrúpulos, va a [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] y mata a sus hermanos sobre una misma piedra. ==Yōthām, el más joven, se salva porque se escondió== (*Jueces* 9:5).
 
 ## Los árboles buscan un rey
 

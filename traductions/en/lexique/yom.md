@@ -41,6 +41,10 @@ The days that follow are “second”, “third”, “fourth”. You would expe
 
 In the plural, *yāmīm*, the word gives the length of a life: “*all the days of* [[Noaḥ]]” (Genesis 9:29).
 
+## The plural
+
+In the plural: **yāmīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 2,303 times.

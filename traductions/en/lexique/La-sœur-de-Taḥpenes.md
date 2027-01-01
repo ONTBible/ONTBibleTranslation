@@ -4,7 +4,7 @@
 
 She is the sister of [[Taḥpenes|Taḥpənés]], the great lady of the house of [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], in [[Mitsrayim|Mitsřayim]]. The text names the sister, the husband and the son. Not her.
 
-[[Hadad-adversaire-de-Shelomoh|Hădad]], a king's son from the land of [[ʾEdom|ʾĔdōm]], arrived in [[Mitsrayim|Mitsřayim]] as a child, driven from his home by war. He greatly pleases [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], who “*gave him as his **ʾishshāh** the sister of his own wife*” (*1 Kings* 11:19). We are not told what she thought about it.
+[[Hadad-adversaire-de-Shelomoh|Hădad]], a boy from the royal family of [[ʾEdom|ʾĔdōm]], arrived in [[Mitsrayim|Mitsřayim]] very young, driven from his home by war. He greatly pleases [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], who “*gave him as his **ʾishshāh** the sister of his own wife*” (*1 Kings* 11:19). We are not told what she thought about it.
 
 ## Her son in the palace
 

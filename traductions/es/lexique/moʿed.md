@@ -49,6 +49,10 @@ Y el niño nace «*al* mōʿéd *del que* **ʾĔlohīm** *le había hablado*» (
 
 *məʾořoth*, las luminarias que marcan los tiempos. **qodèsh**, el estado de lo que está puesto aparte. *shāvath*, cesar, el gesto del séptimo día. **kohén**, el que sirve en la tienda.
 
+## El plural
+
+En plural: **mōʿădīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 223 veces, 146 de ellas en el nombre de la tienda.

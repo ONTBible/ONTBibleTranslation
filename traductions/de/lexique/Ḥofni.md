@@ -18,7 +18,7 @@ Wenn jemand ein Tier darbringt, kommt ihr Knecht mit einer Gabel mit drei Zinken
 
 ## Am selben Tag wie sein Bruder
 
-Ein Mann von **ʾĔlohīm** warnt [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: Seine beiden Söhne werden „*an einem einzigen Tag*“ sterben, und das wird das Zeichen sein, dass auch das Übrige eintrifft (*1. Samuel* 2:34).
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|Ein Mann]] von **ʾĔlohīm** warnt [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: Seine beiden Söhne werden „*an einem einzigen Tag*“ sterben, und das wird das Zeichen sein, dass auch das Übrige eintrifft (*1. Samuel* 2:34).
 
 [[Yisraʾel|YisřāʾÉl]] führt Krieg gegen die [[Pelishtim|Pəlishtīm]], das Volk der Küste. Das Volk lässt die Lade von **YHWH** mitten ins Lager holen. Ḥofnī und [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] begleiten sie. ==Das Heer wird vernichtend geschlagen, die Lade wird erbeutet, und die beiden Brüder sterben== (*1. Samuel* 4:11).
 

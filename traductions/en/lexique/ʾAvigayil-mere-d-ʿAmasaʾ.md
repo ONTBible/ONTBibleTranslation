@@ -15,7 +15,7 @@
 
 After the seven sons of [[Yishai|Yishay]], *1 Chronicles* names “*their sisters*”: [[Tseruyah|Tsəřūyāh]] and ʾĂvīgayil (*1 Chronicles* 2:16). So she is the sister of [[Dawid|Dāwid]].
 
-*2 Samuel* 17:25 introduces her differently: “*daughter of [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], sister of [[Tseruyah|Tsəřūyāh]]*”. Is [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] a first husband of her mother, or the name of that mother? The text does not say.
+*2 Samuel* 17:25 introduces her differently: “*daughter of [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], sister of [[Tseruyah|Tsəřūyāh]]*”. Is [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]] a first husband of [[La-mere-de-Dawid|her mother]], or the name of that mother? The text does not say.
 
 ## Two cousins face to face
 
@@ -25,7 +25,7 @@ When [[ʾAvshalom|ʾAvshālōm]] revolts against his father [[Dawid|Dāwid]], he
 
 ## See also
 
-Parents: [[Yishai|Yishay]], the father, and [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], the mother.
+Parents: [[Yishai|Yishay]]; [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]], the father or the mother.
 
 Brothers and sisters: [[Dawid|Dāwid]], [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]], [[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]], [[Shimʿah-fils-de-Yishay|Shimʿāh]], [[Netanʾel-fils-de-Yishay|NəthanʾÉl]], [[Radday|Řadday]], [[ʾOtsem-fils-de-Yishay|ʾOtsèm]] and [[Tseruyah|Tsəřūyāh]].
 

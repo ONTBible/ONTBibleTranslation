@@ -4,7 +4,7 @@
 
 She lives in [[Shunem|Shūném]]. The text says “*a great woman*” (*2 Kings* 4:8), that is, rich and respected. It does not give her name.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] often passes that way. She insists that he eat at her house. Then she suggests to her husband that they build him a small room upstairs: “*Let us put in it for him a bed, a table, a chair and a lamp*” (*2 Kings* 4:10).
+[[ʾElishaʿ|ʾĔlīshāʿ]] often passes that way. She insists that he eat at her house. Then she suggests to [[Le-mari-de-la-femme-de-Shunem|her husband]] that they build him a small room upstairs: “*Let us put in it for him a bed, a table, a chair and a lamp*” (*2 Kings* 4:10).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] wants to thank her. Should I speak for you to the king, or to the commander of the army? She answers: “*I live among my people*” (*2 Kings* 4:13). She has her own people, she asks for nothing.
 
@@ -30,7 +30,7 @@ The staff does nothing. [[ʾElishaʿ|ʾĔlīshāʿ]] shuts himself in with the c
 
 ## Her house and her field
 
-Later, [[ʾElishaʿ|ʾĔlīshāʿ]] warns her of a famine. She goes away for seven years to the [[Pelishtim|Pəlishtīm]] with her family. On her return, she has to claim her house and her field from the king.
+Later, [[ʾElishaʿ|ʾĔlīshāʿ]] warns her of a famine. She goes away for seven years to the [[Pelishtim|Pəlishtīm]] with her family. On her return, she has to claim her house and her field from the [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|king]].
 
 Now on that very day, [[Geḥazi|Géḥăzī]] is just then telling her story to the king. “*Here is the woman, and here is her son*” (*2 Kings* 8:5). The king questions her, she tells her story. He has everything given back to her, with the harvests of the seven years.
 

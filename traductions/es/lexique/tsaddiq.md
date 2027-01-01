@@ -40,6 +40,10 @@ El texto nunca llama **tsaddīq** a [[ʾAvřāhām]]. Dice otra cosa. [[ʾAvřā
 
 La palabra vuelve siete veces mientras regatea. Todo depende de ellos: ==diez personas a plomo, y la ciudad quedaba en pie==.
 
+## El plural
+
+En plural: **tsaddīqīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 206 veces. Los versículos citados aquí se han releído uno por uno.

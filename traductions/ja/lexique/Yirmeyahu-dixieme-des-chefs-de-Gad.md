@@ -23,7 +23,7 @@
 
 ほかに4人がこの名を持っています。
 
-- [[Yirmeyahu-de-Livnah|Livnāh（リ゚ヴナー）のYiřməyāhū（イィㇽメ˘ヤーフー）]]
+- [[Yirmeyahu-de-Livnah|Livnāh（リ゚ヴナー）のYiřməYāhū（イィㇽメ˘ヤーフー）]]
 - [[Yirmeyahu-archer-de-Binyamin|YiřməYāhū（イィㇽメ˘ヤーフー）、Binyāmin（ビンヤーミン）の弓の射手]]
 - [[Yirmeyahu|YiřməYāhū（イィㇽメ˘ヤーフー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
 - [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū（イィㇽメ˘ヤーフー）、Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子]]

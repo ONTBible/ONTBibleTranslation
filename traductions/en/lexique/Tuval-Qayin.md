@@ -25,7 +25,7 @@ The text does not say what he made. Some Jewish sages thought of weapons: [[Qayi
 
 ## Just before the song
 
-In the next verse, his father [[Lamekh-fils-de-Metoushael|Lèmèkh]] speaks: “*I have killed an **ʾīsh** for my wound*” (*Genesis* 4:23). The text sets the forge and the song side by side. It does not say that one explains the other.
+In the next verse, his father [[Lamekh-fils-de-Metoushael|Lèmèkh]] speaks: “*I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound*” (*Genesis* 4:23). The text sets the forge and the song side by side. It does not say that one explains the other.
 
 ==The tent, music, metal==: these three beginnings come from the house of [[Qayin]]. The text does not condemn them. It tells of them, and it also tells of the blood.
 

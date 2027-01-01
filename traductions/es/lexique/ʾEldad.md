@@ -30,7 +30,7 @@ Luego el versículo termina con dos palabras que el hebreo deja abiertas: *wə-l
 
 «*Dos hombres se habían quedado en el campamento; el* **shém** *de uno era ʾÈldād, y el* **shém** *del segundo [[Medad|Médād]]*» (*Números* 11:26). Estaban ==en la lista== — *ba-kəthuvīm*, entre los inscritos —, pero no habían salido hacia la tienda. ==Y la **řūaḥ** se posa sobre ellos de todos modos==, allí donde están, y hablan como **nəvīʾīm** en medio del campamento.
 
-Un joven corre a decírselo a [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nūn]], que sirve a [[Mosheh|Moshèh]] desde su juventud, se alarma: «*¡mi señor [[Mosheh|Moshèh]], detenlos!*» (11:28).
+[[Le-garcon-qui-court-avertir-Mosheh|Un joven]] corre a decírselo a [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hijo de [[Nūn]], que sirve a [[Mosheh|Moshèh]] desde su juventud, se alarma: «*¡mi señor [[Mosheh|Moshèh]], detenlos!*» (11:28).
 
 ## La respuesta de Moshèh
 

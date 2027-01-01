@@ -4,7 +4,7 @@
 
 Sie ist die Schwester von [[Taḥpenes|Taḥpənés]], der großen Dame im Haus von [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]], in [[Mitsrayim|Mitsřayim]]. Der Text nennt die Schwester, den Mann und den Sohn. Sie nicht.
 
-[[Hadad-adversaire-de-Shelomoh|Hădad]], ein Königssohn aus dem Land [[ʾEdom|ʾĔdōm]], ist als Kind nach [[Mitsrayim|Mitsřayim]] gekommen, vom Krieg aus seiner Heimat vertrieben. Er gefällt [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] sehr, und der „*gab ihm die Schwester seiner Frau zur **ʾishshāh***“ (*1. Könige* 11:19). Man sagt nicht, was sie davon hielt.
+[[Hadad-adversaire-de-Shelomoh|Hădad]], ein Junge aus der Königsfamilie von [[ʾEdom|ʾĔdōm]], ist noch ganz jung nach [[Mitsrayim|Mitsřayim]] gekommen, vom Krieg aus seiner Heimat vertrieben. Er gefällt [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] sehr, und der „*gab ihm die Schwester seiner Frau zur **ʾishshāh***“ (*1. Könige* 11:19). Man sagt nicht, was sie davon hielt.
 
 ## Ihr Sohn im Palast
 

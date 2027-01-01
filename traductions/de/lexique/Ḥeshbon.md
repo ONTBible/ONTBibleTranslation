@@ -20,7 +20,7 @@
 
 ## Eine Stadt wechselt den Besitzer
 
-Die Leute von [[Reʾuven|Řəʾūvén]] bauen sie wieder auf (*Numeri* 32:37). Danach wird sie Leuten von [[Lewi-fils-de-Yaʿaqov|Léwī]] gegeben (*Josua* 21:39). [[Yiftaḥ|Yiftāḥ]] erinnert den König von [[ʿAmmon|ʿAmmōn]] daran, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren dort lebt (*Richter* 11:26).
+Die Leute von [[Reʾuven|Řəʾūvén]] bauen sie wieder auf (*Numeri* 32:37). Danach wird sie Leuten von [[Lewi-fils-de-Yaʿaqov|Léwī]] gegeben (*Josua* 21:39). [[Yiftaḥ|Yiftāḥ]] erinnert den [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|König]] von [[ʿAmmon|ʿAmmōn]] daran, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren dort lebt (*Richter* 11:26).
 
 Dann wird sie wieder eine Stadt von [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāhū]] hört sie schreien (*Jesaja* 15:4), und ihre Felder sind verwelkt (16:8).
 

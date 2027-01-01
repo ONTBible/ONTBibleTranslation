@@ -19,7 +19,7 @@ English Bibles usually call this “wisdom”, and the word brings an old man to
 ## Who has it
 
 - ==The women who spin.== For this same dwelling, they spin goat hair “*in ḥokhmāh*” (Exodus 35:26).
-- ==The bronze caster.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], a widow's son, comes from [[Tsor|Tsoř]] to work for [[Shelomoh|Shəlomoh]]. He is filled with ḥokhmāh, *təvūnāh* and **daʿath** (1 Kings 7:14): the three words said of [[Betsalʾel|BətsalʾÉl]], in the same order.
+- ==The bronze caster.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], [[La-mere-de-Ḥiram-l-artisan|a widow]]'s son, comes from [[Tsor|Tsoř]] to work for [[Shelomoh|Shəlomoh]]. He is filled with ḥokhmāh, *təvūnāh* and **daʿath** (1 Kings 7:14): the three words said of [[Betsalʾel|BətsalʾÉl]], in the same order.
 - ==The sailors.== In the storm they reel and stagger like drunken men, “*and all their ḥokhmāh is swallowed up*” (Psalms 107:27). Everything they know about ships is no use to them now.
 - ==A woman in a besieged city.== She speaks to everyone “*with her ḥokhmāh*”, and the army goes away (2 Samuel 20:22).
 

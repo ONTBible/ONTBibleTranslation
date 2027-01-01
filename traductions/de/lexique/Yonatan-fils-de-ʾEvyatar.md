@@ -21,7 +21,7 @@ Der Sohn von [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] heißt [[ʾAḥimaʿats-fils-
 
 Die beiden Söhne warten an der Quelle, in [[ʿEn-Rogel|ʿÉn-Řogél]], denn niemand darf sehen, wie sie in die Stadt gehen. [[La-servante-de-ʿEn-Rogel|Eine Dienerin]] bringt ihnen die Botschaft: [[Dawid|Dāwid]] soll noch in dieser Nacht den [[Yarden|Yařdén]] überqueren.
 
-Ein Junge hat sie gesehen. Sie laufen bis nach [[Baḥurim|Baḥūřīm]] und steigen in den Brunnen eines Hofes hinab. [[La-femme-de-Baḥurim|Die Frau des Hauses]] deckt ihn zu und streut Korn darüber. Die Verfolger ziehen wieder ab. ==Die beiden steigen herauf und gehen den König warnen== (*2. Samuel* 17:17-21). Am Morgen sind alle drüben.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Ein Junge]] hat sie gesehen. Sie laufen bis nach [[Baḥurim|Baḥūřīm]] und steigen in den Brunnen eines Hofes hinab. [[La-femme-de-Baḥurim|Die Frau des Hauses]] deckt ihn zu und streut Korn darüber. Die Verfolger ziehen wieder ab. ==Die beiden steigen herauf und gehen den König warnen== (*2. Samuel* 17:17-21). Am Morgen sind alle drüben.
 
 ## Die Nachricht, die die Tafel leert
 

@@ -8,7 +8,7 @@
 
 ## Two women and only one child
 
-Two women are standing before the king. They live in the same house. They gave birth three days apart, and one of the children died in the night. Each one says: the living one is mine. “*No stranger was with us in the house*” (*1 Kings* 3:18). No one saw it. Two statements, exactly opposite.
+Two women are standing before the king. They live in the same house. They gave birth three days apart, and [[L-enfant-mort-dans-la-nuit|one of the children]] died in the night. Each one says: [[L-enfant-vivant-que-deux-femmes-reclament|the living one]] is mine. “*No stranger was with us in the house*” (*1 Kings* 3:18). No one saw it. Two statements, exactly opposite.
 
 Shortly before, in a dream, [[Shelomoh|Shəlomoh]] had been free to ask for whatever he wanted. He could have had a long life, or wealth, or the death of his enemies. He had asked for “*a **lév** that listens […] to discern between **tōv** and **řaʿ***” (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1 Kings* 3:9.
 

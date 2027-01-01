@@ -45,6 +45,10 @@ La ONT da este nombre a los textos donde pone, una sola vez, lo que tiene por es
 
 El que graba, eso sí, no puede ==añadir== nada. Si se equivoca, tiene que ir más hondo, o empezar de nuevo en otro sitio. Por eso cada **ḥuqqāh** de la ONT termina diciendo hasta dónde llega: ==dónde deja de sostenerse por sí sola==.
 
+## El plural
+
+En plural: **ḥuqqōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. **Ḥuqqāh** aparece allí un centenar de veces, *ḥoq* unas 130. Los usos se han contado, y el verbo *ḥāqaq* se ha mirado versículo por versículo.

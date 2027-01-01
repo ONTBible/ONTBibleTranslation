@@ -12,7 +12,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿAnthothiyyāh* / עַנְתֹתִיָּה)（ʿアンソ゚ス゚ィッヤー）。この名の正確な意味は分かっていません。町の名[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）に似ています。
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה)（ʿアンソ゚ス゚ィッヤー）。この名は「[[ʿAnatot|ʿĂnāthōth]]（ʿア˘ナーソ゚ーㇲ゚）の人」という意味かもしれません。ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）は町の名です。確かなことではありません。
 
 ## Binyāmin（ビンヤーミン）の町の名か
 
@@ -29,6 +29,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עַנְתֹתִיָּהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6070番。
+- [Orr編、*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)、1915年、「Anthothijah」の項：「ʿĂnāthōth（ʿア˘ナーソ゚ーㇲ゚）に属する」、疑問符つき。
 
 ## Source
 

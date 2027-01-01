@@ -17,7 +17,7 @@ These are two different acts, and Hebrew names the second.
 
 **Mōřèh** (מוֹרֶה) comes from *yāřāh* (*yāřāh* / יָרָה) — and the first meaning of this verb is not to teach. It is ==to throw, to cast, to shoot==. The song of the sea uses it for what is done to an army: *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — he ==threw== it into the sea (*Exodus* 15:4). Nothing of a teacher in that.
 
-And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the act of shooting==. [[Yehonatan|Yəhōnāthān]] sends his boy to look for the arrows *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones that I shoot —, and the end of the verse says the bare verb again: he shot the arrow (*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and they speak only of a path through the air.
+And the word **mōřèh** itself, in exactly this form, refers to ==the archer in the act of shooting==. [[Yehonatan|Yəhōnāthān]] sends [[Le-garcon-aux-fleches-de-Yehonatan|his boy]] to look for the arrows *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — the ones that I shoot —, and the end of the verse says the bare verb again: he shot the arrow (*1 Samuel* 20:36). The participle and the verb answer each other in the same breath, and they speak only of a path through the air.
 
 The same form serves elsewhere for a contemptible man who ==makes signs with his fingers==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), in the book of *Proverbs* (6:13). ==He points==, and that is enough to show what he means.
 
@@ -65,7 +65,7 @@ Not “here is what is forbidden”, but ==“here is where to look, here is whe
 
 ## The one who teaches
 
-The word also refers to a person. When foreign settlers populate Samaria, they are sent a deported **kohén**, and among them he is ==*mōřèh*==: he shows them how to stand before **YHWH** (*2 Kings* 17:28).
+The word also refers to a person. When foreign settlers populate Samaria, they are sent [[Le-kohen-renvoye-a-Bet-ʾEl|a]] deported **kohén**, and among them he is ==*mōřèh*==: he shows them how to stand before **YHWH** (*2 Kings* 17:28).
 
 The most beautiful passage is in *YəshaʿYāhū*. “*Your eyes will see your **mōřèh**, and your ears will hear a word behind you: this is the way, walk in it*” (*Isaiah* 30:20-21). The one who teaches first stands in front, where he can be seen. Then he moves behind, and only his voice remains, saying ==which way==. Teaching is still a way that is shown.
 

@@ -49,6 +49,10 @@ Across from the city, there is ==the tent==.
 
 There are two ways of being somewhere. One folds up in the morning. The other stays.
 
+## The plural
+
+In the plural: **ʿāřīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 1,093 times. The law of the houses is in *Leviticus* 25:29-31, the open cities in *Deuteronomy* 3:5.

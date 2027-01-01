@@ -43,6 +43,10 @@ So nennt ihn [[ʾAvraham|ʾAvřāhām]], als er für [[Sedom|Sədom]] eintritt. 
 
 Achte darauf, wie er fragt. Er bittet nicht um eine Gunst. Er nennt den, mit dem er spricht, bei seinem Amt, und verlangt von ihm, ==dieses Amt auszuüben==.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **shofətīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Verb und der Titel stehen dort zusammen 203-mal. Die Stellen im Buch der *Richter* wurden dort einzeln gelesen.

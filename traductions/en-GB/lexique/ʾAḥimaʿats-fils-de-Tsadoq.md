@@ -21,7 +21,7 @@ The two young men wait outside the walls, at the spring of [[ʿEn-Rogel|Řogél]
 
 ## At the bottom of the well
 
-A boy sees them and warns [[ʾAvshalom|ʾAvshālōm]]. They flee quickly to [[Baḥurim|Baḥūřīm]], to the house of a man who has a well in his courtyard. They go down into it.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|A boy]] sees them and warns [[ʾAvshalom|ʾAvshālōm]]. They flee quickly to [[Baḥurim|Baḥūřīm]], to the house of [[L-homme-au-puits-de-Baḥurim|a man]] who has a well in his courtyard. They go down into it.
 
 The woman of the house spreads a cover over the well and scatters grain on it. Nothing can be seen any more. The servants of [[ʾAvshalom|ʾAvshālōm]] arrive: “*Where are ʾĂḥīmaʿats and [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*” They have crossed the water, she answers. The men search, find nothing, and go back to [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 
@@ -33,7 +33,7 @@ The battle is won, but [[ʾAvshalom|ʾAvshālōm]] is dead. ʾĂḥīmaʿats wan
 
 ʾĂḥīmaʿats insists, twice: “*Whatever happens, I want to run*” (*2 Samuel* 18:23). [[Yoʾav|Yōʾāv]] gives in. The young man takes the road of the plain and overtakes the [[Le-Kushi-qui-court-vers-Dawid|Kūshī]].
 
-[[Dawid|Dāwid]] is sitting at the gate of the city. From the top of the wall, the watchman recognizes the first runner by his way of running: it is that of ʾĂḥīmaʿats. “*He is a **tōv** man*”, says [[Dawid|Dāwid]]. He is surely bringing good news (*2 Samuel* 18:27).
+[[Dawid|Dāwid]] is sitting at the gate of the city. From the top of the wall, [[Le-guetteur-de-Maḥanayim|the watchman]] recognizes the first runner by his way of running: it is that of ʾĂḥīmaʿats. “*He is a **tōv** man*”, says [[Dawid|Dāwid]]. He is surely bringing good news (*2 Samuel* 18:27).
 
 ## What he did not say
 

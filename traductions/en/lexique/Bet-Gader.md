@@ -17,7 +17,7 @@ A list of [[Yehudah|Yəhūdāh]] arranges villages as if they were children. [[S
 
 Here, father probably means the one the inhabitants come from, or the one who founded the place.
 
-We do not know where Béth Gādéř was. Some have thought of [[Geder|Gèdèř]], whose king is named among those [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] defeated (*Joshua* 12:13). Nothing proves it.
+We do not know where Béth Gādéř was. Some have thought of [[Geder|Gèdèř]], whose [[Le-roi-de-Geder|king]] is named among those [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] defeated (*Joshua* 12:13). Nothing proves it.
 
 ## How we know this
 

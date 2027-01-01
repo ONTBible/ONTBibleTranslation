@@ -15,7 +15,7 @@
 
 MalkiYYāh（マㇽ゚キッヤー）は[[Ḥashshuv-fils-de-Paḥat-Moʾav|Ḥashshūv]]（ʿハッシューヴ）とともに、城壁の「*次の区間*」と、かまどの塔を直します（*ネヘミヤ記* 3:11）。
 
-その数年前、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、よその国の女性と結婚した男たちの一覧に、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh]]（マㇽ゚キッヤー）がいました（*エズラ記* 10:31）。名も一族も同じなので、この人かもしれません。この工事では、ほかにもMalkiyyāh（マㇽ゚キッヤー）が二人働いています（*ネヘミヤ記* 3:14と3:31）。
+その数年前、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の時代に、よその国の女性と結婚した男たちの一覧に、[[Ḥarim-ancêtre-de-320-hommes-revenus|Ḥāřim]]（ʿハーリㇺ）の一族の[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh]]（マㇽ゚キッヤー）がいました（*エズラ記* 10:31）。名も一族も同じなので、この人かもしれません。この工事では、ほかにもMalkiYYāh（マㇽ゚キッヤー）が二人働いています（*ネヘミヤ記* 3:14と3:31）。
 
 ## あわせて読む
 

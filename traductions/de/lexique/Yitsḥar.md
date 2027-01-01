@@ -22,7 +22,7 @@ Wie auch immer er genau hieß, er ist der zweite Sohn von [[Ḥelʾah|Ḥèlʾā
 
 Die Eltern: [[ʾAshḥur|ʾAshḥūř]], der Vater, und [[Ḥelʾah|Ḥèlʾāh]], die Mutter.
 
-Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[ʾEtnan|ʾÈthnan]] und [[Qots|Qōts]].
+Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]] und [[ʾEtnan|ʾÈthnan]]; vielleicht auch [[Qots|Qōts]].
 
 ## Woher wir das wissen
 

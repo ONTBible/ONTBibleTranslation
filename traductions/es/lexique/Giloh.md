@@ -17,7 +17,7 @@ Giloh es una ciudad en la montaña de [[Yehudah|Yəhūdāh]] (*Josué* 15:51). S
 
 [[ʾAvshalom|ʾAvshālōm]] prepara su revuelta contra [[Dawid|Dāwid]], su padre. Hace venir a [[ʾAḥitofel|ʾĂḥīthofèl]] «*de su ciudad, de Giloh*» (*2 Samuel* 15:12). El consejero cambia de bando.
 
-Pero un día no escuchan su consejo. Ensilla su asno y vuelve a casa. Pone en orden los asuntos de su casa, y se ahorca. ==Lo entierran en la tumba de su padre== (*2 Samuel* 17:23).
+Pero un día no escuchan su consejo. Ensilla su asno y vuelve a casa. Da sus órdenes a su casa, y se ahorca. ==Lo entierran en la tumba de [[Le-pere-d-ʾAḥitofel|su padre]]== (*2 Samuel* 17:23).
 
 ## Dónde se encuentra
 

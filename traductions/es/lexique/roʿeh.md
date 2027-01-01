@@ -57,6 +57,10 @@ La ONT cuenta en el **nāvīʾ** cinco dimensiones: el **řoʿèh**, el **shāl�
 
 [[Hosheaʿ|Hōshéaʿ]] pasa del pastor al **nāvīʾ** con un solo verbo. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], por una **ʾishshāh**, «*guardó*» los rebaños de [[Lavan|Lāvān]]; y [[Yisraʾel|YisřāʾÉl]], «*por un* **nāvīʾ**, *fue guardado*» (*Oseas* 12:13-14 (12:12-13)). ==El **nāvīʾ** carga con los que le confían.== Más tarde, esta dimensión se volvió en Occidente un oficio aparte, que también se llamó «pastor».
 
+## El plural
+
+En plural: **řoʿīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Bajo el verbo «apacentar», 91 empleos designan al pastor y 65 la acción.

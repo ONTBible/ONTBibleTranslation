@@ -23,7 +23,7 @@ El nombre es antiguo. Un papiro de [[Mitsrayim|Mitsřayim]], de finales del sigl
 
 ==Un hermano que tiene reyes antes que el otro.== *Génesis* 36 da la lista de los reyes que reinaron en ʾĔdōm «*antes de que ningún rey reinara sobre los hijos de [[YisřāʾÉl]]*» (36:31). El libro no los maldice: los cuenta.
 
-==El camino negado.== En el desierto, [[Moshèh]] envía mensajeros (*malʾākhīm*) desde [[Qādésh]] al rey de ʾĔdōm: «*así habla tu hermano [[YisřāʾÉl]]*» (*Números* 20:14). Solo pide pasar por el camino del rey, sin tocar los pozos. ʾĔdōm se niega, y sale a su encuentro en armas; [[YisřāʾÉl]] da el rodeo.
+==El camino negado.== En el desierto, [[Moshèh]] envía mensajeros (*malʾākhīm*) desde [[Qādésh]] al [[Le-roi-d-ʾEdom-au-temps-de-Mosheh|rey de ʾĔdōm]]: «*así habla tu hermano [[YisřāʾÉl]]*» (*Números* 20:14). Solo pide pasar por el camino del rey, sin beber el agua de los pozos. ʾĔdōm se niega, y sale a su encuentro en armas; [[YisřāʾÉl]] da el rodeo.
 
 ==La ley guarda el lazo.== «*No tendrás horror del ʾĂdomī, porque es tu hermano*» (*Deuteronomio* 23:8 (23:7)).
 

@@ -11,11 +11,11 @@
 
 ## The **Shém**
 
-(*Yōřām* / יוֹרָם) — the brief form of [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). At the beginning, *Yəhō-*, the form that **YHWH** takes at the start of names; then *řūm* (רוּם), ==to be exalted==: ==**YHWH** is exalted==. The text names him in both ways: fifteen times [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], five times *Yōřām*. ==It is a single name==, and a single man.
+(*Yōřām* / יוֹרָם) — the brief form of *Yəhōřām* (יְהוֹרָם). At the beginning, *Yəhō-*, the form that **YHWH** takes at the start of names; then *řūm* (רוּם), ==to be exalted==: ==**YHWH** is exalted==. The text names him in both ways: fifteen times *Yəhōřām*, five times *Yōřām*. ==It is a single name==, and a single man.
 
 ## Two kings at the same time
 
-He is king of [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: son of [[Yehoshafat|Yəhōshāfāt]], eight years on the throne. And ==during that time, another [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reigns in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[YisřāʾÉl]]. They are brothers-in-law: the king of [[Yehudah|Yəhūdāh]] has married [[ʿAtalyah|ʿĂthalYāh]], a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]] — “*daughter of [[ʾAḥʾav|ʾAḥʾāv]]*” in *2 Kings* 8:18, “*daughter of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*”, the father of [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. The text names them ==in the same verse==: in the fifth year of [[Yoram-fils-de-ʾAḥʾav|Yōřām]] son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
+He is king of [[Yehudah|Yəhūdāh]], in [[Yerushalayim|Yəřūshālayim]]: son of [[Yehoshafat|Yəhōshāfāt]], eight years on the throne. And ==during that time, another [[Yoram-fils-de-ʾAḥʾav|Yōřām]] reigns in [[Shomron|Shoməřōn]]==: [[Yoram-fils-de-ʾAḥʾav|Yōřām]], king of [[YisřāʾÉl]]. They are brothers-in-law: the king of [[Yehudah|Yəhūdāh]] has married [[ʿAtalyah|ʿĂthalYāh]], a daughter of the house of [[ʾAḥʾav|ʾAḥʾāv]] — “*daughter of [[ʾAḥʾav|ʾAḥʾāv]]*” in *2 Kings* 8:18, “*daughter of [[ʿOmri-melekh-d-Yisraʾel|ʿOmřī]]*”, the father of [[ʾAḥʾav|ʾAḥʾāv]], in 8:26. The text names them ==in the same verse==: in the fifth year of [[Yoram-fils-de-ʾAḥʾav|Yōřām]] son of [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], Yəhōřām son of [[Yehoshafat|Yəhōshāfāt]] becomes king of [[Yehudah|Yəhūdāh]] (*2 Kings* 8:16). The reader has only the fathers to keep them apart.
 
 ## The king of Yəřūshālayim
 

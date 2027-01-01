@@ -50,6 +50,10 @@ A **kohén** holds open the passage between human beings and **YHWH**. Usually, 
 
 **mèlèkh**, the one who reigns. **malkhūth**, the charge that is held, which takes the place of this word in the late books. **məlūkhāh**, the kingship that passes from one hand to another. **gōy**, a people with its land and its ancestors. **kohén**, the office that [[Sinai|Sīnay]] gives to a whole people.
 
+## The plural
+
+In the plural: **mamlākhōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: 117 uses, 49 in the plural, 13 with a possessive. The same episode says *mamlākhāh* in *2 Samuel* 7:12 and *malkhūth* in *1 Chronicles* 17:11.

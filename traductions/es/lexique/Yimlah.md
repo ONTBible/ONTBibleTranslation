@@ -19,7 +19,7 @@ A Yimlāh solo se lo conoce por su hijo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]
 
 ## «Rápido, Mīkhāyhū hijo de Yimlāh»
 
-[[ʾAḥʾav|ʾAḥʾāv]] manda de todos modos a un servidor del palacio a buscarlo, y rápido (*1 Reyes* 22:9). *2 Crónicas* 18:7-8 cuenta la misma escena. Cada vez, el nombre del padre sirve para decir de qué [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] se trata. La Biblia no da ni la ciudad de Yimlāh ni su oficio.
+[[ʾAḥʾav|ʾAḥʾāv]] manda de todos modos a [[Le-saris-envoye-chercher-Mikhayehu|un servidor del palacio]] a buscarlo, y rápido (*1 Reyes* 22:9). *2 Crónicas* 18:7-8 cuenta la misma escena. Cada vez, el nombre del padre sirve para decir de qué [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] se trata. La Biblia no da ni la ciudad de Yimlāh ni su oficio.
 
 ## Ver también
 

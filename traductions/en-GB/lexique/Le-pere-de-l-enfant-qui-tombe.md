@@ -2,7 +2,7 @@
 
 ## A son who does not speak
 
-A man steps out of the crowd. He has brought his son. A **řūaḥ**, an evil breath, makes him mute. When it seizes him, it throws him to the ground. He foams, grinds his teeth and goes stiff (*Mark* 9:18). *Luke* 9:38 says that this is his only child. The father has no name in the text, and neither does the son.
+A man steps out of the crowd. He has brought [[L-enfant-qui-tombe|his son]]. A **řūaḥ**, an evil breath, makes him mute. When it seizes him, it throws him to the ground. He foams, grinds his teeth and goes stiff (*Mark* 9:18). *Luke* 9:38 says that this is his only child. The father has no name in the text, and neither does the son.
 
 He asked the disciples for help. They could do nothing. Some scribes are there, and people are arguing (*Mark* 9:14).
 

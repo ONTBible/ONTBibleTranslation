@@ -22,7 +22,7 @@ She is given as wife to [[Yoram-fils-de-Yehoshafat|Yōřām]], son of [[Yehoshaf
 
 Then [[Yéhūʾ]] strikes her son. The verse fits into three verbs: ==she saw that her son was dead, she rose, and she destroyed all the seed of the **mamlākhāh**==. Her own grandsons.
 
-Only one escapes. [[Yehoshevaʿ|Yəhōshèvaʿ]], sister of the dead king, ==steals the child [[Yōʾāsh]]== from among the sons who are being put to death, and hides him with his nurse in the room of the beds. For six years, he grows up hidden in the house of **YHWH**, while ʿĂthalYāh ==reigns over the land==.
+Only one escapes. [[Yehoshevaʿ|Yəhōshèvaʿ]], sister of the dead king, ==steals the child [[Yōʾāsh]]== from among the sons who are being put to death, and hides him with [[La-nourrice-de-Yoʾash|his nurse]] in the room of the beds. For six years, he grows up hidden in the house of **YHWH**, while ʿĂthalYāh ==reigns over the land==.
 
 The text does not give her what it gives to every king: neither the age at which she began to reign, nor the announced length, nor the judgment, nor the tomb. ==Her reign has no frame.== It is only what happens while a child is growing up.
 

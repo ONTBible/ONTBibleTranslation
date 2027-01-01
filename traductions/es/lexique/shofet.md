@@ -39,6 +39,10 @@ Así lo llama [[ʾAvraham|ʾAvřāhām]] cuando intercede por [[Sedom|Sədom]]. 
 
 Mira cómo está hecha la pregunta. No pide un favor. Nombra el cargo de aquel a quien le habla, y le pide ==que lo cumpla==.
 
+## El plural
+
+En plural: **shofətīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El verbo y el título suman allí 203 empleos. Los del libro de los *Jueces* se han leído uno por uno.

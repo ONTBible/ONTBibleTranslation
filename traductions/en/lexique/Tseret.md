@@ -20,7 +20,7 @@ The list gives [[ʾAshḥur|ʾAshḥūř]] two wives and carefully separates the
 
 Parents: [[ʾAshḥur|ʾAshḥūř]], the father, and [[Ḥelʾah|Ḥèlʾāh]], the mother.
 
-Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] and [[Qots|Qōts]].
+Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]]; perhaps also [[Qots|Qōts]].
 
 ## How we know this
 

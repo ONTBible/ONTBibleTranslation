@@ -23,7 +23,7 @@
 
 ほかに8人がこの名を持っています。
 
-- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiyyāh（ア˘ʿヒッヤー）]]
+- [[ʾAḥiyyah|Shiloh（シロ゚）のʾĂḥiYYāh（ア˘ʿヒッヤー）]]
 - [[ʾAḥiyyah-chef-du-peuple-sous-Neḥemyah|ʾĂḥiYYāh（ア˘ʿヒッヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[ʾAḥiyyah-fils-d-ʾEhud|ʾĂḥiYYāh（ア˘ʿヒッヤー）、ʾÉhūd（エーフーㇳ゙）の息子]]
 - [[ʾAḥiyyah-fils-d-ʾAḥituv|ʾĂḥiYYāh（ア˘ʿヒッヤー）、ʾĂḥitūv（ア˘ʿヒトゥーヴ）の息子]]

@@ -13,7 +13,7 @@
 
 ## Una marcha de noche
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] está preso en [[Yerushalayim|Yəřūshālayim]]. Más de cuarenta hombres han jurado no comer ni beber nada hasta haberlo matado (*Hechos de los Apóstoles* 23:12-13). El hijo de su hermana se entera y se lo hace saber al comandante (23:16-22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] está preso en [[Yerushalayim|Yəřūshālayim]]. Más de cuarenta hombres han jurado no comer ni beber nada hasta haberlo matado (*Hechos de los Apóstoles* 23:12-13). El hijo de [[La-soeur-de-Shaʾul-de-Tarsos|su hermana]] se entera y se lo hace saber al comandante (23:16-22).
 
 El comandante no espera a la mañana. Manda preparar doscientos soldados, setenta jinetes y otros doscientos hombres armados, para salir a la tercera hora de la noche (23:23). Los soldados llevan a [[Shaʾul-de-Tarsos|Shāʾūl]] «*de noche, a Antipatris*» (23:31).
 

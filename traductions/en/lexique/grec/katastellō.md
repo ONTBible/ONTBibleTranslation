@@ -10,7 +10,7 @@
 
 To bring down, to put back in place: a lock of hair tidied, a garment adjusted, a movement held in check. That is what the Greeks do with (*katastellō* / καταστέλλω). Applied to people, the verb means to calm them down.
 
-In [[Efesos]], the crowd has been shouting for about two hours: “*Great is* [[Artemis|Artémis]] *of the* [[Efesos|Efesioi]]*!*” The town clerk steps in, “*having calmed the crowd*” (*Acts of the Apostles* 19:35). That is our verb.
+In [[Efesos]], the crowd has been shouting for about two hours: “*Great is* [[Artemis|Artemis]] *of the* [[Efesos|Efesioi]]*!*” The town clerk steps in, “*having calmed the crowd*” (*Acts of the Apostles* 19:35). That is our verb.
 
 He takes it up again at once in his speech. Since no one can contest the honor of the city, he says, “*you must stay* katestalmenous *and do nothing rash*” (*Acts of the Apostles* 19:36). ==The word first names what he has just obtained, then what he asks for.== Opposite it he sets the rash act, the one done headfirst.
 

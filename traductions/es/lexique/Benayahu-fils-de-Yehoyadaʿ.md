@@ -18,7 +18,7 @@ BənāYāhū, hijo de [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], viene de [
 
 Mató a los dos ʾĂřiʾÉl de [[Moʾav|Mōʾāv]]; no se sabe bien qué designa esta palabra. Un día de nieve, bajó a una cisterna y mató allí a un león (*2 Samuel* 23:20).
 
-Se enfrentó también a un hombre de [[Mitsrayim|Mitsřayim]], un gigante de cinco codos, más de dos metros, armado con una lanza enorme (*1 Crónicas* 11:23). BənāYāhū solo tenía un bastón. ==Le arrancó la lanza de las manos y lo mató con ella.==
+Se enfrentó también a [[Le-Mitsri-tue-par-Benayahu|un hombre]] de [[Mitsrayim|Mitsřayim]], un gigante de cinco codos, más de dos metros, armado con una lanza enorme (*1 Crónicas* 11:23). BənāYāhū solo tenía un bastón. ==Le arrancó la lanza de las manos y lo mató con ella.==
 
 ## El comandante de la guardia
 

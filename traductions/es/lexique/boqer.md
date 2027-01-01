@@ -31,7 +31,7 @@ En la Biblia, la mañana es muchas veces la hora de las respuestas.
 
 - El mar vuelve a su sitio «*al llegar la mañana*», y el ejército de [[Mitsrayim|Mitsřayim]] no pasa (*Éxodo* 14:27).
 - La comida del desierto se recoge por la mañana, y «*por la mañana verán la **kāvōd** de **YHWH***» (*Éxodo* 16:7).
-- Una madre mira a un niño muerto «*por la mañana*», y ve que no es el suyo (*1 Reyes* 3:21).
+- Una madre mira a [[L-enfant-mort-dans-la-nuit|un niño muerto]] «*por la mañana*», y ve que no es el suyo (*1 Reyes* 3:21).
 
 Por eso los que sufren se ponen a esperarla. «*Al anochecer, el llanto viene a hospedarse; y por la mañana, un grito de alegría*» (*Salmos* 30:6 (30:5)).
 

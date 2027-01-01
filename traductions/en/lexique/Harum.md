@@ -19,9 +19,9 @@ Hāřūm is mentioned only to say who someone else is: “[[ʾAḥarḥel|ʾĂ�
 
 ## See also
 
-House: [[Qots|Qōts]], the father.
+Father, perhaps: [[Qots|Qōts]].
 
-Brothers: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] and [[Yaʿbets|Yaʿbéts]].
+Brothers, perhaps: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] and [[Yaʿbets|Yaʿbéts]].
 
 Son: [[ʾAḥarḥel|ʾĂḥařḥél]].
 

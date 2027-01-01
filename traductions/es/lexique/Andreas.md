@@ -13,7 +13,7 @@
 
 ## «Vengan a ver»
 
-Andreas es primero un discípulo de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge a la gente en el agua. Un día, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ve pasar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dice: «*He aquí el cordero de Dios*» (*Juan* 1:36). Andreas y otro discípulo se ponen a seguir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
+Andreas es primero un discípulo de [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], el que sumerge a la gente en el agua. Un día, [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] ve pasar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] y dice: «*He aquí el cordero* de **ʾĔlohīm**» (*Juan* 1:36). Andreas y [[Le-disciple-venu-avec-ʾAndreas|otro discípulo]] se ponen a seguir a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]].
 
 Él se vuelve: «*¿Qué buscan?*» Le preguntan dónde vive. «*Vengan y verán.*» Se quedan en su casa ese día. Era hacia la hora décima, a media tarde.
 

@@ -4,7 +4,7 @@
 
 He is a centurion: he commands about a hundred soldiers. He lives in [[Kefar-Naḥum|Kəfař-Naḥūm]], by the lake of [[Galil|Gālīl]]. He is not from [[Yisraʾel|YisřāʾÉl]], but he had the town's synagogue built (*Luke* 7:5). Neither of the two stories says his name.
 
-In his house, someone is lying ill and is going to die. *Luke* 7:2 says that it is a servant, and that the centurion cares about him. *Matthew* 8:6 uses a Greek word, *pais*, which means “child” or “servant”. He is paralyzed and in great pain.
+In his house, [[Le-serviteur-du-centurion-de-Kefar-Naḥum|someone]] is lying ill and is going to die. *Luke* 7:2 says that it is a servant, and that the centurion cares about him. *Matthew* 8:6 uses a Greek word, *pais*, which means “child” or “servant”. He is paralyzed and in great pain.
 
 ## Two ways of telling it
 

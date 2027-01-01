@@ -18,7 +18,7 @@
 
 ההורים: האב [[ʾAshḥur|אשחור]] והאם [[Naʿarah|נערה]].
 
-האחים: [[ʾAḥuzzam|אחזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]], [[Yitsḥar|יצחר]], [[ʾEtnan|אתנן]] ו־[[Qots|קוץ]].
+האחים: [[ʾAḥuzzam|אחזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]], [[Yitsḥar|יצחר]] ו־[[ʾEtnan|אתנן]]; אולי גם [[Qots|קוץ]].
 
 ## מניין אנחנו יודעים
 

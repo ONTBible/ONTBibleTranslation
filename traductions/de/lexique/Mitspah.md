@@ -40,7 +40,7 @@ Meist schlägt man Tell en-Nasbeh vor, zwölf Kilometer nördlich von [[Yerushal
 - [[Mitspah-de-Gilʿad|Das Mitspāh von Gilʿād]], das von [[Yiftaḥ|Yiftāḥ]].
 - Ein Tal am Fuß des [[Ḥermon|Ḥèřmōn]] (*Josua* 11:3, 8).
 - Eine Stadt im niedrigen Hügelland von [[Yehudah|Yəhūdāh]] (*Josua* 15:38).
-- Eine Stadt in [[Moʾav|Mōʾāv]], wo [[Dawid|Dāwid]] seinen Vater und seine Mutter dem König anvertraut (*1. Samuel* 22:3).
+- Eine Stadt in [[Moʾav|Mōʾāv]], wo [[Dawid|Dāwid]] seinen Vater und [[La-mere-de-Dawid|seine Mutter]] [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|dem König]] anvertraut (*1. Samuel* 22:3).
 
 ## Siehe auch
 

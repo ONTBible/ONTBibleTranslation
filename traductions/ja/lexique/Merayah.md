@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Məřāyāh* / מְרָיָה)（メ˘ラーヤー）。この名の意味は分かっていません。聖書には、ほかにこの名の人はいません。
+(*Məřāyāh* / מְרָיָה)（メ˘ラーヤー）。この名の意味は確かではありません。「逆らう」という動詞だと取る人もいれば、*ʾĂmařYāh*（ア˘マㇽヤー）「Yāhは約束した」を縮めた形だと取る人もいます。ギリシア語訳の一つは、まさに*Amarias*と書いています。聖書には、ほかにこの名の人はいません。
 
 ## 新しい世代の最初の人
 
@@ -21,6 +21,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מְרָיָהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4811番。
+- [Cheyne et Black（編）, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Meraiah」の項。二つの説明について。二つ目はGeorge Buchanan Grayの説です。
 
 ## Source
 

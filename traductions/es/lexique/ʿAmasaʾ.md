@@ -22,7 +22,7 @@ Cuando [[ʾAvshālōm]] se subleva, hace de ʿĂmāsāʾ el comandante de su ej�
 
 Cerca de la gran piedra de [[Givʿōn]], [[Yoʾav|Yōʾāv]] viene a su encuentro. Su espada, sujeta al cinturón, se desliza y cae cuando avanza. Pregunta: «*¿Estás en **shālōm**, hermano mío?*», y con la mano derecha toma la barba de ʿĂmāsāʾ para besarlo. ʿĂmāsāʾ ==no se fija en la espada== que [[Yoʾav|Yōʾāv]] tiene en la mano. Un solo golpe (*2 Samuel* 20:8-10).
 
-Queda revolcándose en su sangre, en medio del camino, y todos los que pasan se detienen. Un hombre lo saca del camino, al campo, y echa una prenda sobre él; entonces el pueblo pasa (*2 Samuel* 20:12). ==Es el mismo verbo que en la muerte de [[ʿĂsāhʾÉl]]==: los que llegaban se detenían (*2 Samuel* 2:23). El relato marca dos veces la misma parada alrededor de un muerto, y [[Yoʾav|Yōʾāv]] está al final de las dos: venga al primero, mata al segundo.
+Queda revolcándose en su sangre, en medio del camino, y todos los que pasan se detienen. [[Le-garcon-de-Yoʾav-pres-de-ʿAmasaʾ|Un hombre]] lo saca del camino, al campo, y echa una prenda sobre él; entonces el pueblo pasa (*2 Samuel* 20:12). ==Es el mismo verbo que en la muerte de [[ʿĂsāhʾÉl]]==: los que llegaban se detenían (*2 Samuel* 2:23). El relato marca dos veces la misma parada alrededor de un muerto, y [[Yoʾav|Yōʾāv]] está al final de las dos: venga al primero, mata al segundo.
 
 [[Dawid|Dāwid]] lo recuerda al final. [[Yoʾav|Yōʾāv]] mató a [[ʾAvner|ʾAvnéř]] y a ʿĂmāsāʾ, «*y puso la sangre de la guerra en **shālōm***» (*1 Reyes* 2:5).
 

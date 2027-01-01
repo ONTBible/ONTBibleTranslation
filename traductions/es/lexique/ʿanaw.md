@@ -47,6 +47,10 @@ Hay una diferencia. Nuestro *humilde* a veces suaviza: evita decir *pobre*. El h
 
 **ʿānāh**, el verbo: doblegar. **ʿānī**, el que ha sido doblegado. **ʿŏnī**, la carga que doblega. **ʿănāwāh**, esa manera de estar. **gāvah**, elevarse, el movimiento contrario.
 
+## El plural
+
+En plural: **ʿănāwīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 20 usos, 11 de ellos en los *Salmos*. En *Números* 12:3, las consonantes son ענו, y el margen pide leer עָנָיו — la misma pronunciación, con una letra más.

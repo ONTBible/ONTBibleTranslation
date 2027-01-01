@@ -13,9 +13,9 @@
 
 (*ZəkhařYāh* / זְכַרְיָה)（ゼ˘ッハㇽヤー）は「Yāhは思い出した」という意味で、*zākhař*（思い出す）から来ています。Yāhは**YHWH**の短い形です。
 
-## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）のまわりの三人のZəkhařyāh（ゼ˘ッハㇽヤー）
+## ʿÈzřāʾ（ʿエㇲ゙ラーʾ）のまわりの三人のZəkhařYāh（ゼ˘ッハㇽヤー）
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上るとき、二人のZəkhařyāh（ゼ˘ッハㇽヤー）が彼とともに旅をします。[[Zekharyah-de-la-famille-de-Parʿosh|一人]]は[[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]]（パㇽʿオㇱ）の一族の男150人を、[[Zekharyah-fils-de-Bevay|もう一人]]は[[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]]（ベーヴァィ）の一族の男28人を連れています（*エズラ記* 8:3と8:11）。この項目のZəkhařyāh（ゼ˘ッハㇽヤー）は、三つ目の一族、[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族の人です。一度だけ現れ、よその国の女性と結婚した[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の六人の男の二番目にいます（*エズラ記* 10:26）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）から[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上るとき、二人のZəkhařYāh（ゼ˘ッハㇽヤー）が彼とともに旅をします。[[Zekharyah-de-la-famille-de-Parʿosh|一人]]は[[Parʿosh-ancêtre-de-Zekharyah|Pařʿosh]]（パㇽʿオㇱ）の一族の男150人を、[[Zekharyah-fils-de-Bevay|もう一人]]は[[Bevay-ancêtre-d-une-famille-du-premier-retour|Bévay]]（ベーヴァィ）の一族の男28人を連れています（*エズラ記* 8:3と8:11）。この項目のZəkhařYāh（ゼ˘ッハㇽヤー）は、三つ目の一族、[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族の人です。一度だけ現れ、よその国の女性と結婚した[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の六人の男の二番目にいます（*エズラ記* 10:26）。
 
 ## 同じ名の人
 

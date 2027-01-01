@@ -25,7 +25,7 @@
 
 それから**YHWH**は、忘れないように書に書きしるせと言います。「*拭い去る、わたしはʿĂmāléq（ʿア˘マーレ゚ーʿㇰ）の記憶を、**shāmayim**（シャーマイィㇺ）の下から拭い去る*」（17:14）。[[Moshèh]]（モシェ）は祭壇（*mizbéaḥ*（ミㇲ゙ベーァʿㇵ））を築きます。
 
-そして、難しい言葉を口にします。*kī-yād（ヤーㇳ゙）ʿal-kés Yāh* — ==*Yāh*の*kés*の上に手が==（17:16）。*Kés*が現れるのは、ここだけです。ふつうは*kissēʾ*、王座、の最後の文字がないものと見られています。ラシはここから、**YHWH**が自分の王座に手を置いて誓っている、と読みとります。ʿĂmāléq（ʿア˘マーレ゚ーʿㇰ）の名が消し去られないうちは、王座も、あの名も、欠けたままだ、と。
+そして、難しい言葉を口にします。*kī-yādʿal-kés Yāh* — ==*Yāh*の*kés*の上に手が==（17:16）。*Kés*が現れるのは、ここだけです。ふつうは*kisséʾ*、王座、の最後の文字がないものと見られています。ラシはここから、**YHWH**が自分の王座に手を置いて誓っている、と読みとります。ʿĂmāléq（ʿア˘マーレ゚ーʿㇰ）の名が消し去られないうちは、王座も、あの名も、欠けたままだ、と。
 
 *nés*、旗じるし、と読む人たちもいます。初めの文字、*k*と*n*は、ヘブライ語では形が似ています。そして[[Moshèh]]（モシェ）は、祭壇を「***YHWH**はわたしの旗じるし*」と名づけたばかりです（17:15）。そうだとすれば、手は[[YisřāʾÉl]]（イィㇲラーエーㇽ゚）の手ということになります。
 
@@ -54,7 +54,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は39回現れます。*創世記* 36:12-16、*出エジプト記* 17:8-16、*民数記* 24:20、*申命記* 25:17-19、*サムエル記上* 15章。
-- [*出エジプト記* 17:16についてのラシの注解](https://www.sefaria.org/Rashi_on_Exodus.17.16)、また[Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、כֵּסの項：おそらく*kissēʾ*を縮めた形。[Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כִּסֵּאの項は、*nés*と読む人々のことを記しています。
+- [*出エジプト記* 17:16についてのラシの注解](https://www.sefaria.org/Rashi_on_Exodus.17.16)、また[Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、כֵּסの項：おそらく*kisséʾ*を縮めた形。[Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、כִּסֵּאの項は、*nés*と読む人々のことを記しています。
 - [ヨセフス『ユダヤ古代誌』XI, 6, 5](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XI)：Hāmān（ハーマーン）について「*by birth an Amalekite*」、生まれがアマレク人。また6, 12、王の手紙の中で。
 - [「Amalekites」、*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/amalekites)：この名は、聖書以外のどんな古い文書にも見つかっていません。
 

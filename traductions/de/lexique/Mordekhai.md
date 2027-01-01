@@ -17,7 +17,7 @@ Ein Sohn des Exils trüge also den Namen des Gottes des Reiches, das sein Volk v
 
 „*Es war in [[Shushan|Shūshan]], der Festung, ein Yəhūdī; sein Name war Mořdŏkhay, Sohn von [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], Sohn von [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], Sohn von [[Qish-ancêtre-de-Mordokhay|Qīsh]], ein [[Binyamin|Yəmīnī]]*“ (*Ester* 2:5) — das heißt ein Mann aus [[Binyamin|Binyāmin]]. Der nächste Vers fährt fort: „*der verbannt worden war aus* [[Yerushalayim|Yəřūshālayim]] *mit [[Yehoyakhin|YəkhonYāh]]*“, zur Zeit von [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). Im hebräischen Satz kann dieses „der“ sich auf Mořdŏkhay beziehen oder auf seinen Vorfahren [[Qish-ancêtre-de-Mordokhay|Qīsh]]. Die Grammatik erlaubt beides. Die Rechnung spricht für [[Qish-ancêtre-de-Mordokhay|Qīsh]]: Die Verbannung von [[Yehoyakhin|YəkhonYāh]] ist von 597, und den König von *Ester* erkennt man gewöhnlich in Xerxes, der ab 486 herrscht.
 
-Er zieht [[ʾÈstéř]] auf, die Tochter seines Onkels, die weder Vater noch Mutter mehr hat, und nimmt sie als Tochter an.
+Er zieht [[ʾÈstéř]] auf, die Tochter seines Onkels, die weder Vater noch [[La-mere-d-ʾEster|Mutter]] mehr hat, und nimmt sie als Tochter an.
 
 ### Der Mann, der sich nicht verneigt
 
@@ -37,7 +37,7 @@ Und er fügt hinzu: „*wer weiß, ob du nicht für eine Zeit wie diese zur* **m
 
 Eines Nachts schläft der König nicht. Man liest ihm aus dem Buch der Chroniken vor, und er stößt auf die Verschwörung, die Mořdŏkhay angezeigt hatte, ==und die nie belohnt wurde== (*Ester* 6:1-3). Am nächsten Tag ist es [[Haman|Hāmān]], der Mořdŏkhay zu Pferd durch die Stadt führen muss.
 
-Am Ende hat er den Ring des Königs am Finger, ist in Blau und Weiß gekleidet und trägt eine große goldene Krone auf dem Kopf (*Ester* 8:2, 15). Er schreibt, um die Tage von Purim festzulegen. Das Buch schließt mit ihm: ==er sucht den **tōv** seines Volkes und spricht **shālōm** zu allen seinen Nachkommen== (*Ester* 10:3).
+Am Ende hat er den Ring des Königs am Finger, ist in Blau und Weiß gekleidet und trägt eine große goldene Krone auf dem Kopf (*Ester* 8:2, 15). Er schreibt, um die Tage von Pūřīm festzulegen. Das Buch schließt mit ihm: ==er sucht den **tōv** seines Volkes und spricht **shālōm** zu allen seinen Nachkommen== (*Ester* 10:3).
 
 ## Der andere Mořdŏkhay
 

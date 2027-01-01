@@ -59,6 +59,10 @@ Otra palabra se escribe casi igual: *tsī* (צִי), ==el barco==. Aparece cuatr
 
 En *Daniel* 11:30, su plural se escribe ==exactamente como el nuestro==, mismas letras y mismas vocales: «*barcos de [[Kittīm]] vendrán contra él*» (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). En la página, nada separa las dos palabras. Solo las separa el sentido.
 
+## El plural
+
+En plural: **tsiyyīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí seis veces: *Isaías* 13:21, 23:13 y 34:14, *Jeremías* 50:39, *Salmos* 72:9 y 74:14. La tierra seca, *tsiyyāh*, aparece dieciséis veces.

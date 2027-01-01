@@ -2,13 +2,13 @@
 
 ## Ein Kind, das man nicht mehr erwartete
 
-[[La-femme-de-Shunem|Seine Mutter]] lebt in [[Shunem|Shūném]]. Sein Vater ist alt. [[ʾElishaʿ|ʾĔlīshāʿ]], den sie in einem Zimmer oben im Haus wohnen lassen, kündigt seine Geburt ein Jahr im Voraus an. Seine Mutter wagt nicht, es zu glauben. Er wird trotzdem zur angesagten Zeit geboren. Der Text gibt seinen Namen nicht an.
+[[La-femme-de-Shunem|Seine Mutter]] lebt in [[Shunem|Shūném]]. [[Le-mari-de-la-femme-de-Shunem|Sein Vater]] ist alt. [[ʾElishaʿ|ʾĔlīshāʿ]], den sie in einem Zimmer oben im Haus wohnen lassen, kündigt seine Geburt ein Jahr im Voraus an. Seine Mutter wagt nicht, es zu glauben. Er wird trotzdem zur angesagten Zeit geboren. Der Text gibt seinen Namen nicht an.
 
 ## Mein Kopf, mein Kopf
 
 Als er größer geworden ist, geht er eines Tages hinaus zu seinem Vater, zu den Schnittern. Plötzlich sagt er zu ihm: „*Mein Kopf, mein Kopf!*“ (*2. Könige* 4:19). Das sind die einzigen Worte, die man von ihm hat. Der Text nennt sein Leiden nicht.
 
-Sein Vater sagt einem Knecht, er soll ihn zu seiner Mutter tragen. „*Er blieb bis zum Mittag auf ihren Knien sitzen, und er starb*“ (*2. Könige* 4:20). Sie legt ihn auf das Bett von [[ʾElishaʿ|ʾĔlīshāʿ]] und schließt die Tür. Dann reitet sie auf einer Eselin los, um den Mann von **ʾĔlohīm** zu holen.
+Sein Vater sagt [[Le-serviteur-qui-porte-l-enfant-de-Shunem|einem Knecht]], er soll ihn zu seiner Mutter tragen. „*Er blieb bis zum Mittag auf ihren Knien sitzen, und er starb*“ (*2. Könige* 4:20). Sie legt ihn auf das Bett von [[ʾElishaʿ|ʾĔlīshāʿ]] und schließt die Tür. Dann reitet sie auf einer Eselin los, um den Mann von **ʾĔlohīm** zu holen.
 
 ## Siebenmal niesen
 
@@ -20,7 +20,7 @@ Dann geht [[ʾElishaʿ|ʾĔlīshāʿ]] hinein. Er schließt die Tür hinter ihne
 
 ## Vor dem König
 
-Danach geht er mit ihr fort, um einer Hungersnot von sieben Jahren zu entkommen. Bei ihrer Rückkehr treten sie vor den König, dem [[Geḥazi|Géḥăzī]] gerade von jenem Tag erzählt. „*Das ist die Frau, und das ist ihr Sohn, den [[ʾElishaʿ|ʾĔlīshāʿ]] lebendig gemacht hat*“ (*2. Könige* 8:5). Er steht da als Beweis, dass die Geschichte wahr ist. Seine Mutter bekommt ihr Haus und ihr Feld zurück.
+Danach geht er mit ihr fort, um einer Hungersnot von sieben Jahren zu entkommen. Bei ihrer Rückkehr treten sie vor [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|den König]], dem [[Geḥazi|Géḥăzī]] gerade von jenem Tag erzählt. „*Das ist die Frau, und das ist ihr Sohn, den [[ʾElishaʿ|ʾĔlīshāʿ]] lebendig gemacht hat*“ (*2. Könige* 8:5). Er steht da als Beweis, dass die Geschichte wahr ist. Seine Mutter bekommt ihr Haus und ihr Feld zurück.
 
 ## Woher wir das wissen
 

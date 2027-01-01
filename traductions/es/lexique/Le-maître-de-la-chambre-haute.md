@@ -4,7 +4,7 @@
 
 Es el día en que se prepara Pèsaḥ, la comida que recuerda la salida de [[Mitsrayim|Mitsřayim]]. Los discípulos preguntan dónde van a comer. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] envía a dos de ellos a [[Yerushalayim|Yəřūshālayim]]. *Lucas* los nombra: [[Kefaʾ|Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Lucas* 22:8).
 
-No les da el nombre de quien los va a recibir. Les da una señal: encontrarán a un hombre que lleva un cántaro de agua, y lo seguirán. Por lo común son las mujeres las que van a buscar el agua (*Génesis* 24:11). Un hombre con un cántaro llama la atención.
+No les da el nombre de quien los va a recibir. Les da una señal: encontrarán a [[L-homme-a-la-cruche|un hombre que lleva un cántaro de agua]], y lo seguirán. En *Génesis* 24:11, son las mujeres las que salen a sacar el agua. Un hombre con un cántaro debía de llamar la atención.
 
 En *Mateo* 26:18, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «*Vayan a la ciudad, a casa de fulano*». El relato ha sustituido el nombre. ==No se sabrá quién era.==
 

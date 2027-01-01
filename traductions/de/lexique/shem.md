@@ -41,6 +41,10 @@ Einen alten Meister, Rabbi Aḥa, hat das gewundert. Er hält den Vers aus Ijob 
 
 ==Shém== ist auch der Eigenname eines der Söhne von [[Noaḥ]]; deutsche Bibeln nennen ihn Sem. Das Hebräische schreibt beide genau gleich. Die ONT unterscheidet sie für dich: Der Eigenname öffnet den Eintrag dieses Mannes, [[Shem-fils-de-Noaḥ|Shém]], und das goldene Wort öffnet diesen hier.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **shémōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis: 864 Stellen des Wortes, ohne den Sohn von Noaḥ.

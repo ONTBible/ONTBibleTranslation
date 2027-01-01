@@ -32,7 +32,7 @@ There had already been an altar of **YHWH** on this mountain, ==and it had been 
 
 At the hour when the evening *minḥāh* goes up, he speaks. The fire of **YHWH** falls, and devours the **ʿolāh**, the wood, ==the stones, the dust==, and licks up the water in the trench. The people fall face to the ground: “*YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, he is the **ʾĔlohīm**==!” Twice.
 
-Then [[ʾEliyyahu|ʾÉliYYāhū]] goes back up to the top. He bends down to the earth, his face between his knees, and sends his servant to look ==towards the sea==. Seven times. At the seventh, a small cloud rises from the sea, ==as big as the palm of a hand==. The rain comes.
+Then [[ʾEliyyahu|ʾÉliYYāhū]] goes back up to the top. He bends down to the earth, his face between his knees, and sends [[Le-serviteur-d-ʾEliyyahu|his servant]] to look ==towards the sea==. Seven times. At the seventh, a small cloud rises from the sea, ==as big as the palm of a hand==. The rain comes.
 
 [[ʾĔlīshāʿ]] stays there afterwards. It is to the Kařmèl that the woman of [[Shunem|Shūném]] comes to find him when her son has died (*2 Kings* 4:25).
 

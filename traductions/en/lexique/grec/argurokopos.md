@@ -13,7 +13,7 @@
 
 He works silver with a hammer. The name of his trade, (*argurokopos* / ἀργυροκόπος), joins *arguros*, “silver”, and *koptō*, “to strike”. The word means the silversmith, and also the one who strikes coins.
 
-Only one is named here, in [[Efesos]]: “*a certain* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *who made silver temples* of [[Artemis|Artémis]], *brought the craftsmen a profit that was not small*” (*Acts of the Apostles* 19:24). He gathers them to talk about [[Shaʾul-de-Tarsos|Shāʾūl]], and he begins by reminding them that they owe their comfortable living to this work.
+Only one is named here, in [[Efesos]]: “*a certain* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *who made silver temples* of [[Artemis|Artemis]], *brought the craftsmen a profit that was not small*” (*Acts of the Apostles* 19:24). He gathers them to talk about [[Shaʾul-de-Tarsos|Shāʾūl]], and he begins by reminding them that they owe their comfortable living to this work.
 
 ## How we know this
 

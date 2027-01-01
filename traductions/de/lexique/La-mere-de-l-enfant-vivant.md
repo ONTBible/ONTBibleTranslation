@@ -2,7 +2,7 @@
 
 ## Zwei Frauen vor dem König
 
-Zwei Prostituierte kommen vor den König [[Shelomoh|Shəlomoh]]. Sie leben im selben Haus. Jede hat einen Sohn bekommen, im Abstand von drei Tagen. Einer der beiden ist tot. Der Text gibt keinen Namen an, weder den der Mütter noch den der Kinder.
+Zwei Prostituierte kommen vor den König [[Shelomoh|Shəlomoh]]. Sie leben im selben Haus. Jede hat einen Sohn bekommen, die eine am dritten Tag nach der anderen. [[L-enfant-mort-dans-la-nuit|Einer der beiden]] ist tot. Der Text gibt keinen Namen an, weder den der Mütter noch den der Kinder.
 
 Die eine erzählt. In der Nacht hat sich die andere auf ihr Kind gelegt, und es ist gestorben. Sie ist aufgestanden und hat die Babys vertauscht. „*Am Morgen stand ich auf, um meinen Sohn zu stillen, und siehe, er war tot. Ich habe ihn genau angesehen: Es war nicht der Sohn, den ich zur Welt gebracht hatte*“ (*1. Könige* 3:21).
 
@@ -10,7 +10,7 @@ Die eine erzählt. In der Nacht hat sich die andere auf ihr Kind gelegt, und es 
 
 ## Das Schwert
 
-Der König lässt ein Schwert bringen: „*Schneidet das lebende Kind entzwei*“ (*1. Könige* 3:25), eine Hälfte für jede.
+Der König lässt ein Schwert bringen: „*Schneidet* [[L-enfant-vivant-que-deux-femmes-reclament|das lebende Kind]] *entzwei*“ (*1. Könige* 3:25), eine Hälfte für jede.
 
 Erst da erkennt man sie. „*Ihr Innerstes brannte für ihren Sohn*“ (*1. Könige* 3:26). Sie sagt: „*Ich bitte dich, mein Herr, gebt ihr das lebende Kind, tötet es nicht!*“ ==Lieber will sie es verlieren als sehen, wie es getötet wird.==
 

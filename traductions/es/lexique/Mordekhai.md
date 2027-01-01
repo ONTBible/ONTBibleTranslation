@@ -17,7 +17,7 @@ Un hijo del exilio llevaría, pues, el nombre del dios del imperio que deportó 
 
 «*Había en [[Shushan|Shūshan]], la ciudadela, un Yəhūdī; su nombre era Mořdŏkhay, hijo de [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], hijo de [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], hijo de [[Qish-ancêtre-de-Mordokhay|Qīsh]], un [[Binyamin|Yəmīnī]]*» (*Ester* 2:5) — es decir, un hombre de [[Binyamin|Binyāmin]]. El versículo siguiente prosigue: «*que había sido exiliado de* [[Yerushalayim|Yəřūshālayim]] *con [[Yehoyakhin|YəkhonYāh]]*», en tiempos de [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Ester* 2:6). La frase hebrea puede vincular ese «que» con Mořdŏkhay o con su antepasado [[Qish-ancêtre-de-Mordokhay|Qīsh]]. La gramática permite las dos cosas. El cálculo se inclina por [[Qish-ancêtre-de-Mordokhay|Qīsh]]: el exilio de [[Yehoyakhin|YəkhonYāh]] es de 597, y en el rey de *Ester* suele reconocerse a Jerjes, que reina a partir de 486.
 
-Cría a [[ʾÈstéř]], la hija de su tío, que se había quedado sin padre ni madre, y la toma por hija.
+Cría a [[ʾÈstéř]], la hija de su tío, que se había quedado sin padre ni [[La-mere-d-ʾEster|madre]], y la toma por hija.
 
 ### El hombre que no se inclina
 
@@ -37,7 +37,7 @@ Y añade: «*¿quién sabe si no es para un tiempo como este para lo que has lle
 
 Una noche, el rey no duerme. Le leen el libro de las crónicas, y da con la conjura denunciada por Mořdŏkhay, ==nunca recompensado== (*Ester* 6:1-3). Al día siguiente, es [[Haman|Hāmān]] quien debe llevar a Mořdŏkhay a caballo por la ciudad.
 
-Acaba con el anillo del rey en el dedo, vestido de azul y de blanco, con una gran corona de oro en la cabeza (*Ester* 8:2, 15). Escribe para fijar los días de Purim. El libro se cierra con él: ==busca el **tōv** de su pueblo y habla **shālōm** a toda su descendencia== (*Ester* 10:3).
+Acaba con el anillo del rey en el dedo, vestido de azul y de blanco, con una gran corona de oro en la cabeza (*Ester* 8:2, 15). Escribe para fijar los días de Pūřīm. El libro se cierra con él: ==busca el **tōv** de su pueblo y habla **shālōm** a toda su descendencia== (*Ester* 10:3).
 
 ## El otro Mořdŏkhay
 

@@ -13,7 +13,7 @@
 
 ## Die Mutter von ḤizqiYYāhū
 
-ʾĂvī ist die Tochter von [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Sie heiratet [[ʾAḥaz|ʾĀḥāz]], den **mèlèkh** von [[Yehudah|Yəhūdāh]]. Das Buch erzählt, dass dieser einen seiner Söhne durch das Feuer gehen ließ (*2. Könige* 16:3).
+ʾĂvī ist die Tochter von [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Sie heiratet [[ʾAḥaz|ʾĀḥāz]], den **mèlèkh** von [[Yehudah|Yəhūdāh]]. Das Buch erzählt, dass dieser [[Le-fils-d-ʾAḥaz-passe-par-le-feu|einen seiner Söhne]] durch das Feuer gehen ließ (*2. Könige* 16:3).
 
 Ein anderer Sohn, der von ʾĂvī, wird mit fünfundzwanzig Jahren **mèlèkh**. Es ist [[Ḥizqiyyahu|ḤizqiYYāhū]], der die Höhen verschwinden lässt, auf denen man Opfer darbrachte, und neunundzwanzig Jahre herrscht (*2. Könige* 18:2-4). Seine Mutter wird nur am Anfang seiner Herrschaft genannt.
 

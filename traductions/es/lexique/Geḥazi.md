@@ -27,7 +27,7 @@ Luego viene [[Naʿămān]]. Se sumergió siete veces en el [[Yařdén]], ha qued
 
 El veredicto toma el mal del curado: «la *tsāřaʿath* de [[Naʿaman|Naʿămān]] se pegará a ti y a tu semilla, **lə-ʿolām**». El verbo es **dāvaq**, la adherencia que no se deshace. La *tsāřaʿath* no es la lepra de los médicos, cuyos signos no tiene: es un nombre amplio para males de la piel. Vuelve **loʾ tāhōř**, y obliga a vivir solo, ==fuera del campamento== (*Levítico* 13:46). Y él sale de delante de su señor ==blanco como la nieve== (5:27).
 
-Un último pasaje lo muestra en la corte: el rey le pide que cuente los grandes actos de [[ʾElishaʿ|ʾĔlīshāʿ]], y mientras dice cómo un muerto fue devuelto a la vida, ==la madre de ese niño entra== para reclamar su tierra. «*Es ella, y este es su hijo*» (8:4-5). El relato viene después de su *tsāřaʿath*, y sin embargo Géḥăzī habla con el rey. El texto no lo explica.
+Un último pasaje lo muestra en la corte: [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|el rey]] le pide que cuente los grandes actos de [[ʾElishaʿ|ʾĔlīshāʿ]], y mientras dice cómo un muerto fue devuelto a la vida, ==la madre de ese niño entra== para reclamar su tierra. «*Es ella, y este es su hijo*» (8:4-5). El relato viene después de su *tsāřaʿath*, y sin embargo Géḥăzī habla con el rey. El texto no lo explica.
 
 ## Ver también
 

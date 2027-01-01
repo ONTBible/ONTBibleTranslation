@@ -12,7 +12,7 @@
 
 Tres piezas, y una frase: *b-* (בְּ), ==en==; *tsél* (צֵל), ==la sombra==; y **ʾÉl**. *BətsalʾÉl*: ==en la sombra de **ʾÉl**==.
 
-Hay que estar en el desierto para oírlo. En mitad del día, la sombra no es una falta de luz: es ==el lugar donde se puede vivir==. Estar en la sombra de alguien es estar bajo su custodia. «*El que habita en el* **séthèř** *de ʿÈlyōn pasa la noche a la sombra de Shadday*» (*Salmos* 91:1); «**YHWH** *es tu sombra, a tu mano derecha*» (*Salmos* 121:5).
+Hay que estar en el desierto para oírlo. En mitad del día, la sombra no es una falta de luz: es ==el lugar donde se puede vivir==. Estar en la sombra de alguien es estar bajo su custodia. «*El que habita en el* **séthèř** de **ʿÈlyōn** *pasa la noche a la sombra de* **Shadday**» (*Salmos* 91:1); «**YHWH** *es tu sombra, a tu mano derecha*» (*Salmos* 121:5).
 
 ## Llamado por su nombre
 

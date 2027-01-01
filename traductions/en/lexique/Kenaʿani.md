@@ -35,7 +35,7 @@ The word ended up meaning something else: ==a merchant==. The woman of *Proverbs
 
 In Greek, someone who lives in [[Kenaʿan|Kənaʿan]] is a (*Khananaios* / Χαναναῖος). The *k* has become *kh*, and the *ʿ* has disappeared. The ending *-aios* is Greek: *Galilaios*, the man of the [[Galil|Gālīl]], has the same one.
 
-*Matthew* 15:22 uses the feminine form, *Khananaia* (Χαναναία), for a woman who comes to ask for help for her daughter.
+*Matthew* 15:22 uses the feminine form, *Khananaia* (Χαναναία), for a woman who comes to ask for help for [[La-fille-de-la-femme-syro-phenicienne|her daughter]].
 
 ## See also
 

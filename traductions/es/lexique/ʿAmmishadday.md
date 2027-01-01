@@ -10,11 +10,11 @@
 
 ## El **Shém**
 
-(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). El nombre significa «mi pariente es Shadday». Shadday es uno de los nombres de Dios.
+(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). El nombre significa «mi pariente es **Shadday**». **Shadday** es uno de los nombres de Dios.
 
 ## El nombre que conocían los padres
 
-Hablando a [[Mosheh|Moshèh]], **YHWH** dice que se mostró a [[ʾAvraham|ʾAvřāhām]], a [[Yitsḥaq|Yitsḥāq]] y a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] con el nombre de **ʾÉl** Shadday (*Éxodo* 6:3). ʿAmmīshaddāy nació en el tiempo en que el pueblo vivía todavía en [[Mitsrayim|Mitsřayim]]. Su familia conocía ese nombre, puesto que se lo dio a un niño.
+Hablando a [[Mosheh|Moshèh]], **YHWH** dice que se mostró a [[ʾAvraham|ʾAvřāhām]], a [[Yitsḥaq|Yitsḥāq]] y a [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] con el nombre de **ʾÉl Shadday** (*Éxodo* 6:3). ʿAmmīshaddāy nació en el tiempo en que el pueblo vivía todavía en [[Mitsrayim|Mitsřayim]]. Su familia conocía ese nombre, puesto que se lo dio a un niño.
 
 El principio, *ʿammī*, dice el parentesco. Llamar a Dios «mi pariente» es contarlo en la familia. Otros dos padres de la misma lista tienen un nombre que empieza así: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]] y [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]].
 

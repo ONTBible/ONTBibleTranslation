@@ -28,7 +28,7 @@ On the road, another sending crosses their path. The **malʾākh** of **YHWH** m
 
 The messengers come back without having gone all the way. The king asks what the man was like. They say: *ʾīsh baʿal séʿāř*, ==a man “of hair”==, a leather belt at his loins. The Hebrew does not say whether it is the man or his cloak that is hairy; the Septuagint understood the man. As for the king, he understood: “*It is ʾÉliYYāh, the [[Tishbi|Tishbī]]*” (1:8).
 
-He sends a commander of fifty to make him come down from his mountain; fire falls from the **shāmayim** (1:10). A second; the fire falls again (1:12). The third ==kneels== and asks that his **nèfèsh** be precious in his eyes (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] goes down with him, and says again to the king, to his face, what he had said on the road (1:15-16).
+He sends [[Le-premier-chef-de-cinquante|a commander of fifty]] to make him come down from his mountain; fire falls from the **shāmayim** (1:10). [[Le-deuxieme-chef-de-cinquante|A second]]; the fire falls again (1:12). [[Le-troisieme-chef-de-cinquante|The third]] ==kneels== and asks that his **nèfèsh** be precious in his eyes (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] goes down with him, and says again to the king, to his face, what he had said on the road (1:15-16).
 
 ʾĂḥazYāh dies ==according to the **dāvāř** of **YHWH**==. He has no son; his brother [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] reigns in his place (*2 Kings* 1:17).
 

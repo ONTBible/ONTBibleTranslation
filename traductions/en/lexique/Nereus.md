@@ -13,7 +13,7 @@
 
 ## He has a sister
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] greets “*Nēreus and his sister*” (*Romans* 16:15). She matters enough to be greeted, but the letter does not give her name. We will not know it.
+[[Shaʾul-de-Tarsos|Shāʾūl]] greets “*Nēreus and* [[La-soeur-de-Nereus|his sister]]” (*Romans* 16:15). She matters enough to be greeted, but the letter does not give her name. We will not know it.
 
 Both are part of a group in [[Rome|Rōmē]], with [[Filologos]], [[Ioulia]] and [[Olumpas]]. [[Shaʾul-de-Tarsos|Shāʾūl]] adds “*all those who are set apart and who are with them*”: people reserved to serve **ʾĔlohīm**.
 

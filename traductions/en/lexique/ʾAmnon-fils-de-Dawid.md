@@ -26,7 +26,7 @@ His half brother [[ʾAvshalom|ʾAvshālōm]] has a very beautiful sister, [[Tama
 
 He seizes her. She begs him: “*No, my brother, do not do me violence. That is not done in [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 13:12). She tells him to speak to the **mèlèkh** instead. ==He will not listen to her, and he rapes her.==
 
-Immediately afterward, he begins to hate her, more strongly than he had loved her. “*Get up, go away*”, he tells her (*2 Samuel* 13:15). She answers that driving her out is even worse. He calls his servant, has her thrown outside and has the door shut behind her.
+Immediately afterward, he begins to hate her, more strongly than he had loved her. “*Get up, go away*”, he tells her (*2 Samuel* 13:15). She answers that driving her out is even worse. He calls [[Le-serviteur-d-ʾAmnon|his servant]], has her thrown outside and has the door shut behind her.
 
 [[Tamar-fille-de-Dawid|Tāmāř]] tears her robe and goes away crying out. [[ʾAvshalom|ʾAvshālōm]] takes her into his house. [[Dawid|Dāwid]] learns everything and becomes very angry. The story does not say that he punished ʾAmnōn.
 

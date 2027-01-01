@@ -11,7 +11,7 @@
 
 ## **Shém** — השם
 
-השם (*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה): לא ידוע מה פירושו.
+השם (*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה): לא ידוע מה פירושו. אולי יש בו **ʾÉl**, אלוהים, אבל תחילתו נשארת סתומה.
 
 ## שם שמשתנה בדרך
 
@@ -28,6 +28,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעמיים.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך אֲשַׂרְאֵלָה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 841.
+- [ג'יימס אור (עורך), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, בערך "Asharelah", לקריאה הזאת.
 
 ## Source
 

@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yəshōḥāyāh* / יְשׁוֹחָיָה)（イェ˘ショーʿハーヤー）。この名の意味は分かっていません。聖書の中で、同じ名の人はほかにいません。
+(*Yəshōḥāyāh* / יְשׁוֹחָיָה)（イェ˘ショーʿハーヤー）。この名の意味は分かっていません。写しまちがえられた名なのかもしれません。聖書の中で、同じ名の人はほかにいません。
 
 ## 十三人の長の一人
 
@@ -23,6 +23,7 @@ Yəshōḥāyāh（イェ˘ショーʿハーヤー）は、七つの名が並ぶ
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְשׁוֹחָיָהの項。
+- [Cheyne et Black編, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Jeshohaiah」の項。写しまちがいについて。
 
 ## Source
 

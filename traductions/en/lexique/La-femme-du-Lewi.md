@@ -4,13 +4,13 @@
 
 She is from [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|A man of the tribe of Léwī]] took her as an **ʾishshāh** of second rank, a wife who has fewer rights. The text does not give her name.
 
-She leaves him and goes back to her father's house. The Hebrew verse says that she prostituted herself, or that she was unfaithful to him. An ancient Greek translation says that she became angry with him. Both readings exist.
+She leaves him and goes back to the house of [[Le-pere-de-la-femme-du-Lewi|her father]]. The Hebrew verse says that she prostituted herself, or that she was unfaithful to him. An ancient Greek translation says that she became angry with him. Both readings exist.
 
 She stays there four months. When he comes to get her, it is she who brings him into the house (*Judges* 19:3). Then the two men eat and drink for days. Of her, not a word is reported, neither here nor further on.
 
 ## The door at Givʿāh
 
-On the road home, they sleep at [[Givʿah-de-Binyamin|Givʿāh]], in the house of [[Le-vieil-homme-de-Givʿah|an old man]]. Men of the town surround the house. They want her husband. The old man offers them his own daughter and her. They do not listen.
+On the road home, they sleep at [[Givʿah-de-Binyamin|Givʿāh]], in the house of [[Le-vieil-homme-de-Givʿah|an old man]]. Men of the town surround the house. They want her husband. The old man offers them [[La-fille-du-vieil-homme-de-Givʿah|his own daughter]] and her. They do not listen.
 
 Then her husband seizes her and pushes her outside. “*They knew her and abused her all night, until morning*” (*Judges* 19:25). “To know” here means that they rape her. They let her go when day breaks.
 

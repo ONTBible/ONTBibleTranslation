@@ -16,7 +16,7 @@
 
 ## Was das Korpus daraus macht
 
-Der Text nennt sie von Anfang an *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==die, die sich gegen Bezahlung hingibt==. Er mildert es nicht ab. Das aramäische Targum wird später *pundəqītā* schreiben, eine Gastwirtin.
+Der Text nennt sie von Anfang an *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==die, die sich gegen Bezahlung hingibt==. Er mildert es nicht ab. Das aramäische Targum wird später *pundəqīthā* schreiben, eine Gastwirtin.
 
 Ihr Haus steht ==in der Mauer selbst== von [[Yeriḥo|Yəřīḥō]]: Sie wohnt im Mauerring. Zwei Männer, von [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschickt, gehen dort hinein. Der König erfährt es und lässt sie suchen. Sie versteckt sie auf dem Dach, unter Flachsstängeln, die dort trocknen, und schickt die Leute des Königs auf eine falsche Spur.
 
@@ -26,7 +26,7 @@ Dann steigt sie auf das Dach und spricht.
 
 *Ich weiß, dass **YHWH** euch das Land gegeben hat.* Sie hat gehört, was am Schilfmeer geschehen ist und was den beiden Königen des [[ʾĔmořī]] widerfahren ist, [[Siḥon|Sīḥōn]] und [[ʿŌg]]. *Unser **lév** ist zerschmolzen*, sagt sie. Und sie schließt: „denn **YHWH**, euer **ʾĔlohīm**, er ist **ʾĔlohīm** in den **shāmayim** oben und auf der **ʾèřèts** unten“. ==Das ist genau die Formel, die *Deuteronomium* 4:39 [[Moshèh]] in den Mund legt==, hier gesprochen von einer Frau des Landes, das man einnehmen will.
 
-Und sie bittet um das, ==was sie gegeben hat==: *Ich habe an euch **ḥèsèd** getan; tut auch ihr **ḥèsèd** am Haus meines Vaters*. Eine *zōnāh* aus [[Kenaʿan|Kənaʿan]] spricht zu den Gesandten von [[YisřāʾÉl]] ==in der Sprache der **bəřīth**==.
+Und sie bittet um das, ==was sie gegeben hat==: *Ich habe an euch **ḥèsèd** getan; tut auch ihr **ḥèsèd** am Haus* [[Le-pere-de-Raḥav|meines Vaters]]. Eine *zōnāh* aus [[Kenaʿan|Kənaʿan]] spricht zu den Gesandten von [[YisřāʾÉl]] ==in der Sprache der **bəřīth**==.
 
 ### Die Schnur
 

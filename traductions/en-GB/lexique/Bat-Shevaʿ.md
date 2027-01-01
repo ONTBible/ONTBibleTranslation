@@ -25,7 +25,7 @@ Her husband, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] the [[Ḥittī]], refuses to 
 
 Then [[Natan-le-naviʾ|Nāthān]] tells the **mèlèkh** the story of a poor man who had only one little ewe. She ate of his bread, drank from his cup, slept against him, “*and she was to him like a daughter*” — *kə-vath* (2 Samuel 12:3). The parable does not name her. It says only ==the first half of her name==.
 
-The child dies. The text then writes, for the first time, “*Bath-Shèvaʿ his wife*”: [[Dawid|Dāwid]] comforts her — the verb is **nāḥam** —, and she gives birth to [[Shelomoh|Shəlomoh]]. **YHWH** loves him, and [[Natan-le-naviʾ|Nāthān]] gives him a second name, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
+[[Le-premier-fils-de-Bat-Shevaʿ|The child]] dies. The text then writes, for the first time, “*Bath-Shèvaʿ his wife*”: [[Dawid|Dāwid]] comforts her — the verb is **nāḥam** —, and she gives birth to [[Shelomoh|Shəlomoh]]. **YHWH** loves him, and [[Natan-le-naviʾ|Nāthān]] gives him a second name, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
 
 Many years later, [[Dawid|Dāwid]] is old and [[ʾĂdoniYYāh]] proclaims himself **mèlèkh**. She is the one who goes into the chamber of the **mèlèkh**, with [[Natan-le-naviʾ|Nāthān]], and obtains the oath: [[Shelomoh|Shəlomoh]] will reign (1 Kings 1:11-31). When she then comes to speak to her son, [[Shelomoh|Shəlomoh]] rises, bows down before her, and has a throne set for the mother of the **mèlèkh**, ==at his right== (1 Kings 2:19).
 

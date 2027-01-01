@@ -39,6 +39,10 @@ El árbol del jardín es el de la **daʿath** del **tōv** y del **řaʿ** (Gén
 
 Más tarde, el rey [[Shelomoh|Shəlomoh]] le pedirá a **YHWH** saber «*distinguir* **tōv** *de* **řaʿ**», para juzgar a su pueblo (1 Reyes 3:9). Él lo pide.
 
+## El plural
+
+En plural: **řāʿīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado. La palabra y el femenino *řāʿāh*, «desgracia, daño», suman allí 664 empleos.

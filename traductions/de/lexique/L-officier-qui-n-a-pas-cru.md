@@ -10,9 +10,9 @@ Er antwortet: „*Selbst wenn **YHWH** Fenster in den Himmel machte, könnte das
 
 ## Am Tor
 
-In der Nacht flieht das Heer von [[ʾAram|ʾĂřām]] und lässt alles zurück. Vier Hautkranke entdecken das leere Lager und melden es. Die hungrige Menge strömt hinaus und plündert die Zelte.
+In der Dämmerung flieht das Heer von [[ʾAram|ʾĂřām]] und lässt alles zurück. Vier Hautkranke entdecken das leere Lager und melden es. Die hungrige Menge strömt hinaus und plündert die Zelte.
 
-Der König hat diesen Offizier aufgestellt, um das Tor zu bewachen. Der Ansturm geht dort hindurch. „*Das Volk zertrat ihn am Tor, und er starb*“ (*2. Könige* 7:17). Das Mehl wird zu dem angekündigten Preis verkauft. Er hat es gesehen, und er hat nicht davon gegessen.
+[[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|Der König]] hat diesen Offizier aufgestellt, um das Tor zu bewachen. Der Ansturm geht dort hindurch. „*Das Volk zertrat ihn am Tor, und er starb*“ (*2. Könige* 7:17). Das Mehl wird zu dem angekündigten Preis verkauft. Er hat es gesehen, und er hat nicht davon gegessen.
 
 Der Erzähler berichtet seinen Tod zweimal und wiederholt Wort für Wort das Gespräch vom Vortag (*2. Könige* 7:18-20). Er sagt nicht, dass die Menge ihm etwas nachtrug.
 

@@ -20,7 +20,7 @@ Vor diesem Hintergrund steht *Genesis* 2:24 —
 
 > „*Darum verlässt ein **ʾīsh** seinen Vater und seine Mutter, er **dāvaq** an seiner **ʾishshāh**, und sie werden ein **bāsāř ʾèḥād**.*“
 
-Das erste Verb ist stark: *ʿāzav*, verlassen, zurücklassen. ==Er geht wirklich fort.== Dasselbe Wort nimmt [[Boʿaz]], als er mit [[Rut|Rūth]] spricht, der Fremden: „*Du hast deinen Vater und deine Mutter verlassen und das Land, in dem du geboren bist*“ (*Rut* 2:11).
+Das erste Verb ist stark: *ʿāzav*, verlassen, zurücklassen. ==Er geht wirklich fort.== Dasselbe Wort nimmt [[Boʿaz]], als er mit [[Rut|Řūth]] spricht, der Fremden: „*Du hast [[Le-pere-de-Rut|deinen Vater]] und [[La-mere-de-Rut|deine Mutter]] verlassen und das Land, in dem du geboren bist*“ (*Rut* 2:11).
 
 ## „Du bist mein Knochen und mein bāsāř“
 

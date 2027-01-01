@@ -33,6 +33,10 @@ Sobald wir „das Gute“ sagen, mit großem G, sind wir bei der Moral, und das 
 
 Das Gegenteil heißt **řaʿ**, und dieses Wort geht denselben Weg, von der ungenießbaren Feige bis zum Verbrechen.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **tōvīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Adjektiv und das Nomen stehen dort etwa 500-mal.

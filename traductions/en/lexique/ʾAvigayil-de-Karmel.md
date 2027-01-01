@@ -15,7 +15,7 @@
 
 ʾĂvīgayil is the **ʾishshāh** (the wife) of [[Naval|Nāvāl]], a rich herd owner of [[Karmel|Kařmèl]], in the land of [[Yehudah|Yəhūdāh]]. The text says that she is beautiful and has good judgment. Her husband is harsh.
 
-A servant comes to warn her. [[Naval|Nāvāl]] has insulted [[Dawid|Dāwid]]'s men, although they had protected his flocks. Disaster is coming, and no one can talk to the master.
+[[Le-serviteur-qui-avertit-ʾAvigayil|A servant]] comes to warn her. [[Naval|Nāvāl]] has insulted [[Dawid|Dāwid]]'s men, although they had protected his flocks. Disaster is coming, and no one can talk to the master.
 
 She wastes no time. She has donkeys loaded with two hundred loaves, two skins of wine, five dressed sheep, roasted grain, a hundred raisin cakes and two hundred fig cakes. She says nothing to [[Naval|Nāvāl]] (*1 Samuel* 25:18-19).
 
@@ -35,7 +35,7 @@ At home, [[Naval|Nāvāl]] is feasting and he is drunk. She waits until morning 
 
 ## With Dāwid
 
-She shares his life as a fugitive in [[Gat|Gath]], among the [[Pelishtim|Pəlishtīm]], with [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], his other **ʾishshāh**. At [[Tsiqlag|Tsīqəlag]], raiders of [[ʿAmaleq|ʿĂmāléq]] carry off the two women. [[Dawid|Dāwid]] pursues them and frees the women (*1 Samuel* 30:5-18).
+She shares his life as a fugitive in [[Gat|Gath]], among the [[Pelishtim|Pəlishtīm]], with [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], his other **ʾishshāh**. At [[Tsiqlag]], raiders of [[ʿAmaleq|ʿĂmāléq]] carry off the two women. [[Dawid|Dāwid]] pursues them and frees the women (*1 Samuel* 30:5-18).
 
 She then goes up with him to [[Ḥevron|Ḥèvřōn]], where he becomes **mèlèkh**, king. There she gives birth to a son, [[Dawid|Dāwid]]'s second. He is called [[Kilʾav|Kilʾāv]] in *2 Samuel* 3:3, and DāniyyÉʾl in *1 Chronicles* 3:1.
 

@@ -46,7 +46,7 @@ Er gibt ihn auch nicht als den König von [[Paras|Pāřas]] aus, unter dem das H
 
 ## Siehe auch
 
-Derselbe **shém**, von einem anderen getragen: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — der König, unter dem [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|ZəkhařYāh]] sprechen und unter dem das Haus vollendet wird. Beide Könige dieses Namens stellen eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shénāʾ*, ändern (*Daniel* 6:9 (6:8); *Esra* 6:11-12). Der eine verfängt sich darin; der andere schützt damit ein Haus.
+Derselbe **shém**, von einem anderen getragen: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — der König, unter dem [[Ḥaggai|Ḥaggay]] und [[Zekharyah-le-naviʾ|ZəkhařYāh]] sprechen und unter dem das Haus vollendet wird. Beide Könige dieses Namens stellen eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shənāʾ*, ändern (*Daniel* 6:9 (6:8); *Esra* 6:11-12). Der eine verfängt sich darin; der andere schützt damit ein Haus.
 
 Der, den er nicht retten kann und der gerettet wird: [[DāniyyÉʾl]]. Sein Volk: [[Madai|Māday]], verbunden mit [[Pāřas]]. Das Reich, das er erhält: das der [[Kasdīm]], nach [[Bāvèl]]. Der, den der letzte Vers mit ihm nennt: [[Kōřèsh]]. Dasselbe Gesetz, an einem anderen Hof: [[ʾÈstéř]].
 

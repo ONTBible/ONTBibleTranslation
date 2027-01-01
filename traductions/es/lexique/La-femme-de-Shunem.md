@@ -4,7 +4,7 @@
 
 Vive en [[Shunem|Shūném]]. El texto dice «*una gran mujer*» (*2 Reyes* 4:8), es decir, rica y respetada. No da su nombre.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] pasa a menudo por allí. Ella insiste para que coma en su casa. Luego le propone a su marido construirle una pequeña habitación arriba: «*Pongamos allí para él una cama, una mesa, una silla y una lámpara*» (*2 Reyes* 4:10).
+[[ʾElishaʿ|ʾĔlīshāʿ]] pasa a menudo por allí. Ella insiste para que coma en su casa. Luego le propone a [[Le-mari-de-la-femme-de-Shunem|su marido]] construirle una pequeña habitación arriba: «*Pongamos allí para él una cama, una mesa, una silla y una lámpara*» (*2 Reyes* 4:10).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] quiere agradecérselo. ¿Hay que hablar por ti al rey, o al comandante del ejército? Ella responde: «*Vivo en medio de mi pueblo*» (*2 Reyes* 4:13). Tiene a los suyos, no pide nada.
 
@@ -30,7 +30,7 @@ El bastón no hace nada. [[ʾElishaʿ|ʾĔlīshāʿ]] se encierra con el niño, 
 
 ## Su casa y su campo
 
-Más tarde, [[ʾElishaʿ|ʾĔlīshāʿ]] le advierte de una hambruna. Ella se va siete años a vivir entre los [[Pelishtim|Pəlishtīm]] con los suyos. A la vuelta, tiene que reclamarle al rey su casa y su campo.
+Más tarde, [[ʾElishaʿ|ʾĔlīshāʿ]] le advierte de una hambruna. Ella se va siete años a vivir entre los [[Pelishtim|Pəlishtīm]] con los suyos. A la vuelta, tiene que reclamarle al [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|rey]] su casa y su campo.
 
 Y ese día, justamente, [[Geḥazi|Géḥăzī]] le está contando la historia de ella al rey. «*Esta es la mujer, y este es su hijo*» (*2 Reyes* 8:5). El rey le pregunta, ella cuenta. Él hace que se lo devuelvan todo, con las cosechas de los siete años.
 

@@ -32,7 +32,7 @@ Un proverbio enumera lo que hace temblar la **ʾèřèts**. Al final de la lista
 
 Y un salmo hace de ello una oración: «*Como los ojos de una* **shifḥāh** *hacia la mano de su* **gəvèřèth**, *así nuestros ojos hacia* **YHWH**» (*kə-ʿéné shifḥāh ʾèl yad gəviřtāh* / כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ), Salmos 123:2. La que sirve no le quita ojo a esa mano: espera un gesto. Esa es la atención que pide el salmo.
 
-El séptimo uso es más tierno. Una niña a la que se llevaron de [[Yisraʾel|YisřāʾÉl]] sirve a la mujer de [[Naʿaman|Naʿămān]], un comandante enfermo. Le dice a su **gəvèřèth**: ¡ah, si mi amo fuera a ver al **nāvīʾ** de [[Shomron|Shoməřōn]]! (2 Reyes 5:3). El personaje más pequeño de la casa abre el camino de la curación.
+El séptimo uso es más tierno. Una niña a la que se llevaron de [[Yisraʾel|YisřāʾÉl]] sirve a [[La-femme-de-Naʿaman|la mujer]] de [[Naʿaman|Naʿămān]], un comandante enfermo. Le dice a su **gəvèřèth**: ¡ah, si mi amo fuera a ver al **nāvīʾ** de [[Shomron|Shoməřōn]]! (2 Reyes 5:3). El personaje más pequeño de la casa abre el camino de la curación.
 
 ## Cuando una ciudad lleva ese nombre
 

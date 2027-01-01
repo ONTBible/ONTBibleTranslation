@@ -14,7 +14,7 @@
 
 ## 外号变成的名字？
 
-同一个动词，瘸腿，也用来讲 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的孙子 [[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）出的事：他五岁的时候，从奶妈怀里摔了下来（*撒母耳记下* 4:4）。Pāséaḥ（帕¯塞娅合）是不是瘸腿，我们不知道。我们知道他的儿子 [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]（约¯雅¯达¯鄂），他重修了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 Yəshānāh 门（*尼希米记* 3:6）。有一个圣殿仆役的家族也叫 [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]]（帕¯塞娅合；*以斯拉记* 2:49）。
+同一个动词，瘸腿，也用来讲 [[Shaʾul-fils-de-Qish|Shāʾūl]]（沙¯乌¯勒）的孙子 [[Mefivoshet|Məfīvoshèth]]（默菲¯沃榭思）出的事：他五岁的时候，[[La-nourrice-de-Mefivoshet|奶妈]]带着他逃跑，他摔了下来（*撒母耳记下* 4:4）。Pāséaḥ（帕¯塞娅合）是不是瘸腿，我们不知道。我们知道他的儿子 [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]]（约¯雅¯达¯鄂），他重修了 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的 Yəshānāh 门（*尼希米记* 3:6）。有一个圣殿仆役的家族也叫 [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]]（帕¯塞娅合；*以斯拉记* 2:49）。
 
 ## 另见
 

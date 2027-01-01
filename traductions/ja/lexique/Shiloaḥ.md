@@ -34,7 +34,7 @@ Bəsōřōthの中で、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシュー�
 
 別のとき、*ルカ福音書* 13:4は、==Shiloaḥ（シロ゚ァʿㇵ）で倒れた塔==のことを思い起こさせます。それで十八人が死にました。そして、その人たちは[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住むほかの誰よりも==負い目が大きかった==のか、とたずねます。
 
-ミシュナによれば、[[Sukkot|Sukkōth]]（スッコーㇲ゚）の日々には、祭壇に注ぐ水を、==金の水差しで==Shiloaḥ（シロ゚ァʿㇵ）からくんでいました。
+ミシュナによれば、*Sukkōth*（スッコーㇲ゚）の日々には、祭壇に注ぐ水を、==金の水差しで==Shiloaḥ（シロ゚ァʿㇵ）からくんでいました。
 
 ## 取り違えないように
 
@@ -59,7 +59,7 @@ Mishkānのあった[[ʾÈfřayim]]（エㇷライィㇺ）の聖所、[[Shiloh]
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は一度だけ、*イザヤ書* 8:6に書かれています。トンネルのことは*列王記下* 20:20と*歴代誌下* 32:30に語られています。
-- [Christopher Rollston、「The Siloam Inscription and Hezekiah's Tunnel」](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/)、*Bible Odyssey*、2017年。刻まれた六行を訳し、トンネルの長さを示しています。学者の多くはḤizqiyyāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のものと見ているが、全員ではない、とも述べています。石はイスタンブールの博物館にあります。
+- [Christopher Rollston、「The Siloam Inscription and Hezekiah's Tunnel」](https://www.bibleodyssey.org/articles/the-siloam-inscription-and-hezekiahs-tunnel/)、*Bible Odyssey*、2017年。刻まれた六行を訳し、トンネルの長さを示しています。学者の多くはḤizqiYYāhū（ʿヒㇲ゙ʿキッヤーフー）の時代のものと見ているが、全員ではない、とも述べています。石はイスタンブールの博物館にあります。
 - *Bəřīth Ḥădāshāh*（ベ˘リーㇲ゚・ʿハ˘ダーシャー）の==ギリシア語本文==、[SBL版](https://sblgnt.com/)、2010年。*ヨハネ福音書* 9:1-41と*ルカ福音書* 13:4。
 - [*ミシュナ*、*Soukkah* 4:9](https://www.sefaria.org/Mishnah_Sukkah.4.9)、200年頃に書きとめられたもの：Shiloaḥ（シロ゚ァʿㇵ）で満たす金の水差しと、祭壇までの道のり。
 

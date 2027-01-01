@@ -8,7 +8,7 @@
 
 ## What the word says
 
-In [[Efesos]], a crowd has been shouting for two hours. The town secretary calms it down: who does not know that the city is the keeper of the temple “*of the great* [[Artemis|Artémis]] *and of the* diopetous”? (*Acts of the Apostles* 19:35).
+In [[Efesos]], a crowd has been shouting for two hours. The town secretary calms it down: who does not know that the city is the keeper of the temple “*of the great* [[Artemis|Artemis]] *and of the* diopetous”? (*Acts of the Apostles* 19:35).
 
 (*Diopetēs* / διοπετής) is said of an object that fell from the sky, or fell from [[Zeus]]: the dictionaries give both. The verse does not name the object. It is usually understood as a statue, a sacred image, that was believed to have come that way.
 

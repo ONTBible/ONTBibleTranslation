@@ -14,7 +14,7 @@
 
 ## Was seine Mutter ihn lehrt
 
-LəmūʾÉl ist **mèlèkh**. Die Worte, die seinen Namen tragen, kommen aber von seiner Mutter: Sie „*hat ihn unterwiesen*“ (*Sprichwörter* 31:1). Von welchem Land ist er König? Das Wort *massāʾ*, das gleich danach steht, ist vielleicht ein Stamm in Arabien. Es kann auch einfach „ausgesprochenes Wort“ bedeuten.
+LəmūʾÉl ist **mèlèkh**. Die Worte, die seinen Namen tragen, kommen aber von [[La-mere-de-Lemuʾel|seiner Mutter]]: Sie „*hat ihn unterwiesen*“ (*Sprichwörter* 31:1). Von welchem Land ist er König? Das Wort *massāʾ*, das gleich danach steht, ist vielleicht ein Stamm in Arabien. Es kann auch einfach „ausgesprochenes Wort“ bedeuten.
 
 Sie rät ihm vom Wein ab. Ein König, der trinkt, vergisst das Gesetz und verdreht das Recht der Elenden (*Sprichwörter* 31:4-5). Vor allem sagt sie ihm, wozu seine Stimme da ist: „*Öffne deinen Mund für den Stummen*“ (*Sprichwörter* 31:8).
 

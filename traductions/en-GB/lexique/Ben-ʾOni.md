@@ -21,7 +21,7 @@
 
 The name lives only ==for the length of a sentence==.
 
-[[Řāḥél]] had named her first son [[Yosef-fils-de-Yaʿaqov|Yōséf]], *may he add*: “*may **YHWH** add to me another son*” (*Genesis* 30:24). Years later, on the road to Efrat, the other son comes, and the birth is hard. The midwife says to her: “*do not fear, for this one too is a son for you*” — ==the one she had asked for==.
+[[Řāḥél]] had named her first son [[Yosef-fils-de-Yaʿaqov|Yōséf]], *may he add*: “*may **YHWH** add to me another son*” (*Genesis* 30:24). Years later, on the road to Efrat, the other son comes, and the birth is hard. [[L-accoucheuse-de-Raḥel|The midwife]] says to her: “*do not fear, for this one too is a son for you*” — ==the one she had asked for==.
 
 And the text continues: “*as her **nèfèsh** was going out — for she was dying — she called his **shém** Bèn-ʾŌnī; and his father called him [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]*” (*Genesis* 35:18). It is ==the last act of [[Řāḥél]]==: to name. She gives the son a name that holds her own strength, or her own pain, at the moment when both leave her.
 

@@ -55,6 +55,10 @@ Un antiguo comentario judío del *Éxodo*, la *Mekhilta*, lo contó así. Un rey
 
 *dəmūth*, el parecido, su compañera. *řādāh* y *kāvash*, los dos verbos del cargo. **ʾādām**, el que lo recibe.
 
+## El plural
+
+En plural, delante de otro nombre: **tsalmé**, «las imágenes de».
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 17 veces, cinco de ellas en el *Génesis*.

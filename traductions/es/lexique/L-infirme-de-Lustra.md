@@ -8,7 +8,7 @@ Escucha hablar a [[Shaʾul-de-Tarsos|Shāʾūl]]. [[Shaʾul-de-Tarsos|Shāʾūl]
 
 ## La ciudad se entusiasma
 
-La multitud grita, en su propia lengua, el licaonio: «*¡Los **ʾĕlohīm** se han hecho semejantes a hombres y han bajado hasta nosotros!*» (*Hechos de los Apóstoles* 14:11). La gente toma a [[Barnabas]] por Zeus y a [[Shaʾul-de-Tarsos|Shāʾūl]] por Hermes, dos dioses de los griegos. Ya traen toros para ofrecérselos. Los dos hombres se desgarran la ropa y les cuesta mucho detenerlos (*Hechos de los Apóstoles* 14:12-18).
+La multitud grita, en su propia lengua, el licaonio: «*¡Los **ʾĕlohīm** se han hecho semejantes a hombres y han bajado hasta nosotros!*» (*Hechos de los Apóstoles* 14:11). La gente toma a [[Barnabas]] por [[Zeus]] y a [[Shaʾul-de-Tarsos|Shāʾūl]] por [[Hermes-dieu-des-Grecs|Hermēs]], dos dioses de los griegos. Ya traen toros para ofrecérselos. Los dos hombres se desgarran la ropa y les cuesta mucho detenerlos (*Hechos de los Apóstoles* 14:12-18).
 
 En ese ruido se pierde de vista al que acaba de dar sus primeros pasos. El relato no vuelve a él.
 

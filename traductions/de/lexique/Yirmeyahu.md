@@ -43,7 +43,7 @@ Er ist es, der sagt: „*Siehe, es kommen Tage… und ich werde mit dem Haus* vo
 
 Nach dem Fall der Stadt bringt man ihn mit Gewalt nach [[Mitsřayim]], zusammen mit [[Bāřūkh]] (*Jeremia* 43:6). Dort hört der Text auf. ==Er sagt weder, wo, noch, wie er stirbt.==
 
-Aber man vergisst ihn nicht. [[DāniyyÉʾl]] liest in den Büchern von ==den siebzig Jahren==, die er angekündigt hatte (*Daniel* 9:2). Ben Sira erinnert sich an einen **nāvīʾ**, der schon im Leib seiner Mutter geweiht war (*Jesus Sirach* 49:7). Und *Matthäus* 2:17-18 greift seine [[Řāḥél]] auf, die um ihre Söhne weint (*Jeremia* 31:15).
+Aber man vergisst ihn nicht. [[DāniyyÉʾl]] liest in den Büchern von ==den siebzig Jahren==, die er angekündigt hatte (*Daniel* 9:2). Ben Sira erinnert sich an einen **nāvīʾ**, der schon im Leib [[La-mere-de-Yirmeyahu|seiner Mutter]] geweiht war (*Jesus Sirach* 49:7). Und *Matthäus* 2:17-18 greift seine [[Řāḥél]] auf, die um ihre Söhne weint (*Jeremia* 31:15).
 
 ## Das Buch, das seinen Namen trägt
 

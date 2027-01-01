@@ -12,7 +12,7 @@
 
 ## Two names in a single verse
 
-The caravan is coming down from [[Bet-ʾEl|Béth-ʾÉl]]. There is still some way to go before [[ʾEfratah|ʾÈfřāth]], and [[Řāḥél]] gives birth, and the birth is hard. The midwife says to her: “*do not be afraid, for this one too is a son for you*”. Then the text writes, with nothing in between: “*and as her **nèfèsh** was going out — for she was dying — she called his **shém** [[Bèn-ʾŌnī]]; and his father called him Binyāmin*” (*Genesis* 35:18).
+The caravan is coming down from [[Bet-ʾEl|Béth-ʾÉl]]. There is still some way to go before [[ʾEfratah|ʾÈfřāth]], and [[Řāḥél]] gives birth, and the birth is hard. [[L-accoucheuse-de-Raḥel|The midwife]] says to her: “*do not be afraid, for this one too is a son for you*”. Then the text writes, with nothing in between: “*and as her **nèfèsh** was going out — for she was dying — she called his **shém** [[Bèn-ʾŌnī]]; and his father called him Binyāmin*” (*Genesis* 35:18).
 
 ==A name given by a dying mother, and replaced in the same sentence.== The text does not say why the father changes the name. It sets the two side by side, and it is the second that remains.
 

@@ -15,7 +15,7 @@
 
 Yithmāh is “*the [[Moʾav|Mōʾāvī]]*”: he is from [[Moʾav|Mōʾāv]], the land on the other side of the Dead Sea (*1 Chronicles* 11:46). The list includes other foreigners, such as [[Tseleq|Tsèlèq]] the [[ʿAmmon|ʿAmmōnī]] and [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] the [[Ḥitti|Ḥittī]].
 
-[[Dawid|Dāwid]] has ties with [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], his great-grandmother, came from there. He hid his father and his mother there when [[Shaʾul-fils-de-Qish|Shāʾūl]] was hunting for him (*1 Samuel* 22:3-4). Later, he defeated that people (*2 Samuel* 8:2). Yithmāh stands between the two.
+[[Dawid|Dāwid]] has ties with [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], his great-grandmother, came from there. He hid his father and [[La-mere-de-Dawid|his mother]] there when [[Shaʾul-fils-de-Qish|Shāʾūl]] was hunting for him (*1 Samuel* 22:3-4). Later, he defeated that people (*2 Samuel* 8:2). Yithmāh stands between the two.
 
 ## How we know this
 

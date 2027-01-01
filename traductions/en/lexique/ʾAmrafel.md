@@ -34,7 +34,7 @@ The story does not make the link. But anyone who has read the chapters in order 
 
 ## See also
 
-The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. The five kings who rebelled: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and the king of [[Bèlaʿ]].
+The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. The five kings who rebelled: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Bèlaʿ]].
 
 ## How we know this
 

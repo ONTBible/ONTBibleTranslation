@@ -1,4 +1,4 @@
-# Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）
+# Gālīl（ガーリ゚ーㇽ゚）のQānāh（ʿカーナー）のNəthanʾÉl（ネ˘サ゚ンエーㇽ゚）
 
 ## 発音
 
@@ -15,9 +15,9 @@
 
 ## 「Nātsəřath（ナーツェ˘ラㇲ゚）から？」
 
-[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）に出会ったばかりです。走って行って、それをNəthanʾél（ネ˘サ゚ンエーㇽ゚）に告げます。[[Mosheh|Moshèh]]（モシェ）と、**YHWH**の言葉を伝えた**nəvīʾīm**（ネ˘ヴィーイーㇺ）とが語っている、その人を、わたしたちは見つけた。[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）から来た人だ、と。
+[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）に出会ったばかりです。走って行って、それをNəthanʾÉl（ネ˘サ゚ンエーㇽ゚）に告げます。[[Mosheh|Moshèh]]（モシェ）と、**YHWH**の言葉を伝えた**nəvīʾīm**（ネ˘ヴィーイーㇺ）とが語っている、その人を、わたしたちは見つけた。[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）から来た人だ、と。
 
-NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）*から、何かよいものが来るだろうか*」（*ヨハネ福音書* 1:46）。彼自身は、同じ[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の村Kana（カナ）の人です（*ヨハネ福音書* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」。
+NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat|Nātsəřath]]（ナーツェ˘ラㇲ゚）*から、何かよいものが来るだろうか*」（*ヨハネ福音書* 1:46）。彼自身は、同じ[[Galil|Gālīl]]（ガーリ゚ーㇽ゚）の村[[Qanah-de-Galil|Qānāh]]（ʿカーナー）の人です（*ヨハネ福音書* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（フィリ゚ッポㇲ）は言い争いません。「*来て、見なさい*」。
 
 ## いちじくの木の下で
 
@@ -52,7 +52,7 @@ NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は納得しません。「[[Natsrat
 - [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 - [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
 - [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記ShəmaʿYāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

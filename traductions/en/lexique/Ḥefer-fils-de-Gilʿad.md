@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Ḥéfèř* / חֵפֶר). We do not know what this name means. A town of [[Kenaʿan|Kənaʿan]] bears it too: its **mèlèkh**, its king, is defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 12:17).
+(*Ḥéfèř* / חֵפֶר). We do not know what this name means. A town of [[Kenaʿan|Kənaʿan]] bears it too: its **mèlèkh**, [[Le-roi-de-Ḥefer|its king]], is defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 12:17).
 
 ## One son, five granddaughters
 

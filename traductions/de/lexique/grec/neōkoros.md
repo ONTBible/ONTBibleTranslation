@@ -11,7 +11,7 @@
 
 Ein griechischer Tempel hatte seinen Hüter, der ihn in Ordnung hielt: den (*neōkoros* / νεωκόρος). Ursprünglich war das wahrscheinlich der, der fegt.
 
-Unter den Kaisern machten Städte in [[Asia]] daraus einen Ehrentitel, wenn sie ihrem Gott oder dem Kaiser einen Tempel gebaut hatten. In [[Efesos]] hat die Menge gerade zwei Stunden lang geschrien. Der Stadtschreiber beruhigt sie: „*Welcher Mensch weiß denn nicht, dass die Stadt der* [[Efesos|Efesioi]] neōkoron *der großen* [[Artemis|Artémis]] *ist* […]?“ (*Apostelgeschichte* 19:35).
+Unter den Kaisern machten Städte in [[Asia]] daraus einen Ehrentitel, wenn sie ihrem Gott oder dem Kaiser einen Tempel gebaut hatten. In [[Efesos]] hat die Menge gerade zwei Stunden lang geschrien. Der Stadtschreiber beruhigt sie: „*Welcher Mensch weiß denn nicht, dass die Stadt der* [[Efesos|Efesioi]] neōkoron *der großen* [[Artemis|Artemis]] *ist* […]?“ (*Apostelgeschichte* 19:35).
 
 ## Woher wir das wissen
 

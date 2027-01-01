@@ -17,7 +17,7 @@
 
 Unos días antes de su muerte, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] come en [[Beit-Anyah|Béth-ʿAnyāh]], «*en la casa de Shimʿōn el leproso*» (*Marcos* 14:3). Shimʿōn probablemente había sido curado: un leproso vivía apartado y no recibía a nadie. El relato no lo explica.
 
-Una mujer entra, rompe un frasco de perfume muy caro y lo vierte sobre la cabeza de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Algunos se indignan por ese derroche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la defiende. De Shimʿōn no se oye ni una palabra.
+[[La-femme-au-nard-de-Beit-ʿAnyah|Una mujer]] entra, rompe un frasco de perfume muy caro y lo vierte sobre la cabeza de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Algunos se indignan por ese derroche. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la defiende. De Shimʿōn no se oye ni una palabra.
 
 ## La otra comida
 

@@ -19,7 +19,7 @@ Yimlāh ist nur durch seinen Sohn bekannt, [[Mikhayehu-fils-de-Yimlah|Mīkhāyh�
 
 ## „Schnell, Mīkhāyhū, Sohn von Yimlāh“
 
-Trotzdem schickt [[ʾAḥʾav|ʾAḥʾāv]] einen Diener des Palastes, um ihn zu holen, und zwar schnell (*1. Könige* 22:9). *2. Chronik* 18:7-8 erzählt dieselbe Szene. Jedes Mal dient der Name des Vaters dazu, zu sagen, welcher [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] gemeint ist. Die Bibel nennt weder die Stadt von Yimlāh noch seinen Beruf.
+Trotzdem schickt [[ʾAḥʾav|ʾAḥʾāv]] [[Le-saris-envoye-chercher-Mikhayehu|einen Diener des Palastes]], um ihn zu holen, und zwar schnell (*1. Könige* 22:9). *2. Chronik* 18:7-8 erzählt dieselbe Szene. Jedes Mal dient der Name des Vaters dazu, zu sagen, welcher [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] gemeint ist. Die Bibel nennt weder die Stadt von Yimlāh noch seinen Beruf.
 
 ## Siehe auch
 

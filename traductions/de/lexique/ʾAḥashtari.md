@@ -21,7 +21,7 @@ In dem Vers steht dieser Name mit dem Artikel: „*der ʾĂḥashtāřī*“ (*1
 
 Die Eltern: [[ʾAshḥur|ʾAshḥūř]], der Vater, und [[Naʿarah|Naʿăřāh]], die Mutter.
 
-Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] und [[Qots|Qōts]].
+Die Brüder: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] und [[ʾEtnan|ʾÈthnan]]; vielleicht auch [[Qots|Qōts]].
 
 ## Woher wir das wissen
 

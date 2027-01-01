@@ -35,7 +35,7 @@ Das Wort bedeutete am Ende etwas anderes: ==ein Händler==. Die Frau in *Sprichw
 
 Auf Griechisch ist der Bewohner von [[Kenaʿan|Kənaʿan]] ein (*Khananaios* / Χαναναῖος). Das *k* ist zu *kh* geworden, und das *ʿ* ist verschwunden. Die Endung *-aios* ist griechisch: *Galilaios*, der Mann aus [[Galil|Gālīl]], hat dieselbe.
 
-*Matthäus* 15:22 verwendet die weibliche Form, *Khananaia* (Χαναναία), für eine Frau, die für ihre Tochter um Hilfe bittet.
+*Matthäus* 15:22 verwendet die weibliche Form, *Khananaia* (Χαναναία), für eine Frau, die für [[La-fille-de-la-femme-syro-phenicienne|ihre Tochter]] um Hilfe bittet.
 
 ## Siehe auch
 

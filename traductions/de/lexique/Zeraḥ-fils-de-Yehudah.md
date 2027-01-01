@@ -13,7 +13,7 @@
 
 ## Ein roter Faden an der Hand
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] erwartet Zwillinge. Ihr Vater ist [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Bei der Geburt streckt eines der beiden Kinder eine Hand heraus. Die Hebamme bindet einen roten Faden daran, um es wiederzuerkennen: „*Dieser ist zuerst herausgekommen*“ (*Genesis* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] erwartet Zwillinge. Ihr Vater ist [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Bei der Geburt streckt eines der beiden Kinder eine Hand heraus. [[L-accoucheuse-de-Tamar|Die Hebamme]] bindet einen roten Faden daran, um es wiederzuerkennen: „*Dieser ist zuerst herausgekommen*“ (*Genesis* 38:28).
 
 Aber das Kind zieht die Hand zurück, und sein Bruder kommt ihm zuvor. Diesen Bruder nennt man [[Perets-fils-de-Yehudah|Pèřèts]], „Bresche“, wegen des Durchgangs, den er sich geöffnet hat. Danach wird Zèřaḥ geboren, den roten Faden noch an der Hand (*Genesis* 38:30).
 

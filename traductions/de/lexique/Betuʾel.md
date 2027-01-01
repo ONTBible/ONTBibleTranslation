@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*BəthūʾÉl* / בְּתוּאֵל). Man weiß nicht, was dieser Name bedeutet. Auch eine Stadt des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] trägt ihn (*1. Chronik* 4:30).
+(*BəthūʾÉl* / בְּתוּאֵל). Das Ende des Namens ist **ʾÉl**, Gott. Der Anfang ist umstritten. Man hat „Mann von **ʾÉl**“ vorgeschlagen, wobei man ein *m* an der Stelle des *b* liest, und auch „der, der in **ʾÉl** wohnt“. Auch eine Stadt des Stammes [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] trägt ihn (*1. Chronik* 4:30).
 
 ## Der achte Sohn
 
@@ -23,7 +23,7 @@ Der Knecht von [[ʾAvraham|ʾAvřāhām]] sucht eine **ʾishshāh** für [[Yits�
 
 Im Haus empfängt vor allem ihr Bruder [[Lavan|Lāvān]] den Besucher. ==BəthūʾÉl spricht nur einmal, und sein Sohn wird vor ihm genannt==: „*Die Sache kommt von **YHWH**, wir können dir nichts sagen, weder **řaʿ** noch **tōv***“, weder schlecht noch gut (*Genesis* 24:50).
 
-Danach sieht man ihn nicht mehr. Die Geschenke gehen an den Bruder und an die Mutter (*Genesis* 24:53). Sie sind es auch, die [[Rivqah|Řivqāh]] noch ein paar Tage behalten möchten. Der Text erklärt dieses Schweigen des Vaters nicht.
+Danach sieht man ihn nicht mehr. Die Geschenke gehen an den Bruder und an [[La-mere-de-Rivqah|die Mutter]] (*Genesis* 24:53). Sie sind es auch, die [[Rivqah|Řivqāh]] noch ein paar Tage behalten möchten. Der Text erklärt dieses Schweigen des Vaters nicht.
 
 ## Ein Haus, in das man zurückkehrt
 
@@ -41,6 +41,8 @@ Die Kinder: [[Rivqah|Řivqāh]] und [[Lavan|Lāvān]].
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort neunmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בְּתוּאֵל.
+- [Cheyne und Black (Hg.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, Artikel „Bethuel“: „Mann von ʾÉl“, mit einem Fragezeichen.
+- [Orr (Hg.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, Artikel „Bethuel“: „der in Gott wohnt“.
 
 ## Source
 

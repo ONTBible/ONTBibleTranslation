@@ -36,7 +36,7 @@ His army is cut from thirty-two thousand men to three hundred, so that [[Yisřā
 
 When he is offered the kingship, he and his sons after him, he refuses in three steps: “I will not rule over you, and my son will not rule over you: **YHWH** will rule over you” (*Judges* 8:23). Then he makes himself an ephod from the gold of the plunder, and ==it becomes a trap for his house==. The corpus holds the two together, without making them agree.
 
-And to the son he has by a concubine from [[Shekhem|Shəkhèm]], ==he gives as **shém** [[ʾĂvīmèlèkh]]== — my father is **mèlèkh**. The man who refused to reign names his son this way, and that son will want to reign. The text sets the two things down eight verses apart, and says nothing about it.
+And to the son he has by [[La-concubine-de-Gidʿon|a concubine]] from [[Shekhem|Shəkhèm]], ==he gives as **shém** [[ʾĂvīmèlèkh]]== — my father is **mèlèkh**. The man who refused to reign names his son this way, and that son will want to reign. The text sets the two things down eight verses apart, and says nothing about it.
 
 ## In Greek
 

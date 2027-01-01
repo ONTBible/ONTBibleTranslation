@@ -20,7 +20,7 @@
 
 父母：父亲 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔），母亲 [[Ḥelʾah|Ḥèlʾāh]]（鹤勒阿¯°）。
 
-兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）和 [[Qots|Qōts]]（廓¯茨）。
+兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）和 [[Yitsḥar|Yitsḥař]]（易茨海尔）；也许还有 [[Qots|Qōts]]（廓¯茨）。
 
 ## 我们从哪里知道
 

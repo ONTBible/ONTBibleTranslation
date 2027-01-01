@@ -24,7 +24,7 @@ Pařʿoh sube con su ejército contra [[Gezer|Gèzèř]], una ciudad que [[Yisra
 
 ## El niño refugiado
 
-El mismo libro cuenta otra historia, comenzada en tiempos de [[Dawid|Dāwid]]. El ejército de [[Yisraʾel|YisřāʾÉl]] ha matado a los hombres de [[ʾEdom|ʾĔdōm]]. Un niño pequeño de la familia real, [[Hadad-adversaire-de-Shelomoh|Hădad]], huye con unos servidores de su padre y llega a [[Mitsrayim|Mitsřayim]].
+El mismo libro cuenta otra historia, comenzada en tiempos de [[Dawid|Dāwid]]. El ejército de [[Yisraʾel|YisřāʾÉl]] ha matado a los hombres de [[ʾEdom|ʾĔdōm]]. Un niño pequeño de la familia real, [[Hadad-adversaire-de-Shelomoh|Hădad]], huye con unos servidores de [[Le-pere-de-Hadad-l-ʾAdomi|su padre]] y llega a [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh le da una casa, pan y una tierra (*1 Reyes* 11:18). Se encariña con él y le da por esposa a la hermana de [[Taḥpenes|Taḥpənés]], su reina. El niño que nace, [[Genuvat|Gənuvath]], crece en el palacio con los hijos de Pařʿoh.
 

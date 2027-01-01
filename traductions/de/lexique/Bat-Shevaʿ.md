@@ -25,7 +25,7 @@ Ihr Mann, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] der [[Ḥittī]], weigert sich, 
 
 Da erzählt [[Natan-le-naviʾ|Nāthān]] dem **mèlèkh** die Geschichte eines Armen, der nur ein kleines Schaf hatte. Es aß von seinem Brot, trank aus seinem Becher, schlief an seiner Seite, „*und es war für ihn wie eine Tochter*“ — *kə-vath* (2. Samuel 12:3). Das Gleichnis nennt sie nicht. Es sagt nur ==die erste Hälfte ihres Namens==.
 
-Das Kind stirbt. Da schreibt der Text zum ersten Mal „*Bath-Shèvaʿ, seine Frau*“: [[Dawid|Dāwid]] tröstet sie — das Verb ist **nāḥam** —, und sie bringt [[Shelomoh|Shəlomoh]] zur Welt. **YHWH** liebt ihn, und [[Natan-le-naviʾ|Nāthān]] gibt ihm einen zweiten Namen, [[Shelomoh|YədīdəYāh]] (2. Samuel 12:24-25).
+[[Le-premier-fils-de-Bat-Shevaʿ|Das Kind]] stirbt. Da schreibt der Text zum ersten Mal „*Bath-Shèvaʿ, seine Frau*“: [[Dawid|Dāwid]] tröstet sie — das Verb ist **nāḥam** —, und sie bringt [[Shelomoh|Shəlomoh]] zur Welt. **YHWH** liebt ihn, und [[Natan-le-naviʾ|Nāthān]] gibt ihm einen zweiten Namen, [[Shelomoh|YədīdəYāh]] (2. Samuel 12:24-25).
 
 Viele Jahre danach ist [[Dawid|Dāwid]] alt, und [[ʾĂdoniYYāh]] ruft sich zum **mèlèkh** aus. Sie ist es, die mit [[Natan-le-naviʾ|Nāthān]] in das Zimmer des **mèlèkh** tritt und den Schwur erreicht: [[Shelomoh|Shəlomoh]] wird herrschen (1. Könige 1:11-31). Als sie danach kommt, um mit ihrem Sohn zu sprechen, steht [[Shelomoh|Shəlomoh]] auf, wirft sich vor ihr nieder und lässt einen Thron für die Mutter des **mèlèkh** aufstellen, ==zu seiner Rechten== (1. Könige 2:19).
 

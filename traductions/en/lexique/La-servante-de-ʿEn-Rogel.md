@@ -8,7 +8,7 @@
 
 ## All that we know
 
-The text does not give her name and does not say in which house she served. It does not report any word of hers. In the end a boy sees the two young men and gives them away. As for her, it is not said that anyone suspected her.
+The text does not give her name and does not say in which house she served. It does not report any word of hers. In the end [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|a boy]] sees the two young men and gives them away. As for her, it is not said that anyone suspected her.
 
 ## How we know this
 

@@ -29,7 +29,7 @@ People from Ḥămāth are moved into the towns of [[Shomron|Shoməřōn]], in p
 
 ## The days of Řivlāh
 
-[[Rivlah|Řivlāh]] is “*in the land of Ḥămāth*”. Twice, [[Yehudah|Yəhūdāh]] is judged there. There [[Nekho|Pařʿoh Nəkhō]] puts the **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] in chains (*2 Kings* 23:33). Then [[Nevuzarʾadan|Nəvūzařʾădān]] brings the leaders of [[Yerushalayim|Yəřūshālayim]] there, and they are put to death (*2 Kings* 25:20-21).
+[[Rivlah|Řivlāh]] is “*in the land of Ḥămāth*”. Three times, [[Yehudah|Yəhūdāh]] is judged there. There [[Nekho|Pařʿoh Nəkhō]] puts the **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] in chains (*2 Kings* 23:33). There [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] is brought before the **mèlèkh** of [[Bavel|Bāvèl]], and judgment is pronounced on him (*2 Kings* 25:6). Then [[Nevuzarʾadan|Nəvūzařʾădān]] brings the leaders of [[Yerushalayim|Yəřūshālayim]] there, and they are put to death (*2 Kings* 25:20-21).
 
 [[Yeshaʿyahu|YəshaʿYāhū]] also names it among the places from which **YHWH** will bring back his own (*Isaiah* 11:11).
 

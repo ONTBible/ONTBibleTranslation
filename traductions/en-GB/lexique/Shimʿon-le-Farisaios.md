@@ -27,7 +27,7 @@ Then [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compares. Shimʿōn gave no water for hi
 
 ## Another Shimʿōn, another perfume
 
-*Mark* tells of a meal at the house of [[Shimʿon-le-lepreux|Shimʿōn the leper]], where a woman also pours perfume (*Mark* 14:3). But there, she pours it on the head, and the argument is about the price of the perfume (*Mark* 14:4-5). Some see in them two accounts of one and the same scene. The text does not say so.
+*Mark* tells of a meal at the house of [[Shimʿon-le-lepreux|Shimʿōn the leper]], where [[La-femme-au-nard-de-Beit-ʿAnyah|a woman]] also pours perfume (*Mark* 14:3). But there, she pours it on the head, and the argument is about the price of the perfume (*Mark* 14:4-5). Some see in them two accounts of one and the same scene. The text does not say so.
 
 ## In Greek
 

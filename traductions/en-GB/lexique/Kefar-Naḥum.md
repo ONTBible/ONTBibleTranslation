@@ -22,7 +22,7 @@ A village of fishermen ==on the northern shore of the lake of [[Kinneret|Kinnè�
 
 It is there that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] settles when he leaves [[Natsrat|Nātsəřath]] (*Matthew* 4:13). The Bəsōřōth call it ==“his city”== (*Matthew* 9:1), and when he comes back to it, people say that he is ==“at home”== (*Mark* 2:1).
 
-Everything begins there. One Sabbath, in the house of assembly, a man seized by an impure spirit starts to shout; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him to be silent, and the spirit comes out (*Mark* 1:21-28). On leaving, he goes into the house of [[Kéfāʾ]], whose mother-in-law is lying down with a fever; he takes her by the hand and raises her up (*Mark* 1:29-31). In the evening, ==the whole city is gathered at the door==.
+Everything begins there. One Sabbath, in the house of assembly, [[L-homme-possede-de-la-synagogue-de-Kefar-Naḥum|a man]] held by a **řūaḥ** that is not **tāhōř** starts to shout; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tells him to be silent, and it comes out (*Mark* 1:21-28). On leaving, he goes into the house of [[Kéfāʾ]], whose mother-in-law is lying down with a fever; he takes her by the hand and raises her up (*Mark* 1:29-31). In the evening, ==the whole city is gathered at the door==.
 
 Then the crowd is so great that no one can get in any more: four men open up the roof and lower a paralysed man on his mat (*Mark* 2:1-12). A centurion, who built the village's house of assembly (*Luke* 7:5), asks only for ==a word==, from a distance (*Luke* 7:1-10).
 

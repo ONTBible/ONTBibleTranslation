@@ -43,7 +43,7 @@ He is the one who says: “*look, days are coming… and I will cut with the hou
 
 After the fall, he is taken by force to [[Mitsřayim]], with [[Bāřūkh]] (*Jeremiah* 43:6). The text stops there. ==It says neither where nor how he dies.==
 
-But he is not forgotten. [[DāniyyÉʾl]] reads in the books ==the seventy years== he had announced (*Daniel* 9:2). Ben Sira remembers a **nāvīʾ** consecrated from his mother's womb (*Sirach* 49:7). And *Matthew* 2:17-18 takes up his [[Řāḥél]] weeping for her sons (*Jeremiah* 31:15).
+But he is not forgotten. [[DāniyyÉʾl]] reads in the books ==the seventy years== he had announced (*Daniel* 9:2). Ben Sira remembers a **nāvīʾ** consecrated from [[La-mere-de-Yirmeyahu|his mother]]'s womb (*Sirach* 49:7). And *Matthew* 2:17-18 takes up his [[Řāḥél]] weeping for her sons (*Jeremiah* 31:15).
 
 ## The book that bears this name
 

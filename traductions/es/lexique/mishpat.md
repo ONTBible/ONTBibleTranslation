@@ -9,7 +9,7 @@
 
 ## Diez hombres a la puerta
 
-Es por la mañana, en la ciudad de [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] sube a la puerta y se sienta. Pasa un pariente: «*desvíate, siéntate aquí*». Luego llama a diez hombres de entre los ancianos: «*siéntense aquí*» (*Rut* 4:1-2). Hay de por medio un campo y una viuda. ==El asunto se arregla allí, delante de todos==, a la entrada del pueblo, por donde la gente pasa y se sienta.
+Es por la mañana, en la ciudad de [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] sube a la puerta y se sienta. Pasa [[Le-goʾel-qui-renonce|un pariente]]: «*desvíate, siéntate aquí*». Luego llama a diez hombres de entre los ancianos: «*siéntense aquí*» (*Rut* 4:1-2). Hay de por medio un campo y una viuda. ==El asunto se arregla allí, delante de todos==, a la entrada del pueblo, por donde la gente pasa y se sienta.
 
 En la puerta es donde se da el **mishpāt** (*mishpāt* / מִשְׁפָּט): la decisión que zanja un asunto y vuelve a poner a cada uno en su lugar. La *Tōřāh* quiere **shofətīm** «*en todas tus puertas*» (*Deuteronomio* 16:18). Y [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] grita: «*establezcan el **mishpāt** en la puerta*» (*Amós* 5:15).
 
@@ -17,7 +17,7 @@ En la puerta es donde se da el **mishpāt** (*mishpāt* / מִשְׁפָּט): l
 
 «La justicia» puede ser una idea, y se discute durante años. Pero quien sale a la calle a pedir justicia por alguien no pide una idea. Pide que alguien mire lo que pasó y decida. Por ahí va el **mishpāt**: ==se dicta==, en un asunto preciso, y lo dicta uno que ha mirado.
 
-Dos mujeres se disputan un niño ante el rey [[Shelomoh|Shəlomoh]]. Él escucha, las pone a prueba, y dice: «*denle a ella el niño vivo, ella es su madre*». Y el relato concluye: «*todo [[Yisraʾel|YisřāʾÉl]] oyó el **mishpāt** que el rey había dictado*» (*1 Reyes* 3:27-28). El **mishpāt** es esa frase.
+Dos mujeres se disputan [[L-enfant-vivant-que-deux-femmes-reclament|un niño]] ante el rey [[Shelomoh|Shəlomoh]]. Él escucha, las pone a prueba, y dice: «*denle a ella el niño vivo, ella es su madre*». Y el relato concluye: «*todo [[Yisraʾel|YisřāʾÉl]] oyó el **mishpāt** que el rey había dictado*» (*1 Reyes* 3:27-28). El **mishpāt** es esa frase.
 
 Muchas Biblias traducen «*juicio*», y a veces pensamos en el Juicio Final, o en un tribunal. Pero de alguien sensato decimos también que *tiene juicio*. El español puso juntas las dos cosas: ver claro, y decidir. [[Shelomoh|Shəlomoh]] hace lo segundo porque tiene lo primero.
 
@@ -50,6 +50,10 @@ Y es él quien dice en una línea lo que **YHWH** busca: «*hacer el **mishpāt*
 ## Ver también
 
 **shofét**, el que dicta el **mishpāt**. **tsədāqāh** y **tsèdèq**, el orden justo. **řāshāʿ**, el que está torcido. **nāvīʾ**, el que recuerda el **mishpāt**.
+
+## El plural
+
+En plural: **mishpātīm**.
 
 ## Cómo lo sabemos
 

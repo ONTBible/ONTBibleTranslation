@@ -53,6 +53,10 @@ Als das Wort zum ersten Mal vorkommt, atmet noch niemand: „*Und die Řūaḥ v
 
 Dieselbe ==Řūaḥ== legt sich auf den verheißenen König und bringt ihm sechs Fähigkeiten: **ḥokhmāh** und **bīnāh**, **ʿétsāh** und **gəvūřāh**, **daʿath** und **yiřʾāh** (Jesaja 11:2). Der nächste Vers beginnt mit *wa-hăřīḥō*, „er wird atmen“, aus denselben Buchstaben gebaut: Man kann darin ein Wortspiel hören.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **řūḥōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die 378 Stellen sind dort einzeln gezählt.

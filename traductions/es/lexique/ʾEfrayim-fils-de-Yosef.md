@@ -24,9 +24,9 @@ Y los dota: «*por ti dotará [[Yisraʾel|YisřāʾÉl]], diciendo: que **ʾĔlo
 
 ## Un padre de luto
 
-El texto lo sigue más allá de esta escena. [[Yosef-fils-de-Yaʿaqov|Yōséf]] ve todavía ==a los hijos de la tercera generación== de ʾÈfřayim (Génesis 50:23). Y las Crónicas guardan un duelo suyo. Unos hijos de ʾÈfřayim bajan a tomar el ganado de los hombres de [[Gat|Gath]], y estos los matan. «*Y ʾÈfřayim su padre estuvo de duelo muchos días, y sus hermanos vinieron a* **nāḥam**arlo» (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Crónicas 7:22.
+El texto lo sigue más allá de esta escena. [[Yosef-fils-de-Yaʿaqov|Yōséf]] ve todavía ==a los hijos de la tercera generación== de ʾÈfřayim (Génesis 50:23). Y las Crónicas guardan un duelo suyo. Unos hombres de [[Gat|Gath]] matan a unos hijos de ʾÈfřayim: unos habían bajado a tomar el ganado de los otros, y la frase no dice cuáles. «*Y ʾÈfřayim su padre estuvo de duelo muchos días, y sus hermanos vinieron a* **nāḥam**arlo» (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Crónicas 7:22.
 
-Luego va a su mujer, nace un hijo, y lo llama [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], «*porque en el* **řaʿ** *estaba su casa*» (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Crónicas 7:23. ==Aquel que había recibido su nombre del fruto da a su hijo un nombre sacado de la desgracia.== Y su hija, [[Sheʾerah|Shèʾĕřāh]], construye las dos [[Bet-Ḥoron|Béth-Ḥōřōn]], la de abajo y la de arriba (1 Crónicas 7:24).
+Luego va a [[La-femme-d-ʾEfrayim|su mujer]], nace un hijo, y lo llama [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], «*porque en el* **řaʿ** *estaba su casa*» (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Crónicas 7:23. ==Aquel que había recibido su nombre del fruto da a su hijo un nombre sacado de la desgracia.== Y [[Sheʾerah|Shèʾĕřāh]], su hija o la de [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], construye las dos [[Bet-Ḥoron|Béth-Ḥōřōn]], la de abajo y la de arriba (1 Crónicas 7:24).
 
 ## Ver también
 

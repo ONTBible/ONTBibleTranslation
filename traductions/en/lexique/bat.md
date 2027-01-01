@@ -63,6 +63,10 @@ Hebrew has another *bath*, a measure for liquids, oil or wine (*Isaiah* 5:10). S
 
 *Bén*, the son. *ʾāv*, the father. *shānāh*, the year. *yèlèd*, the child. **ʾishshāh**. *naḥălāh*, the inheritance.
 
+## The plural
+
+In the plural: **bānōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 587 times; the measure, 13 times.

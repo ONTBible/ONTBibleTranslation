@@ -54,6 +54,10 @@ We do not know for certain. The comparison most often accepted is with the Assyr
 
 The word appears only once, in the plural: (*Kheroubin* / Χερουβίν), in *Hebrews* 9:5. Greek does not translate, it copies (*kəřuvīm* / כְּרֻבִים). The *k* becomes a *kh*, the *v* a *b*. It even keeps the Hebrew plural ending, with an *n* instead of the *m*. In the singular, this gives *Kheroub*.
 
+## The plural
+
+In the plural: **kəřūvīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 91 times, 31 of them in YəḥèzqÉʾl.

@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-„**ʾĂnāshīm**, *ihr wisst, dass* die euporia *uns aus dieser Arbeit kommt*“ (*Apostelgeschichte* 19:25). Der hier spricht, ist [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], ein Silberschmied aus [[Efesos]]. Er stellt silberne Tempel der [[Artemis|Artémis]] her, und er hat die Leute vom Fach zusammengerufen. Er fürchtet, dass das, was [[Shaʾul-de-Tarsos|Shāʾūl]] gegen von Menschenhand gemachte Götter sagt, das Geschäft ruiniert.
+„**ʾĂnāshīm**, *ihr wisst, dass* die euporia *uns aus dieser Arbeit kommt*“ (*Apostelgeschichte* 19:25). Der hier spricht, ist [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], ein Silberschmied aus [[Efesos]]. Er stellt silberne Tempel der [[Artemis|Artemis]] her, und er hat die Leute vom Fach zusammengerufen. Er fürchtet, dass das, was [[Shaʾul-de-Tarsos|Shāʾūl]] gegen von Menschenhand gemachte Götter sagt, das Geschäft ruiniert.
 
 Die (*euporia* / εὐπορία) ist der Wohlstand. Zuerst meint das Wort, dass etwas leichtfällt, dass man immer ein Mittel hat, dann den Überfluss. Ihr Gegenteil, *aporia*, ist ==die Verlegenheit dessen, der keinen Ausweg mehr sieht==.
 

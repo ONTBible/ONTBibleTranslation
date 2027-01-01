@@ -28,7 +28,7 @@ Un día, [[Klaudios]], el señor del imperio, «*ordena a todos los judíos que 
 
 Lo detienen en [[Yerushalayim|Yəřūshālayim]]. Una noche, el Señor se pone a su lado y le dice: «*Es necesario que des testimonio también en Rōmē*» (*Hechos de los Apóstoles* 23:11). Hace, pues, el viaje como preso, a través de una tempestad.
 
-Un soldado lo custodia (28:16). Se aloja por su cuenta, y recibe a todos los que vienen, durante dos años (28:30). El libro se detiene ahí. No cuenta lo que sigue.
+[[Le-soldat-qui-garde-Shaʾul-a-Rome|Un soldado]] lo custodia (28:16). Se aloja por su cuenta, y recibe a todos los que vienen, durante dos años (28:30). El libro se detiene ahí. No cuenta lo que sigue.
 
 Un amigo, [[Onesiforos|Onēsiforos]], lo buscó en la gran ciudad hasta encontrarlo (*2 Timoteo* 1:17).
 

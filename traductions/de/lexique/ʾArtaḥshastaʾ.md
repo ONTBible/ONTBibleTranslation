@@ -29,7 +29,7 @@ Er und seine sieben Ratgeber geben Silber und Gold für das Haus Gottes. Er schr
 
 Dreizehn Jahre später reicht ihm ein Mann aus [[Yehudah|Yəhūdāh]] den Wein. Es ist [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. Der **mèlèkh** bemerkt sein Gesicht: „*Du bist nicht krank*“, das kann nur ein Kummer des **lév** sein, des Herzens (*Nehemia* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] bekommt Angst, dann antwortet er. Die Stadt, in der seine Väter begraben sind, liegt in Trümmern, und ihre Tore sind verbrannt.
 
-„*Was erbittest du?*“, sagt der **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] will hingehen und sie wieder aufbauen. ʾAřtaḥshastāʾ, neben dem seine Königin sitzt, fragt nur, wie lange die Reise dauern wird. Er gewährt Briefe, Holz aus seinem Wald, Offiziere und Reiter.
+„*Was erbittest du?*“, sagt der **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] will hingehen und sie wieder aufbauen. ʾAřtaḥshastāʾ, neben dem [[La-reine-assise-pres-d-ʾArtaḥshastaʾ|seine Königin]] sitzt, fragt nur, wie lange die Reise dauern wird. Er gewährt Briefe, Holz aus seinem Wald, Offiziere und Reiter.
 
 ## Zwölf Jahre fort
 

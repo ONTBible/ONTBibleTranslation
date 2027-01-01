@@ -14,7 +14,7 @@ He looks again: “*the mountain was full of horses and chariots of fire, around
 
 ## Is it Géḥăzī?
 
-The known servant of [[ʾElishaʿ|ʾĔlīshāʿ]] is called [[Geḥazi|Géḥăzī]]. One chapter earlier, he was struck with a skin disease and he went out from his master's presence (*2 Kings* 5:27). So this servant may be someone else. But [[Geḥazi|Géḥăzī]] appears again further on, and he is speaking with the **mèlèkh** (*2 Kings* 8:4). We cannot be sure.
+The known servant of [[ʾElishaʿ|ʾĔlīshāʿ]] is called [[Geḥazi|Géḥăzī]]. One chapter earlier, he was struck with a skin disease and he went out from his master's presence (*2 Kings* 5:27). So this servant may be someone else. But [[Geḥazi|Géḥăzī]] appears again further on, and he is speaking with [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|the]] **mèlèkh** (*2 Kings* 8:4). We cannot be sure.
 
 ## See also
 

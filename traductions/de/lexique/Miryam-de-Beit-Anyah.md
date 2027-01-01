@@ -31,7 +31,7 @@ Als er sie weinen sieht, und mit ihr die weinen, die ihr gefolgt sind, erbebt [[
 
 Sechs Tage vor dem Pèsaḥ gibt man in [[Beit-Anyah|Béth-ʿAnyāh]] ein Essen für [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Miřyām nimmt ==ein Pfund eines Salböls aus reiner Narde, sehr kostbar==, salbt damit die Füße von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] und trocknet sie mit ihren Haaren; ==und das Haus füllt sich mit dem Duft des Salböls== (*Johannes* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], der ihn ausliefern wird, protestiert gegen die Ausgabe (*Johannes* 12:4-5). Die Antwort nimmt sie in Schutz: Sie hat es für den Tag seiner Grablegung aufbewahrt (*Johannes* 12:7).
 
-*Markus* und *Matthäus* erzählen von einer Salbung in [[Beit-Anyah|Béth-ʿAnyāh]], im Haus von [[Shimʿon-le-lepreux|Shimʿōn]] dem Aussätzigen, durch eine Frau, die sie nicht nennen, auf den Kopf und nicht auf die Füße (*Markus* 14:3-9; *Matthäus* 26:6-13). *Johannes* nennt die seine und kündigt es gleich am Anfang der Erzählung an: Miřyām ist die, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit Salböl gesalbt und ihm die Füße mit ihren Haaren getrocknet hat (*Johannes* 11:2).
+*Markus* und *Matthäus* erzählen von einer Salbung in [[Beit-Anyah|Béth-ʿAnyāh]], im Haus von [[Shimʿon-le-lepreux|Shimʿōn]] dem Aussätzigen, durch [[La-femme-au-nard-de-Beit-ʿAnyah|eine Frau]], die sie nicht nennen, auf den Kopf und nicht auf die Füße (*Markus* 14:3-9; *Matthäus* 26:6-13). *Johannes* nennt die seine und kündigt es gleich am Anfang der Erzählung an: Miřyām ist die, die [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mit Salböl gesalbt und ihm die Füße mit ihren Haaren getrocknet hat (*Johannes* 11:2).
 
 ## Was der Text nicht sagt
 

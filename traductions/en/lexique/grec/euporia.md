@@ -8,7 +8,7 @@
 
 ## What the word says
 
-“**ʾĂnāshīm**, *you know that from this work comes our* euporia” (*Acts of the Apostles* 19:25). The speaker is [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], a silversmith of [[Efesos]]. He makes temples of [[Artemis|Artémis]] in silver, and he has gathered the people of the trade. He is afraid that what [[Shaʾul-de-Tarsos|Shāʾūl]] says against gods made by human hands will ruin the business.
+“**ʾĂnāshīm**, *you know that from this work comes our* euporia” (*Acts of the Apostles* 19:25). The speaker is [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], a silversmith of [[Efesos]]. He makes temples of [[Artemis|Artemis]] in silver, and he has gathered the people of the trade. He is afraid that what [[Shaʾul-de-Tarsos|Shāʾūl]] says against gods made by human hands will ruin the business.
 
 (*euporia* / εὐπορία) is being well off. The word first means ease, the fact of always having a way, then plenty. Its opposite, *aporia*, is ==the plight of someone who no longer sees a way out==.
 

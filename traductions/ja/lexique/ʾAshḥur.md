@@ -28,7 +28,7 @@
 
 妻：[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）、[[Naʿarah|Naʿăřāh]]（ナʿア˘ラー）。
 
-子どもたち：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[Yitsḥar|Yitsḥař]]（イィツʿハㇽ）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）、[[Qots|Qōts]]（ʿコーツ）。
+子どもたち：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[Yitsḥar|Yitsḥař]]（イィツʿハㇽ）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）。もしかすると[[Qots|Qōts]]（ʿコーツ）も。
 
 ## どうして分かるのか
 

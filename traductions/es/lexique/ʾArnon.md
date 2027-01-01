@@ -26,7 +26,7 @@ Es también allí donde [[Balaq|Bālāq]], inquieto, sale al encuentro de [[Bil�
 
 ## Trescientos años después
 
-El rey de [[ʿAmmon|ʿAmmōn]] reclama esta tierra. [[Yiftaḥ|Yiftāḥ]] le responde que [[Yisraʾel|YisřāʾÉl]] vive en las ciudades a orillas del ʾAřnōn desde hace trescientos años: «*¿por qué no las recuperaron ustedes en todo ese tiempo?*» (*Jueces* 11:26).
+El [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|rey]] de [[ʿAmmon|ʿAmmōn]] reclama esta tierra. [[Yiftaḥ|Yiftāḥ]] le responde que [[Yisraʾel|YisřāʾÉl]] vive en las ciudades a orillas del ʾAřnōn desde hace trescientos años: «*¿por qué no las recuperaron ustedes en todo ese tiempo?*» (*Jueces* 11:26).
 
 La tierra volverá a cambiar de manos. El rey [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], de [[Moʾav|Mōʾāv]], hizo grabar en una piedra: «hice el camino del ʾAřnōn». Esa piedra está hoy en París, en el museo del Louvre.
 

@@ -14,7 +14,7 @@ Delante de la casa, lloran y gritan, como en un duelo. Él les dice: «*La niña
 
 ## Talitha koum
 
-Entra en la habitación con el padre, la madre y sus tres discípulos. Toma la mano de la niña y le habla en arameo, la lengua de todos los días: «*Talitha koum*», «*Niña, te lo digo, despierta*» (*Marcos* 5:41). *Marcos* escribe en griego, pero guardó esas dos palabras tal cual, con su traducción.
+Entra en la habitación con el padre, [[La-mere-de-la-fille-de-Yaʾir|la madre]] y sus tres discípulos. Toma la mano de la niña y le habla en arameo, la lengua de todos los días: «*Talitha koum*», «*Niña, te lo digo, despierta*» (*Marcos* 5:41). *Marcos* escribe en griego, pero guardó esas dos palabras tal cual, con su traducción.
 
 La niña se levanta y camina. Los que están allí no salen de su asombro.
 

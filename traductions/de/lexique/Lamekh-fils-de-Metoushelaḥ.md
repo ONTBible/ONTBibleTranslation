@@ -26,7 +26,7 @@ Und er spricht eine ==Erwartung== aus. Er sagt nichts voraus; er nennt seinen So
 
 Der Text gibt vor dem **mabbūl** zwei Abstammungslisten, die von [[Qayin]] und die von [[Shet|Shéth]]. In jeder von ihnen, nach [[Qayin]] selbst, ==ergreift ein einziger Mann das Wort, und er heißt Lèmèkh==. Es sind ==zwei entgegengesetzte Worte==.
 
-Der aus der Linie von [[Qayin]] singt: „*Ich habe einen **ʾīsh** getötet für meine Wunde*“ (*Genesis* 4:23) — er nimmt sich einen Schutz, den man ihm nicht gegeben hat, und vervielfacht ihn mit elf. Der aus der Linie von [[Shet|Shéth]] wartet auf **nāḥam**, und er legt diese Erwartung in den Namen eines Kindes. Derselbe **shém**, zwei Arten, in einer Welt zu stehen, die sich widersetzt.
+Der aus der Linie von [[Qayin]] singt: „*Ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde*“ (*Genesis* 4:23) — er nimmt sich einen Schutz, den man ihm nicht gegeben hat, und vervielfacht ihn mit elf. Der aus der Linie von [[Shet|Shéth]] wartet auf **nāḥam**, und er legt diese Erwartung in den Namen eines Kindes. Derselbe **shém**, zwei Arten, in einer Welt zu stehen, die sich widersetzt.
 
 Auch die Zahlen antworten einander. Der Erste verspricht sich eine Rache, die ==siebenmal== und ==siebenundsiebzigmal== zählt (*Genesis* 4:24). Der Zweite lebt ==siebenhundertsiebenundsiebzig Jahre== (*Genesis* 5:31). Der Text gibt die Zahlen und leitet nichts daraus ab.
 

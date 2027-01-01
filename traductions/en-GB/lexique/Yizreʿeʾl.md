@@ -27,7 +27,7 @@ Beside the palace is the vineyard of [[Navot|Nāvōth]]. The king wants it. [[Na
 
 ## The lookout on the tower
 
-Years go by. The son of [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], wounded in war, is recovering at YizřəʿÈʾl. The lookout sees a troop coming. At its head is [[Yehuʾ|Yéhūʾ]], an army commander who wants to take the throne. The lookout recognizes him by the way he drives his chariot: “*he drives like a madman*” (*2 Kings* 9:20).
+Years go by. The son of [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], wounded in war, is recovering at YizřəʿÈʾl. [[Le-guetteur-de-Yizreʿeʾl|The lookout]] sees a troop coming. At its head is [[Yehuʾ|Yéhūʾ]], an army commander who wants to take the throne. The lookout recognizes him by the way he drives his chariot: “*he drives like a madman*” (*2 Kings* 9:20).
 
 ==They meet in the field of [[Navot|Nāvōth]].== There [[Yehuʾ|Yéhūʾ]] kills [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] with an arrow. Then he enters the town. [[ʾIzevel|ʾĪzèvèl]] is thrown from a window (*2 Kings* 9:21-33). The heads of seventy sons of the house of [[ʾAḥʾav|ʾAḥʾāv]] are put in two heaps at the gate (*2 Kings* 10:7-8).
 

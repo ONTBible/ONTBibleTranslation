@@ -29,7 +29,7 @@ Gilʿād ist auch ==das Land des Balsams==, des *tsŏřī* (*tsŏřī* / צֳר�
 
 ## Wer von dort kommt
 
-Mindestens drei Männer kommen aus diesem Land jenseits des Flusses. [[Yiftaḥ|Yiftāḥ]], der Gilʿādī, Sohn einer *zōnāh*, von seinen Brüdern vertrieben und von den Ältesten von Gilʿād zurückgerufen (*Richter* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] aus Gilʿād, der das Amt des **shofét** ausübt (*Richter* 10:3). Und [[ʾÉliYYāhū]], der [[Tishbi|Tishbī]], ==einer von denen, die sich in Gilʿād aufhalten== — *toshāv*, einer, der an einem Ort wohnt, ohne dort Land zu haben —, der sich vor [[ʾAḥʾāv]] aufrichtet, ohne dass die Erzählung ihn vorgestellt hätte (*1. Könige* 17:1).
+Mindestens drei Männer kommen aus diesem Land jenseits des Flusses. [[Yiftaḥ|Yiftāḥ]], der Gilʿādī, Sohn einer *zōnāh*, von seinen Brüdern vertrieben und von den Ältesten von Gilʿād zurückgerufen (*Richter* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] aus Gilʿād, der das Amt des **shofét** ausübt (*Richter* 10:3). Und [[ʾÉliYYāhū]], der [[Tishbi|Tishbī]], ==einer von denen, die sich in Gilʿād aufhalten== — *tōshāv*, einer, der an einem Ort wohnt, ohne dort Land zu haben —, der sich vor [[ʾAḥʾāv]] aufrichtet, ohne dass die Erzählung ihn vorgestellt hätte (*1. Könige* 17:1).
 
 ## Siehe auch
 

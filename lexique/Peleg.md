@@ -48,7 +48,7 @@ La dispersion : [[Bāvèl]].
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée פלג : partager, creuser un canal.
 - [John Skinner, *A Critical and Exegetical Commentary on Genesis*](https://archive.org/details/acriticalandexeg00skinuoft), 1910, p. 220 : l'akkadien *palgu*, les différentes lectures du partage, et l'idée d'un pays de canaux.
 - [*Livre des Jubilés*, chapitre 8](https://www.pseudepigrapha.com/jubilees/8.htm), traduction anglaise de R. H. Charles : Pèlèg naît quand les fils de [[Noaḥ]] se partagent la terre.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *il naquit lors de la dispersion des nations* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), premier siècle, dans la traduction anglaise de William Whiston : « *il naquit lors de la dispersion des nations* ».
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source

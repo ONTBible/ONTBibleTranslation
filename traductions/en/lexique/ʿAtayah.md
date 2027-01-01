@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*ʿĂthāyāh* / עֲתָיָה). We do not know what this name means. No one else has it in the Bible.
+(*ʿĂthāyāh* / עֲתָיָה). Its meaning is obscure. “Yāh helps” has been proposed, but other scholars do not take a position. Yāh is a short form of **YHWH**. No one else has it in the Bible.
 
 ## One of the first inhabitants of the rebuilt city
 
@@ -26,6 +26,8 @@ House: [[ʿUzziyyah-fils-de-Zekharyah|ʿUzziYYāh]], the father.
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֲתָיָה.
+- [Orr (ed.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, article “Athaiah”: “Yāh helps”.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Athaiah”: “meaning obscure”.
 
 ## Source
 

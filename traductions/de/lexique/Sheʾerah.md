@@ -21,7 +21,7 @@ Das Buch hat gerade von [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] gesprochen. E
 
 ## Siehe auch
 
-Das Haus: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], der Vater.
+Der Vater: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] oder [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Die Brüder: [[Refaḥ|Řèfaḥ]] und [[Reshef|Řèshèf]].
 

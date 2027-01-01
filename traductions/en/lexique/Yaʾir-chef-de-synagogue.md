@@ -21,7 +21,7 @@ On the way, a woman who has been losing blood for ==twelve years== touches [[Yes
 
 ### The house
 
-People are weeping and crying out. “*The child is not dead, she is sleeping*”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — and they laugh at him. He sends everyone out. He keeps only ==the father and the mother==, and three of his own: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Mark* 5:37-40).
+People are weeping and crying out. “*The child is not dead, she is sleeping*”, says [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — and they laugh at him. He sends everyone out. He keeps only ==the father and [[La-mere-de-la-fille-de-Yaʾir|the mother]]==, and three of his own: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Mark* 5:37-40).
 
 He takes the child's hand and speaks to her ==in Aramaic==. The Greek text keeps the Aramaic as it is before translating it: *talitaʾ qūm* (ταλιθα κουμ), ==little girl, get up== — the verb is **qūm**, to rise, to stand.
 

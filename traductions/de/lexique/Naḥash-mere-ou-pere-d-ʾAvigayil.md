@@ -15,7 +15,7 @@
 
 Der Name fällt nebenbei, um [[ʿAmasaʾ|ʿĂmāsāʾ]] vorzustellen, den neuen Befehlshaber des Heeres von [[ʾAvshalom|ʾAvshālōm]]. Seine Mutter ist „[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]*, Tochter von Nāḥāsh, Schwester von [[Tseruyah|Tsəřūyāh]]*“ (*2. Samuel* 17:25).
 
-Anderswo sind [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] und [[Tseruyah|Tsəřūyāh]] die Schwestern von [[Dawid|Dāwid]], dessen Vater [[Yishai|Yishay]] heißt (*1. Chronik* 2:16). Wie passt beides zusammen? Nāḥāsh ist vielleicht die **ʾishshāh** von [[Yishai|Yishay]], also ihre Mutter. Oder es ist ein Mann, der erste Ehemann ihrer Mutter. Der Text entscheidet es nicht.
+Anderswo sind [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]] und [[Tseruyah|Tsəřūyāh]] die Schwestern von [[Dawid|Dāwid]], dessen Vater [[Yishai|Yishay]] heißt (*1. Chronik* 2:16). Wie passt beides zusammen? Nāḥāsh ist vielleicht die **ʾishshāh** von [[Yishai|Yishay]], also [[La-mere-de-Dawid|ihre Mutter]]. Oder es ist ein Mann, der erste Ehemann ihrer Mutter. Der Text entscheidet es nicht.
 
 ## Siehe auch
 

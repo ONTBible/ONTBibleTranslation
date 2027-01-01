@@ -20,7 +20,7 @@ A woman is praying, and only her lips are moving. He thinks she is drunk and sco
 
 His two sons, [[Ḥofni|Ḥofnī]] and [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], are **kohănīm** too. They take the meat of the sacrifices by force and sleep with the women who serve at the entrance of the tent. ʿÉlī, very old, speaks to them: “*Why do you do such things?*” (*1 Samuel* 2:23). They do not listen to him.
 
-A man of **ʾĔlohīm** then comes to him. ʿÉlī, he says, has honored his sons more than **YHWH**. His family will lose its place, and his two sons will die on the same day.
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|A man]] of **ʾĔlohīm** then comes to him. ʿÉlī, he says, has honored his sons more than **YHWH**. His family will lose its place, and his two sons will die on the same day.
 
 ## The voice in the night
 

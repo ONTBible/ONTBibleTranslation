@@ -38,7 +38,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、צְפַנְיָהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、6846番。
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、TsəfanYāh（ツェ˘ファンヤー）とʾŪřīʾél（ウーリーエーㇽ゚）を同じ一人の人としています。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、TsəfanYāh（ツェ˘ファンヤー）とʾŪřīʾÉl（ウーリーエーㇽ゚）を同じ一人の人としています。
 
 ## Source
 

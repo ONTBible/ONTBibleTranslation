@@ -12,13 +12,13 @@
 
 ## El **Shém**
 
-(*Tsūřīshaddāy* / צוּרִישַׁדָּי). El nombre significa «mi roca es Shadday». Shadday es uno de los nombres de Dios.
+(*Tsūřīshaddāy* / צוּרִישַׁדָּי). El nombre significa «mi roca es **Shadday**». **Shadday** es uno de los nombres de Dios.
 
 ## Una palabra o dos
 
 La Biblia lo nombra cinco veces, siempre de la misma manera: «[[Shelumiʾel|ShəlumīʾÉl]]*, hijo de Tsūřīshaddāy*». Esas cinco frases hablan de su hijo. De él no se sabe ni la edad ni el oficio, ni siquiera si vivía todavía.
 
-Su nombre tiene, sin embargo, una pequeña historia en el texto hebreo. Tres veces está escrito en una sola palabra (*Números* 1:6; 7:36; 7:41). Dos veces está cortado en dos: *Tsūřī Shaddāy* (*Números* 2:12; 10:19). Se ve entonces muy bien de qué está hecho: «mi roca», y luego «Shadday».
+Su nombre tiene, sin embargo, una pequeña historia en el texto hebreo. Tres veces está escrito en una sola palabra (*Números* 1:6; 7:36; 7:41). Dos veces está cortado en dos: *Tsūřī Shaddāy* (*Números* 2:12; 10:19). Se ve entonces muy bien de qué está hecho: «mi roca», y luego «**Shadday**».
 
 ## El padre de un jefe
 

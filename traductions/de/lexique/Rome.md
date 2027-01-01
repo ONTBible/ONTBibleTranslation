@@ -28,7 +28,7 @@ Eines Tages kommt ein Befehl von [[Klaudios]], dem Herrn des Reiches: „*Alle J
 
 In [[Yerushalayim|Yəřūshālayim]] nimmt man ihn fest. Eines Nachts steht der Herr bei ihm und sagt zu ihm: „*Du musst auch in Rōmē Zeuge sein*“ (*Apostelgeschichte* 23:11). Er macht die Reise also als Gefangener, durch einen Sturm hindurch.
 
-Ein Soldat bewacht ihn (28:16). Er wohnt auf eigene Kosten und empfängt alle, die kommen, zwei Jahre lang (28:30). Hier hört das Buch auf. Wie es weitergeht, erzählt es nicht.
+[[Le-soldat-qui-garde-Shaʾul-a-Rome|Ein Soldat]] bewacht ihn (28:16). Er wohnt auf eigene Kosten und empfängt alle, die kommen, zwei Jahre lang (28:30). Hier hört das Buch auf. Wie es weitergeht, erzählt es nicht.
 
 Ein Freund, [[Onesiforos|Onēsiforos]], hat ihn in der großen Stadt gesucht, bis er ihn fand (*2. Timotheus* 1:17).
 

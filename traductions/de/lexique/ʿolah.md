@@ -33,6 +33,10 @@ Da „*atmete*“ **YHWH** „*den besänftigenden Duft ein*“ (*Genesis* 8:21)
 
 „*Nimm deinen Sohn, deinen einzigen, den du liebst, [[Yitsḥaq|Yitsḥāq]]… und lass ihn dort aufsteigen als ==**ʿolāh**==*“ (*Genesis* 22:2). Im Hebräischen klingen Verb und Substantiv gleich, weil sie dasselbe Wort sind: *wə-haʿăléhū… lə-ʿolāh*. An jenem Tag steigt am Ende ein Widder auf, anstelle des Sohnes (*Genesis* 22:13).
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʿolōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 287-mal, einzeln gezählt.

@@ -60,6 +60,10 @@ Six verses earlier, in the same song, the word appears once more: “*wə-ʾén 
 
 So one song has it twice: what a man cannot see in himself, and what the light does not miss. ==The **nistāř** always depends on who is looking.== The thing itself has not moved.
 
+## The plural
+
+In the plural: **nistāřōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex: the 81 occurrences of the root, counted form by form. Only three give the word as a noun: Deuteronomy 7:20 and 29:28 (29:29), Psalms 19:13 (19:12). The manuscript carries the ten dots, on the words “to us and to our sons”.

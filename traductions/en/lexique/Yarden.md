@@ -27,7 +27,7 @@ To enter the country when you come from the east, you have to cross it. [[Yehosh
 
 The text itself says what this is like: **YHWH** has done here ==what he had done at the sea of [[Suf|Sūf]]== (*Joshua* 4:23).
 
-Others will cross it. [[ʾÉliYYāhū]] strikes the water with his cloak, and it opens (*2 Kings* 2:8). [[Naʿaman|Naʿămān]], an army commander who is ill, goes down into it seven times, and his skin becomes again ==that of a little boy== (*2 Kings* 5:14).
+Others will cross it. [[ʾÉliYYāhū]] strikes the water with his cloak, and it opens (*2 Kings* 2:8). [[Naʿaman|Naʿămān]], an army commander who is ill, goes down to it, plunges into it seven times, and his skin becomes again ==that of a little boy== (*2 Kings* 5:14).
 
 ## In Greek
 

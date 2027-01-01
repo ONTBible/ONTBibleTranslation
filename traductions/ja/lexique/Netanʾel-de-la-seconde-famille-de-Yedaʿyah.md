@@ -15,13 +15,13 @@
 
 ## 最後の名
 
-NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は、[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代の**kohănīm**（コハ˘ニーㇺ）の長の一覧の、いちばん最後にいます（*ネヘミヤ記* 12:21）。彼の一族は[[Yedaʿyah-dernier-des-vingt-deux-chefs|二人目のYədaʿyāh（イェ˘ダʿァヤー）]]の一族で、帰還の一覧でもすでに最後でした（*ネヘミヤ記* 12:7）。つまり一世代たっても、順序はほとんど動いていません。[[Netanʾel-musicien-à-la-fête-du-mur|別のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]が、城壁を祝う日に楽を奏でます（*ネヘミヤ記* 12:36）。それが彼だと示すものは何もありません。
+NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は、[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代の**kohănīm**（コハ˘ニーㇺ）の長の一覧の、いちばん最後にいます（*ネヘミヤ記* 12:21）。彼の一族は[[Yedaʿyah-dernier-des-vingt-deux-chefs|二人目のYədaʿYāh（イェ˘ダʿァヤー）]]の一族で、帰還の一覧でもすでに最後でした（*ネヘミヤ記* 12:7）。つまり一世代たっても、順序はほとんど動いていません。[[Netanʾel-musicien-à-la-fête-du-mur|別のNəthanʾÉl（ネ˘サ゚ンエーㇽ゚）]]が、城壁を祝う日に楽を奏でます（*ネヘミヤ記* 12:36）。それが彼だと示すものは何もありません。
 
 ## 同じ名の人
 
 ほかに10人がこの名を持っています。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のQānāh（ʿカーナー）のNəthanʾÉl（ネ˘サ゚ンエーㇽ゚）]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yishay（イィシャィ）の息子]]
@@ -30,7 +30,7 @@ NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）は、[[Yoyaqim|Yōyāqīm]]（ヨ�
 - [[Netanʾel-kohen-de-la-famille-de-Pashḥur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Pashḥūř（パㇱʿフーㇽ）の一族のkohén（コヘーン）]]
 - [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
 - [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記ShəmaʿYāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

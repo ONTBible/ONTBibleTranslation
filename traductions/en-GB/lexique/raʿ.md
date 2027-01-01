@@ -33,6 +33,10 @@ The tree in the garden is the tree of the **daʿath** of **tōv** and **řaʿ** 
 
 Later, King [[Shelomoh|Shəlomoh]] will ask **YHWH** to know how to “*tell* **tōv** *from* **řaʿ**”, so that he can judge his people (1 Kings 3:9). He does not take it. He asks.
 
+## The plural
+
+In the plural: **řāʿīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex. The word and the feminine *řāʿāh*, “misfortune, misdeed”, together make 664 occurrences there.

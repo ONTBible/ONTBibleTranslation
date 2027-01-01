@@ -12,7 +12,7 @@
 
 ## **Shém** — השם
 
-השם (*ʿAnthothiyyāh* / עַנְתֹתִיָּה): לא ידוע בדיוק מה פירושו. הוא דומה לשמה של עיר, [[ʿAnatot|ענתות]].
+השם (*ʿAnthothiyyāh* / עַנְתֹתִיָּה): אולי פירושו "זה מ[[ʿAnatot|ענתות]]", שהיא עיר. הדבר אינו ודאי.
 
 ## שמה של עיר בבנימין?
 
@@ -29,6 +29,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך עַנְתֹתִיָּה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 6070.
+- [ג'יימס אור (עורך), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, בערך "Anthothijah": "השייך לענתות", ואחריו סימן שאלה.
 
 ## Source
 

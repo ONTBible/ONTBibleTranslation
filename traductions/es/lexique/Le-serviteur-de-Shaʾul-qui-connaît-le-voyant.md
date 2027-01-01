@@ -26,7 +26,7 @@ El siervo tiene todavía una respuesta: «*Hay en mi mano un cuarto de shèqèl 
 
 Al día siguiente, al alba, bajan hacia la salida de la ciudad. [[Shemuʾel|ShəmūʾÉl]] pide a [[Shaʾul-fils-de-Qish|Shāʾūl]]: «*Di al siervo que pase delante de nosotros*» (*1 Samuel* 9:27). Él pasa delante. Detrás de él, [[Shemuʾel|ShəmūʾÉl]] derrama el aceite sobre la cabeza de [[Shaʾul-fils-de-Qish|Shāʾūl]]. El siervo no ve, pues, lo que él ha hecho posible.
 
-A la vuelta, un tío les pregunta a los dos. Es [[Shaʾul-fils-de-Qish|Shāʾūl]] quien responde. Habla de las asnas, y calla lo de la realeza (*1 Samuel* 10:14-16). El texto no dice si el siervo supo algún día el resto. No vuelve a aparecer.
+A la vuelta, [[L-oncle-de-Shaʾul|un tío]] les pregunta a los dos. Es [[Shaʾul-fils-de-Qish|Shāʾūl]] quien responde. Habla de las asnas, y calla lo de la realeza (*1 Samuel* 10:14-16). El texto no dice si el siervo supo algún día el resto. No vuelve a aparecer.
 
 ## Cómo lo sabemos
 

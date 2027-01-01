@@ -17,7 +17,7 @@ Giloh ist eine Stadt im Bergland von [[Yehudah|Yəhūdāh]] (*Josua* 15:51). Man
 
 [[ʾAvshalom|ʾAvshālōm]] bereitet seinen Aufstand gegen [[Dawid|Dāwid]] vor, seinen Vater. Er lässt [[ʾAḥitofel|ʾĂḥīthofèl]] „*aus seiner Stadt, aus Giloh*“, holen (*2. Samuel* 15:12). Der Ratgeber wechselt die Seite.
 
-Doch eines Tages hört man nicht auf seinen Rat. Er sattelt seinen Esel und kehrt nach Hause zurück. Er regelt die Angelegenheiten seines Hauses, und er erhängt sich. ==Man begräbt ihn im Grab seines Vaters== (*2. Samuel* 17:23).
+Doch eines Tages hört man nicht auf seinen Rat. Er sattelt seinen Esel und kehrt nach Hause zurück. Er gibt seinem Haus seine Anweisungen, und er erhängt sich. ==Man begräbt ihn im Grab [[Le-pere-d-ʾAḥitofel|seines Vaters]]== (*2. Samuel* 17:23).
 
 ## Wo sie zu finden ist
 

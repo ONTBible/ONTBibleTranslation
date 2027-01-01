@@ -15,7 +15,7 @@
 
 ## Ein Name, befleckt mit Blut, dann voller Korn
 
-[[Hosheaʿ|Hōshéaʿ]] hat einen ersten Sohn, und **YHWH** wählt dessen Namen. In [[Yizreʿeʾl|YizřəʿÈʾl]] hatte der Befehlshaber [[Yehuʾ|Yéhūʾ]] das ganze Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] getötet (*2. Könige* 10:11). Dieses Blut wird von seinen Nachkommen gefordert werden, die noch herrschen (*Hosea* 1:4). Das Kind trägt den Namen des Ortes.
+[[Hosheaʿ|Hōshéaʿ]] hat einen ersten Sohn, und **YHWH** wählt dessen Namen. In [[Yizreʿeʾl|YizřəʿÈʾl]] hatte der Befehlshaber [[Yehuʾ|Yéhūʾ]] alle getötet, die dort vom Haus des **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] noch übrig waren (*2. Könige* 10:11). Dieses Blut wird von seinen Nachkommen gefordert werden, die noch herrschen (*Hosea* 1:4). Das Kind trägt den Namen des Ortes.
 
 Weiter hinten findet derselbe Name zu seiner Bedeutung zurück, der Aussaat. Die Erde wird dem Korn, dem Wein und dem Öl antworten, „*und sie werden YizřəʿÈʾl antworten*“. Dann verspricht **YHWH**: „*Ich werde sie für mich im Land aussäen*“ (*Hosea* 2:24-25, in anderen Bibeln 2:22-23).
 

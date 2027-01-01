@@ -13,9 +13,9 @@
 
 ## La mano del hilo rojo
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] espera gemelos. El padre es [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su suegro. Durante el parto, uno de los dos saca una mano. La partera le ata un hilo rojo: «*Este ha salido el primero*» (*Génesis* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] espera gemelos. El padre es [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], su suegro. Durante el parto, uno de los dos saca una mano. [[L-accoucheuse-de-Tamar|La partera]] le ata un hilo rojo: «*Este ha salido el primero*» (*Génesis* 38:28).
 
-Pero el niño retira la mano, y es su hermano quien sale. La partera exclama: «*¡Qué brecha te has abierto!*» (*Génesis* 38:29). ==Por eso lo llaman Pèřèts, Brecha.== El niño del hilo rojo llega después, y lo llaman [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+Pero el niño retira la mano, y es su hermano quien sale. La partera exclama, o quizá [[Tamar-belle-fille-de-Yehudah|Tāmāř]], porque el hebreo dice solo «ella»: «*¡Qué brecha te has abierto!*» (*Génesis* 38:29). ==Por eso lo llaman Pèřèts, Brecha.== El niño del hilo rojo llega después, y lo llaman [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 Ya había habido en la familia un nacimiento de gemelos disputado: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], el padre de [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], había nacido agarrando el talón de su hermano.
 

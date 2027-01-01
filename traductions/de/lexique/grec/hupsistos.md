@@ -16,7 +16,7 @@ Darüber gibt es nichts mehr: (*hupsistos* / ὕψιστος) ist die höchste S
 
 ### Der hebräische Name
 
-In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an 24 von 32 verglichenen Stellen (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Und aus diesem hebräischen Wort wird immer dieses griechische==, jedenfalls an den verglichenen Stellen. [[Malki-tsedeq|Malkī-Tsèdèq]] ist „**kohén** für **ʾÉl** *ʿÈlyōn*“ (*Genesis* 14:18). Der Brief an die Hebräer sagt es auf Griechisch: „**kohén** von **ʾĔlohīm**, *dem* hupsistou“ (*Hebräer* 7:1).
+In der Septuaginta, der griechischen Übersetzung der hebräischen Bibel, steht an 24 von 32 verglichenen Stellen (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Und aus diesem hebräischen Wort wird immer dieses griechische==, jedenfalls an den verglichenen Stellen. [[Malki-tsedeq|Malkī-Tsèdèq]] ist „**kohén** für **ʾÉl ʿÈlyōn**“ (*Genesis* 14:18). Der Brief an die Hebräer sagt es auf Griechisch: „**kohén** von **ʾĔlohīm**, *dem* hupsistou“ (*Hebräer* 7:1).
 
 ### Wer so spricht
 

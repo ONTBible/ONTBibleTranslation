@@ -16,7 +16,7 @@
 
 MattithYāh（マッティㇲ゚ヤー）は[[ʿAmos-fils-de-Naḥum|ʿĀmōs]]（ʿアーモーㇲ）の息子で、一覧の二人目の[[Yosef-fils-de-Mattityah|Yōséf]]（ヨーセーㇷ）の父です（*ルカ福音書* 3:24-25）。[[Miryam-mère-de-Yeshuaʿ|Miřyām]]（ミㇽヤーㇺ）の夫[[Yosef-epoux-de-Miryam|Yōséf]]（ヨーセーㇷ）からさかのぼると、八番目に置かれています。
 
-次の節に、[[Mattityah-fils-de-Shimʿi|二人目のMattithyāh（マッティㇲ゚ヤー）]]がいます。この人の祖先です。二人を分けるのは、父の名だけです。
+次の節に、[[Mattityah-fils-de-Shimʿi|二人目のMattithYāh（マッティㇲ゚ヤー）]]がいます。この人の祖先です。二人を分けるのは、父の名だけです。
 
 ## ギリシア語で
 
@@ -24,7 +24,7 @@ MattithYāh（マッティㇲ゚ヤー）は[[ʿAmos-fils-de-Naḥum|ʿĀmōs]]�
 
 *ルカ福音書*は、彼を(*Mattathias* / Ματταθίας)と呼びます。ヘブライ語の*-yāh*は*-ias*になりました。形の変わる語尾で、一覧の中では*Mattathiou*、「Mattathiasの」と書かれています。一つ目の*i*は*a*になりました。
 
-同じ一覧は、[[Mattityah-fils-de-Shimʿi|Shimʿī（シㇺʿイー）の息子Mattithyāh（マッティㇲ゚ヤー）]]にも同じ名を与えています。
+同じ一覧は、[[Mattityah-fils-de-Shimʿi|Shimʿī（シㇺʿイー）の息子MattithYāh（マッティㇲ゚ヤー）]]にも同じ名を与えています。
 
 ## あわせて読む
 

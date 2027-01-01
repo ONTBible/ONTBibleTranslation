@@ -25,7 +25,7 @@ Auch ein Stoff kann so sein. Der Mantel des Hohen **kohén** ist **kālīl** aus
 Drei Texte nennen eine Schönheit **kālīl**, und alle drei nehmen kein gutes Ende.
 
 - [[Yerushalayim|Yəřūshālayim]] hatte einen **shém** unter den **gōyim** wegen ihrer Schönheit, „*denn sie war* **kālīl**“ (Ezechiel 16:14). Der Rest des Kapitels erzählt ihren Fall.
-- [[Tsor|Tsoř]], die große Hafenstadt, rühmt sich, makellos schön zu sein (Ezechiel 27:3). Mit demselben Wort singt man dann ein Klagelied über ihren König (Ezechiel 28:12).
+- [[Tsor|Tsoř]], die große Hafenstadt, rühmt sich, makellos schön zu sein (Ezechiel 27:3). Mit demselben Wort singt man dann ein Klagelied über [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|ihren König]] (Ezechiel 28:12).
 - Und schließlich liegt [[Yerushalayim|Yəřūshālayim]] in Trümmern. Die Leute, die vorübergehen, pfeifen und fragen: „*Ist das die Stadt, die man* **kālīl** *an Schönheit nannte?*“ (Klagelieder 2:15).
 
 ## Die Stadt, die in Rauch aufgeht

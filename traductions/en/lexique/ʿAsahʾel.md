@@ -25,7 +25,7 @@ Near the pool of [[Givʿōn]], the battle turns against [[ʾAvner|ʾAvnéř]], t
 
 [[ʾAvner|ʾAvnéř]] strikes him with the back end of his spear, in the belly, and the spear comes out through his back. He falls there, and dies on the spot. “*And all who came to the place where ʿĂsāhʾÉl had fallen and died would stop*” (*2 Samuel* 2:23). The story ==makes everyone stop at this place==, and the reader with them.
 
-He is carried to his father's tomb, in [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). His death sets the course for what follows: [[Yoʾav|Yōʾāv]] will kill [[ʾAvner|ʾAvnéř]] “*for the blood of ʿĂsāhʾÉl his brother*” (*2 Samuel* 3:27), and the **mèlèkh** will have to bear it.
+He is carried to [[Le-pere-de-Yoʾav|his father]]'s tomb, in [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). His death sets the course for what follows: [[Yoʾav|Yōʾāv]] will kill [[ʾAvner|ʾAvnéř]] “*for the blood of ʿĂsāhʾÉl his brother*” (*2 Samuel* 3:27), and the **mèlèkh** will have to bear it.
 
 The lists keep him after his death. He is named at the head of the Thirty, the heroes of [[Dawid|Dāwid]] (*2 Samuel* 23:24). And *1 Chronicles* 27:7 entrusts him with the army of the fourth month, “*and [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh]] his son after him*”. Yet he had died at the very beginning of the reign: it has been thought that the list keeps his name to honor him.
 

@@ -2,6 +2,8 @@
 
 ## 读音
 
+现存最古老的抄本写作 ==авонѣ==（*avoně*）。
+
 *jo-a-von*——文本没有说重音在哪个音节。
 
 - *v*：上齿轻碰下唇，声带振动，像英语 very 的 *v*；普通话里没有这个音。在希伯来文里，它和 *b* 是同一个字母 ב，只是少了中间的点。
@@ -21,7 +23,7 @@
 
 1918 年翻译这本书的两位学者认为，这几行是后来加上去的，而且觉得非常难懂。别的译者保留了它们。ONT 也保留，并且先告诉你。
 
-名字在各份抄本里也不一样：*Joavon*（约娅沃恩）、*Joauv*、*Joav*、*Jav*。==没有人知道它是什么意思。==
+名字在各份抄本里也不一样。最古老的一份写作 авонѣ（*avoně*），沃洛科拉姆斯克抄本写作 иѡаувоу（*iōauvu*）。译者们还记下了 *Joavon*（约娅沃恩）、*Joauv*、*Joav* 和 *Jav*。==没有人知道它是什么意思。==
 
 ## 成为神以前的那棵树
 
@@ -37,6 +39,7 @@
 
 ## 我们从哪里知道
 
+- [N. Tikhonravov，*Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb)，第 1 卷，1863 年，第 36 页和第 58 页。这是教会斯拉夫语文本的刊印本，依据两份抄本：十四世纪的西尔韦斯特文集，和十五世纪的一份沃洛科拉姆斯克抄本。ONT 已把它转录下来。
 - [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 6 章。他把名字写成 *Yoavon*，说这个神是用银子打的，并且保留了讲树的那一段。
 - [G. H. Box、J. I. Landsman，*The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)，1918 年，第 41 页和注释。这里有名字的四种写法、最古老抄本缺少的那一段，以及两位译者的看法。
 

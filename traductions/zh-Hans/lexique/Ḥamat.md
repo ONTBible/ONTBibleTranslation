@@ -29,7 +29,7 @@
 
 ## 在 Řivlāh（哩弗拉¯°）的日子
 
-[[Rivlah|Řivlāh]]（哩弗拉¯°）“*在 Ḥămāth（海˘玛¯思）地*”。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）两次在那里受审判。[[Nekho|Pařʿoh Nəkhō]]（帕尔俄°·讷霍¯）在那里把 **mèlèkh**（麦列赫） [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）锁了起来（*列王纪下* 23:33）。后来 [[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）把 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的首领们带到那里，他们就被处死了（*列王纪下* 25:20-21）。
+[[Rivlah|Řivlāh]]（哩弗拉¯°）“*在 Ḥămāth（海˘玛¯思）地*”。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）三次在那里受审判。[[Nekho|Pařʿoh Nəkhō]]（帕尔俄°·讷霍¯）在那里把 **mèlèkh**（麦列赫） [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]]（耶荷¯阿¯海¯兹）锁了起来（*列王纪下* 23:33）。[[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]]（齐德季伊雅¯胡¯）被带到那里，到 [[Bavel|Bāvèl]]（巴¯苇勒）的 **mèlèkh**（麦列赫）面前，受了判决（*列王纪下* 25:6）。后来 [[Nevuzarʾadan|Nəvūzařʾădān]]（讷武¯扎尔阿˘达¯恩）把 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的首领们带到那里，他们就被处死了（*列王纪下* 25:20-21）。
 
 **YHWH** 要从许多地方把属于他的人带回来，[[Yeshaʿyahu|YəshaʿYāhū]]（耶沙鄂雅¯胡¯）列举这些地方时，也提到了它（*以赛亚书* 11:11）。
 

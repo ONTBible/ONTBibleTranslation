@@ -30,7 +30,7 @@ Much later, [[Kefaʾ|Kéfāʾ]] raises up [[Aineas]], a man who has been bedridd
 
 ## Other Shāřōns
 
-The book of *Chronicles* names a Shāřōn where the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] lives (*1 Chronicles* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] lives east of the [[Yarden|Yařdén]]: so this would be another place. And one of the kings defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is “*the king of the Shāřōn*”, or the king of a town called Lashāřōn (*Joshua* 12:18). The text can be read both ways.
+The book of *Chronicles* names a Shāřōn where the tribe of [[Gad-fils-de-Yaʿaqov|Gād]] lives (*1 Chronicles* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] lives east of the [[Yarden|Yařdén]]: so this would be another place. And [[Le-roi-du-Sharon|one of the kings]] defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] is “*the king of the Shāřōn*”, or the king of a town called Lashāřōn (*Joshua* 12:18). The text can be read both ways.
 
 ## In Greek
 

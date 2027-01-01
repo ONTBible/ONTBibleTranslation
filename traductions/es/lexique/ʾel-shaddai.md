@@ -14,7 +14,7 @@ Un hombre de noventa y nueve años. Su **ʾishshāh** no le ha dado hijos. Hace 
 
 Quédate con el momento más que con la etimología. El momento es seguro; la etimología, no. Los estudiosos dudan desde hace mucho, y estas son las pistas más seguidas.
 
-- *Shādad*, un verbo que dice la violencia que arrasa. Los **nəvīʾīm** juegan con ese parecido: el día de **YHWH** viene «*como una devastación de Shadday*», *shod mi-Shadday* (*Joel* 1:15, y lo mismo *Isaías* 13:6). Pero un juego de sonidos no es un origen.
+- *Shādad*, un verbo que dice la violencia que arrasa. Los **nəvīʾīm** juegan con ese parecido: el día de **YHWH** viene «*como una devastación de* **Shadday**», *shod mi-Shadday* (*Joel* 1:15, y lo mismo *Isaías* 13:6). Pero un juego de sonidos no es un origen.
 - El acadio *šadû*, la montaña, lo que está por encima y no se mueve.
 - Una lectura de los rabinos, *shè-day*: ==el que basta==, o el que dice «¡basta!». El Talmud cuenta que el mundo, recién creado, se extendía sin fin, hasta que él le dijo *day*, «basta».
 
@@ -26,7 +26,7 @@ Lo seguro es ==dónde aparece el nombre==. Llega cuando se cumple lo que ya nadi
 
 El *Génesis* dice **ʾÉl Shadday** cinco veces. Cuatro hablan de una descendencia que se multiplica. En la quinta, un padre deja ir a su último hijo, y ya no le queda más que este nombre para pedir por él (*Génesis* 43:14). Cada vez, los hombres no encuentran salida, y el nombre entra.
 
-El propio **YHWH** se lo dice a [[Mosheh|Moshèh]]: bajo ese nombre se dejó ver por [[ʾAvraham|ʾAvřāhām]], por [[Yitsḥaq|Yitsḥāq]] y por [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Éxodo* 6:3). ==Es el nombre del tiempo de los padres.== En otros libros se encuentra sobre todo *Shadday* a secas, y el de *ʾIyyōv* es el que más lo emplea: treinta y una veces de cuarenta y ocho.
+El propio **YHWH** se lo dice a [[Mosheh|Moshèh]]: bajo ese nombre se dejó ver por [[ʾAvraham|ʾAvřāhām]], por [[Yitsḥaq|Yitsḥāq]] y por [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] (*Éxodo* 6:3). ==Es el nombre del tiempo de los padres.== En otros libros se encuentra sobre todo **Shadday** a secas, y el de *ʾIyyōv* es el que más lo emplea: treinta y una veces de cuarenta y ocho.
 
 ## El que basta
 
@@ -38,7 +38,7 @@ El nombre funciona como los demás que se forman con *ʾÉl*. **ʾÉl ʿÈlyōn*
 
 ## Un nombre que otros conocían
 
-En Deir ʿAlla, al oriente del [[Yarden|Yařdén]], se encontró un texto pintado sobre yeso, de hacia el año 800 antes de nuestra era. Cuenta la visión de [[Bilʿam|Bilʿām]], el vidente del libro de los *Números*. En él, unos «dioses Shadday» se reúnen en consejo y quieren cerrar el cielo. Y también en boca de [[Bilʿam|Bilʿām]] pone la *Tōřāh* el nombre *Shadday* solo (*Números* 24:4 y 16). ==La palabra vivía, pues, también fuera del corpus==, y en plural. El corpus se la da a uno solo.
+En Deir ʿAlla, al oriente del [[Yarden|Yařdén]], se encontró un texto pintado sobre yeso, de hacia el año 800 antes de nuestra era. Cuenta la visión de [[Bilʿam|Bilʿām]], el vidente del libro de los *Números*. En él, unos «dioses **Shadday**» se reúnen en consejo y quieren cerrar el cielo. Y también en boca de [[Bilʿam|Bilʿām]] pone la *Tōřāh* el nombre **Shadday** solo (*Números* 24:4 y 16). ==La palabra vivía, pues, también fuera del corpus==, y en plural. El corpus se la da a uno solo.
 
 ## Por qué se queda en hebreo
 
@@ -46,7 +46,7 @@ Muchas Biblias en español dicen «el Dios Todopoderoso». La palabra viene del 
 
 ## Cómo lo sabemos
 
-- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. *Shadday* aparece allí 48 veces, 31 de ellas en *Job*.
+- ==El texto hebreo== del códice de Leningrado, hacia el año 1008. **Shadday** aparece allí 48 veces, 31 de ellas en *Job*.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada שַׁדַּי. Consideran dudosa la etimología, pasan revista a las propuestas y señalan lo que hacen el griego y el latín.
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), volumen 17, Š, parte 1, páginas 49 y siguientes, para *šadû*, «montaña».
 - [Talmud de Babilonia, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a). Resh Laqish explica allí el nombre por «basta».

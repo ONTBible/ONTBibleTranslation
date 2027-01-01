@@ -17,7 +17,7 @@
 
 Two kings are marching on [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]], and [[Peqaḥ|Pèqaḥ]], **mèlèkh** of [[Yisraʾel|YisřāʾÉl]] (*Isaiah* 7:1). The **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] is afraid, and all his people tremble with him “*like the trees of the forest before the wind*” (*Isaiah* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] offers him a sign. [[ʾAḥaz|ʾĀḥāz]] refuses to ask for one.
 
-The sign comes all the same: “*Look, the young woman is pregnant, she gives birth to a son, and she calls him ʿImmānū-ʾÉl*” (*Isaiah* 7:14). Before this boy knows how to reject the **řaʿ** and choose the **tōv**, the land of the two kings who frighten [[ʾAḥaz|ʾĀḥāz]] will be abandoned (*Isaiah* 7:16).
+The sign comes all the same: “*Look,* [[La-ʿalmah-de-Yeshaʿyahu|the young woman]] *is pregnant, she gives birth to a son, and she calls him ʿImmānū-ʾÉl*” (*Isaiah* 7:14). Before this boy knows how to reject the **řaʿ** and choose the **tōv**, the land of the two kings who frighten [[ʾAḥaz|ʾĀḥāz]] will be abandoned (*Isaiah* 7:16).
 
 ## The name cried out
 

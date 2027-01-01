@@ -2,7 +2,7 @@
 
 ## Two women before the king
 
-Two prostitutes come before King [[Shelomoh|Shəlomoh]]. They live in the same house. Each has had a son, three days apart. One of the two is dead. The text gives no names, neither for the mothers nor for the children.
+Two prostitutes come before King [[Shelomoh|Shəlomoh]]. They live in the same house. Each has had a son, one on the third day after the other. [[L-enfant-mort-dans-la-nuit|One of the two]] is dead. The text gives no names, neither for the mothers nor for the children.
 
 One of them tells her story. In the night, the other lay down on her child, and he died. She got up and exchanged the babies. “*In the morning, I got up to nurse my son, and behold, he was dead. I looked at him closely: it was not the son I had brought into the world*” (*1 Kings* 3:21).
 
@@ -10,7 +10,7 @@ One of them tells her story. In the night, the other lay down on her child, and 
 
 ## The sword
 
-The king has a sword brought: “*Cut the living child in two*” (*1 Kings* 3:25), one half for each.
+The king has a sword brought: “*Cut* [[L-enfant-vivant-que-deux-femmes-reclament|the living child]] *in two*” (*1 Kings* 3:25), one half for each.
 
 Only then is she recognized. “*Her insides were burning for her son*” (*1 Kings* 3:26). She says: “*I beg you, my lord, give her the living child, do not put him to death!*” ==She would rather lose him than see him killed.==
 

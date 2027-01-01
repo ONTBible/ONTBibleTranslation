@@ -22,7 +22,7 @@
 
 Die Eltern: [[ʾAshḥur|ʾAshḥūř]], der Vater, und [[Naʿarah|Naʿăřāh]], die Mutter.
 
-Die Brüder: [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] und [[Qots|Qōts]].
+Die Brüder: [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] und [[ʾEtnan|ʾÈthnan]]; vielleicht auch [[Qots|Qōts]].
 
 ## Woher wir das wissen
 

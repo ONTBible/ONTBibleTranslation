@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*NəmūʾÉl* / נְמוּאֵל). We do not know what this name means.
+(*NəmūʾÉl* / נְמוּאֵל). The end of the name is **ʾÉl**, God. We do not know what the beginning means. The eldest son of [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] also bears this name, and two other lists call him [[Yemuʾel|YəmūʾÉl]]: from one form to the other, only the first letter changes.
 
 ## The brother we do not see
 
@@ -28,6 +28,7 @@ Brothers: [[Datan|Dāthān]] and [[ʾAviram-fils-de-ʾEliʾav|ʾĂvīřām]].
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under נְמוּאֵל.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Nemuel”, for the link between the two names.
 
 ## Source
 

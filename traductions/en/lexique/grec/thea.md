@@ -8,7 +8,7 @@
 
 ## What the word says
 
-In [[Efesos]], a silversmith is worried. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes temples out of silver, and [[Shaʾul-de-Tarsos|Shāʾūl]] says that **ʾĕlohīm** made by hand are no such thing. The silversmith warns the others in his trade: their business is in danger, and with it “*the temple of the great* theas [[Artemis|Artémis]]” (*Acts of the Apostles* 19:27).
+In [[Efesos]], a silversmith is worried. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes temples out of silver, and [[Shaʾul-de-Tarsos|Shāʾūl]] says that **ʾĕlohīm** made by hand are no such thing. The silversmith warns the others in his trade: their business is in danger, and with it “*the temple of the great* theas [[Artemis|Artemis]]” (*Acts of the Apostles* 19:27).
 
 (*thea* / θεά) is the goddess, the feminine of *theos*. This is the only use here.
 

@@ -10,7 +10,7 @@ She does not reproach him at all. She answers: “*May my son be blessed by **YH
 
 He gives everything back to her. She then declares that she is setting this silver apart for **YHWH**, for the benefit of her son, “*to make a carved image and an image of cast metal*” (*Judges* 17:3). Now the ten words given to [[Mosheh|Moshèh]] forbid making a carved image for oneself (*Exodus* 20:4). She does not seem to see any difficulty.
 
-She takes two hundred pieces and carries them to the metalworker. Of the nine hundred others, we know nothing. The statue is placed in the house of [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Judges* 17:4). He adds other objects to it and installs one of his sons there as **kohén**. The mother is not mentioned again.
+She takes two hundred pieces and carries them to the [[L-orfevre-de-la-mere-de-Mikhah|metalworker]]. Of the nine hundred others, we know nothing. The statue is placed in the house of [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Judges* 17:4). He adds other objects to it and installs [[Le-fils-de-Mikhah-fait-kohen|one of his sons]] there as **kohén**. The mother is not mentioned again.
 
 ## How we know this
 

@@ -26,7 +26,7 @@ Al marcharse, se lleva a [[Lōt]]. Es ese detalle, y ninguna otra cosa, lo que h
 
 Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y el rey de [[Bèlaʿ]].
+Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y [[Le-roi-de-Belaʿ|el rey]] de [[Bèlaʿ]].
 
 Las ciudades que dominaba: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] y [[Bèlaʿ]].
 

@@ -10,11 +10,11 @@
 
 ## Der **Shém**
 
-(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). Der Name bedeutet „mein Verwandter ist Shadday“. Shadday ist einer der Namen Gottes.
+(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). Der Name bedeutet „mein Verwandter ist **Shadday**“. **Shadday** ist einer der Namen Gottes.
 
 ## Der Name, den die Väter kannten
 
-Im Gespräch mit [[Mosheh|Moshèh]] sagt **YHWH**, dass er sich [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] unter dem Namen **ʾÉl** Shadday gezeigt hat (*Exodus* 6:3). ʿAmmīshaddāy ist zu der Zeit geboren, als das Volk noch in [[Mitsrayim|Mitsřayim]] lebte. Seine Familie kannte diesen Namen, denn sie hat ihn einem Kind gegeben.
+Im Gespräch mit [[Mosheh|Moshèh]] sagt **YHWH**, dass er sich [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] unter dem Namen **ʾÉl Shadday** gezeigt hat (*Exodus* 6:3). ʿAmmīshaddāy ist zu der Zeit geboren, als das Volk noch in [[Mitsrayim|Mitsřayim]] lebte. Seine Familie kannte diesen Namen, denn sie hat ihn einem Kind gegeben.
 
 Der Anfang, *ʿammī*, nennt die Verwandtschaft. Gott „meinen Verwandten“ zu nennen heißt, ihn zur Familie zu zählen. Zwei andere Väter derselben Liste haben einen Namen, der so beginnt: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]] und [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]].
 

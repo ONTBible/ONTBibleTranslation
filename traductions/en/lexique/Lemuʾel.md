@@ -14,7 +14,7 @@
 
 ## What his mother teaches him
 
-LəmūʾÉl is **mèlèkh**. Yet the words that bear his name come from his mother: she “*instructed him*” (*Proverbs* 31:1). Of what country is he king? The word *massāʾ*, written just after, is perhaps a tribe of Arabia. It can also simply mean “word spoken”.
+LəmūʾÉl is **mèlèkh**. Yet the words that bear his name come from [[La-mere-de-Lemuʾel|his mother]]: she “*instructed him*” (*Proverbs* 31:1). Of what country is he king? The word *massāʾ*, written just after, is perhaps a tribe of Arabia. It can also simply mean “word spoken”.
 
 She advises him against wine. A king who drinks forgets the law and twists the rights of the unfortunate (*Proverbs* 31:4-5). Above all, she tells him what his voice is for: “*Open your mouth for the mute*” (*Proverbs* 31:8).
 

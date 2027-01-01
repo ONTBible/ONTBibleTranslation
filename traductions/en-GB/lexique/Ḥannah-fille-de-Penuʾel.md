@@ -14,7 +14,7 @@
 
 ## In the Temple
 
-She appears in the *bəsōřāh* of [[Loukas|Lūqās]]. Daughter of [[Penuʾel|PənūʾÉl]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], she lived seven years with her husband, then remained a widow. The text says that she is eighty-four years old — or that she has been a widow for eighty-four years: ==the Greek allows both==, and the ONT does not decide (*Luke* 2:36-37). It says that she is ==far along in many days==, almost the words that *Luke* 1:7 uses for [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] and [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
+She appears in the *bəsōřāh* of [[Loukas|Lūqās]]. Daughter of [[Penuʾel|PənūʾÉl]], of the tribe of [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], she lived seven years with [[Le-mari-de-Ḥannah-fille-de-Penuʾel|her husband]], then remained a widow. The text says that she is eighty-four years old — or that she has been a widow for eighty-four years: ==the Greek allows both==, and the ONT does not decide (*Luke* 2:36-37). It says that she is ==far along in many days==, almost the words that *Luke* 1:7 uses for [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] and [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 She no longer leaves the house of **YHWH**, fasting and praying night and day. She comes up at the very hour when a child forty days old is being presented there (*Luke* 2:22; *Leviticus* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She gives praise, and she speaks of him to all those who are waiting for the deliverance of [[Yerushalayim|Yəřūshālayim]] (*Luke* 2:38). [[Loukas|Lūqās]] gives her the title (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — the feminine of **nāvīʾ**.
 

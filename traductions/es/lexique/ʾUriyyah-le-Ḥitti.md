@@ -16,7 +16,7 @@
 
 ## Llamado de vuelta desde el asedio
 
-El ejército de [[Dawid|Dāwid]] asedia [[Rabbah|Řabbāh]], la ciudad de los hijos de [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh está en el combate. [[Dawid|Dāwid]], en cambio, se ha quedado en [[Yerushalayim|Yəřūshālayim]]. Se ha acostado con [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiYYāh, y ella espera un hijo.
+El ejército de [[Dawid|Dāwid]] asedia [[Rabbah|Řabbāh]], la ciudad de los hijos de [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh está en el combate. [[Dawid|Dāwid]], en cambio, se ha quedado en [[Yerushalayim|Yəřūshālayim]]. Se ha acostado con [[Bat-Shevaʿ|Bath-Shèvaʿ]], la **ʾishshāh** de ʾŪřiYYāh, y ella espera [[Le-premier-fils-de-Bat-Shevaʿ|un hijo]].
 
 [[Dawid|Dāwid]] hace volver a ʾŪřiYYāh. Le pide noticias de la guerra, y luego le dice que baje a su casa y se lave los pies. Si duerme en su casa, creerán que el niño es de él.
 
@@ -34,7 +34,7 @@ Por la mañana, [[Dawid|Dāwid]] escribe a [[Yoʾav|Yōʾāv]], el comandante de
 
 [[Yoʾav|Yōʾāv]] lo envía allí donde los defensores son los mejores. Los hombres de la ciudad salen. Caen soldados de [[Dawid|Dāwid]], «*y ʾŪřiYYāh el [[Ḥitti|Ḥittī]] murió también*» (*2 Samuel* 11:17).
 
-Un mensajero trae la noticia. [[Dawid|Dāwid]] manda decir a [[Yoʾav|Yōʾāv]] que no se inquiete, porque la espada devora unas veces a uno y otras veces a otro. [[Bat-Shevaʿ|Bath-Shèvaʿ]] llora a su marido. Terminado el duelo, [[Dawid|Dāwid]] la toma en su casa.
+[[Le-messager-de-Yoʾav-vers-Dawid|Un mensajero]] trae la noticia. [[Dawid|Dāwid]] manda decir a [[Yoʾav|Yōʾāv]] que no se inquiete, porque la espada devora unas veces a uno y otras veces a otro. [[Bat-Shevaʿ|Bath-Shèvaʿ]] llora a su marido. Terminado el duelo, [[Dawid|Dāwid]] la toma en su casa.
 
 ## Su nombre queda
 

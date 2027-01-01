@@ -35,7 +35,7 @@ Das Haus: [[Nevukhadnettsar|Nəvūkhadnètstsař]], der Vater.
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort achtmal.
+- ==Der Text== des Codex Leningradensis, um das Jahr 1008: auf Aramäisch in *Daniel* 5 und 7, auf Hebräisch in *Daniel* 8. Der Name dieser Person steht dort achtmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort בֵּלְשַׁאצַּר.
 - [„Belshazzar“, *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html): was die Tafeln von Bāvèl über ihn sagen.
 

@@ -16,7 +16,7 @@
 
 ʿĂzařYāh（ʿア˘ザㇽヤー）は[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の少年です。王[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）は[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）を取り、良い家の若者たちを連れて行かせました。三年のあいだ仕込まれ、それから宮殿に仕えるのです。
 
-四人の友です。[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、[[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、そしてʿĂzařyāh（ʿア˘ザㇽヤー）です（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařYāh（ʿア˘ザㇽヤー）の名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
+四人の友です。[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、[[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh]]（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、そしてʿĂzařYāh（ʿア˘ザㇽヤー）です（*ダニエル書* 1:6）。しもべたちの長は、まず彼らの名を取りかえます。ʿĂzařYāh（ʿア˘ザㇽヤー）の名は**YHWH**のことを言っていました。新しい名は、もうそれを言いません（*ダニエル書* 1:7）。
 
 ## 命を救うための一晩
 

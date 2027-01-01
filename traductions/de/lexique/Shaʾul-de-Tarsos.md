@@ -20,7 +20,7 @@ Die Buchstaben שאול sind ohne ihre Vokale auch die des **Shəʾōl**. Nur di
 
 ## Der Mann aus Tarsos
 
-Er wird in [[Tarsos|Tarsos]] (Tarsus) geboren, in [[Kilikia|Kilikia]] (Kilikien), und wächst in [[Yerushalayim|Yəřūshālayim]] auf, „*zu den Füßen von* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]“ (*Apostelgeschichte* 22:3). Als man ihn im Tempel verhaftet, sagt er, woher er kommt: „*Ich bin ein* yəhūdī, *aus* [[Tarsos]] *in* [[Kilikia]], *Bürger einer Stadt, die nicht ohne Ruf ist*“ (*Apostelgeschichte* 21:39).
+Er wird in [[Tarsos|Tarsos]] (Tarsus) geboren, in [[Kilikia|Kilikia]] (Kilikien), und wächst in [[Yerushalayim|Yəřūshālayim]] auf, „*zu den Füßen von* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]“ (*Apostelgeschichte* 22:3). Als man ihn beim Tempel verhaftet, sagt er, woher er kommt: „*Ich bin ein* yəhūdī, *aus* [[Tarsos]] *in* [[Kilikia]], *Bürger einer Stadt, die nicht ohne Ruf ist*“ (*Apostelgeschichte* 21:39).
 
 Die Erzählung lässt ihn schweigend auftreten. Männer steinigen [[Stefanos|Stefanos]] (Stephanus) außerhalb der Stadt, und die Zeugen legen ihre Kleider ab „*zu den Füßen eines jungen Mannes namens* Saulos“ (*Apostelgeschichte* 7:58). Dann geht er in die Häuser und schleppt die vom **qāhāl** heraus, Männer und Frauen (*Apostelgeschichte* 8:3).
 

@@ -20,7 +20,7 @@ Der Text nennt ihn immer mit seinem Vater: *bén [[Kenaʿanah-pere-de-Tsidqiyyah
 
 Am Tor von [[Shomron|Shoməřōn]], auf der Tenne, sitzen zwei Könige, jeder auf seinem Thron, in ihren Gewändern: [[ʾAḥʾāv]] von [[Yisraʾel|YisřāʾÉl]] und [[Yehoshafat|Yəhōshāfāt]] von [[Yehudah|Yəhūdāh]]. Vierhundert **nəvīʾīm** weissagen vor ihnen: Zieh hinauf nach [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]], **ʾĂdonāy** wird es in die Hand des Königs geben (*1. Könige* 22:6, 10).
 
-TsidqiYYāhū, Sohn von [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], hat sich ==Hörner aus Eisen== gemacht. Und er sagt: „*So spricht **YHWH**: Mit diesen wirst du [[ʾAram|ʾĂřām]] auf die Hörner nehmen, bis es zu Ende ist*“ (22:11). *Auf die Hörner nehmen*: Das Verb ist *naggāḥ* (*tənaggaḥ* / תְּנַגַּח). Es ist, in anderer Form, das Verb für das Rind, das mit dem Horn stößt, im Recht der *Tōřāh* (*Exodus* 21:28). *Zu Ende*: **kālāh**, etwas zu seinem Abschluss führen. Die Geste ist ein Zeichen, und der Satz trägt den Namen von **YHWH**.
+TsidqiYYāhū, Sohn von [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], hat sich ==Hörner aus Eisen== gemacht. Und er sagt: „*So spricht **YHWH**: Mit diesen wirst du [[ʾAram|ʾĂřām]] auf die Hörner nehmen, bis es zu Ende ist*“ (22:11). *Auf die Hörner nehmen*: Das Verb ist *nāgaḥ* (*tənaggaḥ* / תְּנַגַּח). Es ist, in anderer Form, das Verb für das Rind, das mit dem Horn stößt, im Recht der *Tōřāh* (*Exodus* 21:28). *Zu Ende*: **kālāh**, etwas zu seinem Abschluss führen. Die Geste ist ein Zeichen, und der Satz trägt den Namen von **YHWH**.
 
 Gleich danach wechseln die anderen das Wort. Die vierhundert sagten **ʾĂdonāy** (22:6); nach seinen Hörnern ==sagen alle **YHWH**==: Zieh hinauf und habe Erfolg, **YHWH** wird es ausliefern (22:12).
 

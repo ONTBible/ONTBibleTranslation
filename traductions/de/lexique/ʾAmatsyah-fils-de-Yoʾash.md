@@ -22,11 +22,11 @@ Als die **mamlākhāh** in seiner Hand gefestigt ist, schlägt er die Diener, di
 
 ## Die Götter von Séʿīř
 
-Er hat für hundert Talente Silber hunderttausend Mann aus [[Yisraʾel|YisřāʾÉl]] in Sold genommen. Ein Mann von **ʾĔlohīm** sagt ihm, er soll sie wegschicken: **YHWH** ist nicht mit ihnen. — Und die hundert Talente? — **YHWH** kann dir weit mehr geben als das. Er schickt sie weg (*2. Chronik* 25:6-10).
+Er hat für hundert Talente Silber hunderttausend Mann aus [[Yisraʾel|YisřāʾÉl]] in Sold genommen. [[L-homme-d-ʾElohim-qui-avertit-ʾAmatsyahu|Ein Mann]] von **ʾĔlohīm** sagt ihm, er soll sie wegschicken: **YHWH** ist nicht mit ihnen. — Und die hundert Talente? — **YHWH** kann dir weit mehr geben als das. Er schickt sie weg (*2. Chronik* 25:6-10).
 
 Er schlägt [[ʾĔdōm]] im Salztal, zehntausend Mann, und nimmt den Felsen ein, dem er einen neuen Namen gibt, [[Yoqteʾel|YoqthəʾÉl]] (*2. Könige* 14:7). Dann bringt er ==die Götter der Söhne von [[Séʿīř]]== mit, stellt sie für sich als Götter auf und wirft sich vor ihnen nieder (*2. Chronik* 25:14).
 
-Ein **nāvīʾ** kommt und fragt ihn: Warum suchst du die Götter eines Volkes, die ihr Volk nicht aus deiner Hand retten konnten? Der König fällt ihm ins Wort: „*Hat man dich zum Ratgeber des Königs gemacht? Hör auf!*“ Der **nāvīʾ** hört auf und sagt einen letzten Satz: „*Ich weiß, dass **ʾĔlohīm** beschlossen hat, dich zu vernichten, weil du das getan und nicht auf meine* **ʿétsāh** *gehört hast*“ (25:15-16).
+[[Le-naviʾ-que-ʾAmatsyahu-fait-taire|Ein]] **nāvīʾ** kommt und fragt ihn: Warum suchst du die Götter eines Volkes, die ihr Volk nicht aus deiner Hand retten konnten? Der König fällt ihm ins Wort: „*Hat man dich zum Ratgeber des Königs gemacht? Hör auf!*“ Der **nāvīʾ** hört auf und sagt einen letzten Satz: „*Ich weiß, dass **ʾĔlohīm** beschlossen hat, dich zu vernichten, weil du das getan und nicht auf meine* **ʿétsāh** *gehört hast*“ (25:15-16).
 
 ==Dieselbe Wurzel kehrt dreimal wieder== — *yōʿéts*, der Ratgeber; *yāʿats*, einen Beschluss fassen; *ʿétsāh*, der gefasste Beschluss. Der König lehnt die **ʿétsāh** eines Menschen ab, und **ʾĔlohīm** fasst die seine. Und der nächste Vers beginnt noch einmal mit diesem Verb: ʾĂmatsYāh ==berät sich== — mit wem, sagt der Text nicht — und lässt den König von [[Yisraʾel|YisřāʾÉl]] herausfordern (25:17).
 

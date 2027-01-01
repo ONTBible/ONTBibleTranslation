@@ -12,7 +12,7 @@
 
 ## Lo que el corpus hace con él
 
-El texto lo presenta con una fórmula plena: *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de fuerza, ==de la familia de [[ʾĔlīmèlèkh]]==, en [[Beit-Leḥem|Béth Lèḥèm]]. Tiene campos, segadores, un administrador.
+El texto lo presenta con una fórmula plena: *ʾīsh gibbōř ḥayil* — un **ʾīsh**, un **gibbōř** de fuerza, ==de la familia de [[ʾĔlīmèlèkh]]==, en [[Beit-Leḥem|Béth Lèḥèm]]. Tiene campos, segadores, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|un administrador]].
 
 Llega de la ciudad y saluda a sus segadores: «**YHWH** sea con ustedes». Ellos responden: «que **YHWH** te bendiga». La primera palabra que se oye de él ==nombra a **YHWH**==.
 
@@ -22,13 +22,13 @@ Ve a una espigadora que no conoce y pregunta de quién es. Ya sabe todo lo que e
 
 A medianoche se despierta sobresaltado: ==una **ʾishshāh** está acostada a sus pies==. «¿Quién eres?» — «Soy [[Rut|Řūth]], tu sirvienta; extiende tu ala sobre tu sirvienta, porque eres *goʾél*.»
 
-Él responde con una bendición, y con un escrúpulo. Hay un *goʾél* más cercano que él. ==No pasará por delante de él.==
+Él responde con una bendición, y con un escrúpulo. Hay [[Le-goʾel-qui-renonce|un]] *goʾél* más cercano que él. ==No pasará por delante de él.==
 
 ### La puerta
 
 Por la mañana sube a la puerta y se sienta. Pasa el otro. El texto ==se niega a darle un nombre==: Boʿaz lo llama *pəlonī ʾalmonī* (*pəlonī ʾalmonī* / פְּלֹנִי אַלְמֹנִי), ==un tal==.
 
-Ante diez ancianos, Boʿaz expone el caso: hay que rescatar el campo de [[ʾĔlīmèlèkh]]. El otro acepta el campo. Pero con el campo viene [[Rut|Řūth]], y el deber de ==levantar el **shém** del muerto sobre su herencia==. Entonces se retira, y se quita la sandalia.
+Ante diez ancianos, Boʿaz expone el caso: hay que rescatar el campo de [[ʾĔlīmèlèkh]]. El otro acepta el campo. Pero con el campo viene [[Rut|Řūth]], y el deber de ==levantar el **shém** del muerto sobre su herencia==. ¿Quién debe tomar a [[Rut|Řūth]]? El hebreo se lee de dos maneras (*Rut* 4:5). Las letras escritas dicen «*adquiero*»: será Boʿaz. El margen de los escribas dice «*adquieres*»: será el otro, junto con el campo. El otro se retira, y se quita la sandalia.
 
 El hombre que no quiere hacer vivir el **shém** de un muerto ==no tiene **shém** en el relato==. El corpus no lo subraya; lo hace.
 

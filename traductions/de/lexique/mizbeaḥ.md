@@ -43,6 +43,10 @@ Der Tisch ist gedeckt, und niemand hat Hunger. Wozu dann das Ganze? Die Gabe hei
 
 **ʿolāh**, die Gabe, die aufsteigt. **kohén**, der am Altar dient. **kālīl**, was ganz verbrennt. **bəřīth**, die auf den ersten Altar folgt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **mizbəḥōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 401-mal.

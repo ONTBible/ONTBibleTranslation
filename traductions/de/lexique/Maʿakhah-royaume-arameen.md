@@ -16,7 +16,7 @@
 
 Das ist ein kleines Königreich von [[ʾAram|ʾĂřām]], am Fuß des [[Ḥermon|Ḥèřmōn]], östlich des [[Yarden|Yařdén]]. Seine genauen Grenzen sind nicht bekannt.
 
-[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** von [[ʿAmmon|ʿAmmōn]], hat die Gesandten von [[Dawid|Dāwid]] gedemütigt. Er weiß, dass der Krieg kommt, und er bezahlt Soldaten. Die anderen Königreiche schicken viel mehr. ==Der **mèlèkh** von Maʿăkhāh kommt mit tausend Mann== (*2. Samuel* 10:6). Sie stellen sich auf dem freien Feld auf, während die von [[ʿAmmon|ʿAmmōn]] das Stadttor halten (*2. Samuel* 10:8). [[Yoʾav|Yōʾāv]] steht zwischen beiden in der Falle. Er greift zuerst die von [[ʾAram|ʾĂřām]] an, und sie fliehen (*2. Samuel* 10:13).
+[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** von [[ʿAmmon|ʿAmmōn]], hat die Gesandten von [[Dawid|Dāwid]] gedemütigt. Er weiß, dass der Krieg kommt, und er bezahlt Soldaten. Die anderen Königreiche schicken viel mehr. ==Der **mèlèkh** [[Le-roi-de-Maʿakhah|von Maʿăkhāh]] kommt mit tausend Mann== (*2. Samuel* 10:6). Sie stellen sich auf dem freien Feld auf, während die von [[ʿAmmon|ʿAmmōn]] das Stadttor halten (*2. Samuel* 10:8). [[Yoʾav|Yōʾāv]] steht zwischen beiden in der Falle. Er greift zuerst die von [[ʾAram|ʾĂřām]] an, und sie fliehen (*2. Samuel* 10:13).
 
 ## Ein Königreich, das mittendrin geblieben ist
 

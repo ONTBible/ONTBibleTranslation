@@ -14,7 +14,7 @@
 
 ## Un rey de reemplazo
 
-El **mèlèkh** de [[ʾAram|ʾĂřām]] y el de [[Yisraʾel|YisřāʾÉl]] tienen un plan: subir contra [[Yehudah|Yəhūdāh]], abrir una brecha, y hacer reinar allí a «*el hijo de Tāvəʾal*» (*Isaías* 7:6). Ocuparía el lugar de [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
+El **mèlèkh** de [[ʾAram|ʾĂřām]] y el de [[Yisraʾel|YisřāʾÉl]] tienen un plan: subir contra [[Yehudah|Yəhūdāh]], abrir una brecha, y hacer reinar allí a «[[Le-fils-de-Taveʾal|el hijo]] *de Tāvəʾal*» (*Isaías* 7:6). Ocuparía el lugar de [[ʾAḥaz|ʾĀḥāz]], el **mèlèkh** de [[Yerushalayim|Yəřūshālayim]].
 
 No se sabe quién es Tāvəʾal, ni siquiera cómo se llama su hijo. Era quizá un hombre de [[ʾAram|ʾĂřām]]. La respuesta de **YHWH** sigue enseguida: «*Eso no se sostendrá, eso no será*» (*Isaías* 7:7).
 

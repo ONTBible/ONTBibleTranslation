@@ -22,11 +22,11 @@ Cuando la **mamlākhāh** está firme en su mano, golpea a los servidores que ha
 
 ## Los dioses de Séʿīř
 
-Ha tomado a sueldo a cien mil hombres de [[Yisraʾel|YisřāʾÉl]], por cien talentos de plata. Un hombre de **ʾĔlohīm** le dice que los despida: **YHWH** no está con ellos. — ¿Y los cien talentos? — **YHWH** tiene para darte mucho más que eso. Los despide (*2 Crónicas* 25:6-10).
+Ha tomado a sueldo a cien mil hombres de [[Yisraʾel|YisřāʾÉl]], por cien talentos de plata. [[L-homme-d-ʾElohim-qui-avertit-ʾAmatsyahu|Un hombre]] de **ʾĔlohīm** le dice que los despida: **YHWH** no está con ellos. — ¿Y los cien talentos? — **YHWH** tiene para darte mucho más que eso. Los despide (*2 Crónicas* 25:6-10).
 
 Derrota a [[ʾĔdōm]] en el valle de la Sal, diez mil hombres, y toma la Roca, a la que da un nombre nuevo, [[Yoqteʾel|YoqthəʾÉl]] (*2 Reyes* 14:7). Luego se trae ==los dioses de los hijos de [[Séʿīř]]==, los levanta como dioses para él, y se postra ante ellos (*2 Crónicas* 25:14).
 
-Un **nāvīʾ** viene a preguntarle: ¿por qué buscar a los dioses de un pueblo que no supieron librar a su pueblo de tu mano? El rey lo interrumpe: «*¿Te hemos hecho consejero del rey? ¡Detente!*» El **nāvīʾ** se detiene, y dice una última frase: «*Sé que **ʾĔlohīm** ha resuelto destruirte, porque has hecho esto y no has escuchado mi* **ʿétsāh**» (25:15-16).
+[[Le-naviʾ-que-ʾAmatsyahu-fait-taire|Un]] **nāvīʾ** viene a preguntarle: ¿por qué buscar a los dioses de un pueblo que no supieron librar a su pueblo de tu mano? El rey lo interrumpe: «*¿Te hemos hecho consejero del rey? ¡Detente!*» El **nāvīʾ** se detiene, y dice una última frase: «*Sé que **ʾĔlohīm** ha resuelto destruirte, porque has hecho esto y no has escuchado mi* **ʿétsāh**» (25:15-16).
 
 ==La misma raíz vuelve tres veces== — *yōʿéts*, el consejero; *yāʿats*, decidir un designio; *ʿétsāh*, el designio decidido. El rey rechaza la **ʿétsāh** de un hombre, y **ʾĔlohīm** decide la suya. Y el versículo siguiente se abre otra vez con ese verbo: ʾĂmatsYāh ==toma consejo== — de quién, el texto no lo dice — y manda desafiar al rey de [[Yisraʾel|YisřāʾÉl]] (25:17).
 

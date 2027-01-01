@@ -19,11 +19,11 @@
 
 ## あわせて読む
 
-両親：父[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）、母[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）。
+両親かもしれない人たち：父[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）、母[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）。
 
-兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[Yitsḥar|Yitsḥař]]（イィツʿハㇽ）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）。
+兄弟かもしれない人たち：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[Yitsḥar|Yitsḥař]]（イィツʿハㇽ）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）。
 
-子ども：[[ʿAnuv|ʿĀnūv]]（ʿアーヌーヴ）、[[Tsovevah|Tsovévāh]]（ツォヴェーヴァー）、[[Harum|Hāřūm]]（ハールーㇺ）、[[Yaʿbets|Yaʿbéts]]（ヤʿァベーツ）。
+子ども：[[ʿAnuv|ʿĀnūv]]（ʿアーヌーヴ）、[[Tsovevah|Tsovévāh]]（ツォヴェーヴァー）。[[Harum|Hāřūm]]（ハールーㇺ）と[[Yaʿbets|Yaʿbéts]]（ヤʿァベーツ）もそうかもしれません。
 
 ## どうして分かるのか
 

@@ -24,7 +24,7 @@ Dann wendet er sich an [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] selbst und nen
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] antwortet, indem er sagt, woher er kommt: ==Ich bin kein **nāvīʾ** und kein Sohn eines **nāvīʾ**; ich bin Rinderhirt, und ich ritze Maulbeerfeigen== (7:14). ==Und **YHWH** nahm mich hinter der Herde weg==, und **YHWH** sagte zu mir: Geh, prophezeie meinem Volk [[Yisraʾel|YisřāʾÉl]] (7:15). Das Verb ist **lāqaḥ**, das Ergreifen, über das nicht verhandelt wird. *2. Samuel* 7:8 sagt fast dasselbe von [[Dāwid]]: ==hinter den Schafen weggenommen==, mit demselben Verb.
 
-Dann gibt er ihm seine eigenen Worte zurück: ==Du, du sagst: Prophezeie nicht gegen [[Yisraʾel|YisřāʾÉl]]== (7:16). Und es kommt das Wort für ʾĂmatsYāh. Es fällt auf alles, was er hat: seine **ʾishshāh**, seine Söhne und seine Töchter, seine **ʾădāmāh**, die mit der Messschnur aufgeteilt wird; ==und du, du wirst auf einer unreinen **ʾădāmāh** sterben==. [[Yisraʾel|YisřāʾÉl]] wird ins Exil gehen, fern von seiner **ʾădāmāh** (7:17).
+Dann gibt er ihm seine eigenen Worte zurück: ==Du, du sagst: Prophezeie nicht gegen [[Yisraʾel|YisřāʾÉl]]== (7:16). Und es kommt das Wort für ʾĂmatsYāh. Es fällt auf alles, was er hat: [[La-femme-d-ʾAmatsyah-kohen-de-Bet-ʾEl|seine]] **ʾishshāh**, seine Söhne und seine Töchter, seine **ʾădāmāh**, die mit der Messschnur aufgeteilt wird; ==und du, du wirst auf einer unreinen **ʾădāmāh** sterben==. [[Yisraʾel|YisřāʾÉl]] wird ins Exil gehen, fern von seiner **ʾădāmāh** (7:17).
 
 Hier hört der Text auf. ==Man weiß nicht, was aus ʾĂmatsYāh wird.==
 

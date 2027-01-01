@@ -27,7 +27,7 @@ Su hijo [[Yitsḥaq|Yitsḥāq]] vuelve a encontrar agua en el mismo lugar, y ju
 
 ==Aquí termina la tierra donde se siembra.== Más allá solo queda el desierto, y varios entran en él por aquí, solos.
 
-[[Hagar|Hāgāř]] se pierde allí con su hijo [[Yishmaʿeʾl|YishmāʿÉʾl]]. Lleva al hombro un odre de agua, y el odre se vacía (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], amenazado por [[ʾIzevel|ʾĪzèvèl]], deja a su servidor en Bəʾéř Shèvaʿ y sigue solo, una jornada de camino, para pedir la muerte (*1 Reyes* 19:3-4).
+[[Hagar|Hāgāř]] se pierde allí con su hijo [[Yishmaʿeʾl|YishmāʿÉʾl]]. Lleva al hombro un odre de agua, y el odre se vacía (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], amenazado por [[ʾIzevel|ʾĪzèvèl]], deja a [[Le-serviteur-d-ʾEliyyahu|su servidor]] en Bəʾéř Shèvaʿ y sigue solo, una jornada de camino, para pedir la muerte (*1 Reyes* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] también se detiene allí, ya viejo, antes de dejar el país. De noche, una voz lo llama: «*No temas bajar a [[Mitsrayim|Mitsřayim]]*» (*Génesis* 46:3).
 

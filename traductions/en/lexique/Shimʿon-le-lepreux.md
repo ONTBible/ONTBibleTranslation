@@ -17,7 +17,7 @@
 
 A few days before his death, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is eating at [[Beit-Anyah|Béth-ʿAnyāh]], “*in the house of Shimʿōn the leper*” (*Mark* 14:3). Shimʿōn had probably been healed: a leper lived apart and received no one. The story does not explain it.
 
-A woman comes in, breaks a flask of very costly perfume and pours it on the head of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Some are outraged at this waste. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends her. From Shimʿōn, we do not hear a word.
+[[La-femme-au-nard-de-Beit-ʿAnyah|A woman]] comes in, breaks a flask of very costly perfume and pours it on the head of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Some are outraged at this waste. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] defends her. From Shimʿōn, we do not hear a word.
 
 ## The other meal
 

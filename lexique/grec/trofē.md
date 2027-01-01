@@ -18,7 +18,7 @@ Sept des seize emplois sont dans les *Actes*, dont quatre dans une seule scène.
 
 ### Plus que manger
 
-« *Le* **nèfèsh** *est plus que la* trofēs, *et le corps plus que le vêtement* » (*Luc* 12:23). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'en prend à celui qui dit « *rassasiez-vous* » à un frère ou à une sœur privés de « *la* trofēs *du jour* », sans rien leur donner (*Jacques* 2:15-16).
+« *La* **nèfèsh** *est plus que la* trofēs, *et le corps plus que le vêtement* » (*Luc* 12:23). La lettre de [[Yaʿaqov-frère-de-Yeshuaʿ|Yaʿăqov]] s'en prend à celui qui dit « *rassasiez-vous* » à un frère ou à une sœur privés de « *la* trofēs *du jour* », sans rien leur donner (*Jacques* 2:15-16).
 
 La lettre aux Hébreux en fait une image de l'enseignement : ses destinataires ont « *besoin de lait, non de* trofēs *solide* » (*Hébreux* 5:12).
 

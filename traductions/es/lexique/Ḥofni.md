@@ -18,7 +18,7 @@ Cuando alguien ofrece un animal, su servidor llega con un tenedor de tres diente
 
 ## El mismo día que su hermano
 
-Un hombre de **ʾĔlohīm** advierte a [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: sus dos hijos morirán «*en un solo día*», y esa será la señal de que lo demás también ocurrirá (*1 Samuel* 2:34).
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|Un hombre]] de **ʾĔlohīm** advierte a [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: sus dos hijos morirán «*en un solo día*», y esa será la señal de que lo demás también ocurrirá (*1 Samuel* 2:34).
 
 [[Yisraʾel|YisřāʾÉl]] está en guerra contra los [[Pelishtim|Pəlishtīm]], el pueblo de la costa. El pueblo hace venir el arca, el cofre de **YHWH**, en medio del campamento. Ḥofnī y [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] la acompañan. ==El ejército es aplastado, el arca es tomada, y los dos hermanos mueren== (*1 Samuel* 4:11).
 

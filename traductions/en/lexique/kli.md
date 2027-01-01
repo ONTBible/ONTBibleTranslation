@@ -8,7 +8,7 @@
 
 ## The potter and the spoiled object
 
-Go into a potter's workshop. [[Yirmeyahu|YiřməYāhū]] has come down here, and he is watching the two stones turn.
+Go into [[Le-potier-chez-qui-descend-Yirmeyahu|a potter]]'s workshop. [[Yirmeyahu|YiřməYāhū]] has come down here, and he is watching the two stones turn.
 
 > “*And the* **kəlī** *he was making with the clay was spoiled in the potter's hand. And he began again, and he made of it another* **kəlī**, *as it was right in the potter's eyes to make it.*” (Jeremiah 18:4)
 
@@ -57,6 +57,10 @@ No verse uses the word **kəlī** to say where the **Řūaḥ** of **YHWH** come
 ## See also
 
 **kālāh**, with which it has often been linked. **qodèsh**, the state of what is set apart. **ʿōlām**, what lies beyond our sight. **ḥokhmāh**, the skill of the craftsman.
+
+## The plural
+
+In the plural: **kélīm**.
 
 ## How we know this
 

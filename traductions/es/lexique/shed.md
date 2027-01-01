@@ -57,6 +57,10 @@ Allí, el *šēdu* es un poder vinculado a alguien o a un lugar. Se le pide que 
 
 ==Un guardián, entonces, con su imagen en la puerta.== El cántico le da la vuelta a la palabra: estos no guardaron a este pueblo, y no lo hicieron.
 
+## El plural
+
+En plural: **shédīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí dos veces, *Deuteronomio* 32:17 y *Salmos* 106:37, siempre en plural.

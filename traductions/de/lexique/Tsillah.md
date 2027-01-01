@@ -28,7 +28,7 @@ Im nächsten Vers ergreift ihr gemeinsamer Mann das Wort, und er wendet sich an 
 
 > „[[ʿĀdāh]] *und Tsillāh, hört meine Stimme.*“ (*Genesis* 4:23)
 
-Er hat einen Mann getötet für eine Wunde, einen jungen Menschen für eine Strieme. Zwei Frauen sagt er das: der einen, deren Name an Schmuck denken lässt, und der anderen, deren Name an Schutz denken lässt. Nach diesem Lied weiß man nichts mehr von ihnen.
+Er hat [[L-homme-tue-par-Lamekh|einen Mann]] getötet für eine Wunde, einen jungen Menschen für eine Strieme. Zwei Frauen sagt er das: der einen, deren Name an Schmuck denken lässt, und der anderen, deren Name an Schutz denken lässt. Nach diesem Lied weiß man nichts mehr von ihnen.
 
 ## Siehe auch
 

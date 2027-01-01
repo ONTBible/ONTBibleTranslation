@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*Shimřōn* / שִׁמְרוֹן). No se sabe qué significa este nombre. Una ciudad de [[Kenaʿan|Kənaʿan]] también lo lleva. Su **mèlèkh** luchó contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
+(*Shimřōn* / שִׁמְרוֹן). No se sabe qué significa este nombre. Una ciudad de [[Kenaʿan|Kənaʿan]] también lo lleva. [[Le-roi-de-Shimron|Su mèlèkh]] luchó contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 11:1).
 
 ## El cuarto hijo
 

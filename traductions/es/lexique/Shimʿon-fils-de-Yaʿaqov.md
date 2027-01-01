@@ -23,7 +23,7 @@ Con su hermano [[Lewi-fils-de-Yaʿaqov|Léwī]], venga a su hermana Dinah. Al te
 
 ## Aquel a quien atan
 
-Años más tarde, en [[Mitsřayim]], los hermanos están ante un hombre al que no reconocen, y hablan entre ellos: «*somos culpables para con nuestro hermano: vimos su angustia cuando nos suplicaba, y no oímos*» (*Génesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] responde: «*¿no se lo había dicho yo? … y ustedes no oyeron*» (42:22). Y el texto añade que no sabían que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==oía==, porque había un intérprete entre ellos (42:23).
+Años más tarde, en [[Mitsřayim]], los hermanos están ante un hombre al que no reconocen, y hablan entre ellos: «*somos culpables para con nuestro hermano: vimos su angustia cuando nos suplicaba, y no oímos*» (*Génesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] responde: «*¿no se lo había dicho yo? … y ustedes no oyeron*» (42:22). Y el texto añade que no sabían que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==oía==, porque había [[L-interprete-de-Yosef|un intérprete]] entre ellos (42:23).
 
 Entonces [[Yosef-fils-de-Yaʿaqov|Yōséf]] toma a Shimʿōn, y lo hace atar ante sus ojos (42:24).
 

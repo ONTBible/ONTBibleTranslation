@@ -2,7 +2,7 @@
 
 ## Dos hombres en el pozo
 
-Un muchacho ha denunciado a [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] y a [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. Llevan un mensaje para [[Dawid|Dāwid]], que huye de su hijo [[ʾAvshalom|ʾAvshālōm]]. Corren hasta [[Baḥurim|Baḥūřīm]] y entran en casa de un hombre que tiene un pozo en su patio. Bajan a él.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un muchacho]] ha denunciado a [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] y a [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. Llevan un mensaje para [[Dawid|Dāwid]], que huye de su hijo [[ʾAvshalom|ʾAvshālōm]]. Corren hasta [[Baḥurim|Baḥūřīm]] y entran en casa de [[L-homme-au-puits-de-Baḥurim|un hombre]] que tiene un pozo en su patio. Bajan a él.
 
 Lo que sigue lo hace la mujer de la casa. El texto dice solamente «la mujer» y no da su nombre.
 

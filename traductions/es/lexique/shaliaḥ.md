@@ -36,6 +36,10 @@ El **shālīaḥ** va por el camino contrario. La palabra no dice nada de su ran
 
 Los **nəvīʾīm** hablan todo el tiempo como enviados: «*así habla* **YHWH**». Por eso la ONT no separa a los dos. Todo **nāvīʾ** es enviado, y el enviado habla por otro. Y por eso llama al libro de los Hechos *Gəvūřōth ha-Nəvīʾīm*: las **gəvūřōth** son allí las de **YHWH**, cumplidas ==a través de== los que él envía.
 
+## El plural
+
+En plural: **shəlīḥīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El verbo *shālaḥ* se cuenta allí 847 veces, y el nombre no aparece.

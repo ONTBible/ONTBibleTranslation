@@ -19,7 +19,7 @@ Die Chronik gibt ihm einen anderen Namen: *Məřīv Baʿal* (מְרִיב בַּ
 
 ## Was das Korpus daraus macht
 
-Er ist fünf Jahre alt, als die Nachricht aus [[Yizreʿeʾl|YizřəʿÈʾl]] kommt: [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]] sind tot. Seine Amme nimmt ihn und flieht. In ihrer Eile fällt er, und seitdem ist er lahm (*2. Samuel* 4:4). Das Verb ist *pāsaḥ* (פָּסַח), hinken, das dieselben Buchstaben hat wie *pèsaḥ*. Der Text setzt diese drei Zeilen mitten in eine andere Erzählung, wie eine Klammer: Der letzte Erbe des Hauses von [[Shaʾul-fils-de-Qish|Shāʾūl]] wird nicht mehr gehen.
+Er ist fünf Jahre alt, als die Nachricht aus [[Yizreʿeʾl|YizřəʿÈʾl]] kommt: [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]] sind tot. [[La-nourrice-de-Mefivoshet|Seine Amme]] nimmt ihn und flieht. In ihrer Eile fällt er, und seitdem ist er lahm (*2. Samuel* 4:4). Das Verb ist *pāsaḥ* (פָּסַח), hinken, das dieselben Buchstaben hat wie *pèsaḥ*. Der Text setzt diese drei Zeilen mitten in eine andere Erzählung, wie eine Klammer: Der Erbe des Hauses von [[Shaʾul-fils-de-Qish|Shāʾūl]] ist ein lahmes Kind.
 
 Jahre später fragt [[Dāwid]]: „*Ist noch jemand übrig vom Haus von [[Shaʾul-fils-de-Qish|Shāʾūl]], damit ich ihm **ḥèsèd** erweise, um von [[Yehonatan|Yəhōnāthān]] willen?*“ (*2. Samuel* 9:1). Das ist die Antwort auf das, worum [[Yehonatan|Yəhōnāthān]] ihn gebeten hatte: ==seinen **ḥèsèd** nicht von seinem Haus wegzunehmen== (*1. Samuel* 20:15).
 

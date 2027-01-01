@@ -15,7 +15,7 @@
 
 从亚历山大大帝起，从 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）到叙利亚，甚至更远的地方，都有人说希腊话。所以，一个人祖上没有一个是希腊来的，也可以被叫作 Hellēn（亥˘勒莱¯恩）。会说那种话，照那样过日子，就够了。
 
-在 [[Tsor|Tsoř]]（措尔）附近，[[La-femme-syro-phenicienne|一位母亲]]为女儿恳求 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。她是“*一个 Hellēnis，论出身是叙利亚的腓尼基人*”（*马可福音* 7:26）。也就是说，她家在腓尼基，靠着叙利亚，可是人们还是这样叫她。
+在 [[Tsor|Tsoř]]（措尔）附近，[[La-femme-syro-phenicienne|一位母亲]]为[[La-fille-de-la-femme-syro-phenicienne|女儿]]恳求 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。她是“*一个 Hellēnis，论出身是叙利亚的腓尼基人*”（*马可福音* 7:26）。也就是说，她家在腓尼基，靠着叙利亚，可是人们还是这样叫她。
 
 ## 和 [[Ioudaioi|Yəhūdīm]]（耶胡¯迪¯姆）相对
 

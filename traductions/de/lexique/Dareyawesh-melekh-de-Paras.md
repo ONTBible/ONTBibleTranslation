@@ -28,13 +28,13 @@ Und er schließt seinen Erlass mit einer Drohung: ==Wer dieses Wort ändert==, a
 
 ## Das Haus, in Dienst genommen
 
-Das Haus wird am dritten Tag des Monats ʾĀdař vollendet, ==im sechsten Jahr der Herrschaft des Königs Dāřəyāwèsh== (*Esra* 6:15). Und man feiert, voller Freude, ==die *ḥănukkāh*== des Hauses (6:16) — von der Wurzel *ḥānakh*, einweihen. Dasselbe Verb dient für ein einfaches Haus: „*wer ein neues Haus gebaut und es nicht* ḥānakh *hat, der soll gehen und nach Hause zurückkehren*“, damit nicht ein anderer es an seiner Stelle tut (*Deuteronomium* 20:5). Und hier stellt man, kaum ist vom Fest erzählt, die **kohănīm** und die [[Lewi|Ləwiyyim]] auf ihren Posten, für den Dienst (*Esra* 6:18). ==Die *ḥănukkāh* ist eine Indienstnahme==: der Tag, an dem etwas Gebautes anfängt zu tun, wofür es gebaut wurde.
+Das Haus wird am dritten Tag des Monats ʾĂdāř vollendet, ==im sechsten Jahr der Herrschaft des Königs Dāřəyāwèsh== (*Esra* 6:15). Und man feiert, voller Freude, ==die *ḥănukkāh*== des Hauses (6:16) — von der Wurzel *ḥānakh*, einweihen. Dasselbe Verb dient für ein einfaches Haus: „*wer ein neues Haus gebaut und es nicht* ḥānakh *hat, der soll gehen und nach Hause zurückkehren*“, damit nicht ein anderer es an seiner Stelle tut (*Deuteronomium* 20:5). Und hier stellt man, kaum ist vom Fest erzählt, die **kohănīm** und die [[Lewi|Ləwiyyim]] auf ihren Posten, für den Dienst (*Esra* 6:18). ==Die *ḥănukkāh* ist eine Indienstnahme==: der Tag, an dem etwas Gebautes anfängt zu tun, wofür es gebaut wurde.
 
 ## Siehe auch
 
 Derselbe **shém**, von einem anderen getragen: [[Dareyawesh-le-Madi|Dāřəyāwèsh]] — der König aus *Daniel* 6, gefangen in seinem eigenen Gesetz. ==Der Text verwechselt sie nicht==: Der eine heißt König von [[Paras|Pāřas]], der andere der [[Madai|Mādī]], Sohn von [[ʾAḥashwerosh|ʾĂḥashwéřōsh]].
 
-Trotzdem stellen beide Könige dieses Namens eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shénāʾ*, ändern (*Esra* 6:11-12; *Daniel* 6:9 (6:8)). Der eine verfängt sich darin; der andere schützt damit ein Haus.
+Trotzdem stellen beide Könige dieses Namens eine Schrift auf, die niemand ändern darf, und der Text verwendet ==dasselbe aramäische Verb==, *shənāʾ*, ändern (*Esra* 6:11-12; *Daniel* 6:9 (6:8)). Der eine verfängt sich darin; der andere schützt damit ein Haus.
 
 Der Text nennt noch einen *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, mit dem ein Verzeichnis von Familienoberhäuptern und **kohănīm** datiert wird (*Nehemia* 12:22). Der Text sagt nicht, ob es dieser hier ist; das Wörterbuch von Brown, Driver und Briggs sieht darin einen späteren König, den letzten dieses Namens.
 

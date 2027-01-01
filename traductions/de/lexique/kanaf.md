@@ -44,6 +44,10 @@ Flügel, Zipfel, Ecke: jedes Mal ==das, was sich bis zum Rand hin ausbreitet==.
 
 *ʿōf*, was fliegt. **kəřūv**, der Wächter mit den ausgebreiteten Flügeln. **bəřīth**, die Verpflichtung, die bei [[Yeḥezqeʾl|YəḥèzqÉʾl]] von der Geste des Mantels begleitet wird.
 
+## Die Mehrzahl
+
+Das Hebräische nimmt hier den Dual, die Form für das, was paarweise vorkommt: **kənāfayim**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 109-mal.

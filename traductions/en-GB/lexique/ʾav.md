@@ -51,6 +51,10 @@ Origin: “*Is he not your father? It is he who made you*” (Deuteronomy 32:6).
 
 *bén* and *bath*, the son and the daughter, the other end of the bond. *tōlədoth*, the begettings.
 
+## The plural
+
+In the plural: **ʾāvōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 1,213 times, 208 of them in *Genesis*, counted one by one.

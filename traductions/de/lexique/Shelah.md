@@ -15,7 +15,7 @@
 
 Shélāh hat zwei große Brüder, und beide sind gestorben, nachdem sie [[Tamar-belle-fille-de-Yehudah|Tāmāř]] zur **ʾishshāh** genommen hatten. Jetzt ist er an der Reihe, diesem Haus ein Kind zu geben.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], sein Vater, hat Angst. Er schickt [[Tamar-belle-fille-de-Yehudah|Tāmāř]] zu ihrem eigenen Vater zurück, „*bis Shélāh, mein Sohn, groß geworden ist*“. Bei sich denkt er: „*Damit nicht auch er stirbt wie seine Brüder*“ (*Genesis* 38:11).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], sein Vater, hat Angst. Er schickt [[Tamar-belle-fille-de-Yehudah|Tāmāř]] zu [[Le-pere-de-Tamar|ihrem eigenen Vater]] zurück, „*bis Shélāh, mein Sohn, groß geworden ist*“. Bei sich denkt er: „*Damit nicht auch er stirbt wie seine Brüder*“ (*Genesis* 38:11).
 
 Shélāh wird groß. Nichts geschieht. [[Tamar-belle-fille-de-Yehudah|Tāmāř]] sieht wohl, dass man sie ihm nicht gibt (*Genesis* 38:14), und sie handelt allein. Später wird [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] anerkennen, dass er unrecht hatte: „*Ich habe sie nicht Shélāh, meinem Sohn, gegeben*“ (*Genesis* 38:26).
 

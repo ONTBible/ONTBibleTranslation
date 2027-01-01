@@ -53,6 +53,10 @@ Abre varias Biblias en español y verás que dudan. Unas escriben «el Espíritu
 
 Esta misma ==Řūaḥ== se posa sobre el rey prometido y trae consigo seis capacidades: **ḥokhmāh** y **bīnāh**, **ʿétsāh** y **gəvūřāh**, **daʿath** y **yiřʾāh** (Isaías 11:2). El versículo siguiente se abre con *wa-hăřīḥō*, «respirará», hecho con las mismas letras: se puede oír ahí un juego de palabras.
 
+## El plural
+
+En plural: **řūḥōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 378 empleos están contados allí uno por uno.

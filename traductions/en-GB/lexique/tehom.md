@@ -32,6 +32,10 @@ So this *təhōm* is not an enemy. It lies under the earth and feeds it: [[Yaʿa
 
 Now you can see how large the **mabbūl** is. “*All the springs of the great* təhōm *split open, and the floodgates of the **shāmayim** were opened*” (*Genesis* 7:11). It rains, of course. But water also rises from below, and it is ==the water from before, coming back==. The separation gives way, and the world returns to the state where nothing has an edge.
 
+## The plural
+
+In the plural: **təhōmōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 36 uses are read in it one by one.

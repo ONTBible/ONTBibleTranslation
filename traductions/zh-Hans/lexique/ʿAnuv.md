@@ -22,7 +22,7 @@
 
 家人：父亲 [[Qots|Qōts]]（廓¯茨）。
 
-兄弟：[[Tsovevah|Tsovévāh]]（措韦瓦¯°）、[[Harum|Hāřūm]]（哈¯噜¯姆）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
+兄弟或姐妹：[[Tsovevah|Tsovévāh]]（措韦瓦¯°）。也许是兄弟：[[Harum|Hāřūm]]（哈¯噜¯姆）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
 
 ## 我们从哪里知道
 

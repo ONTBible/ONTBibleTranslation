@@ -10,7 +10,7 @@
 
 (*Shālèf* / שָׁלֶף). We hear in it *shālaf* (שָׁלַף), ==to draw out==. It is most often the gesture of the sword. In *Judges* 8:20, a very young man “*did not draw his sword, for he was afraid*”.
 
-The same verb has a very peaceful use. In *Ruth* 4:8, a man gives up his right to buy back, and to show it “*he took off his sandal*”.
+The same verb has a very peaceful use. In *Ruth* 4:8, [[Le-goʾel-qui-renonce|a man]] gives up his right to buy back, and to show it “*he took off his sandal*”.
 
 ==The text does not explain the name.== To hear the sword or the sandal in Shālèf is to listen to the resemblance, nothing more.
 

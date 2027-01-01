@@ -15,7 +15,7 @@
 
 Das Korpus kennt sie zuerst als ==Verbündete==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], König von Tsoř, schickt [[Dāwid]] Zedernholz, Zimmerleute und Steinmetze (*2. Samuel* 5:11). Dann schickt er [[Shelomoh|Shəlomoh]] die Hölzer des [[Levanon|Ləvānōn]] für das Haus von **YHWH**, und die beiden Könige schließen eine **bəřīth** (*1. Könige* 5:26 (5:12)).
 
-Ein anderer [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], Sohn einer Witwe und eines Vaters aus Tsoř, gießt die Bronze für die Säulen des Hauses (*1. Könige* 7:13-14). ==Das Haus von **YHWH** trägt die Arbeit von Tsoř.==
+Ein anderer [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], Sohn [[La-mere-de-Ḥiram-l-artisan|einer Witwe]] und [[Le-pere-de-Ḥiram-l-artisan|eines Vaters aus Tsoř]], gießt die Bronze für die Säulen des Hauses (*1. Könige* 7:13-14). ==Das Haus von **YHWH** trägt die Arbeit von Tsoř.==
 
 [[Ḥiram-roi-de-Tsor|Ḥīřām]] nennt [[Shelomoh|Shəlomoh]] „*mein Bruder*“ (*1. Könige* 9:13). Viel später wird *Amos* 1:9 Tsoř vorwerfen, sich nicht an „*die* **bəřīth** *der Brüder*“ erinnert zu haben.
 
@@ -27,7 +27,7 @@ Die Stadt, die „Fels“ heißt, wird abgeschabt werden, bis sie ==nur noch nac
 
 ## Der Fürst von Tsoř
 
-*Ezechiel* 28 wendet sich an den, der sie regiert. Sein **lév** hat sich erhoben, und er hat gesagt: „*Ich bin* **ʾÉl**, *ich sitze auf dem Sitz von* **ʾĔlohīm** *im Herzen der Meere*“. Die Antwort passt in eine Zeile: „*Und du, du bist* **ʾĀdām** *und nicht* **ʾÉl**“ (*Ezechiel* 28:2).
+*Ezechiel* 28 wendet sich an [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|den, der sie regiert]]. Sein **lév** hat sich erhoben, und er hat gesagt: „*Ich bin* **ʾÉl**, *ich sitze auf dem Sitz von* **ʾĔlohīm** *im Herzen der Meere*“. Die Antwort passt in eine Zeile: „*Und du, du bist* **ʾādām** *und nicht* **ʾÉl**“ (*Ezechiel* 28:2).
 
 Dann sagt das Klagelied über den König von Tsoř ihm Dinge, die man von keinem Menschen sagt: dass er in [[ʿÉdèn]] war, dem Garten von **ʾĔlohīm**, und „*du warst ein* **kəřūv**“ (*Ezechiel* 28:13-14). Die Konsonanten dieses letzten Verses kann man auch als „*mit dem* **kəřūv**“ lesen, und so hat die Septuaginta ihn gelesen: „*Ich habe dich zu dem Cherub gestellt*“.
 

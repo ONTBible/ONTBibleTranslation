@@ -18,7 +18,7 @@ The people recognizes him: he is the man who used to beg at the Beautiful Gate. 
 
 ## Standing before the judges
 
-[[Kefaʾ|Kéfāʾ]] speaks to the crowd about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The Temple guards arrest him along with [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], and they spend the night locked up. The next day, the leaders ask them in whose name they did this.
+[[Kefaʾ|Kéfāʾ]] speaks to the crowd about [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-commandant-du-Temple|The commander of the Temple]] arrives with some **kohanim|kohănīm**. [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] are arrested, and they spend the night locked up. The next day, the leaders ask them in whose name they did this.
 
 The man is there too. ==“*Seeing the healed man standing with them, they had nothing to answer*”== (*Acts of the Apostles* 4:14). He does not say a word, and he is not asked for one. The leaders end up releasing the two disciples. Of him, the book does not speak again.
 

@@ -15,7 +15,7 @@
 
 Als man am Ufer des [[Yarden|Yařdén]] die Stämme zählt, ist ʾAsřīʾÉl der dritte der sechs Söhne von [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numeri* 26:31). Er behält denselben Platz, als man das Land der Familien von [[Menashsheh|Mənashshèh]] auslost (*Josua* 17:2).
 
-Auch *1. Chronik* 7:14 nennt einen [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], aber es nennt ihn einen Sohn von [[Menashsheh-fils-de-Yosef|Mənashshèh]], geboren von seiner Nebenfrau, einer Frau aus [[ʾAram|ʾĂřām]]. Ist es ein anderer Mann oder derselbe, anders zugeordnet? Mit dem Text lässt es sich nicht entscheiden.
+Auch *1. Chronik* 7:14 nennt einen [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], aber es nennt ihn einen Sohn von [[Menashsheh-fils-de-Yosef|Mənashshèh]], geboren von [[ha-ʾArammiyyah-mere-de-Makhir|seiner Nebenfrau]], einer Frau aus [[ʾAram|ʾĂřām]]. Ist es ein anderer Mann oder derselbe, anders zugeordnet? Mit dem Text lässt es sich nicht entscheiden.
 
 ## Siehe auch
 

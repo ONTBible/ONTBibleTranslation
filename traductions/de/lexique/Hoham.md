@@ -15,7 +15,7 @@
 
 Hōhām herrscht in [[Ḥevron|Ḥèvřōn]]. Er ist der Erste, dem [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] eine Botschaft schickt: Man muss [[Givʿon|Givʿōn]] schlagen, das mit [[Yisraʾel|YisřāʾÉl]] Frieden geschlossen hat (*Josua* 10:3).
 
-Er endet wie die vier anderen, aus einer Höhle geholt und in [[Maqqedah|Maqqédāh]] getötet. Einige Tage später wird [[Ḥevron|Ḥèvřōn]] eingenommen, und man tötet dort noch „*seinen mèlèkh*“ (*Josua* 10:37). Vielleicht ist es ein Nachfolger. Der Text erklärt es nicht.
+Er endet wie die vier anderen, aus einer Höhle geholt und in [[Maqqedah|Maqqédāh]] getötet. Danach wird [[Ḥevron|Ḥèvřōn]] eingenommen, und man tötet dort noch „*seinen mèlèkh*“ (*Josua* 10:37). Vielleicht ist es [[Le-roi-de-Ḥevron-pris-avec-sa-ville|ein Nachfolger]]. Der Text erklärt es nicht.
 
 ## Woher wir das wissen
 

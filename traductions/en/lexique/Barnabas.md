@@ -27,7 +27,7 @@ Later, the **qāhāl** of [[Yerushalayim|Yəřūshālayim]], the assembly of dis
 
 The **Řūaḥ ha-Qodèsh** has the two of them set apart for a task (*Acts of the Apostles* 13:2). They take ship toward [[Kupros]], then go from city to city.
 
-At [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] makes a man stand up who had never walked. The crowd cries out that the gods have come down. They call Barnabas “*Zeus*”, and [[Shaʾul-de-Tarsos|Shāʾūl]] “*Hermes*”, because he is the one who speaks (*Acts of the Apostles* 14:12). They are already bringing bulls to offer them. The two men tear their clothes and throw themselves into the crowd: “*We too are men, like you*” (*Acts of the Apostles* 14:15).
+At [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] makes a man stand up who had never walked. The crowd cries out that the gods have come down. They call Barnabas “[[Zeus]]”, and [[Shaʾul-de-Tarsos|Shāʾūl]] “[[Hermes-dieu-des-Grecs|Hermēs]]”, because he is the one who speaks (*Acts of the Apostles* 14:12). They are already bringing bulls to offer them. The two men tear their clothes and throw themselves into the crowd: “*We too are men, like you*” (*Acts of the Apostles* 14:15).
 
 ## The dispute
 

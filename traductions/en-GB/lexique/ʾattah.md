@@ -32,7 +32,7 @@ So when *ʾattāh* is added to a verb, ==it is not for the grammar. It is to loo
 
 Sometimes the word is there for a simpler reason. Someone is told to go in with his family. The verb says only “you”, for one person. So “you” has to be said again, to hang the others on it.
 
-> “*You shall enter the ark, you, and your sons, and your **ʾishshāh**, and the **nəshé** of your sons with you.*”
+> “*You shall enter the ark, you, your sons, your **ʾishshāh** and the **nāshīm** of your sons with you.*”
 
 This is *Genesis* 6:18. It is the same at the call (7:1) and at the going out (8:16). [[Noaḥ]] is the first in line.
 

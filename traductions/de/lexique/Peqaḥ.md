@@ -17,7 +17,7 @@ Pèqaḥ, Sohn von [[Remalyahu|ŘəmalYāhū]], ist Offizier von [[Peqaḥyah|P�
 
 ## Zwei rauchende Holzstücke
 
-Er verbündet sich mit [[Retsin-roi-d-ʾAram|Řətsīn]], dem **mèlèkh** von [[ʾAram|ʾĂřām]]. Gemeinsam ziehen sie gegen [[Yerushalayim|Yəřūshālayim]], wo [[ʾAḥaz|ʾĀḥāz]] herrscht. An seine Stelle wollen sie einen Mann setzen, der zu ihnen hält, den Sohn von [[Taveʾal|Tāvəʾal]] (*Jesaja* 7:6).
+Er verbündet sich mit [[Retsin-roi-d-ʾAram|Řətsīn]], dem **mèlèkh** von [[ʾAram|ʾĂřām]]. Gemeinsam ziehen sie gegen [[Yerushalayim|Yəřūshālayim]], wo [[ʾAḥaz|ʾĀḥāz]] herrscht. An seine Stelle wollen sie [[Le-fils-de-Taveʾal|einen Mann]] setzen, der zu ihnen hält, den Sohn von [[Taveʾal|Tāvəʾal]] (*Jesaja* 7:6).
 
 In der Stadt zittert man wie die Bäume des Waldes im Wind. Der **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] sagt zu [[ʾAḥaz|ʾĀḥāz]], er solle ruhig bleiben. ==Er nennt die beiden Könige „*zwei rauchende Stummel von Feuerbränden*“==, fast erloschene Holzstücke (*Jesaja* 7:4). Sie belagern die Stadt und nehmen sie nicht ein (*2. Könige* 16:5).
 

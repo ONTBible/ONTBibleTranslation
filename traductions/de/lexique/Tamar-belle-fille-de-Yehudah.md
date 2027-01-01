@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] gibt Tāmāř seinem erstgeborenen Sohn, [[ʿEr-fils-de-Yehudah|ʿÉř]]. Er stirbt. Der zweite, [[ʾOnan|ʾŌnān]], soll ihr im Namen seines Bruders ein Kind geben. Er richtet es so ein, dass es nicht dazu kommt, und stirbt ebenfalls.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] schickt sie zu ihrem Vater zurück. Sie soll warten, bis der dritte, [[Shelah|Shélāh]], groß ist (*Genesis* 38:11). Tāmāř wartet. [[Shelah|Shélāh]] wächst heran, und niemand kommt, um sie zu holen.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] schickt sie zu [[Le-pere-de-Tamar|ihrem Vater]] zurück. Sie soll warten, bis der dritte, [[Shelah|Shélāh]], groß ist (*Genesis* 38:11). Tāmāř wartet. [[Shelah|Shélāh]] wächst heran, und niemand kommt, um sie zu holen.
 
 ## Der Schleier, das Siegel und der Stab
 
@@ -44,7 +44,9 @@ Den Baum dagegen hört man nicht mehr: Auf Griechisch bedeutet *thamar* nicht �
 
 ## Siehe auch
 
-Die Ehemänner: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] und [[ʿEr-fils-de-Yehudah|ʿÉř]].
+Der Ehemann: [[ʿEr-fils-de-Yehudah|ʿÉř]], dann dessen Bruder, [[ʾOnan|ʾŌnān]].
+
+Der Vater der Kinder: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
 Die Kinder: [[Perets-fils-de-Yehudah|Pèřèts]] und [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

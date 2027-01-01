@@ -11,7 +11,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*BəthūʾÉl* / בְּתוּאֵל）（伯素¯埃勒）。我们不知道这个名字是什么意思。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派有一座城也叫这个名字（*历代志上* 4:30）。
+（*BəthūʾÉl* / בְּתוּאֵל）（伯素¯埃勒）。这个名字的结尾是 **ʾÉl**（埃勒），上帝。开头是什么意思，有争论。有人提出“**ʾÉl**（埃勒）的人”，那是把 *b* 读成 *m*；也有人提出“住在 **ʾÉl**（埃勒）里的那一位”。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）支派有一座城也叫这个名字（*历代志上* 4:30）。
 
 ## 第八个儿子
 
@@ -23,7 +23,7 @@ BəthūʾÉl（伯素¯埃勒）是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳
 
 到了家里，接待客人的主要是她的哥哥 [[Lavan|Lāvān]]（拉¯瓦¯恩）。==BəthūʾÉl（伯素¯埃勒）只说过一次话，而且他儿子的名字写在他前面==：“*这事出于 **YHWH**，我们对你什么也不能说，不能说 **řaʿ**（喇鄂），也不能说 **tōv***（托¯弗）”，就是既不能说坏，也不能说好（*创世记* 24:50）。
 
-此后就再也看不见他了。礼物给了哥哥和母亲（*创世记* 24:53）。想把 [[Rivqah|Řivqāh]]（哩弗喀¯°）再留几天的，也是他们。父亲为什么不出声，文本没有解释。
+此后就再也看不见他了。礼物给了哥哥和[[La-mere-de-Rivqah|母亲]]（*创世记* 24:53）。想把 [[Rivqah|Řivqāh]]（哩弗喀¯°）再留几天的，也是他们。父亲为什么不出声，文本没有解释。
 
 ## 还会回去的家
 
@@ -41,6 +41,8 @@ BəthūʾÉl（伯素¯埃勒）是 [[Naḥor-fils-de-Teraḥ|Nāḥōř]]（纳
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现九次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 בְּתוּאֵל 条。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Bethuel”条：“ʾÉl（埃勒）的人”，后面带一个问号。
+- [James Orr 主编，*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)，1915 年，见“Bethuel”条：“住在上帝里的人”。
 
 ## Source
 

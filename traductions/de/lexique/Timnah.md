@@ -19,9 +19,9 @@ Timnāh liegt im Tal [[Soreq|Sořéq]], zwischen den Hügeln von [[Yehudah|Yəh�
 
 [[Shimshon|Shimshōn]] geht nach Timnāh hinunter. Er sieht dort eine Frau und sagt zu seinem Vater: „*Nimm sie mir zur Frau, denn sie gefällt mir*“ (*Richter* 14:3). Unterwegs, bei den Weinbergen, brüllt ihn ein junger Löwe an. Er zerreißt ihn. Als er wieder vorbeikommt, haben Bienen im Kadaver Honig gemacht (*Richter* 14:5-9).
 
-Er macht daraus ein Rätsel für die Hochzeit. Die Gäste setzen seine **ʾishshāh** unter Druck, um die Lösung zu bekommen. Er verliert, er geht wütend fort, und man gibt seine **ʾishshāh** einem anderen (*Richter* 14:20).
+Er macht daraus ein Rätsel für die Hochzeit. Die Gäste setzen seine **ʾishshāh** unter Druck, um die Lösung zu bekommen. Er verliert, er geht wütend fort, und man gibt seine **ʾishshāh** [[Le-compagnon-de-noces-de-Shimshon|einem anderen]] (*Richter* 14:20).
 
-Da brennt er die Felder nieder. Die [[Pelishtim|Pəlishtīm]] fragen, wer das getan hat. Man antwortet: „[[Shimshon|Shimshōn]], *der Schwiegersohn des Timnī*“, des Mannes aus Timnāh. ==Sie verbrennen die junge Frau und ihren Vater== (*Richter* 15:6).
+Da brennt er die Felder nieder. Die [[Pelishtim|Pəlishtīm]] fragen, wer das getan hat. Man antwortet: „[[Shimshon|Shimshōn]], *der Schwiegersohn des Timnī*“, des Mannes aus Timnāh. ==Sie verbrennen die junge Frau und [[Le-pere-de-la-femme-de-Timnah|ihren Vater]]== (*Richter* 15:6).
 
 ## Der Weg von Tāmāř
 

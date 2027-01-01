@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Yaʿbéts* / יַעְבֵּץ). Es su madre quien elige este nombre: «*porque he dado a luz con dolor*» (*1 Crónicas* 4:9). Dolor se dice *ʿotsèv*. Las letras son las mismas, en otro orden.
+(*Yaʿbéts* / יַעְבֵּץ). Es [[La-mere-de-Yaʿbets|su madre]] quien elige este nombre: «*porque he dado a luz con dolor*» (*1 Crónicas* 4:9). Dolor se dice *ʿotsèv*. Las letras son las mismas, en otro orden.
 
 ## Pide lo contrario de su nombre
 
@@ -21,9 +21,7 @@ Una ciudad de escribas, en [[Yehudah|Yəhūdāh]], se llama también [[Yaʿbets-
 
 ## Ver también
 
-Su casa: [[Qots|Qōts]], su padre.
-
-Sus hermanos: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] y [[Harum|Hāřūm]].
+El versículo anterior habla de [[Qots|Qōts]] y de los suyos. El texto no dice que Yaʿbéts sea uno de ellos.
 
 ## Cómo lo sabemos
 

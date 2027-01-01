@@ -12,7 +12,7 @@
 
 ## 一族と同じ名
 
-「*Bévay（ベーヴァィ）の子らからは、Bévay（ベーヴァィ）の子Zəkhařyāh*（ゼ˘ッハㇽヤー）」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の父です。
+「*Bévay（ベーヴァィ）の子らからは、Bévay（ベーヴァィ）の子ZəkhařYāh*（ゼ˘ッハㇽヤー）」（*エズラ記* 8:11）。この名は、文の中に二度出てきます。一度目は、一族全体の[[Bevay-ancêtre-d-une-famille-du-premier-retour|先祖]]です。二度目は、長[[Zekharyah-fils-de-Bevay|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の父です。
 
 父が、先祖の名を持っていたのかもしれません。あるいは「Bévay（ベーヴァィ）の子」は二度とも同じこと、Bévay（ベーヴァィ）の子孫、を言っているのかもしれません。本文は決めていません。
 

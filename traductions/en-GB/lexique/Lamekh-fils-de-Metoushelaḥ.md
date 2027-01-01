@@ -26,7 +26,7 @@ And it formulates an ==expectation==. He does not prophesy; he names his son aft
 
 The text gives two lists of descendants before the **mabbūl**, that of [[Qayin]] and that of [[Shet|Shéth]]. In each of them, after [[Qayin]] himself, ==only one man speaks, and he is called Lèmèkh==. They are ==two opposite speeches==.
 
-The one from the line of [[Qayin]] sings: “*I have killed an **ʾīsh** for my wound*” (*Genesis* 4:23) — he claims for himself a protection he was not given and multiplies it by eleven. The one from the line of [[Shet|Shéth]] waits to be **nāḥam**, and he puts this expectation into the name of a child. The same **shém**, two ways of standing in a world that resists.
+The one from the line of [[Qayin]] sings: “*I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound*” (*Genesis* 4:23) — he claims for himself a protection he was not given and multiplies it by eleven. The one from the line of [[Shet|Shéth]] waits to be **nāḥam**, and he puts this expectation into the name of a child. The same **shém**, two ways of standing in a world that resists.
 
 The numbers answer each other too. The first promises himself a vengeance ==seven times== and ==seventy-seven times== (*Genesis* 4:24). The second lives ==seven hundred seventy-seven years== (*Genesis* 5:31). The text gives the figures and draws nothing from them.
 

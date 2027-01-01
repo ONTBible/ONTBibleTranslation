@@ -26,7 +26,7 @@ Dann reiht das Korpus seine Taten auf, eine nach der anderen: das Öl der Witwe,
 
 Er selbst wird nicht entrückt: Er wird krank, ==an der Krankheit, an der er sterben wird==. König [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] von [[Yisraʾel|YisřāʾÉl]] kommt herab, um über seinem Gesicht zu weinen, und er ruft ==genau die Worte==, die ʾĔlīshāʿ beim Weggang von [[ʾEliyyahu|ʾÉliYYāhū]] gerufen hatte: *mein Vater, mein Vater, Wagen von [[Yisraʾel|YisřāʾÉl]] und seine Reiter*. Der Schüler empfängt bei seinem Tod das Wort, das er selbst gegeben hatte (13:14).
 
-Und die Erzählung fügt noch etwas hinzu, ohne es zu kommentieren: Ein Toter, in Eile in sein Grab geworfen, berührt seine Knochen ==und stellt sich auf seine Füße== (13:21).
+Und die Erzählung fügt noch etwas hinzu, ohne es zu kommentieren: [[Le-mort-qui-revit-au-contact-d-ʾElishaʿ|Ein Toter]], in Eile in sein Grab geworfen, berührt seine Knochen ==und stellt sich auf seine Füße== (13:21).
 
 In den *Bəsōřōth* führt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ihn in [[Natsrat|Nātsəřath]] an: Es gab in [[Yisraʾel|YisřāʾÉl]] viele Männer mit *tsāřaʿath* zur Zeit des **nāvīʾ** ʾĔlīshāʿ, ==und keiner wurde **tāhōř** gemacht außer [[Naʿaman|Naʿămān]], dem Aramäer== (*Lukas* 4:27).
 

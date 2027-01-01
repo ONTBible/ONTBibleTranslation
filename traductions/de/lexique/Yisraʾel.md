@@ -9,9 +9,9 @@
 
 ## Der **Shém**
 
-Eine Nacht, an der Furt des [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hat sein Haus, seine Herden, alles, was er hat, auf die andere Seite gebracht. Er selbst bleibt zurück, ==allein== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Und ein **ʾīsh** ringt mit ihm, bis die Morgenröte aufsteigt.
+Eine Nacht, an der Furt des [[Yabboq]]. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] hat sein Haus, seine Herden, alles, was er hat, auf die andere Seite gebracht. Er selbst bleibt zurück, ==allein== (*wa-yiwwāthéř Yaʿăqov lə-vaddō*). Und [[L-homme-qui-lutte-avec-Yaʿaqov|ein]] **ʾīsh** ringt mit ihm, bis die Morgenröte aufsteigt.
 
-Das Verb für das Ringen ist *wa-yéʾāvéq* (וַיֵּאָבֵק) — von *ʾāvāq*, der Staub: Man packt sich dicht am Boden, man wälzt sich. Und der Text lässt drei Wörter zusammenklingen: [[Yabboq|Yabboq]], die Furt, *yéʾāvéq*, er ringt, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Mann.
+Das Verb für das Ringen ist *wa-yéʾāvéq* (וַיֵּאָבֵק) — vielleicht von *ʾāvāq*, der Staub: Man packt sich dicht am Boden, man wälzt sich. Und der Text lässt drei Wörter zusammenklingen: [[Yabboq|Yabboq]], die Furt, *yéʾāvéq*, er ringt, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Mann.
 
 Der **ʾīsh** gewinnt nicht die Oberhand. Er berührt die Hüftpfanne, und die Hüfte renkt sich aus. Er bittet darum, gehen zu dürfen, weil die Morgenröte aufsteigt; [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] weigert sich: „*Ich lasse dich nicht gehen, ehe du mich ausgestattet hast*“.
 

@@ -26,7 +26,7 @@ The servant has an answer again: “*There is in my hand a quarter of a shèqèl
 
 The next day at dawn, they go down towards the edge of the town. [[Shemuʾel|ShəmūʾÉl]] asks [[Shaʾul-fils-de-Qish|Shāʾūl]]: “*Tell the servant to go on ahead of us*” (*1 Samuel* 9:27). He goes on ahead. Behind him, [[Shemuʾel|ShəmūʾÉl]] pours the oil on [[Shaʾul-fils-de-Qish|Shāʾūl]]'s head. So the servant does not see what he has made possible.
 
-On their return, an uncle questions them both. It is [[Shaʾul-fils-de-Qish|Shāʾūl]] who answers. He speaks of the donkeys, and says nothing about the kingship (*1 Samuel* 10:14-16). The text does not say whether the servant ever learned the rest. He does not appear again.
+On their return, [[L-oncle-de-Shaʾul|an uncle]] questions them both. It is [[Shaʾul-fils-de-Qish|Shāʾūl]] who answers. He speaks of the donkeys, and says nothing about the kingship (*1 Samuel* 10:14-16). The text does not say whether the servant ever learned the rest. He does not appear again.
 
 ## How we know this
 

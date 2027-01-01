@@ -29,7 +29,7 @@ Gilʿād is also ==the country of balm==, the *tsŏřī* (*tsŏřī* / צֳרִ�
 
 ## Those who come from there
 
-Three men, at least, come from this country beyond the river. [[Yiftaḥ|Yiftāḥ]] the Gilʿādī, son of a *zōnāh*, driven out by his brothers and called back by the elders of Gilʿād (*Judges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] of Gilʿād, who holds the office of **shofét** (*Judges* 10:3). And [[ʾÉliYYāhū]] the [[Tishbi|Tishbī]], ==one of the residents of Gilʿād== — *toshāv*, one who lives in a place without owning land there —, who stands up before [[ʾAḥʾāv]] without the story having introduced him (*1 Kings* 17:1).
+Three men, at least, come from this country beyond the river. [[Yiftaḥ|Yiftāḥ]] the Gilʿādī, son of a *zōnāh*, driven out by his brothers and called back by the elders of Gilʿād (*Judges* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] of Gilʿād, who holds the office of **shofét** (*Judges* 10:3). And [[ʾÉliYYāhū]] the [[Tishbi|Tishbī]], ==one of the residents of Gilʿād== — *tōshāv*, one who lives in a place without owning land there —, who stands up before [[ʾAḥʾāv]] without the story having introduced him (*1 Kings* 17:1).
 
 ## See also
 

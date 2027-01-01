@@ -14,7 +14,7 @@
 
 ## Arrastrado al teatro
 
-Aristarkhos es de [[Thessalonike|Thessalonikē]], en [[Makedonia]]. Viaja con [[Shaʾul-de-Tarsos|Shāʾūl]]. En [[Efesos]], los orfebres levantan a la ciudad contra su grupo. La multitud agarra a Aristarkhos y a [[Gaios-de-Makedonia|Gaios]], y los arrastra al teatro (*Hechos de los Apóstoles* 19:29). El secretario de la ciudad acaba calmando a todos y reconoce que esos hombres no han robado nada, ni han insultado a la diosa (*Hechos de los Apóstoles* 19:37).
+Aristarkhos es de [[Thessalonike|Thessalonikē]], en [[Makedonia]]. Viaja con [[Shaʾul-de-Tarsos|Shāʾūl]]. En [[Efesos]], los orfebres levantan a la ciudad contra su grupo. La multitud agarra a Aristarkhos y a [[Gaios-de-Makedonia|Gaios]], y los arrastra al teatro (*Hechos de los Apóstoles* 19:29). [[Le-secretaire-d-Efesos|El secretario de la ciudad]] acaba calmando a todos y reconoce que esos hombres no han robado nada, ni han insultado a la diosa (*Hechos de los Apóstoles* 19:37).
 
 ## En el barco del prisionero
 

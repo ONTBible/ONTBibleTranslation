@@ -27,7 +27,7 @@ Más tarde, el **qāhāl** de [[Yerushalayim|Yəřūshālayim]], la asamblea de 
 
 La **Řūaḥ ha-Qodèsh** hace que los aparten a los dos para una tarea (*Hechos de los Apóstoles* 13:2). Se embarcan hacia [[Kupros]], y luego van de ciudad en ciudad.
 
-En [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] hace levantarse a un hombre que nunca había caminado. La multitud grita que los dioses han bajado. Llama a Barnabas «*Zeus*», y a [[Shaʾul-de-Tarsos|Shāʾūl]] «*Hermes*», porque es él quien habla (*Hechos de los Apóstoles* 14:12). Traen ya toros para ofrecérselos. Los dos hombres rasgan sus vestidos y se lanzan entre la multitud: «*También nosotros somos hombres, como ustedes*» (*Hechos de los Apóstoles* 14:15).
+En [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] hace levantarse a un hombre que nunca había caminado. La multitud grita que los dioses han bajado. Llama a Barnabas «[[Zeus]]», y a [[Shaʾul-de-Tarsos|Shāʾūl]] «[[Hermes-dieu-des-Grecs|Hermēs]]», porque es él quien habla (*Hechos de los Apóstoles* 14:12). Traen ya toros para ofrecérselos. Los dos hombres rasgan sus vestidos y se lanzan entre la multitud: «*También nosotros somos hombres, como ustedes*» (*Hechos de los Apóstoles* 14:15).
 
 ## La disputa
 

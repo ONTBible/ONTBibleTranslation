@@ -16,7 +16,7 @@
 
 Bèn-Hădad sammelt sein ganzes Heer und schließt [[Shomron|Shoməřōn]] ein (*2. Könige* 6:24). Der Hunger wird so groß, dass ein Eselskopf für achtzig Silberstücke verkauft wird.
 
-Eines Nachts glauben seine Soldaten, Wagen und Pferde zu hören. Sie denken, ein fremdes Heer komme, und fliehen und lassen ihre Zelte, ihre Esel und ihre Vorräte zurück (*2. Könige* 7:6-7). Die Stadt ist gerettet.
+Eines Abends glauben seine Soldaten, Wagen und Pferde zu hören. Sie denken, ein fremdes Heer komme, und fliehen und lassen ihre Zelte, ihre Esel und ihre Vorräte zurück (*2. Könige* 7:6-7). Die Stadt ist gerettet.
 
 ## „Werde ich leben?“
 

@@ -37,7 +37,7 @@ Sie deckt ihn zu. Er bittet um ein wenig Wasser, sie gibt ihm Milch. Er sagt ihr
 
 ## Eine Mutter am Fenster
 
-Das Lied endet weit weg von dort, in einem anderen Haus. Die Mutter von Sīsəřāʾ schaut aus dem Fenster, hinter dem Gitter: „*Warum kommt sein Wagen so lange nicht?*“ (*Richter* 5:28).
+Das Lied endet weit weg von dort, in einem anderen Haus. [[La-mere-de-Siseraʾ|Die Mutter von Sīsəřāʾ]] schaut aus dem Fenster, hinter dem Gitter: „*Warum kommt sein Wagen so lange nicht?*“ (*Richter* 5:28).
 
 Die Frauen um sie herum beruhigen sie, und sie sagt es sich selbst immer wieder. Sie teilen die Beute, ein Mädchen oder zwei für jeden Mann, und schöne farbige Stoffe für Sīsəřāʾ. Wer das Lied hört, weiß schon, dass er tot ist.
 

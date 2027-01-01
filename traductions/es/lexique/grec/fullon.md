@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-Una hoja de árbol es un (*fullon* / φύλλον). El griego habla también de las hojas de una flor, sus pétalos. En la Septuaginta, la traducción griega de la Biblia hebrea, 11 de los 12 usos comparados traducen (*ʿālèh* / עָלֶה | *fullon* / φύλλον), «hoja»: es la palabra de la higuera de *Génesis* 3:7 y de la rama de olivo de *Génesis* 8:11.
+Una hoja de árbol es un (*fullon* / φύλλον). El griego habla también de las hojas de una flor, sus pétalos. En la Septuaginta, la traducción griega de la Biblia hebrea, 11 de los 12 usos comparados traducen (*ʿālèh* / עָלֶה | *fullon* / φύλλον), «hoja»: es la palabra de la higuera de *Génesis* 3:7 y de la hoja de olivo de *Génesis* 8:11.
 
 Cinco de los seis usos tienen que ver con una higuera. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] tiene hambre. De lejos ve una «*que tenía* fulla»; se acerca, y «*no encontró nada más que* fulla, *porque no era el tiempo de los higos*» (*Marcos* 11:13). En otro lugar, las mismas hojas anuncian una estación: cuando salen, «*ustedes saben que el verano está cerca*» (*Mateo* 24:32).
 

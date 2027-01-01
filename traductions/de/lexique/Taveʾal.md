@@ -14,7 +14,7 @@
 
 ## Ein Ersatzkönig
 
-Der **mèlèkh** von [[ʾAram|ʾĂřām]] und der von [[Yisraʾel|YisřāʾÉl]] haben einen Plan: gegen [[Yehudah|Yəhūdāh]] hinaufziehen, eine Bresche schlagen und dort „*den Sohn von Tāvəʾal*“ zum König machen (*Jesaja* 7:6). Er würde den Platz von [[ʾAḥaz|ʾĀḥāz]] einnehmen, dem **mèlèkh** von [[Yerushalayim|Yəřūshālayim]].
+Der **mèlèkh** von [[ʾAram|ʾĂřām]] und der von [[Yisraʾel|YisřāʾÉl]] haben einen Plan: gegen [[Yehudah|Yəhūdāh]] hinaufziehen, eine Bresche schlagen und dort „[[Le-fils-de-Taveʾal|den Sohn]] *von Tāvəʾal*“ zum König machen (*Jesaja* 7:6). Er würde den Platz von [[ʾAḥaz|ʾĀḥāz]] einnehmen, dem **mèlèkh** von [[Yerushalayim|Yəřūshālayim]].
 
 Man weiß nicht, wer Tāvəʾal ist, und nicht einmal, wie sein Sohn heißt. Vielleicht war er ein Mann aus [[ʾAram|ʾĂřām]]. Die Antwort von **YHWH** folgt sofort: „*Das wird nicht bestehen, das wird nicht sein*“ (*Jesaja* 7:7).
 

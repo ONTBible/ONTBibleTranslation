@@ -9,7 +9,7 @@
 
 ## Ein Zimmer auf dem Dach
 
-Einer Frau aus [[Shunem|Shūném]] fällt ein Mann auf, der oft an ihrem Haus vorbeikommt. Es ist [[ʾElishaʿ|ʾĔlīshāʿ]], und sie sagt zu ihrem Mann: „*Ich weiß, dass er ein Mann von **ʾĔlohīm** ist,* qādōsh“ (*2. Könige* 4:9).
+Einer Frau aus [[Shunem|Shūném]] fällt ein Mann auf, der oft an ihrem Haus vorbeikommt. Es ist [[ʾElishaʿ|ʾĔlīshāʿ]], und sie sagt zu [[Le-mari-de-la-femme-de-Shunem|ihrem Mann]]: „*Ich weiß, dass er ein Mann von **ʾĔlohīm** ist,* qādōsh“ (*2. Könige* 4:9).
 
 Was macht sie mit dieser Entdeckung? Komplimente bekommt er keine. Sie lässt ein kleines Zimmer auf das Dach bauen, mit einem Bett, einem Tisch, einem Stuhl und einer Lampe (4:10). ==Wer nicht ist wie die anderen, braucht einen eigenen Ort.==
 
@@ -44,6 +44,10 @@ Ein Kapitel weiter erklärt der Text sich selbst: „*Ich habe euch von den Völ
 ## Siehe auch
 
 **qodèsh**, das, was vorbehalten ist. *qādash*, das Verb: absondern. **tāhōř**, der Zustand, in dem man näher kommen darf. **Řūaḥ ha-Qodèsh**.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **qədoshīm**.
 
 ## Woher wir das wissen
 

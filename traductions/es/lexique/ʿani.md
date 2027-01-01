@@ -54,6 +54,10 @@ En los **nəvīʾīm**, el **ʿānī** se convierte en una medida. Se mira lo qu
 
 **ʿānāw**, el que se mantiene doblegado. **ʿānāh**, el verbo. **ʿŏnī**, la miseria misma. **mishpāt**, el derecho que se le debe.
 
+## El plural
+
+En plural: **ʿăniyyīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 76 veces. La palabra escrita y la palabra leída difieren en *Salmos* 9:13 (9:12), 10:12, *Proverbios* 3:34, 14:21 y 16:19, y luego, en sentido inverso, en *Isaías* 32:7, *Amós* 8:4 y *Salmos* 9:19 (9:18).

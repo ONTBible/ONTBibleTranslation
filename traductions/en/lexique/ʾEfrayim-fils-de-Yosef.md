@@ -24,9 +24,9 @@ And he endows them: “*it is by you that [[Yisraʾel|YisřāʾÉl]] will endow,
 
 ## A father in mourning
 
-The text follows him beyond this scene. [[Yosef-fils-de-Yaʿaqov|Yōséf]] still sees ==the sons of the third generation== of ʾÈfřayim (Genesis 50:23). And the Chronicles keep a mourning of his. Some sons of ʾÈfřayim go down to take the livestock of the men of [[Gat|Gath]], and these men kill them. “*And ʾÈfřayim their father was in mourning for many days, and his brothers came to* **nāḥam** him” (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chronicles 7:22.
+The text follows him beyond this scene. [[Yosef-fils-de-Yaʿaqov|Yōséf]] still sees ==the sons of the third generation== of ʾÈfřayim (Genesis 50:23). And the Chronicles keep a mourning of his. Men of [[Gat|Gath]] kill sons of ʾÈfřayim: one group had gone down to take the livestock of the other, and the sentence does not say which. “*And ʾÈfřayim their father was in mourning for many days, and his brothers came to* **nāḥam** him” (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1 Chronicles 7:22.
 
-Then he goes to his wife, a son is born, and he names him [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], “*for it was in the* **řaʿ** *that his house was*” (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chronicles 7:23. ==The one who had been named from fruit names his son from misfortune.== And his daughter, [[Sheʾerah|Shèʾĕřāh]], builds the two [[Bet-Ḥoron|Béth-Ḥōřōn]], the lower one and the upper one (1 Chronicles 7:24).
+Then he goes to [[La-femme-d-ʾEfrayim|his wife]], a son is born, and he names him [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], “*for it was in the* **řaʿ** *that his house was*” (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1 Chronicles 7:23. ==The one who had been named from fruit names his son from misfortune.== And [[Sheʾerah|Shèʾĕřāh]], his daughter or the daughter of [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], builds the two [[Bet-Ḥoron|Béth-Ḥōřōn]], the lower one and the upper one (1 Chronicles 7:24).
 
 ## See also
 

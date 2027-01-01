@@ -15,7 +15,7 @@
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming back to the land after years away. His brother [[ʿEsaw|ʿÉsāw]] is coming to meet him with four hundred men, and he is afraid. He gets up in the middle of the night. He takes his family across the ford of the Yabboq, then everything he has (*Genesis* 32:23-24 (32:22-23)).
 
-He is left alone. “*And a man wrestled with him until the coming up of the dawn*” (*Genesis* 32:25 (32:24)).
+He is left alone. “*And* [[L-homme-qui-lutte-avec-Yaʿaqov|a man]] *wrestled with him until the coming up of the dawn*” (*Genesis* 32:25 (32:24)).
 
 “He wrestled” is *wa-yéʾāvéq*. ==The stream, the wrestling and the man answer one another in the ear: *Yabboq*, *yéʾāvéq*, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]].== In the morning, he limps, and he has a new name: [[Yisraʾel|YisřāʾÉl]].
 
@@ -23,7 +23,7 @@ He is left alone. “*And a man wrestled with him until the coming up of the daw
 
 The Yabboq flows east of the [[Yarden|Yařdén]]. It rises near [[Rabbah|Řabbāh]], the city of the sons of [[ʿAmmon|ʿAmmōn]]. It makes a wide loop, then goes down to the [[Yarden|Yařdén]] through a deep gorge, which cuts the land of [[Gilʿad|Gilʿād]] in two.
 
-So it serves as a border. [[Yisraʾel|YisřāʾÉl]] defeats King [[Siḥon|Sīḥōn]] and takes his land, “*from the [[ʾArnon|ʾAřnōn]] to the Yabboq*” (*Numbers* 21:24). Later, the king of [[ʿAmmon|ʿAmmōn]] claims this same land from [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:13).
+So it serves as a border. [[Yisraʾel|YisřāʾÉl]] defeats King [[Siḥon|Sīḥōn]] and takes his land, “*from the [[ʾArnon|ʾAřnōn]] to the Yabboq*” (*Numbers* 21:24). Later, the [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|king]] of [[ʿAmmon|ʿAmmōn]] claims this same land from [[Yiftaḥ|Yiftāḥ]] (*Judges* 11:13).
 
 Today it is called the Zarqa, “the blue one”. We do not know at which ford [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] crossed.
 

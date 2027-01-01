@@ -9,7 +9,7 @@
 
 ## La pregunta que se le hace al que llega
 
-Acaba de morir un niño. Su madre lo acostó en la cama del **nāvīʾ**, cerró la puerta y mandó ensillar una burra. El hombre la ve venir de lejos, y envía a su servidor a su encuentro con tres preguntas:
+Acaba de morir un niño. Su madre lo acostó en la cama del **nāvīʾ**, cerró la puerta y ensilló una burra. El hombre la ve venir de lejos, y envía a su servidor a su encuentro con tres preguntas:
 
 «*¿Es **shālōm** para ti? ¿Es **shālōm** para tu **ʾīsh**? ¿Es **shālōm** para el niño?*» Ella responde una sola palabra: «***shālōm***» (*2 Reyes* 4:26).
 

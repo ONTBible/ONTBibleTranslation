@@ -25,7 +25,7 @@ Said of a person, the word is about ability. “*I am not* hikanos *to carry his
 
 ### The Hebrew “enough”
 
-The Septuagint, the Greek translation of the Hebrew Bible, uses it little. Six times out of fourteen, it stands for (*day* / דַּי | *hikanos* / ἱκανός), sufficiency. Three times, in *Job*, it stands for *Shadday*, one of the names of **ʾĔlohīm**: the Greek then says “the Sufficient One”.
+The Septuagint, the Greek translation of the Hebrew Bible, uses it little. Six times out of fourteen, it stands for (*day* / דַּי | *hikanos* / ἱκανός), sufficiency. Three times, in *Job*, it stands for **Shadday**, one of the names of **ʾĔlohīm**: the Greek then says “the Sufficient One”.
 
 ## How we know this
 

@@ -13,7 +13,7 @@
 
 ## Unterwegs zum Fluss
 
-Nəkhō verlässt sein Land mit einem Heer. Er zieht hinauf zum [[Prat|Pəřāth]], dem großen Fluss des Nordens, bis zur Stadt [[Karkemish|Kařkəmīsh]] (*2. Chronik* 35:20). *2. Könige* 23:29 sagt, dass er „*gegen*“ den König von [[ʾAssur|ʾAshshūř]] zieht oder „*zu*“ ihm: Das kleine hebräische Wort *ʿal* erlaubt beides. Die Urkunden aus [[Bavel|Bāvèl]] zeigen, dass [[Mitsrayim|Mitsřayim]] damals [[ʾAssur|ʾAshshūř]] unterstützte.
+Nəkhō verlässt sein Land mit einem Heer. Er zieht hinauf zum [[Prat|Pəřāth]], dem großen Fluss des Nordens, bis zur Stadt [[Karkemish|Kařkəmīsh]] (*2. Chronik* 35:20). *2. Könige* 23:29 sagt, dass er „*gegen*“ [[Le-roi-d-ʾAssur-au-temps-de-Nekho|den König]] von [[ʾAssur|ʾAshshūř]] zieht oder „*zu*“ ihm: Das kleine hebräische Wort *ʿal* erlaubt beides. Die Urkunden aus [[Bavel|Bāvèl]] zeigen, dass [[Mitsrayim|Mitsřayim]] damals [[ʾAssur|ʾAshshūř]] unterstützte.
 
 Um dorthin zu kommen, muss er das Land durchqueren. [[Yoʾshiyyahu|YoʾshiYYāhū]], der **mèlèkh** von [[Yehudah|Yəhūdāh]], zieht aus, um ihm den Weg zu versperren.
 

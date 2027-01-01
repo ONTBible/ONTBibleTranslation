@@ -26,7 +26,7 @@ Unter [[Shelomoh|Shəlomoh]] hat der Verwalter [[Ben-Gever|Bèn-Gèvèř]] hier 
 
 [[ʾAram|ʾĂřām]] hat die Stadt eingenommen. [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], will sie zurückholen. „*Wisst ihr, dass Řāmoth Gilʿād uns gehört?*“ (*1. Könige* 22:3). [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]], zieht mit ihm. Vierhundert **nəvīʾīm** versprechen den Sieg. Ein einziger, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], kündigt den Tod des Königs an.
 
-[[ʾAḥʾav|ʾAḥʾāv]] verkleidet sich für die Schlacht. Ein Mann schießt mit dem Bogen, ohne auf jemanden zu zielen. Der Pfeil dringt zwischen den Teilen des Panzers ein. Man hält den König aufrecht in seinem Wagen, [[ʾAram|ʾĂřām]] gegenüber, und am Abend stirbt er (22:34-35).
+[[ʾAḥʾav|ʾAḥʾāv]] verkleidet sich für die Schlacht. [[L-archer-qui-tire-au-hasard|Ein Mann]] schießt mit dem Bogen, ohne auf jemanden zu zielen. Der Pfeil dringt zwischen den Teilen des Panzers ein. Man hält den König aufrecht in seinem Wagen, [[ʾAram|ʾĂřām]] gegenüber, und am Abend stirbt er (22:34-35).
 
 ## Öl in einem Zimmer
 

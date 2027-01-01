@@ -21,7 +21,7 @@ One dictionary places this name under *būs* (*būs* / בּוּס), ==“to tram
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] passes, and the Yəvūsī remain. The sons of [[Yehudah|Yəhūdāh]] cannot drive them out (*Joshua* 15:63). Nor can those of [[Binyamin|Binyāmin]] (*Judges* 1:21). Both times the text adds: they live there “*to this day*”.
 
-One evening, a traveler arrives before their walls. Night is falling, and his servant wants to stop. He refuses: it is “*a city of foreigners*” (*Judges* 19:12).
+One evening, a traveler arrives before their walls. Night is falling, and [[Le-serviteur-du-Lewi|his servant]] wants to stop. He refuses: it is “*a city of foreigners*” (*Judges* 19:12).
 
 Then [[Dawid|Dāwid]] comes, and takes the city. Its inhabitants had taunted him: even blind and lame men would be enough to drive you back (*2 Samuel* 5:6-7).
 

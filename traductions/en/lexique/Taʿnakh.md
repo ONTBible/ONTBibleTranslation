@@ -17,7 +17,7 @@ Taʿnakh stands on a mound, at the edge of the great plain of [[Yizreʿeʾl|Yiz�
 
 ## A king defeated, a city that stays
 
-The **mèlèkh** of Taʿnakh is on the list of the thirty-one kings defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 12:21-24). The city goes to the tribe of [[Menashsheh|Mənashshèh]]. But [[Menashsheh|Mənashshèh]] does not manage to drive its people out: “*the* [[Kenaʿani|Kənaʿănī]] *went on living in this land*” (*Joshua* 17:12). Later, they are put to forced labor (*Judges* 1:27-28).
+[[Le-roi-de-Taʿnakh|The mèlèkh of Taʿnakh]] is on the list of the thirty-one kings defeated by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Joshua* 12:21-24). The city goes to the tribe of [[Menashsheh|Mənashshèh]]. But [[Menashsheh|Mənashshèh]] does not manage to drive its people out: “*the* [[Kenaʿani|Kənaʿănī]] *went on living in this land*” (*Joshua* 17:12). Later, they are put to forced labor (*Judges* 1:27-28).
 
 ## The song of Dəvōřāh
 

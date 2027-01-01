@@ -26,7 +26,7 @@ El texto lo sigue en tres escenas, y al final no es el mismo hombre.
 
 ==Al borde del camino==. El capítulo siguiente se abre con una partida: *Yəhūdāh descendió de junto a sus hermanos* (*Génesis* 38:1), justo después de la venta. Más tarde, deja su sello, su cordón y su bastón en prenda a una mujer a la que no ha reconocido (38:16-18). Cuando Tamar los hace llevar, le manda decir ==las mismas palabras== que los hermanos habían dicho a su padre al tenderle la túnica de [[Yosef-fils-de-Yaʿaqov|Yōséf]]: *hakkèř nāʾ*, «*reconoce, pues*» (37:32; 38:25). Él **nākhař** — reconoce — y dice: «*ella está más ajustada que yo*» (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Génesis* 38:26. El verbo es de la familia de **tsèdèq**.
 
-De Tamar nacen unos gemelos. El primero fuerza el paso, y su madre lo llama [[Perets-fils-de-Yehudah|Pèřèts]], ==la brecha== (*Génesis* 38:29). La línea de [[Dāwid]] partirá de él (*Rut* 4:18-22).
+De Tamar nacen unos gemelos. El primero fuerza el paso, y lo llaman [[Perets-fils-de-Yehudah|Pèřèts]], ==la brecha== (*Génesis* 38:29). La línea de [[Dāwid]] partirá de él (*Rut* 4:18-22).
 
 ==En [[Mitsřayim]]==, quieren quedarse con [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] como esclavo. Yəhūdāh había respondido por el muchacho ante su padre (*Génesis* 43:9). Se adelanta — *wa-yiggash ʾélāw Yəhūdāh* (*Génesis* 44:18) — y aboga, a lo largo de diecisiete versículos. Luego dice: «*que tu servidor se quede en lugar del muchacho*» (*yéshèv-nāʾ ʿavdəkhā taḥath ha-naʿař*), *Génesis* 44:33. El hombre que había vendido a un hermano se ofrece por el otro. Y [[Yosef-fils-de-Yaʿaqov|Yōséf]] ya no puede contenerse (45:1).
 

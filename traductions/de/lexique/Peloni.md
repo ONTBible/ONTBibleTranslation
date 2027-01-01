@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Pəlōnī* / פְּלוֹנִי), auch *Pəlonī* geschrieben (פְּלֹנִי). ==Im Hebräischen bedeutet dieses Wort „Soundso“==. [[Boʿaz]] gebraucht es so, am Tor von [[Beit-Leḥem|Béth Lèḥèm]], für einen Mann, dessen Namen das Buch nicht nennen will: „*Komm, setz dich hierher, Soundso*“ (*Rut* 4:1).
+(*Pəlōnī* / פְּלוֹנִי), auch *Pəlonī* geschrieben (פְּלֹנִי). ==Im Hebräischen bedeutet dieses Wort „Soundso“==. [[Boʿaz]] gebraucht es so, am Tor von [[Beit-Leḥem|Béth Lèḥèm]], für [[Le-goʾel-qui-renonce|einen Mann]], dessen Namen das Buch nicht nennen will: „*Komm, setz dich hierher, Soundso*“ (*Rut* 4:1).
 
 ## Zwei Kämpfer, ein Beiname
 

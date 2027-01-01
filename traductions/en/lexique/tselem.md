@@ -51,6 +51,10 @@ An ancient Jewish commentary on *Exodus*, the *Mekhilta*, made a story of it. A 
 
 *dəmūth*, the likeness, its companion. *řādāh* and *kāvash*, the two verbs of the task. **ʾādām**, the one who receives it.
 
+## The plural
+
+In the plural, before another noun: **tsalmé**, “the images of”.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 17 times, five of them in *Genesis*.

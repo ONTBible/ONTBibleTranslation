@@ -2,6 +2,8 @@
 
 ## Aussprache
 
+Die älteste Handschrift schreibt ==ꙁухе== (*zukhe*).
+
 *su-che-uss* — der Text sagt nicht, welche Silbe betont wird.
 
 - *ch*: das *ch* in *Bach*: Die Luft reibt hinten am Gaumen. Nie das „ch“ in „ich“.
@@ -11,9 +13,9 @@
 
 ## Der goldene Gott, und warum er gewinnt
 
-Er gehört dem Bruder von [[ʾAvřāhām]], und er steht im geweihten Tempel. Als das Kind seinem Vater zeigen will, dass dessen eigener Gott nichts wert ist, legt es diesen hier in die andere Waagschale.
+Er gehört dem Bruder von [[ʾAvřāhām]], und er steht im geweihten Haus. Als das Kind seinem Vater zeigen will, dass dessen eigener Gott nichts wert ist, legt es diesen hier in die andere Waagschale.
 
-Das Argument ist das eines Handwerkers. ==Zucheus== ist aus Gold, „*das die Leute hoch schätzen*“, und wenn er alt wird, ==wird man ihn neu gießen==. [[Merumath]] dagegen ist aus Stein: Ist er beschädigt oder zerbrochen, wird er nicht erneuert.
+Das Argument ist das eines Handwerkers. ==Zucheus== ist aus Gold, „*und Gold ist den Leuten viel wert*“, und wenn er alt wird, ==wird man ihn neu gießen==. [[Merumath]] dagegen ist aus Stein: Ist er beschädigt oder zerbrochen, wird er nicht erneuert.
 
 Was in diesem Haus über die Würde eines Gottes entscheidet, ist also, ==dass man ihn reparieren kann==. Das Kind hat gerade die Leiter seines Vaters sagen lassen, dass ein Gott genau so viel wert ist wie sein Material.
 
@@ -25,7 +27,9 @@ Da nimmt er eine andere und geht zu den Elementen über: Feuer, Wasser, Erde, So
 
 ## Wem er gehörte
 
-Die Handschriften sind sich nicht einig. Die älteste nennt den Besitzer dieses Gottes *Oron*, und man erkennt darin [[Hāřān]]. Andere sagen *Nāḥōř*, der andere Bruder. Die ONT folgt der ältesten.
+Die Handschriften sind sich nicht einig. Die älteste nennt den Besitzer dieses Gottes *Ora*, dann арона (*arona*), „von *Aron*“; die Übersetzer von 1918 lesen *Oron*. Man erkennt darin [[Hāřān]]. Andere sagen [[Naḥor-fils-de-Teraḥ|Nāḥōř]], der andere Bruder. Die ONT folgt der ältesten.
+
+Die Abschrift aus Wolokolamsk schreibt sogar „*Nāḥōř, dein Vater*“: Dann wäre [[Naḥor-fils-de-Serug|der Großvater]] von [[ʾAvřāhām]] gemeint; auch er trägt diesen **shém**.
 
 ## Ein Name von weit her
 
@@ -35,7 +39,7 @@ Keine hebräische Handschrift enthält diesen Namen. Der *Ḥăzōn ʾAvřāhām
 - Vielleicht ging er durch das Griechische. Man hat weder das Hebräische noch das Griechische wiedergefunden.
 - Er wurde im elften oder zwölften Jahrhundert ins Slawische übersetzt. Die älteste Handschrift ist aus dem vierzehnten.
 
-Der Name selbst wechselt von einer Abschrift zur anderen: *zukhe*, *zukhej*, *zukhij*. Die Endung auf *-eus*, die wir schreiben, kommt von den modernen Übersetzern, die eine griechische Vorlage annehmen.
+Der Name selbst wechselt von einer Abschrift zur anderen: ꙁухе (*zukhe*) in der ältesten, ꙁоухъ (*zukhŭ*) in der aus Wolokolamsk und anderswo *zukhej* oder *zukhij*. Die Endung auf *-eus*, die wir schreiben, kommt von den modernen Übersetzern, die eine griechische Vorlage annehmen.
 
 ## Was er vielleicht sagen wollte
 
@@ -45,10 +49,11 @@ Deshalb behält der Name hier die Form, die ihm die Übersetzungen aus dem Slawi
 
 ## Siehe auch
 
-[[Joavon]], das Silber, der mit ihm über den anderen steht. [[Merumath]] der Stein und [[Barisat]] das Holz, die er übertrifft. [[Hāřān]], sein Besitzer — den das Buch auch *Ora* und *Oron* nennt. Und **kāvōd**, das Wort, mit dem das Kind abwägt.
+[[Joavon]], das Silber, der mit ihm über den anderen steht. [[Merumath]] der Stein und [[Barisat]] das Holz, die er übertrifft. [[Hāřān]], sein Besitzer — den das Buch auch *Ora* und *Aron* nennt. Und **kāvōd**, das Wort, mit dem das Kind abwägt.
 
 ## Woher wir das wissen
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), Band 1, 1863, S. 36 und S. 58. Das ist die Ausgabe des slawischen Textes nach zwei Handschriften: der Sammelhandschrift des Silvester aus dem vierzehnten Jahrhundert und einer Abschrift aus Wolokolamsk aus dem fünfzehnten. Die ONT hat sie transkribiert.
 - [G. H. Box und J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918. Der Abschnitt steht auf den Seiten 40 und 41, mit den Varianten *Oron* und *Nāḥōř*. Die Geschichte des Textes steht in der Einleitung, ab S. X.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, in J. H. Charlesworth, *The Old Testament Pseudepigrapha*, Band 1, 1983, S. 681 bis 692. Für die Datierungen, die slawischen Formen des Namens und die Deutung „Kyrus“.
 - [Alexander Kulik, englische Übersetzung desselben Buches](https://www.marquette.edu/maqom/kuliktranslation.html). Er schreibt den Namen *Zoukh* und gibt diesen Gott Nāḥōř.

@@ -27,7 +27,7 @@ Dann vergleicht [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Shimʿōn hat kein Wasser f�
 
 ## Ein anderer Shimʿōn, ein anderes Duftöl
 
-*Markus* erzählt von einem Essen bei [[Shimʿon-le-lepreux|Shimʿōn dem Aussätzigen]], bei dem eine Frau ebenfalls Duftöl ausgießt (*Markus* 14:3). Aber dort gießt sie es über den Kopf, und gestritten wird über den Preis des Öls (*Markus* 14:4-5). Manche sehen darin zwei Berichte von derselben Szene. Der Text sagt es nicht.
+*Markus* erzählt von einem Essen bei [[Shimʿon-le-lepreux|Shimʿōn dem Aussätzigen]], bei dem [[La-femme-au-nard-de-Beit-ʿAnyah|eine Frau]] ebenfalls Duftöl ausgießt (*Markus* 14:3). Aber dort gießt sie es über den Kopf, und gestritten wird über den Preis des Öls (*Markus* 14:4-5). Manche sehen darin zwei Berichte von derselben Szene. Der Text sagt es nicht.
 
 ## Auf Griechisch
 

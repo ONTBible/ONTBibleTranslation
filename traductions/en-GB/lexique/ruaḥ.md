@@ -51,6 +51,10 @@ The first time the word appears, no one is breathing yet, because no one is aliv
 
 This same ==Řūaḥ== comes to rest on the promised king and carries six capacities into him: **ḥokhmāh** and **bīnāh**, **ʿétsāh** and **gəvūřāh**, **daʿath** and **yiřʾāh** (Isaiah 11:2). The next verse opens with *wa-hăřīḥō*, “he will breathe”, built on the same letters: you can hear a play on words in it.
 
+## The plural
+
+In the plural: **řūḥōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 378 uses are counted in it one by one.

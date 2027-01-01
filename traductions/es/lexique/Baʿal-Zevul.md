@@ -19,7 +19,7 @@ Otros oyen en él una palabra del hebreo más tardío, *zevel*, el estiércol: u
 
 ## Lo que el corpus hace con él
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] expulsa espíritus, y unos escribas bajados de [[Yerushalayim|Yəřūshālayim]] explican la cosa: «*tiene a Baʿal-Zəvūl*», y por el jefe de los *daimonia* (δαιμόνια) los expulsa (*Marcos* 3:22). *Mateo* 12:24 pone la frase en boca de los fariseos; *Lucas* 11:15 dice solamente «algunos de ellos». Él responde con una imagen de casa: nadie entra en casa del fuerte para saquear sus bienes ==sin haber atado primero al fuerte== (*Marcos* 3:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] expulsa espíritus, y unos escribas bajados de [[Yerushalayim|Yəřūshālayim]] explican la cosa: «*tiene a Baʿal-Zəvūl*», y por el jefe de los *daimonia* (δαιμόνια) los expulsa (*Marcos* 3:22). *Mateo* 12:24 pone la frase en boca de los [[Farisaioi|Pəřūshīm]]; *Lucas* 11:15 dice solamente «algunos de ellos». Él responde con una imagen de casa: nadie entra en casa del fuerte para saquear sus bienes ==sin haber atado primero al fuerte== (*Marcos* 3:27).
 
 *MattithYāhū* hace oír la misma palabra de otra manera: «*si al señor de la casa lo llamaron Baʿal-Zəvūl, cuánto más a los de su casa*» (*Mateo* 10:25). El griego dice *oikodespotēs* (οἰκοδεσπότης), ==el señor de la casa== — exactamente lo que *baʿal zəvul* puede significar. Si la lectura *zəvul* es correcta, la frase juega con el nombre; el griego no permite afirmarlo.
 

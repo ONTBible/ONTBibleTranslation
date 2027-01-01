@@ -26,7 +26,7 @@
 
 [[Shemuʾel|ShəmūʾÉl]] lässt ʾĂgāg herbeibringen. Das Wort, das seinen Gang beschreibt, ist selten: Man versteht „mit froher Miene“ oder aber „in Ketten“. ʾĂgāg sagt: „*Wirklich, die Bitterkeit des Todes ist gewichen*“ (*1. Samuel* 15:32). Glaubt er sich gerettet, oder ist er bereit zu sterben? Der Text entscheidet es nicht.
 
-[[Shemuʾel|ShəmūʾÉl]] antwortet ihm: „*Wie dein Schwert Frauen ihrer Kinder beraubt hat, so wird deine Mutter unter den Frauen ihres Kindes beraubt sein*“ (*1. Samuel* 15:33). Und er haut ihn in Stücke vor **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] antwortet ihm: „*Wie dein Schwert Frauen ihrer Kinder beraubt hat, so wird* [[La-mere-d-ʾAgag|deine Mutter]] *unter den Frauen ihres Kindes beraubt sein*“ (*1. Samuel* 15:33). Und er haut ihn in Stücke vor **YHWH**.
 
 ## Der Beiname von Hāmān
 

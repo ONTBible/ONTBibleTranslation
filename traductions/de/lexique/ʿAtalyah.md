@@ -22,7 +22,7 @@ Man gibt sie [[Yoram-fils-de-Yehoshafat|Yōřām]] zur Frau, dem Sohn von [[Yeho
 
 Dann erschlägt [[Yéhūʾ]] ihren Sohn. Der Vers besteht aus drei Verben: ==Sie sah, dass ihr Sohn tot war, sie stand auf, und sie brachte die ganze Nachkommenschaft der **mamlākhāh** um==. Ihre eigenen Enkel.
 
-Einer allein entkommt. [[Yehoshevaʿ|Yəhōshèvaʿ]], die Schwester des toten Königs, ==stiehlt das Kind [[Yōʾāsh]]== aus der Mitte der Söhne, die man tötet, und versteckt es mit seiner Amme in der Bettenkammer. Sechs Jahre lang wächst es versteckt im Haus von **YHWH** auf, während ʿĂthalYāh ==über das Land herrscht==.
+Einer allein entkommt. [[Yehoshevaʿ|Yəhōshèvaʿ]], die Schwester des toten Königs, ==stiehlt das Kind [[Yōʾāsh]]== aus der Mitte der Söhne, die man tötet, und versteckt es mit [[La-nourrice-de-Yoʾash|seiner Amme]] in der Bettenkammer. Sechs Jahre lang wächst es versteckt im Haus von **YHWH** auf, während ʿĂthalYāh ==über das Land herrscht==.
 
 Der Text gibt ihr nicht, was er jedem König gibt: weder das Alter bei der Thronbesteigung, noch die angekündigte Dauer, noch das Urteil, noch das Grab. ==Ihre Herrschaft hat keinen Rahmen.== Sie ist nur das, was geschieht, während ein Kind heranwächst.
 

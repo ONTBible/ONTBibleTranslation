@@ -17,7 +17,7 @@ In der hebräischen Bibel steht es nur dreimal, und zwei der drei Stellen erzäh
 
 ## Der Pfeil
 
-Ein König von [[Yisraʾel|YisřāʾÉl]] zieht in den Krieg. Man hat ihm angekündigt, dass er nicht zurückkommen wird, also verkleidet er sich als einfacher Soldat. „*Ein Mann schoss mit dem Bogen, ohne zu zielen, und er traf den König von [[Yisraʾel|YisřāʾÉl]] zwischen die* dəvāqīm *und den Panzer*“ (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1. Könige 22:34. In 2. Chronik 18:33 wird es noch einmal erzählt.
+Ein König von [[Yisraʾel|YisřāʾÉl]] zieht in den Krieg. Man hat ihm angekündigt, dass er nicht zurückkommen wird, also verkleidet er sich als einfacher Soldat. „[[L-archer-qui-tire-au-hasard|Ein Mann]] *schoss mit dem Bogen, ohne zu zielen, und er traf den König von [[Yisraʾel|YisřāʾÉl]] zwischen die* dəvāqīm *und den Panzer*“ (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1. Könige 22:34. In 2. Chronik 18:33 wird es noch einmal erzählt.
 
 Was sind diese *dəvāqīm*? Genau weiß man es nicht. Wohl die Stellen, an denen die Teile der Rüstung zusammenkommen, oder ein Teil, das dort befestigt wird.
 
@@ -40,6 +40,10 @@ Im Hebräisch der Rabbinen ist das Wort von der Stelle zum Stoff gewandert. **D�
 ## Siehe auch
 
 **Dāvaq**, das Verb dazu: eine Zunge, die am Gaumen klebt, ein Paar, ein Volk und **YHWH**.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **dəvāqīm**.
 
 ## Woher wir das wissen
 

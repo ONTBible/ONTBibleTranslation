@@ -43,6 +43,10 @@ No es seguro. Se la ha relacionado con un verbo que significa «==estar de pie==
 
 El *kohén gādōl*, «gran kohén», es el que tiene el cargo principal.
 
+## El plural
+
+En plural: **kohănīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 750 veces.

@@ -2,9 +2,9 @@
 
 ## Ein Streit im Lager
 
-Man kennt den Namen seiner Mutter, [[Shelomit-fille-de-Divri|Shəlomīth]], Tochter von [[Divri|Divřī]], aus dem Stamm [[Dan|Dān]]. Man weiß, dass sein Vater ein Mann aus [[Mitsrayim|Mitsřayim]] ist. Seinen eigenen Namen gibt der Text nicht an.
+Man kennt den Namen seiner Mutter, [[Shelomit-fille-de-Divri|Shəlomīth]], Tochter von [[Divri|Divřī]], aus dem Stamm [[Dan|Dān]]. Man weiß, dass [[Le-pere-Mitsri-du-fils-de-Shelomit|sein Vater]] ein Mann aus [[Mitsrayim|Mitsřayim]] ist. Seinen eigenen Namen gibt der Text nicht an.
 
-Das Volk ist in der Wüste. Er geht hinaus mitten unter die Söhne von [[Yisraʾel|YisřāʾÉl]] und kämpft im Lager mit einem Mann aus [[Yisraʾel|YisřāʾÉl]] (*Levitikus* 24:10). Man weiß nicht, worum es bei dem Streit geht.
+Das Volk ist in der Wüste. Er geht hinaus mitten unter die Söhne von [[Yisraʾel|YisřāʾÉl]] und kämpft im Lager mit [[Le-Yisreʾeli-qui-se-bat-au-camp|einem Mann]] aus [[Yisraʾel|YisřāʾÉl]] (*Levitikus* 24:10). Man weiß nicht, worum es bei dem Streit geht.
 
 ## Der **Shém**
 

@@ -14,7 +14,7 @@ Die anderen Erzählungen sagen nur, dass man fünf Brote und zwei Fische hat (*M
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nimmt die Brote, dankt **ʾĔlohīm** und verteilt sie, dann die Fische, „*so viel sie wollten*“ (*Johannes* 6:11). Danach sammelt man die Stücke ein, damit nichts verloren geht. ==Es sind zwölf Körbe voll, „*von den fünf Gerstenbroten*“== (*Johannes* 6:13). Der Junge ist irgendwo in der Menge. Man spricht nicht mehr von ihm.
 
-Lange vorher hatte ein Mann dem **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] zwanzig Gerstenbrote gebracht. Hundert Menschen hatten davon gegessen, und es war etwas übrig geblieben (*2. Könige* 4:42-44).
+Lange vorher hatte [[L-homme-de-Baʿal-Shalishah|ein Mann]] dem **nāvīʾ** [[ʾElishaʿ|ʾĔlīshāʿ]] zwanzig Gerstenbrote gebracht. Hundert Menschen hatten davon gegessen, und es war etwas übrig geblieben (*2. Könige* 4:42-44).
 
 ## Woher wir das wissen
 

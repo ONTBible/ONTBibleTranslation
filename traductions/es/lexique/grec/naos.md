@@ -12,7 +12,7 @@
 
 El templo de [[Yerushalayim|Yəřūshālayim]] tenía patios por donde circulaba la multitud: todo ese conjunto es el *hieron*. En medio se alzaba el edificio mismo, el (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] entra en él para quemar el incienso. Fuera, «*el pueblo esperaba* […] *y se extrañaban de que tardara en el* naō» (*Lucas* 1:21).
 
-El español dice «templo» en los dos casos. *Naos* se relaciona con *naiō*, «habitar»: sería la vivienda del dios. Entre los griegos, ahí está su imagen. La palabra puede designar algo minúsculo. En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica *naous* de plata de [[Artemis|Artémis]] (*Hechos de los Apóstoles* 19:24).
+El español dice «templo» en los dos casos. *Naos* se relaciona con *naiō*, «habitar»: sería la vivienda del dios. Entre los griegos, ahí está su imagen. La palabra puede designar algo minúsculo. En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica *naous* de plata de [[Artemis|Artemis]] (*Hechos de los Apóstoles* 19:24).
 
 ### El *hékhāl*
 

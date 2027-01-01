@@ -11,7 +11,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה）（阿˘萨尔埃拉¯°）：我们不知道这个名字是什么意思。
+（*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה）（阿˘萨尔埃拉¯°）：我们不知道这个名字是什么意思。里面也许有 **ʾÉl**（埃勒），上帝，但开头那一部分还是弄不清楚。
 
 ## 半路上变了样的名字
 
@@ -28,6 +28,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אֲשַׂרְאֵלָה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 841。
+- [Orr（主编），*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)，1915 年，见“Asharelah”条，这种读法在那里。
 
 ## Source
 

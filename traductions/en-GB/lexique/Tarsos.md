@@ -19,7 +19,7 @@ Tarsos is the great city of [[Kilikia]], in the south of present-day Turkey. It 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] was born there (*Acts of the Apostles* 22:3). In [[Dammeseq|Dammèsèq]], a disciple, [[Ḥananyah-de-Dammaseq|ḤănanYāh]], has to go and find him. This is how he is told whom to look for: “*look for a man named* [[Shaʾul-de-Tarsos|Shāʾūl]], *from Tarsos*” (*Acts of the Apostles* 9:11).
 
-Later, soldiers arrest him in [[Yerushalayim|Yəřūshālayim]] and take him for someone else. He answers: “*I am a [[Ioudaioi|Yəhūdī]], from Tarsos in [[Kilikia]], a citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
+Later, soldiers arrest him in [[Yerushalayim|Yəřūshālayim]] and take him for [[Le-Mitsri-qui-mena-quatre-mille-hommes-au-desert|someone else]]. He answers: “*I am a [[Ioudaioi|Yəhūdī]], from Tarsos in [[Kilikia]], a citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
 
 ## The years we know nothing about
 

@@ -8,7 +8,7 @@ Er hört [[Shaʾul-de-Tarsos|Shāʾūl]] sprechen. [[Shaʾul-de-Tarsos|Shāʾūl
 
 ## Die Stadt gerät außer sich
 
-Die Menge schreit in ihrer eigenen Sprache, dem Lykaonischen: „*Die **ʾĕlohīm** haben sich den Menschen gleich gemacht und sind zu uns herabgestiegen!*“ (*Apostelgeschichte* 14:11). Die Leute halten [[Barnabas]] für Zeus und [[Shaʾul-de-Tarsos|Shāʾūl]] für Hermes, zwei Götter der Griechen. Schon bringt man Stiere herbei, um sie ihnen als Gabe darzubringen. Die beiden Männer zerreißen ihre Kleider und haben große Mühe, sie davon abzuhalten (*Apostelgeschichte* 14:12-18).
+Die Menge schreit in ihrer eigenen Sprache, dem Lykaonischen: „*Die **ʾĕlohīm** haben sich den Menschen gleich gemacht und sind zu uns herabgestiegen!*“ (*Apostelgeschichte* 14:11). Die Leute halten [[Barnabas]] für [[Zeus]] und [[Shaʾul-de-Tarsos|Shāʾūl]] für [[Hermes-dieu-des-Grecs|Hermēs]], zwei Götter der Griechen. Schon bringt man Stiere herbei, um sie ihnen als Gabe darzubringen. Die beiden Männer zerreißen ihre Kleider und haben große Mühe, sie davon abzuhalten (*Apostelgeschichte* 14:12-18).
 
 In diesem Lärm verliert man den aus den Augen, der gerade seine ersten Schritte gemacht hat. Die Erzählung kommt nicht auf ihn zurück.
 

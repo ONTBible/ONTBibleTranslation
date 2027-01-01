@@ -29,7 +29,7 @@ Sie ist also die Mutter von zwei Lebensweisen. Dann wird sie ein letztes Mal ger
 
 > „*ʿĀdāh und [[Tsillāh]], hört meine Stimme.*“ (*Genesis* 4:23)
 
-Er singt ihnen, dass er einen Mann für eine Wunde getötet hat. Der Text sagt nicht, was sie geantwortet haben.
+Er singt ihnen, dass er [[L-homme-tue-par-Lamekh|einen Mann]] für eine Wunde getötet hat. Der Text sagt nicht, was sie geantwortet haben.
 
 ## Eine andere ʿĀdāh
 

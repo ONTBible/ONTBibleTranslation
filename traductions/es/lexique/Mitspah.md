@@ -40,7 +40,7 @@ Se propone sobre todo Tell en-Nasbeh, a doce kilómetros de [[Yerushalayim|Yəř
 - [[Mitspah-de-Gilʿad|La Mitspāh de Gilʿād]], la de [[Yiftaḥ|Yiftāḥ]].
 - Un valle al pie del [[Ḥermon|Ḥèřmōn]] (*Josué* 11:3, 8).
 - Una ciudad de las colinas bajas de [[Yehudah|Yəhūdāh]] (*Josué* 15:38).
-- Una ciudad de [[Moʾav|Mōʾāv]], donde [[Dawid|Dāwid]] va a confiar su padre y su madre al rey (*1 Samuel* 22:3).
+- Una ciudad de [[Moʾav|Mōʾāv]], donde [[Dawid|Dāwid]] va a confiar su padre y [[La-mere-de-Dawid|su madre]] al [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|rey]] (*1 Samuel* 22:3).
 
 ## Ver también
 

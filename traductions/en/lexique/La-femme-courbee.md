@@ -12,7 +12,7 @@ The text does not give her name. It does not say that she came to be healed. She
 
 ## They argue because of her
 
-The leader of the synagogue is angry. The Shabbāth is the day when people stop working. He attacks neither her nor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: he speaks to the crowd. There are six days for working, he says, come and be healed on those days.
+[[Le-chef-de-synagogue-indigne|The leader of the synagogue]] is angry. The Shabbāth is the day when people stop working. He attacks neither her nor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: he speaks to the crowd. There are six days for working, he says, come and be healed on those days.
 
 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] answers that everyone unties his ox or his donkey, on that day too, to take it to drink. And she, “*a daughter of [[ʾAvraham|ʾAvřāhām]], whom the accuser had bound eighteen years ago*”, should she not have been untied? (*Luke* 13:16). His opponents are ashamed, the crowd rejoices. The woman, on her feet, is not mentioned again.
 

@@ -2,6 +2,8 @@
 
 ## 读音
 
+在 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）唱的那首歌里，最古老的抄本写的是 ==і҃аоилъ==（*iaoilŭ*）。
+
 *ya-ho-ʾÊL*——重音在 *ʾÊL*。
 
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
@@ -11,7 +13,7 @@
 
 （*YahōʾÉl* / יַהוֹאֵל）（雅荷¯埃勒）。两个神名紧紧挨在一起：==Yaho==，**YHWH** 的简短形式，和 ==**ʾÉl**（埃勒）==。
 
-讲到他的那卷书，如今只剩下教会斯拉夫语的本子，那是斯拉夫人教会用的古老语言。书上写的是 *Iaoil*，是学者把这个名字还原成希伯来文的。
+讲到他的那卷书，如今只剩下教会斯拉夫语的本子，那是斯拉夫人教会用的古老语言。抄写的人已经看不懂这个名字了。最古老的抄本有三种写法：наоилъ（*naoilŭ*）、илоилъ（*iloilŭ*），在那首歌里是 і҃аоилъ（*iaoilŭ*）。学者就是根据第三种，把这个名字还原成希伯来文的。
 
 ## 一只扶人起来的手
 
@@ -43,6 +45,7 @@
 
 ## 我们从哪里知道
 
+- [N. Tikhonravov，*Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb)，第 1 卷，1863 年，第 38、39 和 43 页。这是教会斯拉夫语文本的版本，依据两份抄本：十四世纪的 Sylvestre 文集，和十五世纪的一份 Volokolamsk 抄本。ONT 把它转写了出来。
 - [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 10 至 12 章和第 17 章。从教会斯拉夫语的 *Iaoil* 还原出 *Yahoel* 的就是他。
 - [G. H. Box 和 J. I. Landsman，*The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)，1918 年，导言第 XXV 页和第 10 章的注。他们把这位使者和 *出埃及记* 23:21 相比，并指出第 17 章用同一个名字称呼上帝。
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年，读的是 *出埃及记* 23:21。

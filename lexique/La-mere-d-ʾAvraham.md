@@ -12,13 +12,13 @@ Prise au mot, cette phrase veut dire que [[Teraḥ|Tèřaḥ]] a eu des enfants 
 
 ## Des noms venus plus tard
 
-Le livre des Jubilés l'appelle Edna. Son père à elle s'appelle déjà [[ʾAvram|ʾAvřām]], et c'est de lui que l'enfant reçoit son nom. Le Talmud l'appelle autrement : Amatlaï, fille de Karnevo.
+Le livre des Jubilés l'appelle Edna. Son père à elle s'appelle déjà [[ʾAvram|ʾAvřām]], et c'est de lui que l'enfant reçoit son nom. Le Talmud l'appelle autrement : Amatlay, fille de Karnevo.
 
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ.
 - [*Le livre des Jubilés*, chapitre 11](https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-book-of-jubilees/), dans la traduction anglaise de Charles : Edna, et le nom de son père.
-- [Talmud de Babylone, *Bava Batra* 91a](https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%91%D7%AA%D7%A8%D7%90_%D7%A6%D7%90_%D7%90), en hébreu et en araméen : Amatlaï.
+- [Talmud de Babylone, *Bava Batra* 91a](https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%91%D7%AA%D7%A8%D7%90_%D7%A6%D7%90_%D7%90), en hébreu et en araméen : Amatlay.
 
 ## Source
 

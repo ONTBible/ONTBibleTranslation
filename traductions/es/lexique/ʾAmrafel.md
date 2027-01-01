@@ -34,7 +34,7 @@ El relato no establece el vínculo. Pero quien ha leído los capítulos en orden
 
 ## Ver también
 
-Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Los cinco reyes rebeldes: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y el rey de [[Bèlaʿ]].
+Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Los cinco reyes rebeldes: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y [[Le-roi-de-Belaʿ|el rey]] de [[Bèlaʿ]].
 
 ## Cómo lo sabemos
 

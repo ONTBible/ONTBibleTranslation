@@ -18,7 +18,7 @@
 
 [[ʿAtalyah|ʿĂthalYāhū]] erfährt vom Tod ihres Sohnes, des **mèlèkh** von [[Yehudah|Yəhūdāh]]. Sie lässt die ganze königliche Familie töten und ergreift die Macht.
 
-Yəhōshèvaʿ ist die Schwester des toten **mèlèkh**. Mitten im Gemetzel nimmt sie einen kleinen Jungen, [[Yoʾash|Yōʾāsh]], und versteckt ihn mit seiner Amme in der Kammer der Betten (*2. Könige* 11:2). ==Das Kind bleibt sechs Jahre im Haus von **YHWH** versteckt.==
+Yəhōshèvaʿ ist die Schwester des toten **mèlèkh**. Mitten im Gemetzel nimmt sie einen kleinen Jungen, [[Yoʾash|Yōʾāsh]], und versteckt ihn mit [[La-nourrice-de-Yoʾash|seiner Amme]] in der Kammer der Betten (*2. Könige* 11:2). ==Das Kind bleibt sechs Jahre im Haus von **YHWH** versteckt.==
 
 *2. Chronik* 22:11 fügt hinzu, dass sie die **ʾishshāh** von [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] ist, dem **kohén**. Mit sieben Jahren wird das gerettete Kind **mèlèkh**.
 

@@ -21,7 +21,7 @@
 
 ## 另见
 
-家人：父亲 [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（伯哩¯亚¯°）。
+父亲：[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（伯哩¯亚¯°），或者是 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（艾夫喇易姆）。
 
 兄弟：[[Refaḥ|Řèfaḥ]]（咧法合）和 [[Reshef|Řèshèf]]（咧榭夫）。
 

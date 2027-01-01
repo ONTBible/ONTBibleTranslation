@@ -14,7 +14,7 @@
 
 ## She fought alongside Shāʾūl
 
-Suntukhē no longer gets along with [[Euodia]] (*Philippians* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] asks someone, whom he calls “*true companion*” without giving a name, to help them both.
+Suntukhē no longer gets along with [[Euodia]] (*Philippians* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] asks [[Le-compagnon-de-joug-de-Filippoi|someone]], whom he calls “*true companion*” without giving a name, to help them both.
 
 He also says why they matter: “*They fought alongside me for the announcement*” (*Philippians* 4:3). The Greek verb is that of athletes who struggle side by side. He adds that the names of those who work with him “*are in the book of life*”.
 

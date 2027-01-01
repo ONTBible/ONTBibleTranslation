@@ -32,7 +32,7 @@ Veintiún días: es la duración exacta del duelo que [[Daniyyeʾl|DāniyyÉʾl]
 
 Y lo que sigue amplía la escena: «*vuelvo a combatir al **sař** de Pāřas; y cuando yo salga, he aquí que vendrá el **sař** de [[Yāwān]]*» (*Daniel* 10:20). La sucesión de los imperios, Pāřas y luego [[Yawan|Yāwān]], se cuenta también ==de ese lado==.
 
-Qué es ese **sař**, el texto no lo dice. No lo llama **malʾākh**, no dice ni de dónde viene ni cómo se libra el combate. Un versículo más antiguo toca la cuestión sin resolverla; *Deuteronomio* 32:8 dice que ʿÈlyōn fijó los límites de los pueblos «*según el número de los hijos de [[Yisraʾel|YisřāʾÉl]]*». Un manuscrito de Qumrán lee allí «*de los hijos de* **ʾĔlohīm**», y la Septuaginta «de los **malʾākhīm** de Dios». Los manuscritos no concuerdan, y *Daniel* no decide.
+Qué es ese **sař**, el texto no lo dice. No lo llama **malʾākh**, no dice ni de dónde viene ni cómo se libra el combate. Un versículo más antiguo toca la cuestión sin resolverla; *Deuteronomio* 32:8 dice que **ʿÈlyōn** fijó los límites de los pueblos «*según el número de los hijos de [[Yisraʾel|YisřāʾÉl]]*». Un manuscrito de Qumrán lee allí «*de los hijos de* **ʾĔlohīm**», y la Septuaginta «de los **malʾākhīm** de Dios». Los manuscritos no concuerdan, y *Daniel* no decide.
 
 ## Ver también
 

@@ -15,7 +15,7 @@
 
 Ioulios, a centurion, is in charge of taking [[Shaʾul-de-Tarsos|Shāʾūl]] and other prisoners to Italy, by ship (*Acts of the Apostles* 27:1). At the very first stop, in [[Tsidon|Tsīdon]], he lets him go to his friends so that they can take care of him (*Acts of the Apostles* 27:3).
 
-Later, he believes the pilot rather than [[Shaʾul-de-Tarsos|Shāʾūl]], and the storm catches them. The ship breaks up near an island. The soldiers want to kill the prisoners so that none of them escapes. ==Ioulios stops them, because he wants to save [[Shaʾul-de-Tarsos|Shāʾūl]]== (*Acts of the Apostles* 27:43). All of them reach land alive.
+Later, he believes [[Le-pilote-du-bateau-de-Shaʾul|the pilot]] rather than [[Shaʾul-de-Tarsos|Shāʾūl]], and the storm catches them. The ship breaks up near an island. The soldiers want to kill the prisoners so that none of them escapes. ==Ioulios stops them, because he wants to save [[Shaʾul-de-Tarsos|Shāʾūl]]== (*Acts of the Apostles* 27:43). All of them reach land alive.
 
 ## How we know this
 

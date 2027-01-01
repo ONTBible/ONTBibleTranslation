@@ -21,7 +21,7 @@ Le sens de départ reste net quand on parle de nourriture : « *rien de ce qui,
 
 ### Dedans et dehors
 
-Dans la Septante, la traduction grecque de la Bible hébraïque, 30 emplois sur 37 rendent (*ḥūts* / חוּץ | *exōthen* / ἔξωθεν), « dehors ». L'arche est couverte d'or « *au-dedans et au-dehors* » (*Exode* 25:11) : là, les deux côtés sont pareils.
+Dans la Septante, la traduction grecque de la Bible hébraïque, 30 emplois sur 37 rendent (*ḥūts* / חוּץ | *exōthen* / ἔξωθεν), « dehors ». Le coffre de la **bəřīth** est couvert d'or « *au-dedans et au-dehors* » (*Exode* 25:11) : là, les deux côtés sont pareils.
 
 Les tombeaux blanchis en sont l'inverse. « Exōthen *ils paraissent beaux, mais au-dedans ils sont pleins d'os de morts* » (*Matthieu* 23:27).
 

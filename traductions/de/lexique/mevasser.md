@@ -11,7 +11,7 @@
 
 ## Ein Mann läuft
 
-[[Dawid|Dāwid]] sitzt zwischen den beiden Toren der Stadt. Weit weg, in einem Wald, wird gekämpft, und auf der anderen Seite steht sein Sohn. Oben auf dem Tor hebt der Wächter die Augen: „*Siehe, ein Mann, der läuft, allein*“ (*2. Samuel* 18:24).
+[[Dawid|Dāwid]] sitzt zwischen den beiden Toren der Stadt. Weit weg, in einem Wald, wird gekämpft, und auf der anderen Seite steht sein Sohn. Oben auf dem Tor hebt [[Le-guetteur-de-Maḥanayim|der Wächter]] die Augen: „*Siehe, ein Mann, der läuft, allein*“ (*2. Samuel* 18:24).
 
 Ein Mann allein. Wäre das Heer auf der Flucht, kämen viele. Der König sagt: „*Er hat eine Nachricht im Mund*“.
 

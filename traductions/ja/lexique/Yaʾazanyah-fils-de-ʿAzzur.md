@@ -26,7 +26,7 @@ YaʾăzanYāh（ヤア˘ザンヤー）は、民の**sāřīm**（サーリー�
 
 ほかに1人がこの名を持っています。
 
-- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh（ヤア˘ザンヤー）、Řékhāvī（レーッハーヴィー）であるYiřməyāhū（イィㇽメ˘ヤーフー）の息子]]
+- [[Yaʾazanyah-fils-de-Yirmeyahu-le-Rekhavi|YaʾăzanYāh（ヤア˘ザンヤー）、Řékhāvī（レーッハーヴィー）であるYiřməYāhū（イィㇽメ˘ヤーフー）の息子]]
 
 ## どうして分かるのか
 

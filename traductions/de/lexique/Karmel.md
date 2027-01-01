@@ -32,7 +32,7 @@ Auf diesem Berg stand schon ein Altar von **YHWH**, ==und er war niedergerissen 
 
 Zur Stunde, in der die *minḥāh* des Abends aufsteigt, spricht er. Das Feuer von **YHWH** fällt und verzehrt die **ʿolāh**, das Holz, ==die Steine, den Staub==, und leckt das Wasser aus dem Graben. Das Volk fällt mit dem Gesicht zur Erde: „*YHWH hūʾ hā-ʾĔlohīm* — ==**YHWH**, er ist der **ʾĔlohīm**==!“ Zweimal.
 
-Dann steigt [[ʾEliyyahu|ʾÉliYYāhū]] wieder auf den Gipfel. Er beugt sich zur Erde, das Gesicht zwischen den Knien, und schickt seinen Knecht, ==zum Meer hin== zu schauen. Siebenmal. Beim siebten Mal steigt eine kleine Wolke aus dem Meer auf, ==so groß wie eine Handfläche==. Der Regen kommt.
+Dann steigt [[ʾEliyyahu|ʾÉliYYāhū]] wieder auf den Gipfel. Er beugt sich zur Erde, das Gesicht zwischen den Knien, und schickt [[Le-serviteur-d-ʾEliyyahu|seinen Knecht]], ==zum Meer hin== zu schauen. Siebenmal. Beim siebten Mal steigt eine kleine Wolke aus dem Meer auf, ==so groß wie eine Handfläche==. Der Regen kommt.
 
 Danach hält sich [[ʾĔlīshāʿ]] dort auf. Zum Kařmèl kommt die Frau aus [[Shunem|Shūném]], um ihn zu holen, als ihr Sohn gestorben ist (*2. Könige* 4:25).
 

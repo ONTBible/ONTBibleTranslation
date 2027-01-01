@@ -30,7 +30,7 @@ And if he does not give her back: *mōth tāmūth*, ==die, you will die==.
 
 ʾĂvīmèlèkh gets up early, gives back [[Sāřāh]], and ==demands an explanation== from [[ʾAvřāhām]]: “*what did you see, to do this thing?*” It is the **gōy** who reproaches, and the man of the promise who explains himself.
 
-Then [[ʾAvřāhām]] prays, and **ʾĔlohīm** ==heals== ʾĂvīmèlèkh, his **ʾishshāh** and his servant women — the verb is *řāfāʾ*, the one heard in the **shém** of [[ŘāfāʾÉl]]. For **YHWH** had closed every womb in his house.
+Then [[ʾAvřāhām]] prays, and **ʾĔlohīm** ==heals== ʾĂvīmèlèkh, [[La-femme-d-ʾAvimelekh|his]] **ʾishshāh** and his servant women — the verb is *řāfāʾ*, the one heard in the **shém** of [[ŘāfāʾÉl]]. For **YHWH** had closed every womb in his house.
 
 ## What follows
 

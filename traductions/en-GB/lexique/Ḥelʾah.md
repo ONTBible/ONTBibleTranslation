@@ -22,7 +22,7 @@ The next verse begins with [[Qots|Qōts]], without saying whose son he is. He is
 
 **ʾīsh**: [[ʾAshḥur|ʾAshḥūř]].
 
-Children: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] and [[Qots|Qōts]].
+Children: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]]; perhaps also [[Qots|Qōts]].
 
 ## How we know this
 

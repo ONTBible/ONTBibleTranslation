@@ -14,7 +14,7 @@ El nombre está construido sobre *pas*, «todo», y sobre *krateō*, «dominar, 
 
 ### Los ejércitos
 
-La Septuaginta, la traducción griega de la Biblia hebrea, la usa mucho: 136 usos comparados. En 117 de ellos, el hebreo tiene *tsāvāʾ*, «el ejército», sobre todo en la fórmula «**YHWH** *de los ejércitos*», (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Otras quince veces es el nombre *Shadday*. El hebreo hace ver tropas en formación. El griego solo conserva al que las manda.
+La Septuaginta, la traducción griega de la Biblia hebrea, la usa mucho: 136 usos comparados. En 117 de ellos, el hebreo tiene *tsāvāʾ*, «el ejército», sobre todo en la fórmula «**YHWH** *de los ejércitos*», (*tsəvāʾōth* / צְבָאוֹת | *pantokratōr* / παντοκράτωρ). Otras quince veces es el nombre **Shadday**. El hebreo hace ver tropas en formación. El griego solo conserva al que las manda.
 
 ### En el Apocalipsis
 

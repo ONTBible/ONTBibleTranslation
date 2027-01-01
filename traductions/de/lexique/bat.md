@@ -61,6 +61,10 @@ Es gibt noch ein anderes *bath*, ein Maß für Öl oder Wein (*Jesaja* 5:10). Es
 
 *Bén*, der Sohn. *ʾāv*, der Vater. *shānāh*, das Jahr. *yèlèd*, das Kind. **ʾishshāh**. *naḥălāh*, das Erbe.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **bānōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 587-mal; das Maß 13-mal.

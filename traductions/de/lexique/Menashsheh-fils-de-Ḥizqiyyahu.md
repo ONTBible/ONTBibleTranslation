@@ -17,7 +17,7 @@
 
 Er besteigt den Thron mit zwölf Jahren, und er herrscht ==fünfundfünfzig Jahre== in [[Yerushalayim|Yəřūshālayim]] — die längste Herrschaft aller Könige von [[Yehudah|Yəhūdāh]] (*2. Könige* 21:1). Seine Mutter heißt Ḥèftsī-vāh, *mein Gefallen ist an ihr*.
 
-*2. Könige* 21 sagt nichts Gutes über ihn. Er baut die Höhen wieder auf, die sein Vater niedergerissen hatte, errichtet einen Altar für [[Baʿal]] und eine [[ʾĂshéřāh]] und stellt das Bild von *hā-[[ʾAsherah|ʾĂshéřāh]]* in das Haus von **YHWH** (21:7). Er lässt seinen Sohn durch das Feuer gehen (21:6), und er ==vergießt unschuldiges Blut, bis [[Yerushalayim|Yəřūshālayim]] davon voll ist== — *pèh lā-fèh*, von Mund zu Mund (21:16).
+*2. Könige* 21 sagt nichts Gutes über ihn. Er baut die Höhen wieder auf, die sein Vater niedergerissen hatte, errichtet einen Altar für [[Baʿal]] und eine [[ʾĂshéřāh]] und stellt das Bild von *hā-[[ʾAsherah|ʾĂshéřāh]]* in das Haus von **YHWH** (21:7). Er lässt [[Le-fils-de-Menashsheh-passe-par-le-feu|seinen Sohn]] durch das Feuer gehen (21:6), und er ==vergießt unschuldiges Blut, bis [[Yerushalayim|Yəřūshālayim]] davon voll ist== — *pèh lā-fèh*, von Mund zu Mund (21:16).
 
 Wenn die Stadt fällt, wird das Buch schreiben, es sei „*wegen der* **ḥattāʾth** *von Mənashshèh*“ geschehen (*2. Könige* 24:3). Und *YiřməYāhū* sagt es noch einmal: „*wegen Mənashshèh, Sohn von [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *von [[Yehudah|Yəhūdāh]], für das, was er in [[Yerushalayim|Yəřūshālayim]] getan hat*“ (*Jeremia* 15:4).
 
@@ -27,7 +27,7 @@ Wenn die Stadt fällt, wird das Buch schreiben, es sei „*wegen der* **ḥattā
 
 ==Zwei Bücher, zwei Erzählungen derselben Herrschaft.== Das eine schweigt über die Gefangenschaft, das andere macht sie zum Wendepunkt. Nichts im Text bringt die beiden in Einklang.
 
-In Qumran ist auf Hebräisch ein Stück eines Gebets erhalten, unter diesem Titel: „*Gebet von Mənashshèh, König von [[Yehudah|Yəhūdāh]], als der König von [[ʾAssur|ʾAshshūř]] ihn gefangen setzte*“.
+In Qumran ist auf Hebräisch ein Stück eines Gebets erhalten, unter diesem Titel: „*Gebet von Mənashshèh, König von [[Yehudah|Yəhūdāh]], als* [[Le-roi-d-ʾAssur-qui-prend-Menashsheh|der König von ʾAshshūř]] *ihn gefangen setzte*“.
 
 ## Sein Name bei den Königen von ʾAshshūř
 

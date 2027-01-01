@@ -26,7 +26,7 @@ As he leaves, he takes [[Lōt]] away. It is this detail, and nothing else, that 
 
 The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and the king of [[Bèlaʿ]].
+The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Bèlaʿ]].
 
 The towns he ruled: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] and [[Bèlaʿ]].
 

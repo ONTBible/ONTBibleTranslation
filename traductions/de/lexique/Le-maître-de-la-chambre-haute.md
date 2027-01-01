@@ -4,7 +4,7 @@
 
 Es ist der Tag, an dem man Pèsaḥ vorbereitet, das Mahl, das an den Auszug aus [[Mitsrayim|Mitsřayim]] erinnert. Die Jünger fragen, wo sie essen werden. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] schickt zwei von ihnen nach [[Yerushalayim|Yəřūshālayim]]. *Lukas* nennt sie: [[Kefaʾ|Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Lukas* 22:8).
 
-Den Namen ihres Gastgebers sagt er ihnen nicht. Er gibt ihnen ein Zeichen: Sie werden einem Mann begegnen, der einen Wasserkrug trägt, und ihm sollen sie folgen. Gewöhnlich gehen die Frauen Wasser holen (*Genesis* 24:11). Ein Mann mit einem Krug fällt auf.
+Den Namen ihres Gastgebers sagt er ihnen nicht. Er gibt ihnen ein Zeichen: Sie werden [[L-homme-a-la-cruche|einem Mann]] begegnen, der einen Wasserkrug trägt, und ihm sollen sie folgen. In *Genesis* 24:11 sind es die Frauen, die hinausgehen, um Wasser zu schöpfen. Ein Mann mit einem Krug musste auffallen.
 
 In *Matthäus* 26:18 sagt [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Geht in die Stadt, zu dem und dem*“. Die Erzählung hat den Namen ersetzt. ==Man wird nie wissen, wer es war.==
 

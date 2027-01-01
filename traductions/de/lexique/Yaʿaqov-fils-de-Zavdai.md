@@ -28,7 +28,7 @@ Mit [[Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] gehört er zu den
 
 ## Der Becher
 
-Eines Tages bitten die beiden Brüder darum, zu sitzen, der eine rechts und der andere links, wenn das Reich kommt. Matthäus lässt ihre Mutter die Bitte vortragen (Matthäus 20:20); Markus legt sie ihnen selbst in den Mund (Markus 10:35-37). Die ONT behält beides.
+Eines Tages bitten die beiden Brüder darum, zu sitzen, der eine rechts und der andere links, wenn das Reich kommt. Matthäus lässt [[La-mere-des-fils-de-Zavday|ihre Mutter]] die Bitte vortragen (Matthäus 20:20); Markus legt sie ihnen selbst in den Mund (Markus 10:35-37). Die ONT behält beides.
 
 Die Antwort ist eine Frage: „*könnt ihr den Becher trinken, den ich trinke?*“ Sie sagen: Wir können es. Und man antwortet ihnen: ==Ihr werdet ihn trinken== (Markus 10:38-39).
 

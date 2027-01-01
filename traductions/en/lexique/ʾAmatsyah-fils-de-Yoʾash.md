@@ -22,11 +22,11 @@ When the **mamlākhāh** is firm in his hand, he strikes down the servants who h
 
 ## The gods of Séʿīř
 
-He has hired a hundred thousand men of [[Yisraʾel|YisřāʾÉl]], for a hundred talents of silver. A man of **ʾĔlohīm** tells him to send them back: **YHWH** is not with them. — And the hundred talents? — **YHWH** has the means to give you much more than that. He sends them back (*2 Chronicles* 25:6-10).
+He has hired a hundred thousand men of [[Yisraʾel|YisřāʾÉl]], for a hundred talents of silver. [[L-homme-d-ʾElohim-qui-avertit-ʾAmatsyahu|A man]] of **ʾĔlohīm** tells him to send them back: **YHWH** is not with them. — And the hundred talents? — **YHWH** has the means to give you much more than that. He sends them back (*2 Chronicles* 25:6-10).
 
 He defeats [[ʾĔdōm]] in the valley of Salt, ten thousand men, and takes the Rock, to which he gives a new name, [[Yoqteʾel|YoqthəʾÉl]] (*2 Kings* 14:7). Then he brings back ==the gods of the sons of [[Séʿīř]]==, sets them up for himself as gods, and bows down before them (*2 Chronicles* 25:14).
 
-A **nāvīʾ** comes to ask him: why seek the gods of a people who could not deliver their own people from your hand? The king cuts him off: “*Have you been made the king's counselor? Stop!*” The **nāvīʾ** stops, and says one last sentence: “*I know that **ʾĔlohīm** has resolved to destroy you, because you have done this and have not listened to my* **ʿétsāh**” (25:15-16).
+[[Le-naviʾ-que-ʾAmatsyahu-fait-taire|A]] **nāvīʾ** comes to ask him: why seek the gods of a people who could not deliver their own people from your hand? The king cuts him off: “*Have you been made the king's counselor? Stop!*” The **nāvīʾ** stops, and says one last sentence: “*I know that **ʾĔlohīm** has resolved to destroy you, because you have done this and have not listened to my* **ʿétsāh**” (25:15-16).
 
 ==The same root comes back three times== — *yōʿéts*, the counselor; *yāʿats*, to resolve on a plan; *ʿétsāh*, the plan resolved on. The king refuses the **ʿétsāh** of a man, and **ʾĔlohīm** resolves on his own. And the next verse opens on this verb again: ʾĂmatsYāh ==takes counsel== — from whom, the text does not say — and sends a challenge to the king of [[Yisraʾel|YisřāʾÉl]] (25:17).
 

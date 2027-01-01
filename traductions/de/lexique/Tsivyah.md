@@ -16,7 +16,7 @@
 
 Tsivyāh kommt aus [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], der Stadt in der Wüste, ganz im Süden von [[Yehudah|Yəhūdāh]]. Sie ist die Mutter von [[Yoʾash|Yōʾāsh]], der mit sieben Jahren **mèlèkh** wird (*2. Könige* 12:1-2 (11:21-12:1)). Seine Herrschaft dauert vierzig Jahre.
 
-Davor war das Kind sechs Jahre lang versteckt. Seine Großmutter ließ die ganze königliche Familie töten, und es war seine Tante, die es rettete, zusammen mit seiner Amme. Bei dieser Flucht spricht der Text nicht von Tsivyāh. Man weiß nicht, ob sie noch lebte. Ihr Name taucht erst am Anfang der Herrschaft auf, hier und in *2. Chronik* 24:1.
+Davor war das Kind sechs Jahre lang versteckt. Seine Großmutter ließ die ganze königliche Familie töten, und es war seine Tante, die es rettete, zusammen mit [[La-nourrice-de-Yoʾash|seiner Amme]]. Bei dieser Flucht spricht der Text nicht von Tsivyāh. Man weiß nicht, ob sie noch lebte. Ihr Name taucht erst am Anfang der Herrschaft auf, hier und in *2. Chronik* 24:1.
 
 ## Siehe auch
 

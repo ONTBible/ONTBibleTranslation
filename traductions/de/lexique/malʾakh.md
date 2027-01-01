@@ -43,6 +43,10 @@ Darum wiegt die kargste Szene des Korpus so schwer. Eine Dienerin aus [[Mitsrayi
 
 Und sie, [[Hagar|Hāgāř]], gibt **YHWH** einen Namen, den ihm in der ganzen Bibel sonst niemand gibt: **ʾÉl Řŏʾī**, der **ʾÉl**, der mich sieht.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **malʾākhīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort ist dort 213-mal gezählt.

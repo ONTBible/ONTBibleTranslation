@@ -38,6 +38,10 @@ Allí la encuentra un **malʾākh** de **YHWH**. La llama por su **shém**, y lu
 
 La manda de vuelta con su señora. Pero también le hace una promesa. Y entonces ==ella, la **shifḥāh** que se escapó, le da un **shém** al que le habla==: «*tú eres **ʾÉl Řŏʾī***», *Génesis* 16:13.
 
+## El plural
+
+En plural: **shəfāḥōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. **shifḥāh** aparece allí 63 veces, *ʾāmāh* 56 veces. Las dos palabras designan a la misma mujer en *Génesis* 30:3-4, y a [[Hāgāř]] en *Génesis* 16 y 21:10.

@@ -25,7 +25,7 @@ La lira, *kinnōř* (*kinnōř* / כִּנּוֹר), es un instrumento de cuerda
 
 Mira quién lo rodea. Antes de él, [[Yāvāl]], la tienda y el rebaño. Después de él, [[Tūval-Qayin]], el bronce y el hierro. ==La música está colocada entre los dos==, como una cosa que se necesita para vivir.
 
-Y el capítulo que da la música al mundo termina con un canto. Es el de su padre, [[Lamekh-fils-de-Metoushael|Lèmèkh]], y habla de un hombre al que han matado.
+Y el capítulo que da la música al mundo termina con un canto. Es el de su padre, [[Lamekh-fils-de-Metoushael|Lèmèkh]], y habla de [[L-homme-tue-par-Lamekh|un hombre al que han matado]].
 
 ## Ver también
 

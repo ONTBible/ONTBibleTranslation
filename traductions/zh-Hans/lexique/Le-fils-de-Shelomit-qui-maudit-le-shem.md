@@ -2,9 +2,9 @@
 
 ## 营地里的一场争吵
 
-我们知道他母亲的名字，[[Shelomit-fille-de-Divri|Shəlomīth]]（舍罗米¯思），[[Divri|Divřī]]（迪弗哩¯）的女儿，属于 [[Dan|Dān]]（达¯恩）支派。我们知道他的父亲是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人。至于他自己，文本没有给出名字。
+我们知道他母亲的名字，[[Shelomit-fille-de-Divri|Shəlomīth]]（舍罗米¯思），[[Divri|Divřī]]（迪弗哩¯）的女儿，属于 [[Dan|Dān]]（达¯恩）支派。我们知道[[Le-pere-Mitsri-du-fils-de-Shelomit|他的父亲]]是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）人。至于他自己，文本没有给出名字。
 
-百姓在荒漠里。他出来，到 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙中间，在营地里和一个 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）人打了起来（*利未记* 24:10）。他们为什么争吵，我们不知道。
+百姓在荒漠里。他出来，到 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙中间，在营地里和 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的[[Le-Yisreʾeli-qui-se-bat-au-camp|一个人]]打了起来（*利未记* 24:10）。他们为什么争吵，我们不知道。
 
 ## 那个 **Shém**（谢姆）
 

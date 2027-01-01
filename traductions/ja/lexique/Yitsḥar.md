@@ -22,7 +22,7 @@
 
 両親：父[[ʾAshḥur|ʾAshḥūř]]（アㇱʿフーㇽ）、母[[Ḥelʾah|Ḥèlʾāh]]（ʿヘㇽ゚アー）。
 
-兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）、[[Qots|Qōts]]（ʿコーツ）。
+兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（ア˘ʿフッザーㇺ）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（ʿヘーフェㇽ）、[[Temeni|Témənī]]（テーメ˘ニー）、[[ʾAḥashtari|ʾĂḥashtāřī]]（ア˘ʿハㇱターリー）、[[Tseret|Tsèřèth]]（ツェレㇲ゚）、[[ʾEtnan|ʾÈthnan]]（エㇲ゚ナン）。[[Qots|Qōts]]（ʿコーツ）も兄弟かもしれません。
 
 ## どうして分かるのか
 

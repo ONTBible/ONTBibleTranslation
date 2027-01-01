@@ -13,7 +13,7 @@
 
 ## Er öffnet seine Tür
 
-Ein Mann, der nur mit „*der Älteste*“ unterschreibt, schreibt einen kurzen Brief „*an Gaios den Geliebten, den ich in Wahrheit liebe*“ (*3. Johannes* 1:1). Er wünscht ihm, dass es ihm gut geht.
+[[L-ancien-qui-ecrit-a-Gaios|Ein Mann]], der nur mit „*der Älteste*“ unterschreibt, schreibt einen kurzen Brief „*an Gaios den Geliebten, den ich in Wahrheit liebe*“ (*3. Johannes* 1:1). Er wünscht ihm, dass es ihm gut geht.
 
 Brüder sind bei Gaios vorbeigekommen. Er hat sie aufgenommen, obwohl sie für ihn Fremde waren, und sie haben es danach vor der Versammlung erzählt. Der Älteste bittet ihn, so weiterzumachen und ihnen für den Rest der Reise zu helfen (*3. Johannes* 1:5-6). Nichts verrät, ob es einer der anderen Gaios ist, etwa [[Gaios-hôte-de-Shaʾul|der, bei dem Shāʾūl wohnte]].
 

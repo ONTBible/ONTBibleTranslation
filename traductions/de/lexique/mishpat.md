@@ -9,7 +9,7 @@
 
 ## Zehn Männer am Tor
 
-Früh am Tag, in der Stadt [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] geht zum Tor hinauf und setzt sich. Ein Verwandter kommt vorbei: „*Bieg ab, setz dich hierher*“. Dann holt er zehn Männer von den Ältesten: „*Setzt euch hierher*“ (*Rut* 4:1-2). Es geht um ein Feld und um eine Witwe. ==Geregelt wird das hier, vor aller Augen==, in dem Durchgang, durch den jeder hinein- und hinausgeht.
+Früh am Tag, in der Stadt [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] geht zum Tor hinauf und setzt sich. [[Le-goʾel-qui-renonce|Ein Verwandter]] kommt vorbei: „*Bieg ab, setz dich hierher*“. Dann holt er zehn Männer von den Ältesten: „*Setzt euch hierher*“ (*Rut* 4:1-2). Es geht um ein Feld und um eine Witwe. ==Geregelt wird das hier, vor aller Augen==, in dem Durchgang, durch den jeder hinein- und hinausgeht.
 
 Am Tor wird der **mishpāt** gesprochen (*mishpāt* / מִשְׁפָּט). Jemand hört zu und entscheidet, und danach weiß jeder wieder, wo er hingehört. Die *Tōřāh* will **shofətīm** „*in allen deinen Toren*“ (*Deuteronomium* 16:18). Und [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] ruft: „*Richtet den **mishpāt** am Tor auf*“ (*Amos* 5:15).
 
@@ -17,7 +17,7 @@ Am Tor wird der **mishpāt** gesprochen (*mishpāt* / מִשְׁפָּט). Jeman
 
 Über „Gerechtigkeit“ kann man lange reden: ob es im Land fair zugeht, ob jeder bekommt, was ihm zusteht. Ein **mishpāt** ==wird gesprochen==, in einem bestimmten Fall, von jemandem, der hingesehen hat. Das Deutsche hat dafür auch Verben: Man spricht Recht, man fällt ein Urteil.
 
-Nur erwartest du bei „Urteil“ vielleicht eine Strafe. Zwei Frauen streiten vor dem König [[Shelomoh|Shəlomoh]] um ein Kind. Er hört zu, er prüft, er sagt: „*Gebt ihr das lebende Kind, sie ist seine Mutter*“. Von einer Strafe steht nichts da. Die Erzählung schließt: „*Ganz [[Yisraʾel|YisřāʾÉl]] hörte den **mishpāt**, den der König gesprochen hatte*“ (*1. Könige* 3:27-28). Der **mishpāt** ist dieser eine Satz, und er gibt ein Kind seiner Mutter zurück.
+Nur erwartest du bei „Urteil“ vielleicht eine Strafe. Zwei Frauen streiten vor dem König [[Shelomoh|Shəlomoh]] um [[L-enfant-vivant-que-deux-femmes-reclament|ein Kind]]. Er hört zu, er prüft, er sagt: „*Gebt ihr das lebende Kind, sie ist seine Mutter*“. Von einer Strafe steht nichts da. Die Erzählung schließt: „*Ganz [[Yisraʾel|YisřāʾÉl]] hörte den **mishpāt**, den der König gesprochen hatte*“ (*1. Könige* 3:27-28). Der **mishpāt** ist dieser eine Satz, und er gibt ein Kind seiner Mutter zurück.
 
 Von da aus wird das Wort weiter. Beim Lesen solltest du das wissen:
 
@@ -50,6 +50,10 @@ Er sagt auch in einer Zeile, was **YHWH** sucht: „*den **mishpāt** tun, den *
 ## Siehe auch
 
 **shofét**, der den **mishpāt** spricht. **tsədāqāh** und **tsèdèq**, die gerechte Ordnung. **řāshāʿ**, der im Unrecht ist. **nāvīʾ**, der an den **mishpāt** erinnert.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **mishpātīm**.
 
 ## Woher wir das wissen
 

@@ -16,7 +16,7 @@
 
 Tsivyāh comes from [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], the desert town, in the far south of [[Yehudah|Yəhūdāh]]. She is the mother of [[Yoʾash|Yōʾāsh]], who becomes **mèlèkh** at the age of seven (*2 Kings* 12:1-2 (11:21-12:1)). His reign lasts forty years.
 
-Before that, the child spent six years in hiding. His grandmother was having the whole royal family killed, and it was his aunt who saved him, along with his nurse. During this flight, the text does not speak of Tsivyāh. We do not know if she was still alive. Her name appears only at the beginning of the reign, here and in *2 Chronicles* 24:1.
+Before that, the child spent six years in hiding. His grandmother was having the whole royal family killed, and it was his aunt who saved him, along with [[La-nourrice-de-Yoʾash|his nurse]]. During this flight, the text does not speak of Tsivyāh. We do not know if she was still alive. Her name appears only at the beginning of the reign, here and in *2 Chronicles* 24:1.
 
 ## See also
 

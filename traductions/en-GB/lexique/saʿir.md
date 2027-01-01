@@ -69,6 +69,10 @@ The first Greek translators had to choose too, and they did not always choose th
 
 Hebrew holds together what English separates. So the ONT translates the goat, which is an animal, and keeps **sāʿīř** in Hebrew ==where the word means these beings, and not the animal==.
 
+## The plural
+
+In the plural: **səʿīřīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. The word appears in it 59 times: 2 for the hairy man, 53 for the goat, 4 for these beings (*Leviticus* 17:7, *2 Chronicles* 11:15, *Isaiah* 13:21 and 34:14).

@@ -14,7 +14,7 @@
 
 ## A nickname that became a name?
 
-The same verb, to limp, is used to tell of the accident of [[Mefivoshet|Məfīvoshèth]], the grandson of [[Shaʾul-fils-de-Qish|Shāʾūl]]: at the age of five, he falls from his nurse's arms (*2 Samuel* 4:4). As for Pāséaḥ, we do not know if he limped. We know his son, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], who rebuilds the gate of the Yəshānāh in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6). A family of Temple servants is also called [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:49).
+The same verb, to limp, is used to tell of the accident of [[Mefivoshet|Məfīvoshèth]], the grandson of [[Shaʾul-fils-de-Qish|Shāʾūl]]: at the age of five, he falls while [[La-nourrice-de-Mefivoshet|his nurse]] is fleeing with him (*2 Samuel* 4:4). As for Pāséaḥ, we do not know if he limped. We know his son, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], who rebuilds the gate of the Yəshānāh in [[Yerushalayim|Yəřūshālayim]] (*Nehemiah* 3:6). A family of Temple servants is also called [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Ezra* 2:49).
 
 ## See also
 

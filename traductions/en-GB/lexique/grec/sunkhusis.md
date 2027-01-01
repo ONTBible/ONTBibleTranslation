@@ -10,7 +10,7 @@
 
 ## What the word says
 
-“*The city was filled with* sunkhuseōs” (*Acts of the Apostles* 19:29). We are in [[Efesos]]. Angry people have just been shouting the greatness of [[Artemis|Artémis]]. They all rush to the theatre together, dragging two companions of [[Shaʾul-de-Tarsos|Shāʾūl]] along. The word (*sunkhusis* / σύγχυσις) is the noun made from *sunkheō*, “to pour together”: confusion, uproar.
+“*The city was filled with* sunkhuseōs” (*Acts of the Apostles* 19:29). We are in [[Efesos]]. Angry people have just been shouting the greatness of [[Artemis|Artemis]]. They all rush to the theatre together, dragging two companions of [[Shaʾul-de-Tarsos|Shāʾūl]] along. The word (*sunkhusis* / σύγχυσις) is the noun made from *sunkheō*, “to pour together”: confusion, uproar.
 
 Another city already had this name in Greek. In *Genesis* 11:9, the Hebrew sets [[Bavel|Bāvèl]] beside *bālal*, “to mix”, because there **YHWH** mixed the language of the whole **ʾèřèts**. To keep the play on words, the Septuagint, the Greek translation of the Hebrew Bible, translated the name of the city: *Sunkhusis*.
 

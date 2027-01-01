@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+The oldest manuscript writes ==авонѣ== (*avoně*).
+
 *joh-ah-vohn* — the text does not say which syllable is stressed.
 
 - *v*: as in “vase”. In Hebrew it is the same letter as *b*, ב, without its dot.
@@ -21,13 +23,13 @@ This book now exists only in Slavonic, the old church language of the Slavs. The
 
 Two scholars who translated the book in 1918 think that these lines were added later, and they find them very obscure. Other translators keep them. The ONT keeps them too, and warns you.
 
-The name too changes from one copy to another: *Joavon*, *Joauv*, *Joav*, *Jav*. ==No one knows what it meant.==
+The name too changes from one copy to another. The oldest has авонѣ (*avoně*), the one from Volokolamsk иѡаувоу (*iōauvu*). The translators also note *Joavon*, *Joauv*, *Joav* and *Jav*. ==No one knows what it meant.==
 
 ## The tree before the god
 
 In these lines, the young man looks at [[Barisat]], and he remembers the tree. Before it was a god, it had roots in the earth. It was tall, it was wonderful, with its branches and its flowers.
 
-Then it was cut down with an axe. “*It fell from the height to the ground, it passed from greatness to smallness.*” Its sap went away, and it dried up.
+Then it was cut down with an axe. “*It fell from on high to the earth, and it came from greatness to smallness.*” Its sap went away, and it dried up.
 
 ==The father thought he was raising a piece of wood to the rank of a god. The son sees a tree that has been brought down.==
 
@@ -37,6 +39,7 @@ Then it was cut down with an axe. “*It fell from the height to the ground, it 
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, page 36 and page 58. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [*Apocalypse of Abraham*, translated by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapter 6. He writes the name *Yoavon*, says that this god is forged from silver, and keeps the passage about the tree.
 - [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 41 and its notes. For the four forms of the name, for the passage missing from the oldest manuscript, and for the opinion of the two translators.
 

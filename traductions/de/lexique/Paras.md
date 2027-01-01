@@ -32,7 +32,7 @@ Einundzwanzig Tage: Genau so lange hat [[Daniyyeʾl|DāniyyÉʾl]] gerade getrau
 
 Und was folgt, macht die Szene größer: „*Ich kehre zurück, um gegen den **sař** von Pāřas zu kämpfen; und wenn ich hinausgehe, siehe, dann kommt der **sař** von [[Yāwān]]*“ (*Daniel* 10:20). Wie die Reiche aufeinander folgen, Pāřas und dann [[Yawan|Yāwān]], wird auch ==von dieser Seite== erzählt.
 
-Was dieser **sař** ist, sagt der Text nicht. Er nennt ihn nicht **malʾākh**, sagt weder, woher er kommt, noch, wie der Kampf geführt wird. Ein älterer Vers berührt die Frage, ohne sie zu klären: *Deuteronomium* 32:8 sagt, dass ʿÈlyōn die Grenzen der Völker festlegte „*nach der Zahl der Söhne von [[Yisraʾel|YisřāʾÉl]]*“. Eine Handschrift aus Qumran liest dort „*der Söhne von* **ʾĔlohīm**“ und die Septuaginta „der **malʾākhīm** Gottes“. Die Handschriften stimmen nicht überein, und *Daniel* entscheidet es nicht.
+Was dieser **sař** ist, sagt der Text nicht. Er nennt ihn nicht **malʾākh**, sagt weder, woher er kommt, noch, wie der Kampf geführt wird. Ein älterer Vers berührt die Frage, ohne sie zu klären: *Deuteronomium* 32:8 sagt, dass **ʿÈlyōn** die Grenzen der Völker festlegte „*nach der Zahl der Söhne von [[Yisraʾel|YisřāʾÉl]]*“. Eine Handschrift aus Qumran liest dort „*der Söhne von* **ʾĔlohīm**“ und die Septuaginta „der **malʾākhīm** Gottes“. Die Handschriften stimmen nicht überein, und *Daniel* entscheidet es nicht.
 
 ## Siehe auch
 

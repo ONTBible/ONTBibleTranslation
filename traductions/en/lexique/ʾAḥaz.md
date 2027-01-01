@@ -37,7 +37,7 @@ He does otherwise. He sends word to the king of [[ʾAssur|ʾAshshūř]]: ==I am 
 
 He goes to [[Dammeseq|Dammèsèq]] to meet his new master. There he sees an altar, and he sends the **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]] ==its model and its plan== — the word is *tavnīth*, that of the plan of the Mishkān shown to [[Moshèh]] (*Exodus* 25:9). The altar is built before the king's return (*2 Kings* 16:10-11), and the bronze altar that stood before **YHWH** is pushed to the side, to the north (16:14).
 
-He makes his son pass through the fire, according to the abominations of the **gōyim** (16:3) — in the valley of [[Hinnom|Bèn-Hinnom]], adds *2 Chronicles* 28:3, which says “*his sons*”.
+He makes [[Le-fils-d-ʾAḥaz-passe-par-le-feu|his son]] pass through the fire, according to the abominations of the **gōyim** (16:3) — in the valley of [[Hinnom|Bèn-Hinnom]], adds *2 Chronicles* 28:3, which says “*his sons*”.
 
 ## What he leaves
 

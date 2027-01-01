@@ -20,7 +20,7 @@
 
 [[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は、まずこう答えます。==アーメン、**YHWH**がそうしてくれるように==（28:6）。それから、昔の**nəvīʾīm**（ネ˘ヴィーイーㇺ）は戦いを告げてきたことを思い出させます。**shālōm**（シャーロ゚ーㇺ）を告げる者については、==その言葉が実現したときに==、**YHWH**が遣わしたのだと分かる、と（28:8-9）。
 
-するとḤănanyāh（ʿハ˘ナンヤー）は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の首からくびきを取り、みなの前で==砕きます==。*わたしはこのように、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王のくびきを砕く*（28:10-11）。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は自分の道を去って行きます。
+するとḤănanYāh（ʿハ˘ナンヤー）は、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の首からくびきを取り、みなの前で==砕きます==。*わたしはこのように、[[Bavel|Bāvèl]]（バーヴェㇽ゚）の王のくびきを砕く*（28:10-11）。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は自分の道を去って行きます。
 
 ## 木と鉄
 
@@ -34,7 +34,7 @@
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-compagnon-de-Daniyyeʾl|DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間Ḥănanyāh（ʿハ˘ナンヤー）]]。[[Bāvèl]]（バーヴェㇽ゚）へ連れて行かれ、[[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]]（シャㇳ゙ラッㇵ）と名を変えられます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、ḤănanYāh（ʿハ˘ナンヤー）]]。畑の代金について嘘をつきます。==三人の男と、身をかがめる**YHWH**を語る、同じ一つの名です。==
+同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-compagnon-de-Daniyyeʾl|DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間ḤănanYāh（ʿハ˘ナンヤー）]]。[[Bāvèl]]（バーヴェㇽ゚）へ連れて行かれ、[[Ḥananyah-compagnon-de-Daniyyeʾl|Shadřakh]]（シャㇳ゙ラッㇵ）と名を変えられます。[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、ḤănanYāh（ʿハ˘ナンヤー）]]。畑の代金について嘘をつきます。==三人の男と、身をかがめる**YHWH**を語る、同じ一つの名です。==
 
 ほかにもこの名の人がいます。目の見えない[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）のもとへ送られた[[Dammeseq|Dammèsèq]]（ダㇺメセʿㇰ）の弟子（*使徒言行録* 9:10-17）。[[Shaʾul-de-Tarsos|Shāʾūl]]（シャーウーㇽ゚）の口を打たせる**kohén gādōl**（コヘーン・ガードーㇽ゚；*使徒言行録* 23:2）。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）が町をまかせた、とりでの長。==真実の人で、多くの人にまさって**ʾĔlohīm**（エ˘ロ゚ヒーㇺ）をおそれていました==（*ネヘミヤ記* 7:2）。
 
@@ -46,7 +46,7 @@
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanYāh（ʿハ˘ナンヤー）]]
 - [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]

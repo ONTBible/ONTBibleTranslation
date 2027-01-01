@@ -12,9 +12,9 @@
 
 (*ʾÈlʿāzāř* / אֶלְעָזָר)（エㇽ゚ʿアーザーㇽ）は「**ʾÉl**（エーㇽ゚）は助けた」という意味です。**ʾÉl**（エーㇽ゚）は神の名の一つです。
 
-## 二人のMalkiyyāh（マㇽ゚キッヤー）の間に
+## 二人のMalkiYYāh（マㇽ゚キッヤー）の間に
 
-ʾÈlʿāzāř（エㇽ゚ʿアーザーㇽ）は、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族の、ふつうの民の一人です。よその国の女性をめとりました。一覧では、一族の七人の五番目にいます。すぐ後に来るのが[[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh]]（マㇽ゚キッヤー）で、二つ前にも[[Malkiyyah-premier-du-nom-chez-Parʿosh|別のMalkiyyāh（マㇽ゚キッヤー）]]がいます（*エズラ記* 10:25）。
+ʾÈlʿāzāř（エㇽ゚ʿアーザーㇽ）は、[[Parʿosh-ancêtre-d-une-famille-du-premier-retour|Pařʿosh]]（パㇽʿオㇱ）の一族の、ふつうの民の一人です。よその国の女性をめとりました。一覧では、一族の七人の五番目にいます。すぐ後に来るのが[[Malkiyyah-second-du-nom-chez-Parʿosh|MalkiYYāh]]（マㇽ゚キッヤー）で、二つ前にも[[Malkiyyah-premier-du-nom-chez-Parʿosh|別のMalkiYYāh（マㇽ゚キッヤー）]]がいます（*エズラ記* 10:25）。
 
 知られているかぎり最初の[[ʾElʿazar-fils-de-ʾAharon|ʾÈlʿāzāř]]（エㇽ゚ʿアーザーㇽ）は、[[ʾAharon|ʾAhăřon]]（アハ˘ロン）の息子で、**kohén**（コヘーン）でした。この人はそうではありません。彼の一族は「[[Yisraʾel|YisřāʾÉl]]（イィㇲラーエーㇽ゚）」、つまり残りの民のところに入れられています。
 

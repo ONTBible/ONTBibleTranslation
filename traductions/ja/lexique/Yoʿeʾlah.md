@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Yōʿéʾlāh* / יוֹעֵאלָה)（ヨーʿエーʾラ゚ー）は「役に立つ者であるように！」という意味かもしれません。そうだとすれば、親の願いです。この名を持つ人は、ほかに誰もいません。
+(*Yōʿéʾlāh* / יוֹעֵאלָה)（ヨーʿエーʾラ゚ー）は「役に立つ者であるように！」という意味かもしれません。そうだとすれば、親の願いです。ただし、写しまちがえられた名なのかもしれません。*ʾÉlāh*（エーラ゚ー）と読む案も出されています。この名を持つ人は、ほかに誰もいません。
 
 ## 二人の兄弟の一人目
 
@@ -28,6 +28,7 @@ Yōʿéʾlāh（ヨーʿエーʾラ゚ー）と[[Zevadyah-fils-de-Yeroḥam|Zəv
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יוֹעֵאלָהの項。
+- [Cheyne et Black編, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Joelah」の項。写しまちがいについて。
 
 ## Source
 

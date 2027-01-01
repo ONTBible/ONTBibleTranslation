@@ -27,7 +27,7 @@ His son [[Yitsḥaq|Yitsḥāq]] finds water again in the same place, and he too
 
 ==Here the land that can be sown comes to an end.== Beyond it there is only desert, and several people enter it from here, alone.
 
-[[Hagar|Hāgāř]] loses her way there with her son [[Yishmaʿeʾl|YishmāʿÉʾl]]. She carries a skin of water on her shoulder, and the skin runs dry (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], threatened by [[ʾIzevel|ʾĪzèvèl]], leaves his servant at Bəʾéř Shèvaʿ and goes on alone, a day's walk, to ask to die (*1 Kings* 19:3-4).
+[[Hagar|Hāgāř]] loses her way there with her son [[Yishmaʿeʾl|YishmāʿÉʾl]]. She carries a skin of water on her shoulder, and the skin runs dry (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], threatened by [[ʾIzevel|ʾĪzèvèl]], leaves [[Le-serviteur-d-ʾEliyyahu|his servant]] at Bəʾéř Shèvaʿ and goes on alone, a day's walk, to ask to die (*1 Kings* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] stops there too, already old, before leaving the land. At night, a voice calls him: “*Do not be afraid to go down to [[Mitsrayim|Mitsřayim]]*” (*Genesis* 46:3).
 

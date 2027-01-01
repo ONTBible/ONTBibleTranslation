@@ -63,6 +63,10 @@ The ONT counts five dimensions in the **nāvīʾ**: the **řoʿèh**, the **shā
 
 [[Hosheaʿ|Hōshéaʿ]] goes from the shepherd to the **nāvīʾ** with a single verb. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], for an **ʾishshāh**, “*kept*” the flocks of [[Lavan|Lāvān]]; and [[Yisraʾel|YisřāʾÉl]], “*by a* **nāvīʾ**, *was kept*” (*Hosea* 12:13-14 (12:12-13)). ==The **nāvīʾ** carries those who are entrusted to him.== The West made this one dimension into a calling of its own, and named it “pastor”.
 
+## The plural
+
+In the plural: **řoʿīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. Under the verb “to pasture”, 91 occurrences mean the shepherd and 65 the action.

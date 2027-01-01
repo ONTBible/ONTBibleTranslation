@@ -37,6 +37,10 @@ Der Baum im Garten ist der Baum der **daʿath** von **tōv** und **řaʿ** (Gene
 
 Später möchte König [[Shelomoh|Shəlomoh]] sein Volk richten können, und dafür muss er „*unterscheiden* **tōv** *von* **řaʿ**“ (1. Könige 3:9). Er aber bittet **YHWH** darum.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **řāʿīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis. Das Wort und die weibliche Form *řāʿāh*, „Unglück, Untat“, haben dort zusammen 664 Stellen.

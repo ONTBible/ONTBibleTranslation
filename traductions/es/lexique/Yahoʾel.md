@@ -2,6 +2,8 @@
 
 ## Pronunciación
 
+En el canto de [[ʾAvraham|ʾAvřāhām]], el manuscrito más antiguo escribe ==і҃аоилъ== (*iaoilŭ*).
+
 *ya-ho-ʾEL* — el acento va en *ʾEL*.
 
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
@@ -11,7 +13,7 @@
 
 (*YahōʾÉl* / יַהוֹאֵל). Dos nombres divinos puestos uno contra otro: ==Yaho==, una forma corta de **YHWH**, y ==**ʾÉl**==.
 
-El libro que lo cuenta ya solo existe en eslavo, la vieja lengua de iglesia de los eslavos. Allí se lee *Iaoil*, y son los estudiosos quienes devuelven el nombre al hebreo.
+El libro que lo cuenta ya solo existe en eslavo, la vieja lengua de iglesia de los eslavos, y los copistas ya no entendían este nombre. El manuscrito más antiguo lo escribe de tres maneras: наоилъ (*naoilŭ*), илоилъ (*iloilŭ*), y en el canto і҃аоилъ (*iaoilŭ*). A partir de la tercera, los estudiosos devuelven el nombre al hebreo.
 
 ## Una mano que levanta
 
@@ -43,6 +45,7 @@ Lo que él es: un **malʾākh**, un enviado. Y el **shém**, para lo que quiere 
 
 ## Cómo lo sabemos
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tomo 1, 1863, páginas 38, 39 y 43. Es la edición del texto eslavo, según dos manuscritos: la recopilación de Silvestre, del siglo XIV, y una copia de Volokolamsk, del siglo XV. La ONT la transcribió.
 - [*Apocalypse d'Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulos 10 a 12 y 17. Es él quien restablece *Yahoel* bajo el eslavo *Iaoil*.
 - [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página XXV de la introducción y notas del capítulo 10. Relacionan a este enviado con *Éxodo* 23:21, y señalan que el capítulo 17 da el mismo nombre a Dios.
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, leído para *Éxodo* 23:21.

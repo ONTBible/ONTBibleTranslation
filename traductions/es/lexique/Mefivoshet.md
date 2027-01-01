@@ -19,7 +19,7 @@ En todas partes el mismo gesto: ==allí donde el nombre llevaba *baʿal*, el tex
 
 ## Lo que el corpus hace con él
 
-Tiene cinco años cuando llega la noticia de [[Yizreʿeʾl|YizřəʿÈʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] han muerto. Su nodriza lo toma y huye. Con la prisa, él cae, y queda cojo (*2 Samuel* 4:4). El verbo es *pāsaḥ* (פָּסַח), cojear, que tiene las mismas letras que *pèsaḥ*. El texto pone estas tres líneas en medio de otro relato, como un paréntesis: el último heredero de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] ya no podrá caminar.
+Tiene cinco años cuando llega la noticia de [[Yizreʿeʾl|YizřəʿÈʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]] han muerto. [[La-nourrice-de-Mefivoshet|Su nodriza]] lo toma y huye. Con la prisa, él cae, y queda cojo (*2 Samuel* 4:4). El verbo es *pāsaḥ* (פָּסַח), cojear, que tiene las mismas letras que *pèsaḥ*. El texto pone estas tres líneas en medio de otro relato, como un paréntesis: el heredero de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]] es un niño cojo.
 
 Años más tarde, [[Dāwid]] pregunta: «*¿Queda todavía alguien de la casa de [[Shaʾul-fils-de-Qish|Shāʾūl]], para que yo haga con él **ḥèsèd**, a causa de [[Yehonatan|Yəhōnāthān]]?*» (*2 Samuel* 9:1). Es la respuesta a lo que [[Yehonatan|Yəhōnāthān]] le había pedido: ==no cortar su **ḥèsèd** de su casa== (*1 Samuel* 20:15).
 

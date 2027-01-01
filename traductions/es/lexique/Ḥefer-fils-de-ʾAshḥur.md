@@ -19,7 +19,7 @@ Este Ḥéfèř es el segundo hijo de [[ʾAshḥur|ʾAshḥūř]] y de [[Naʿara
 
 Sus padres: [[ʾAshḥur|ʾAshḥūř]], su padre, y [[Naʿarah|Naʿăřāh]], su madre.
 
-Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] y [[Qots|Qōts]].
+Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]]; quizá también [[Qots|Qōts]].
 
 ## El mismo nombre
 

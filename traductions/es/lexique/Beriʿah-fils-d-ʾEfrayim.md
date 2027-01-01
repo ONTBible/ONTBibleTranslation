@@ -17,7 +17,7 @@
 
 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] acaba de perder a unos hijos, matados por los hombres de [[Gat|Gath]]. Los llora mucho tiempo. Sus hermanos vienen a consolarlo.
 
-Luego va hacia su **ʾishshāh**. Ella espera un hijo y da a luz un varón. Su padre lo llama Bəřīʿāh, «*porque la desgracia estaba en su casa*» (*1 Crónicas* 7:23). ==El niño que nace lleva en su nombre la pena de su padre.==
+Luego va hacia [[La-femme-d-ʾEfrayim|su]] **ʾishshāh**. Ella espera un hijo y da a luz un varón. Su padre lo llama Bəřīʿāh, «*porque la desgracia estaba en su casa*» (*1 Crónicas* 7:23). ==El niño que nace lleva en su nombre la pena de su padre.==
 
 En otras familias, tres hombres se llaman también Bəřīʿāh. Ningún relato explica su nombre.
 
@@ -27,7 +27,7 @@ Su casa: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], su padre.
 
 Sus hermanos: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], [[Bekher-fils-d-ʾEfrayim|Bèkhèř]], [[Taḥan-fils-d-ʾEfrayim|Taḥan]], [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] y [[ʾElʿad|ʾÈlʿād]].
 
-Sus hijos: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] y [[Reshef|Řèshèf]].
+Sus hijos, quizá: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] y [[Reshef|Řèshèf]].
 
 ## El mismo nombre
 

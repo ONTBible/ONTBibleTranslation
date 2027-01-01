@@ -13,7 +13,7 @@
 
 ## El que quiere ser el primero
 
-«*Escribí algo a la asamblea; pero Diotrefēs, a quien le gusta ser el primero entre ellos, no nos recibe*» (*3 Juan* 1:9). Quien se queja es un hombre que se llama a sí mismo «el anciano».
+«*Escribí algo a la asamblea; pero Diotrefēs, a quien le gusta ser el primero entre ellos, no nos recibe*» (*3 Juan* 1:9). Quien se queja es [[L-ancien-qui-ecrit-a-Gaios|un hombre]] que se llama a sí mismo «el anciano».
 
 Cuenta lo que sigue. Diotrefēs habla mal de él. Se niega a alojar a los hermanos de paso. ==A los que quieren acogerlos, se lo impide y los echa de la asamblea== (*3 Juan* 1:10). El anciano piensa venir y hablar de ello delante de todos. No tenemos la versión de Diotrefēs.
 

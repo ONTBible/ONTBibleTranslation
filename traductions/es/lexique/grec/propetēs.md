@@ -11,7 +11,7 @@
 
 Un cuerpo se inclina hacia delante, y va a caer. El adjetivo (*propetēs* / προπετής) viene del verbo *propiptō*, «caer hacia delante». Los griegos lo decían de un hombro caído, de un ojo demasiado saliente, de un hombre encorvado. De ahí pasó al carácter: el que se lanza a la acción de cabeza, sin mirar.
 
-En [[Efesos]], una multitud grita durante unas dos horas por la diosa [[Artemis|Artémis]]. El secretario de la ciudad la calma y concluye: «*es necesario que ustedes se queden tranquilos, y que no hagan nada* propetes» (*Hechos de los Apóstoles* 19:36).
+En [[Efesos]], una multitud grita durante unas dos horas por la diosa [[Artemis|Artemis]]. El secretario de la ciudad la calma y concluye: «*es necesario que ustedes se queden tranquilos, y que no hagan nada* propetes» (*Hechos de los Apóstoles* 19:36).
 
 En *2 Timoteo* 3:4, la palabra apunta a personas. Está dentro de una larga lista de lo que serán los hombres en los últimos días, entre «*traidores*» y «*cegados por el orgullo*». «Precipitado» o «temerario» van bien.
 

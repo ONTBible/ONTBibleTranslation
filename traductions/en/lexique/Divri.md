@@ -13,7 +13,7 @@
 
 ## The grandfather of the condemned man
 
-In the desert, two men are fighting in the camp. One of them, whose father is from [[Mitsrayim|Mitsřayim]], utters the **shém** of **YHWH**, his name, and curses. He is brought to [[Mosheh|Moshèh]].
+In the desert, two men are fighting in the camp. One of them, whose [[Le-pere-Mitsri-du-fils-de-Shelomit|father]] is from [[Mitsrayim|Mitsřayim]], utters the **shém** of **YHWH**, his name, and curses. He is brought to [[Mosheh|Moshèh]].
 
 The text does not say what he is called. It names his mother, [[Shelomit-fille-de-Divri|Shəlomīth]], “*daughter of Divřī, of the tribe of [[Dan|Dān]]*” (*Leviticus* 24:11). Divřī is known only through this verse. He serves to place the family, since the father of the guilty man has no tribe in [[Yisraʾel|YisřāʾÉl]].
 

@@ -28,7 +28,7 @@ Unterwegs kreuzt sie eine andere Sendung. Der **malʾākh** von **YHWH** lässt 
 
 Die Boten kehren um, ohne bis zum Ziel gegangen zu sein. Der König fragt, wie der Mann aussah. Sie sagen: *ʾīsh baʿal séʿāř*, ==ein „haariger“ Mann==, mit einem Ledergürtel um die Hüften. Das Hebräische sagt nicht, ob der Mann oder sein Mantel behaart ist; die Septuaginta hat den Mann verstanden. Der König jedenfalls hat verstanden: „*Das ist ʾÉliYYāh, der [[Tishbi|Tishbī]]*“ (1:8).
 
-Er schickt einen Anführer von fünfzig, um ihn von seinem Berg herunterzuholen; das Feuer fällt aus den **shāmayim** (1:10). Einen zweiten; das Feuer fällt wieder (1:12). Der dritte ==kniet nieder== und bittet, dass seine **nèfèsh** in seinen Augen kostbar sei (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] geht mit ihm hinab und sagt dem König noch einmal ins Gesicht, was er unterwegs gesagt hatte (1:15-16).
+Er schickt [[Le-premier-chef-de-cinquante|einen Anführer von fünfzig]], um ihn von seinem Berg herunterzuholen; das Feuer fällt aus den **shāmayim** (1:10). [[Le-deuxieme-chef-de-cinquante|Einen zweiten]]; das Feuer fällt wieder (1:12). [[Le-troisieme-chef-de-cinquante|Der dritte]] ==kniet nieder== und bittet, dass seine **nèfèsh** in seinen Augen kostbar sei (1:13). [[ʾEliyyahu|ʾÉliYYāhū]] geht mit ihm hinab und sagt dem König noch einmal ins Gesicht, was er unterwegs gesagt hatte (1:15-16).
 
 ʾĂḥazYāh stirbt ==nach dem **dāvāř** von **YHWH**==. Er hat keinen Sohn; sein Bruder [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] herrscht an seiner Stelle (*2. Könige* 1:17).
 

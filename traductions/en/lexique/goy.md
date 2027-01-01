@@ -48,6 +48,10 @@ Later, in the Hebrew of the rabbis, **gōy** came to mean one person: a non-Jew.
 
 In the *Sefar Gibbaraya*, [[Gilgamesh]] stands among the **gibbarayaʾ** who are judged. ==What some **gōyim** sang of as a hero, this book counts as excess.== It does not judge the peoples. It judges what they raise up.
 
+## The plural
+
+In the plural: **gōyim**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 561 times.

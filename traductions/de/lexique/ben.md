@@ -64,6 +64,10 @@ Man hat es mit dem Verb *bānāh*, bauen, zusammengebracht: Ein Sohn würde dann
 
 *bath*, das weibliche Gegenstück. *ʾāv*, der Vater, der dasselbe vom anderen Ende her sagt. *yèlèd*, der Geborene. *bayith*, das Haus, dessen *bén* man ist. *tōlədoth*, die Formel, die die Listen gliedert. **shém**, der ins Dasein bringt, was die Liste nennt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **bānīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort fast 5.000 Mal. Für die Stellen der Übersicht: *Kohelet* 2:7 und *Genesis* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, dann *Jona* 4:10.

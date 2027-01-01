@@ -21,7 +21,7 @@ Por el camino, una mujer que pierde sangre desde hace ==doce años== toca la rop
 
 ### La casa
 
-Lloran y gritan. «*La niña no ha muerto, duerme*», dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — y se ríen de él. Hace salir a todo el mundo. Solo se queda con ==el padre y la madre==, y con tres de los suyos: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marcos* 5:37-40).
+Lloran y gritan. «*La niña no ha muerto, duerme*», dice [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] — y se ríen de él. Hace salir a todo el mundo. Solo se queda con ==el padre y [[La-mere-de-la-fille-de-Yaʾir|la madre]]==, y con tres de los suyos: [[Kéfāʾ]], [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Marcos* 5:37-40).
 
 Toma la mano de la niña y le habla ==en arameo==. El texto griego conserva el arameo tal cual antes de traducirlo: *talitaʾ qūm* (ταλιθα κουμ), ==niña, levántate== — el verbo es **qūm**, levantarse, estar de pie.
 

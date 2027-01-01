@@ -30,7 +30,7 @@ Dann endet der Vers mit zwei Wörtern, die das Hebräische offen lässt: *wə-lo
 
 „*Zwei Männer waren im Lager geblieben; der* **shém** *des einen war ʾÈldād, und der* **shém** *des zweiten [[Medad|Médād]]*“ (*Numeri* 11:26). Sie standen ==auf der Liste== — *ba-kəthuvīm*, unter den Eingeschriebenen —, aber sie waren nicht zum Zelt hinausgegangen. ==Und die **řūaḥ** legt sich trotzdem auf sie==, dort, wo sie sind, und sie sprechen als **nəvīʾīm** mitten im Lager.
 
-Ein junger Mann läuft, um es [[Mosheh|Moshèh]] zu sagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nūn]], der [[Mosheh|Moshèh]] seit seiner Jugend dient, ist beunruhigt: „*Mein Herr [[Mosheh|Moshèh]], halte sie zurück!*“ (11:28).
+[[Le-garcon-qui-court-avertir-Mosheh|Ein junger Mann]] läuft, um es [[Mosheh|Moshèh]] zu sagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], Sohn von [[Nūn]], der [[Mosheh|Moshèh]] seit seiner Jugend dient, ist beunruhigt: „*Mein Herr [[Mosheh|Moshèh]], halte sie zurück!*“ (11:28).
 
 ## Die Antwort von Moshèh
 

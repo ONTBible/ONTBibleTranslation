@@ -18,7 +18,7 @@ Man hört ihn noch im Namen von [[Tavrimmon|Tavřimmon]], dem Vater eines König
 
 [[Naʿaman|Naʿămān]] befehligt das Heer von [[ʾAram|ʾĂřām]]. [[ʾElishaʿ|ʾĔlīshāʿ]] hat ihn gerade von seiner Hautkrankheit geheilt. Er will nur noch **YHWH** Opfer darbringen.
 
-Aber er wird nach Hause zurückkehren, und da fällt ihm etwas ein. Sein König wirft sich im Haus von Řimmōn nieder und stützt sich dabei auf den Arm von [[Naʿaman|Naʿămān]]. Wenn der König sich beugt, muss auch [[Naʿaman|Naʿămān]] sich beugen. „*Möge* **YHWH** *deinem Knecht in dieser Sache vergeben*“ (*2. Könige* 5:18).
+Aber er wird nach Hause zurückkehren, und da fällt ihm etwas ein. [[Le-roi-d-ʾAram-maitre-de-Naʿaman|Sein König]] wirft sich im Haus von Řimmōn nieder und stützt sich dabei auf den Arm von [[Naʿaman|Naʿămān]]. Wenn der König sich beugt, muss auch [[Naʿaman|Naʿămān]] sich beugen. „*Möge* **YHWH** *deinem Knecht in dieser Sache vergeben*“ (*2. Könige* 5:18).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] antwortet nur: „*Geh in* **shālōm**“ (5:19). Er sagt weder Ja noch Nein.
 

@@ -8,7 +8,7 @@
 
 ## Der **Shém**
 
-(*Yōvāv* / יוֹבָב). Der Text erklärt ihn nicht. Man hat darin ein sehr seltenes Verb gehört, *yāvav*, ==einen schrillen Schrei ausstoßen==. Es kommt nur einmal vor, in *Richter* 5:28 — die Mutter von [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] schaut aus dem Fenster, ihr Sohn kehrt nicht aus dem Krieg heim, und sie schreit.
+(*Yōvāv* / יוֹבָב). Der Text erklärt ihn nicht. Man hat darin ein sehr seltenes Verb gehört, *yāvav*, ==einen schrillen Schrei ausstoßen==. Es kommt nur einmal vor, in *Richter* 5:28 — [[La-mere-de-Siseraʾ|die Mutter]] von [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] schaut aus dem Fenster, ihr Sohn kehrt nicht aus dem Krieg heim, und sie schreit.
 
 Die Verbindung ist nur eine Ähnlichkeit. Man hat Yōvāv auch mit einem Namen aus Arabien verglichen, der in einer Inschrift aus Saba zu lesen ist.
 

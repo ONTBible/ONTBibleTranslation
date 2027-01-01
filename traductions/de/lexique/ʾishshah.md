@@ -19,7 +19,7 @@ Der **ʾādām** hat geschlafen. Er wacht auf, und jemand steht vor ihm. Er sagt
 
 *ʾĪsh*, *ʾishshāh*: Der Satz lebt davon, dass sich die beiden Wörter ähnlich anhören. „Mann“ und „Frau“ tun das nicht. Luther suchte einen Ausweg und schrieb: Man wird sie „Männin“ nennen. So hört man auf Deutsch, dass die zwei zusammengehören. In der Lutherbibel und in der Elberfelder steht das Wort bis heute. Andere Bibeln schreiben „Frau“ und lassen den Klang gehen.
 
-„Männin“ verändert aber auch etwas. Sie ist ein Mann mit einer Endung. Im Hebräischen klingt es nur so. ==Die Gelehrten sagen, dass die beiden Wörter nicht denselben Ursprung haben.== *ʾIshshāh* ist verwandt mit *aššatu* im Akkadischen, *ʾittətā* im Aramäischen, *ʾunthā* im Arabischen.
+„Männin“ verändert aber auch etwas. Sie ist ein Mann mit einer Endung. Im Hebräischen klingt es nur so. ==Die Gelehrten sagen, dass die beiden Wörter nicht denselben Ursprung haben.== *ʾIshshāh* ist verwandt mit *aššatu* im Akkadischen, *ʾittəthāʾ* im Aramäischen, *ʾunthā* im Arabischen.
 
 Der Vers bringt also zwei Wörter zusammen, die einander fremd sind, so wie er zwei Menschen zusammenbringt. Damit du beides hörst, die Nähe und die zwei Wörter, behält die ONT sie auf Hebräisch.
 
@@ -42,6 +42,10 @@ Bevor es sie gab, hatte **YHWH** **ʾĔlohīm** gesagt: „*Ich werde ihm einen*
 **ʾIshshāh** meint die Frau und auch die Ehefrau: *ʾishtō*, „seine **ʾishshāh**“. Das kennst du: „Meine Frau“ sagt ein Mann ja auch von der, mit der er verheiratet ist. In der Mehrzahl wechselt das Wort: *nāshīm*.
 
 Und es kann „jede“ heißen, sogar bei Dingen. In der Wüste verbindet man die Zeltbahnen „**ʾishshāh** *mit ihrer Schwester*“, die eine mit der anderen (Exodus 26:6).
+
+## Die Mehrzahl
+
+In der Mehrzahl: **nāshīm**.
 
 ## Woher wir das wissen
 

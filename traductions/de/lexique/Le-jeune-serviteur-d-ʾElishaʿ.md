@@ -14,7 +14,7 @@ Er schaut noch einmal hin: „*Der Berg war voll von Pferden und Wagen aus Feuer
 
 ## Ist es Géḥăzī?
 
-Der bekannte Diener von [[ʾElishaʿ|ʾĔlīshāʿ]] heißt [[Geḥazi|Géḥăzī]]. Ein Kapitel vorher ist er mit einer Hautkrankheit geschlagen worden und von seinem Herrn weggegangen (*2. Könige* 5:27). Dieser hier ist also vielleicht ein anderer. Aber [[Geḥazi|Géḥăzī]] taucht später wieder auf, und er spricht mit dem **mèlèkh** (*2. Könige* 8:4). Man kann nicht sicher sein.
+Der bekannte Diener von [[ʾElishaʿ|ʾĔlīshāʿ]] heißt [[Geḥazi|Géḥăzī]]. Ein Kapitel vorher ist er mit einer Hautkrankheit geschlagen worden und von seinem Herrn weggegangen (*2. Könige* 5:27). Dieser hier ist also vielleicht ein anderer. Aber [[Geḥazi|Géḥăzī]] taucht später wieder auf, und er spricht mit [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|dem]] **mèlèkh** (*2. Könige* 8:4). Man kann nicht sicher sein.
 
 ## Siehe auch
 

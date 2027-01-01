@@ -19,7 +19,7 @@
 
 ==El vado.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] vuelve de casa de [[Lāvān]], y su hermano [[ʿÉsāw]] viene a su encuentro con cuatrocientos hombres. De noche, hace pasar el vado del [[Yabboq]] a sus dos **nāshīm**, a sus dos **shəfāḥōth**, a sus once hijos, a todo lo que tiene. «*Y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] se quedó solo*», *Génesis* 32:25 (32:24).
 
-==La lucha.== «*Un **ʾīsh** luchó con él hasta que subió el alba.*» El verbo, *wa-yéʾāvéq*, suena como el nombre del torrente, [[Yabboq|Yabboq]], y como el del hombre, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — el texto los hace oír juntos.
+==La lucha.== «[[L-homme-qui-lutte-avec-Yaʿaqov|Un]] **ʾīsh** *luchó con él hasta que subió el alba.*» El verbo, *wa-yéʾāvéq*, suena como el nombre del torrente, [[Yabboq|Yabboq]], y como el del hombre, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — el texto los hace oír juntos.
 
 El **ʾīsh** no lo vence; toca la cadera de [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], que se disloca. Pide marcharse, porque sube el alba. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] responde: «*no te dejaré ir si no me has dotado*». Recibe otro **shém**, [[YisřāʾÉl]]. Pide el suyo al **ʾīsh**, que se niega: «*¿por qué preguntas mi **shém**?*» — y lo dota allí.
 

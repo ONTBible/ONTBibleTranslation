@@ -17,7 +17,7 @@ Taʿnakh está sobre un montículo, al borde de la gran llanura de [[Yizreʿeʾl
 
 ## Un rey vencido, una ciudad que queda
 
-El **mèlèkh** de Taʿnakh está en la lista de los treinta y un reyes vencidos por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ciudad le toca a la tribu de [[Menashsheh|Mənashshèh]]. Pero [[Menashsheh|Mənashshèh]] no logra echar de allí a la gente: «*el* [[Kenaʿani|Kənaʿănī]] *siguió viviendo en ese país*» (*Josué* 17:12). Más tarde los ponen a trabajos forzados (*Jueces* 1:27-28).
+[[Le-roi-de-Taʿnakh|El mèlèkh de Taʿnakh]] está en la lista de los treinta y un reyes vencidos por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:21-24). La ciudad le toca a la tribu de [[Menashsheh|Mənashshèh]]. Pero [[Menashsheh|Mənashshèh]] no logra echar de allí a la gente: «*el* [[Kenaʿani|Kənaʿănī]] *siguió viviendo en ese país*» (*Josué* 17:12). Más tarde los ponen a trabajos forzados (*Jueces* 1:27-28).
 
 ## El canto de Dəvōřāh
 

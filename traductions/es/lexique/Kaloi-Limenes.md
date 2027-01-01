@@ -16,7 +16,7 @@ El barco que lleva preso a [[Shaʾul-de-Tarsos|Shāʾūl]] bordea [[Krete|Krēt�
 
 El tiempo pasa. «*El Ayuno ya había pasado*» (27:9): es probablemente el del Día de las Expiaciones, en otoño. El mar se vuelve peligroso. [[Shaʾul-de-Tarsos|Shāʾūl]] avisa: si vuelven a zarpar, habrá grandes pérdidas. Nombra la carga, el barco, y también la vida de todos (27:10).
 
-El centurión, [[Ioulios]], les cree más al piloto y al patrón del barco. A pesar de su nombre, el puerto no es cómodo para pasar el invierno. ==La mayoría opina que hay que zarpar==, para llegar a [[Foinix]] (27:10-12). La tempestad los atrapa en el camino.
+El centurión, [[Ioulios]], les cree más al [[Le-pilote-du-bateau-de-Shaʾul|piloto]] y al [[Le-patron-du-bateau-de-Shaʾul|patrón del barco]]. A pesar de su nombre, el puerto no es cómodo para pasar el invierno. ==La mayoría opina que hay que zarpar==, para llegar a [[Foinix]] (27:10-12). La tempestad los atrapa en el camino.
 
 ## Dónde se encuentra
 

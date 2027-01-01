@@ -33,7 +33,7 @@ Hacen rodar la piedra. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] grita con voz fuerte: 
 
 ### El perfume
 
-Poco antes de Pèsaḥ, le ofrecen una comida en Béth-ʿAnyāh. *Marcos* cuenta que una mujer rompe un frasco de nardo puro y lo derrama sobre su cabeza (*Marcos* 14:3-9). *Juan* la nombra — es [[Miryam-de-Beit-Anyah|Miřyām]] — y dice que le unge los pies y los seca con sus cabellos. ==La casa se llena del olor del perfume== (*Juan* 12:1-8).
+Poco antes de Pèsaḥ, le ofrecen una comida en Béth-ʿAnyāh. *Marcos* cuenta que [[La-femme-au-nard-de-Beit-ʿAnyah|una mujer]] rompe un frasco de nardo puro y lo derrama sobre su cabeza (*Marcos* 14:3-9). *Juan* cuenta una comida parecida y nombra a la mujer: es [[Miryam-de-Beit-Anyah|Miřyām]]. Dice que le unge los pies y los seca con sus cabellos. ==La casa se llena del olor del perfume== (*Juan* 12:1-8).
 
 Y *Lucas* hace terminar allí su *bəsōřāh* (*Lucas* 24:50): [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] conduce a los suyos ==«hasta cerca de Béth-ʿAnyāh»==, alza las manos, y se separa de ellos.
 

@@ -12,7 +12,7 @@
 
 ## La ciudad de la diosa
 
-Efesos es un gran puerto de [[Asia]], una provincia de [[Rome|Rōmē]], en la Turquía de hoy. Es conocida por una cosa: el templo de [[Artemis|Artemisa]], su diosa. Mide unos 130 metros de largo. Sus 127 columnas suben hasta los 18 metros. La gente viene de lejos para verlo. También deposita allí su dinero, porque el lugar es seguro.
+Efesos es un gran puerto de [[Asia]], una provincia de [[Rome|Rōmē]], en la Turquía de hoy. Es conocida por una cosa: el templo de [[Artemis]], su diosa. Mide unos 130 metros de largo. Sus 127 columnas suben hasta los 18 metros. La gente viene de lejos para verlo. También deposita allí su dinero, porque el lugar es seguro.
 
 Mucha gente vive de eso. Unos artesanos venden a los visitantes pequeños templos de plata.
 
@@ -26,7 +26,7 @@ Unas personas que practicaban la magia traen sus libros y los queman delante de 
 
 [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], que fabrica los pequeños templos, reúne a los artesanos. [[Shaʾul-de-Tarsos|Shāʾūl]], les dice, repite por todas partes que los dioses hechos a mano no son dioses. Si le hacen caso, nuestro oficio está perdido, y la diosa también (*Hechos de los Apóstoles* 19:24-27).
 
-La ira se apodera de la ciudad. La multitud corre al teatro y arrastra a [[Gaios-de-Makedonia|Gaios]] y a [[Aristarkhos]]. ==«*La mayoría no sabía por qué había venido*»== (*Hechos de los Apóstoles* 19:32). Durante casi dos horas gritan: «*¡Grande es la Artemisa de los Efesioi!*» El secretario de la ciudad acaba por calmarlos y los manda a su casa (*Hechos de los Apóstoles* 19:34-40).
+La ira se apodera de la ciudad. La multitud corre al teatro y arrastra a [[Gaios-de-Makedonia|Gaios]] y a [[Aristarkhos]]. ==«*La mayoría no sabía por qué había venido*»== (*Hechos de los Apóstoles* 19:32). Durante casi dos horas gritan: «*¡Grande es la Artemis de los Efesioi!*» [[Le-secretaire-d-Efesos|El secretario de la ciudad]] acaba por calmarlos y los manda a su casa (*Hechos de los Apóstoles* 19:34-40).
 
 Todavía se ven las ruinas del teatro. Del templo solo quedan los cimientos, encontrados bajo tierra en 1870.
 

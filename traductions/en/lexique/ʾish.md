@@ -19,7 +19,7 @@ Then he wakes up before someone, and he speaks: “*This one will be called* **�
 
 And in both languages, the ear goes too fast. *Woman* does not come from *man* in the sense of a male. It comes from an old word, *wīfman*: *wīf*, a woman, and *man*, which then meant a person.
 
-In Hebrew the two are further apart still. The specialists say that ==these are not words of the same family==. *ʾIshshāh* has cousins everywhere: *aššatu* in Akkadian, *ʾittətā* in Aramaic, *ʾunthā* in Arabic. *ʾĪsh* is of uncertain origin; Phoenician and Moabite had it too.
+In Hebrew the two are further apart still. The specialists say that ==these are not words of the same family==. *ʾIshshāh* has cousins everywhere: *aššatu* in Akkadian, *ʾittəthāʾ* in Aramaic, *ʾunthā* in Arabic. *ʾĪsh* is of uncertain origin; Phoenician and Moabite had it too.
 
 So the link does not come from the dictionary. ==The verse creates it==, by putting the two words side by side. The ONT keeps both, so that you can hear it.
 
@@ -38,6 +38,10 @@ Older English used “man” for two things, a male and the whole human race. He
 ## Men: ʾănāshīm
 
 In the plural, the word changes its face: *ʾănāshīm*. It is taken from another root, a little as English says *I go* and then *I went*. This is how [[ʾAvřāhām]] sees “*three* ʾănāshīm” coming (Genesis 18:2), and the text is in no hurry to say who they are.
+
+## The plural
+
+In the plural: **ʾănāshīm**.
 
 ## How we know this
 

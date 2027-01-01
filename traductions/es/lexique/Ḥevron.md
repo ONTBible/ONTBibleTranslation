@@ -19,7 +19,7 @@ El nombre antiguo era *Qiřyath ʾAřbaʿ*, y el texto lo recuerda varias veces 
 
 [[Lōt]] se ha ido hacia la llanura. [[ʾAvřām]] recibe la orden de recorrer el país, a lo largo y a lo ancho. Traslada su tienda y se detiene «*en los robles de [[Mamřéʾ]], que están en Ḥèvřōn*». Allí construye un *mizbéaḥ* (*Génesis* 13:18).
 
-Es allí donde se une a sus vecinos, y allí donde vienen a decirle que [[Lōt]] está prisionero. ==El nombre de la ciudad va bien con lo que ocurre en ella==, aunque el texto no hace la relación.
+Es allí donde se une a sus vecinos, y allí donde [[Le-rescape-qui-previent-ʾAvram|vienen]] a decirle que [[Lōt]] está prisionero. ==El nombre de la ciudad va bien con lo que ocurre en ella==, aunque el texto no hace la relación.
 
 Mucho más tarde, compra allí un campo y una cueva, en [[Makhpelah|Makhpélāh]], para enterrar a [[Sāřāh]] (23:19). A él también lo acostarán allí (25:9), y luego a [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] y [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==El hombre a quien se le había prometido todo el país posee en él, primero, una tumba.==
 

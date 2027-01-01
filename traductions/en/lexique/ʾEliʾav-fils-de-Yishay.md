@@ -19,7 +19,7 @@
 
 ## The big brother's anger
 
-Some time later, ʾĔlīʾāv is at war with [[Shaʾul-fils-de-Qish|Shāʾūl]], facing the giant of the [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrives at the camp with food and asks the soldiers questions. ʾĔlīʾāv hears him and gets angry: with whom has he left his few sheep? “*I know your arrogance and the evil of your **lév***”, he throws at him (*1 Samuel* 17:28).
+Some time later, ʾĔlīʾāv is at war with [[Shaʾul-fils-de-Qish|Shāʾūl]], facing the giant of the [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] arrives at the camp with food and asks the soldiers questions. ʾĔlīʾāv hears him and gets angry: [[Le-gardien-des-brebis-de-Dawid|with whom]] has he left his few sheep? “*I know your arrogance and the evil of your **lév***”, he throws at him (*1 Samuel* 17:28).
 
 “*What have I done now?*” [[Dawid|Dāwid]] replies. Then he turns to someone else.
 

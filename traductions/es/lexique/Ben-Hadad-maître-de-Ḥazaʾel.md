@@ -16,7 +16,7 @@
 
 Bèn-Hădad reúne a todo su ejército y rodea [[Shomron|Shoməřōn]] (*2 Reyes* 6:24). El hambre llega a ser tan grande que una cabeza de asno se vende por ochenta piezas de plata.
 
-Una noche, sus soldados creen oír carros y caballos. Piensan que llega un ejército extranjero y huyen, dejando sus tiendas, sus asnos y sus víveres (*2 Reyes* 7:6-7). La ciudad se salva.
+Un atardecer, sus soldados creen oír carros y caballos. Piensan que llega un ejército extranjero y huyen, dejando sus tiendas, sus asnos y sus víveres (*2 Reyes* 7:6-7). La ciudad se salva.
 
 ## «¿Viviré?»
 

@@ -12,7 +12,7 @@
 
 Three pieces, and a sentence: *b-* (בְּ), ==in==; *tsél* (צֵל), ==shadow==; and **ʾÉl**. *BətsalʾÉl*: ==in the shadow of **ʾÉl**==.
 
-You have to stand in the desert to hear it. In the middle of the day, shade is not a lack of light: it is ==the place where you can live==. To stand in someone's shadow is to be in that person's care. “*He who dwells in the* **séthèř** *of ʿÈlyōn spends the night in the shadow of Shadday*” (*Psalms* 91:1); “**YHWH** *is your shadow, at your right hand*” (*Psalms* 121:5).
+You have to stand in the desert to hear it. In the middle of the day, shade is not a lack of light: it is ==the place where you can live==. To stand in someone's shadow is to be in that person's care. “*He who dwells in the* **séthèř** of **ʿÈlyōn** *spends the night in the shadow of* **Shadday**” (*Psalms* 91:1); “**YHWH** *is your shadow, at your right hand*” (*Psalms* 121:5).
 
 ## Called by name
 

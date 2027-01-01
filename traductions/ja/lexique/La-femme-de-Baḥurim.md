@@ -2,7 +2,7 @@
 
 ## 井戸の中の二人
 
-一人の少年が、[[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）と[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）のことを告げ口しました。二人は、息子[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）から逃げている[[Dawid|Dāwid]]（ダーウィㇳ゙）への知らせを持っています。二人は[[Baḥurim|Baḥūřīm]]（バʿフーリーㇺ）まで走り、中庭に井戸のある男の家に入ります。そしてその中へ降ります。
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|一人の少年]]が、[[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]（イェ˘ホーナーサ゚ーン）と[[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（ア˘ʿヒーマʿアツ）のことを告げ口しました。二人は、息子[[ʾAvshalom|ʾAvshālōm]]（アヴシャーロ゚ーㇺ）から逃げている[[Dawid|Dāwid]]（ダーウィㇳ゙）への知らせを持っています。二人は[[Baḥurim|Baḥūřīm]]（バʿフーリーㇺ）まで走り、中庭に井戸のある[[L-homme-au-puits-de-Baḥurim|男]]の家に入ります。そしてその中へ降ります。
 
 そこから先をするのは、この家の女です。本文はただ「女」とだけ言い、名を挙げていません。
 

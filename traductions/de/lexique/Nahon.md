@@ -2,6 +2,8 @@
 
 ## Aussprache
 
+Die Abschrift aus Volokolamsk schreibt ==нахона== (*nakhona*).
+
 *na-hon* — der Text sagt nicht, welche Silbe betont wird.
 
 - *h*: ein richtiger Hauch, wie in „Haus“.
@@ -25,7 +27,7 @@ Auch hier liegt der steinerne Gott am Boden, man richtet ihn auf, und ==sein Kop
 
 Dieses Buch gibt es nur noch auf Slawisch, in der alten Kirchensprache der Slawen. Die Abschreiber schreiben nicht alle denselben Namen: *Naviison*, *Nahon* oder *Nahin*.
 
-Die Handschrift, die *Naviison* schreibt, hat sich wohl geirrt, und ihre Form würde „genannt“ bedeuten. ==Was der Name am Anfang bedeutete, weiß man nicht.== Deshalb geben wir ihm keine hebräischen Buchstaben.
+Die älteste Handschrift hat sich wohl geirrt. Die Ausgabe von 1863 liest dort нарицена (*naritsena*), „genannt“, und berichtigt in einer Anmerkung: Hier muss ein Eigenname stehen, нахона (*nakhona*). ==Was der Name am Anfang bedeutete, weiß man nicht.== Deshalb geben wir ihm keine hebräischen Buchstaben.
 
 ## Siehe auch
 
@@ -33,6 +35,7 @@ Die Handschrift, die *Naviison* schreibt, hat sich wohl geirrt, und ihre Form w�
 
 ## Woher wir das wissen
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), Band 1, 1863, S. 32, 33 und 54. Das ist die Ausgabe des kirchenslawischen Textes, nach zwei Handschriften: der Sammlung des Sylvester, aus dem 14. Jahrhundert, und einer Abschrift aus Volokolamsk, aus dem 15. Jahrhundert. Die ONT hat sie transkribiert.
 - [*Apocalypse d'Abraham*, Übersetzung von Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), Kapitel 1. Er schreibt den Namen *Nakhon*.
 - [G. H. Box und J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, S. 36, Anmerkung, für die drei Formen des Namens.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, in J. H. Charlesworth, *The Old Testament Pseudepigrapha*, Band 1, 1983, Anmerkung zu Kapitel 1. Er erklärt die Form der ältesten Handschrift als Fehler für das slawische Wort „genannt“.

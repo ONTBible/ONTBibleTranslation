@@ -30,7 +30,7 @@ Sa maison : [[Koush|Kūsh]] son père, [[Ḥam|Ḥām]] son grand-père ; ses fr
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:7 et *1 Chroniques* 1:9.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://biblehub.com/hebrew/5454.htm), 1906, à l'entrée סַבְתָּה : Sabota, écrite avec une autre première lettre dans les inscriptions, puis un lieu près du golfe Persique. Il conclut que tout cela est incertain.
 - [*Encyclopædia Britannica*](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sabaeans), 1911, volume 23, à l'article « Sabaeans » : Sabota, capitale du Ḥaḍramaout, où l'encens était rassemblé.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Sabathes, que les Grecs appellent Astabores.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les descendants de Sabathes, que les Grecs appellent Astabores.
 
 ## Source
 

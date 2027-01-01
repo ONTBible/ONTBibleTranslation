@@ -34,7 +34,7 @@ Der Name kam erst später, und wir können seinen Weg verfolgen. Am Anfang des z
 
 Drei oder vier Jahrhunderte später stellen die Lehrer Israels sie unter Schutz. Die Mischna verbietet, „*die **mèřkāvāh***“ auch nur einem einzigen Schüler zu erklären, „*es sei denn, er ist weise und versteht von selbst*“ (*Ḥagigah* 2:1). Aus Neugier nähert man sich ihr nicht.
 
-Diese Bedeutung behält die ONT in *Tōlədōth ʾĀdām wə-Ḥawwāh*, wo die **mèřkāvāh** kommt, um **ʾĀdām** zu holen. Solche Texte ordnet sie den *Nistāřōth* zu, den verhüllten Dingen.
+Diese Bedeutung behält die ONT in *Tōlədōth ʾĀdām wə-Ḥawwāh*, wo die **mèřkāvāh** bis zu **ʾĀdām** kommt.
 
 Warum bleibt das Wort hebräisch? „Wagen“ wäre zu klein, und du denkst dabei vielleicht zuerst an ein Auto. Im Deutschen ließe sich ein „Thronwagen“ zusammensetzen. ==Aber das wäre schon eine Erklärung.== Das hebräische Wort erklärt nichts. Es ist der Wagen von Pařʿoh, und auf einmal fährt er woanders.
 

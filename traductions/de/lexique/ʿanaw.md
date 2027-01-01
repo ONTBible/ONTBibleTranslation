@@ -47,6 +47,10 @@ Zwei Wörter also, fast Zwillinge, und ==derselbe gebeugte Rücken hinter beiden
 
 **ʿānāh**, das Verb: beugen. **ʿānī**, der, den man gebeugt hat. **ʿŏnī**, die Last, die beugt. **ʿănāwāh**, diese Haltung. **gāvah**, sich erheben, die Gegenbewegung.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʿănāwīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008: 20 Stellen, davon 11 in den *Psalmen*. In *Numeri* 12:3 sind die Konsonanten ענו, und der Rand verlangt, עָנָיו zu lesen: dieselbe Aussprache, mit einem Buchstaben mehr.

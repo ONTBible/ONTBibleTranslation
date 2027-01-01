@@ -59,6 +59,10 @@ Er ist eine Macht, die zu einem Menschen oder einem Ort gehört, und man bittet 
 
 ==Ein Wächter also, mit seinem Bild an der Tür.== Das Lied dreht das um: Diese hier haben das Volk nicht bewacht, und gemacht haben sie es auch nicht.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **shédīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort zweimal, *Deuteronomium* 32:17 und *Psalmen* 106:37, immer in der Mehrzahl.

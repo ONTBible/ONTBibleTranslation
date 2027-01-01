@@ -17,8 +17,8 @@
 
 - [[Qayin|קין]] וקינן;
 - [[Ḥanokh-fils-de-Qayin|חנוך]] ו־[[Ḥanokh-qui-marche-avec-ʾElohim|חנוך]];
-- [[ʿĪřād]] ו־[[Yèřèd]];
-- [[Meḥouyaʾel|מחויאל]] ו־[[MahălalʾÉl]];
+- [[ʿĪřād|עירד]] ו־[[Yèřèd|ירד]];
+- [[Meḥouyaʾel|מחויאל]] ו־[[MahălalʾÉl|מהללאל]];
 - [[Metoushaʾel|מתושאל]] ו־[[Metoushelaḥ|מתושלח]];
 - [[Lamekh-fils-de-Metoushael|למך]] ו[[Lamekh-fils-de-Metoushelaḥ|למך]].
 
@@ -44,7 +44,7 @@
 
 ## ראו גם
 
-השושלת: האב [[ʾĔnōsh]], הבן [[MahălalʾÉl]].
+השושלת: האב [[ʾĔnōsh|אנוש]], הבן [[MahălalʾÉl|מהללאל]].
 
 השם הקרוב: [[Qayin|קין]].
 

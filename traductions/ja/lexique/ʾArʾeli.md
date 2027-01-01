@@ -9,7 +9,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾAřʾélī* / אַרְאֵלִי)（アㇽエーリ゚ー）。この名の意味は分かっていません。
+(*ʾAřʾélī* / אַרְאֵלִי)（アㇽエーリ゚ー）。この名の意味は、はっきりとは分かっていません。**ʾÉl**（エーㇽ゚）が入っているのかもしれません。「**ʾÉl**（エーㇽ゚）の雌獅子」と「**ʾÉl**（エーㇽ゚）の炉」という二つの案が出されています。
 
 ## Gād（ガーㇳ゙）の七番目の息子
 
@@ -28,6 +28,8 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は3回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אַרְאֵלִיの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、692番。
+- [Orr編、*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)、1915年、「Areli」の項、この二つの読み方について。
+- [CheyneとBlack編、*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Areli」の項。むしろʾĂřīʾÉl（ア˘リーエーㇽ゚）かʾŪřīʾÉl（ウーリーエーㇽ゚）の一つの形と見ています。
 
 ## Source
 

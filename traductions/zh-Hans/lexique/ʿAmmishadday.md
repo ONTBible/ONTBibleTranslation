@@ -10,11 +10,11 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿAmmīshaddāy* / עַמִּישַׁדָּי）（亚姆米¯沙德达¯伊）。这个名字的意思是“我的亲人是 Shadday”。Shadday 是上帝的名字之一。
+（*ʿAmmīshaddāy* / עַמִּישַׁדָּי）（亚姆米¯沙德达¯伊）。这个名字的意思是“我的亲人是 **Shadday**”。**Shadday**是上帝的名字之一。
 
 ## 列祖知道的那个名字
 
-**YHWH** 对 [[Mosheh|Moshèh]]（摩榭°）说话时讲到，他曾以 **ʾÉl**（埃勒） Shadday 这个名字向 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）显现（*出埃及记* 6:3）。ʿAmmīshaddāy（亚姆米¯沙德达¯伊）出生的时候，百姓还住在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。他家里知道这个名字，因为他们把它给了一个孩子。
+**YHWH** 对 [[Mosheh|Moshèh]]（摩榭°）说话时讲到，他曾以 **ʾÉl Shadday**（埃勒·沙德达伊）这个名字向 [[ʾAvraham|ʾAvřāhām]]（阿弗喇¯哈¯姆）、[[Yitsḥaq|Yitsḥāq]]（易茨海¯刻）和 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]（雅亚˘廓弗）显现（*出埃及记* 6:3）。ʿAmmīshaddāy（亚姆米¯沙德达¯伊）出生的时候，百姓还住在 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。他家里知道这个名字，因为他们把它给了一个孩子。
 
 开头的 *ʿammī* 说的是亲属。把上帝叫作“我的亲人”，就是把他算作一家人。同一份名单里，还有两位父亲的名字也这样开头：[[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]]（亚姆米¯纳¯达¯弗）和 [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]]（亚姆米¯胡¯德）。
 

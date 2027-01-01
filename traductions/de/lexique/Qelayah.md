@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Qélāyāh* / קֵלָיָה). Man weiß nicht, was dieser Name bedeutet.
+(*Qélāyāh* / קֵלָיָה). Man weiß nicht, was dieser Name bedeutet. Man bringt ihn mit *QōlāYāh* in Verbindung, „Stimme von Yāh“, aber nichts beweist es. Yāh ist eine Kurzform von **YHWH**.
 
 ## Der Mann mit den zwei Namen
 
@@ -21,6 +21,7 @@ Ein [[Qelitaʾ|Qəlītāʾ]] erklärt dem Volk später die Weisungen von [[Moshe
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort zweimal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort קֵלָיָה.
+- [Cheyne und Black (Hg.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, Artikel „Kelaiah“, für diese Verbindung.
 
 ## Source
 

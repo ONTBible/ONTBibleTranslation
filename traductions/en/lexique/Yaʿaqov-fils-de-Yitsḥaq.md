@@ -34,7 +34,7 @@ He will stay twenty years far from home (31:41).
 
 ## The night when he changes his name
 
-On the way back, he is alone beside a ford. A man wrestles with him until dawn, and strikes him on the hip. Yaʿăqov does not let go: I will not let you leave unless you bless me.
+On the way back, he is alone beside a ford. [[L-homme-qui-lutte-avec-Yaʿaqov|A man]] wrestles with him until dawn, and strikes him on the hip. Yaʿăqov does not let go: I will not let you leave unless you bless me.
 
 What is your name? asks the other. He has to say it: *Yaʿăqov*. ==The one who supplants.==
 

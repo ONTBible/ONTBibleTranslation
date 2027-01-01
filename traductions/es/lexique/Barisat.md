@@ -2,6 +2,8 @@
 
 ## Pronunciación
 
+El manuscrito más antiguo escribe ==варисатъ== (*varisatŭ*).
+
 *ba-ri-sat* — el texto no dice en qué sílaba va el acento.
 
 - *s*: la de «sol», también entre dos vocales.
@@ -9,21 +11,21 @@
 
 ## Hijo del fuego
 
-[[Tèřaḥ]] talla dioses en madera, y tiene hambre. Manda a su hijo a recoger las astillas del taller para cocer la comida. Bajo las virutas, a su izquierda, [[ʾAvřāhām]] encuentra un pequeño dios acostado. Su nombre está escrito en su frente.
+[[Tèřaḥ]] talla dioses en madera, y tiene hambre. Manda a su hijo a recoger las astillas del taller para cocer la comida. En medio de las virutas, a su izquierda, [[ʾAvřāhām]] encuentra un pequeño dios acostado. Su nombre está escrito en su frente.
 
 El nombre viene de una lengua que el libro ha perdido por el camino. Se reconoce en él el arameo *bař ʾèshshāthāʾ* (בר אשתא), ==hijo del fuego==. Recuérdalo, porque el relato no te lo recordará. Van a poner a este dios delante de las llamas para que las guarde. Y el fuego va a comérselo.
 
 ## La orden dada al dios
 
-[[ʾAvřāhām]] toma la palabra al taller. Si es un **ʾĕlohīm**, se le puede hablar y confiar un trabajo. Le dice, pues: «*Barisat, cuida de que el fuego no se apague antes de mi regreso. Si se apaga, sopla sobre él para que vuelva a prender.*»
+[[ʾAvřāhām]] toma la palabra al taller. Si es un **ʾĕlohīm**, se le puede hablar y confiar un trabajo. Le dice, pues: «*Cuida, Barisat, de que el fuego no se apague, hasta que yo venga; y si se apaga, sopla sobre él, y que se encienda.*»
 
 La orden no tiene nada de imposible. ==Soplar sobre unas brasas, cualquier aprendiz sabe hacerlo.==
 
-Vuelve. Barisat ha caído de espaldas, con los pies en el fuego, horriblemente quemado. [[ʾAvřāhām]] se ríe: ¡desde luego, sabes encender un fuego y cocer una comida! Y mientras se ríe, el dios se vuelve ceniza.
+Vuelve. Barisat ha caído de espaldas, con los pies rodeados por el fuego. [[ʾAvřāhām]] se ríe: ¡desde luego, sabes encender un fuego y cocer una comida! Y mientras se ríe, el dios se vuelve ceniza.
 
 ## Lo que responde el padre
 
-La comida está lista, [[Tèřaḥ]] come y bendice a otro de sus dioses. Su hijo le sugiere que más bien debería bendecir a Barisat, que por amor a él se arrojó al fuego. Y [[Tèřaḥ]], sin inmutarse: «*¡Grande es el poder de Barisat! Haré otro hoy, y mañana preparará mi comida.*»
+La comida está lista, [[Tèřaḥ]] come y aclama a otro de sus dioses. Su hijo le sugiere que más bien debería alabar a Barisat, que por amor a él se arrojó al fuego. Y [[Tèřaḥ]], sin inmutarse: «*¡Grande es la fuerza de Barisat! Haré otro hoy, y mañana hará mi comida.*»
 
 Un dios al que se reemplaza en el mismo día, y cuyo cargo es calentar una comida. ==El padre acaba de decir, para defenderlo, lo que el hijo quería hacerle entender.==
 
@@ -37,6 +39,7 @@ Un dios al que se reemplaza en el mismo día, y cuyo cargo es calentar una comid
 
 ## Cómo lo sabemos
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tomo 1, 1863, páginas 35 y 36. Es la edición del texto eslavo, a partir de dos manuscritos: la recopilación de Silvestre, del siglo XIV, y una copia de Volokolamsk, del siglo XV. La ONT la transcribió.
 - [*Apocalypse d'Abraham*, capítulo 5, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html). El libro solo sobrevive en eslavo; el nombre está escrito allí *Varisat*, y Kulik lo restituye como *Bar-Eshath(a)*.
 - [Louis Ginzberg, «Abraham, Apocalypse of», *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/361-abraham-apocalypse-of), 1901. Es el primero que leyó «hijo del fuego».
 - [Andrei Orlov, «The Gods of My Father Terah», *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, páginas 41-42, que expone la historia de esta lectura y la acepta.

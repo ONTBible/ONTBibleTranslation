@@ -13,7 +13,7 @@
 
 ## **Shém** — השם
 
-השם (*Ḥăvatstsinyāh* / חֲבַצִּנְיָה): לא ידוע מה פירושו.
+השם (*Ḥăvatstsinyāh* / חֲבַצִּנְיָה): לא ידוע מה פירושו. חוקר אחד חשב על שם שהועתק בטעות: שמה של העיר [[Qavtseʾel|קבצאל]].
 
 ## משפחה שחיה באוהל
 
@@ -30,6 +30,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך חֲבַצִּנְיָה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 2262.
+- [צ'יין ובלאק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, בערך "Habaziniah", להשערה הזאת.
 
 ## Source
 

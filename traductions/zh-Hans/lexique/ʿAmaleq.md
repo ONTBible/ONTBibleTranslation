@@ -25,7 +25,7 @@
 
 然后 **YHWH** 叫他写在书上，作为纪念：“*涂抹，我要把 ʿĂmāléq（亚˘玛¯莱刻）的记忆从 **shāmayim**（沙¯玛易姆）底下涂抹掉*”（17:14）。[[Moshèh]]（摩榭°）筑了一座祭坛（*mizbéaḥ*（米兹贝娅合））。
 
-他又说了一句很难懂的话：*kī-yād（雅¯德）ʿal-kés Yāh*——==一只手放在 *Yāh* 的 *kés* 上==（17:16）。*Kés* 只在这里出现。人们一般认出它是 *kissēʾ*，宝座，少了最后一个字母。Rashi 由此推出：**YHWH** 把手放在宝座上起誓，只要 ʿĂmāléq（亚˘玛¯莱刻）的名字还没有涂掉，宝座和圣名就都不完整。
+他又说了一句很难懂的话：*kī-yādʿal-kés Yāh*——==一只手放在 *Yāh* 的 *kés* 上==（17:16）。*Kés* 只在这里出现。人们一般认出它是 *kisséʾ*，宝座，少了最后一个字母。Rashi 由此推出：**YHWH** 把手放在宝座上起誓，只要 ʿĂmāléq（亚˘玛¯莱刻）的名字还没有涂掉，宝座和圣名就都不完整。
 
 也有人读作 *nés*，旗帜：开头的两个字母 *k* 和 *n* 在希伯来文里很像，而 [[Moshèh]]（摩榭°）刚刚给他的祭坛起名叫“**YHWH** *是我的旗帜*”（17:15）。那么这只手就是 [[YisřāʾÉl]]（易斯喇¯埃勒）的手。
 
@@ -54,7 +54,7 @@
 ## 我们从哪里知道
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个名字在其中出现三十九次。*创世记* 36:12-16；*出埃及记* 17:8-16；*民数记* 24:20；*申命记* 25:17-19；*撒母耳记上* 15。
-- [Rashi 对 *出埃及记* 17:16 的注释](https://www.sefaria.org/Rashi_on_Exodus.17.16)，以及 [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 כֵּס 条：大概是 *kissēʾ* 的缩写。[Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כִּסֵּא 条，提到有人读作 *nés*。
+- [Rashi 对 *出埃及记* 17:16 的注释](https://www.sefaria.org/Rashi_on_Exodus.17.16)，以及 [Ernest Klein，*A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)，1987 年，见 כֵּס 条：大概是 *kisséʾ* 的缩写。[Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 כִּסֵּא 条，提到有人读作 *nés*。
 - [约瑟夫斯《犹太古史》第十一卷 6 章 5 节](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_XI)：Hāmān（哈¯玛¯恩），“*by birth an Amalekite*”（生来是亚玛力人）；又见 6 章 12 节，在王的信里。
 - [“Amalekites”，*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/amalekites)：在圣经以外的古代文献里，没有发现过这个名字。
 

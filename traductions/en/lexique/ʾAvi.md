@@ -13,7 +13,7 @@
 
 ## The mother of ḤizqiYYāhū
 
-ʾĂvī is the daughter of [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. She marries [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The book tells that he made one of his sons pass through the fire (*2 Kings* 16:3).
+ʾĂvī is the daughter of [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. She marries [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** of [[Yehudah|Yəhūdāh]]. The book tells that he made [[Le-fils-d-ʾAḥaz-passe-par-le-feu|one of his sons]] pass through the fire (*2 Kings* 16:3).
 
 Another son, the one of ʾĂvī, becomes **mèlèkh** at twenty-five. He is [[Ḥizqiyyahu|ḤizqiYYāhū]], who does away with the high places where sacrifices were offered, and reigns twenty-nine years (*2 Kings* 18:2-4). His mother is named only at the beginning of his reign.
 

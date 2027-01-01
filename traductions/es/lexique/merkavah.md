@@ -34,7 +34,7 @@ El nombre vino después, y se le puede seguir el rastro. A comienzos del siglo I
 
 Tres o cuatro siglos más tarde, los maestros de Israel la protegen. La Mishná prohíbe explicar «*la **mèřkāvāh***» incluso a un solo alumno, «*a menos que sea sabio y que comprenda por sí mismo*» (*Ḥagigah* 2:1). A ella nadie se acerca por curiosidad.
 
-Ese es el sentido que la ONT conserva en *Tōlədōth ʾĀdām wə-Ḥawwāh*, donde la **mèřkāvāh** viene a buscar a **ʾĀdām**. Coloca estos textos entre los *Nistāřōth*, las cosas veladas. «Carro» se queda pequeño; ==«trono con ruedas» sería una explicación, no una palabra==.
+Ese es el sentido que la ONT conserva en *Tōlədōth ʾĀdām wə-Ḥawwāh*, donde la **mèřkāvāh** viene hasta **ʾĀdām**. «Carro» se queda pequeño; ==«trono con ruedas» sería una explicación, no una palabra==.
 
 ## Cómo lo sabemos
 

@@ -17,7 +17,7 @@
 
 死前几天，[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）在 [[Beit-Anyah|Béth-ʿAnyāh]]（贝思-亚恩雅¯°）吃饭，“*在患麻风的 Shimʿōn（席姆俄¯恩）家里*”（*马可福音* 14:3）。Shimʿōn（席姆俄¯恩）大概已经好了：患麻风的人要离群独居，不能在家待客。故事没有解释。
 
-一个女人进来，打破一瓶非常贵的香膏，浇在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）头上。有人为这样的浪费生气。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）替她说话。Shimʿōn（席姆俄¯恩）呢，我们一句话也没有听到。
+[[La-femme-au-nard-de-Beit-ʿAnyah|一个女人]]进来，打破一瓶非常贵的香膏，浇在 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）头上。有人为这样的浪费生气。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）替她说话。Shimʿōn（席姆俄¯恩）呢，我们一句话也没有听到。
 
 ## 另一顿饭
 

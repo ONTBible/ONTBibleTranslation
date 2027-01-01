@@ -45,6 +45,10 @@ Manche Texte der ONT heißen ebenfalls so. Darin legt sie nieder, was sie für g
 
 Eines kann der Mann mit dem Meißel nicht: etwas wieder ==hinzufügen==. Hat er sich geirrt, muss er tiefer graben oder anderswo neu anfangen. Darum sagt jede **ḥuqqāh** der ONT am Ende, ==wo sie nicht mehr von selbst hält==.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ḥuqqōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um 1008. **Ḥuqqāh** steht dort etwa hundertmal, *ḥoq* etwa 130-mal. Die Stellen wurden gezählt, und das Verb *ḥāqaq* wurde Vers für Vers angesehen.

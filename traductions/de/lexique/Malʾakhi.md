@@ -23,7 +23,7 @@ Die Septuaginta hat die zweite Lesart gewählt: Sie liest keinen Namen, sie lies
 
 ## Was das Buch trägt
 
-Man hört es ==nach der Rückkehr==. Das Haus von **YHWH** ist wieder aufgebaut, der Altar ist in Gebrauch, und das Volk fragt, worin **YHWH** es liebt. Das Buch geht in Fragen voran — *worin?*, *worin?* —, die das Volk stellt und die **YHWH** ihm zurückgibt. Die **kohănīm** bringen blinde und lahme Tiere auf den Altar. ==Bringt sie doch eurem Statthalter==, sagt **YHWH** (*Maleachi* 1:8).
+Man hört es ==nach der Rückkehr==. Das Haus von **YHWH** ist wieder aufgebaut, der Altar ist in Gebrauch, und das Volk fragt, worin **YHWH** es liebt. Das Buch geht in Fragen voran — *worin?*, *worin?* —, die das Volk stellt und die **YHWH** ihm zurückgibt. Die **kohănīm** bringen blinde und lahme Tiere auf den Altar. ==Bring das doch [[Le-gouverneur-au-temps-de-Malʾakhi|deinem Statthalter]] dar==, sagt **YHWH** (*Maleachi* 1:8).
 
 Dann die Ankündigung: ein Gesandter, der den Weg bereitet, und plötzlich wird der Herr, den man sucht, zu seinem *hékhāl* kommen, und ==der **malʾākh** der **bəřīth**== (*Maleachi* 3:1).
 

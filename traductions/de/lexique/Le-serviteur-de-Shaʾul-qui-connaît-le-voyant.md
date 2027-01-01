@@ -26,7 +26,7 @@ Der Knecht hat noch eine Antwort: „*In meiner Hand findet sich ein Viertel Sh�
 
 Am nächsten Tag gehen sie im Morgengrauen zum Rand der Stadt hinunter. [[Shemuʾel|ShəmūʾÉl]] bittet [[Shaʾul-fils-de-Qish|Shāʾūl]]: „*Sag dem Knecht, er soll vor uns hergehen*“ (*1. Samuel* 9:27). Er geht voraus. Hinter ihm gießt [[Shemuʾel|ShəmūʾÉl]] das Öl auf den Kopf von [[Shaʾul-fils-de-Qish|Shāʾūl]]. Der Knecht sieht also nicht, was er möglich gemacht hat.
 
-Bei der Rückkehr fragt ein Onkel sie beide aus. [[Shaʾul-fils-de-Qish|Shāʾūl]] antwortet. Er spricht von den Eselinnen und schweigt über das Königtum (*1. Samuel* 10:14-16). Der Text sagt nicht, ob der Knecht den Rest eines Tages erfahren hat. Er taucht nicht wieder auf.
+Bei der Rückkehr fragt [[L-oncle-de-Shaʾul|ein Onkel]] sie beide aus. [[Shaʾul-fils-de-Qish|Shāʾūl]] antwortet. Er spricht von den Eselinnen und schweigt über das Königtum (*1. Samuel* 10:14-16). Der Text sagt nicht, ob der Knecht den Rest eines Tages erfahren hat. Er taucht nicht wieder auf.
 
 ## Woher wir das wissen
 

@@ -30,6 +30,10 @@ Der *təhōm* liegt unter der Erde, und er nährt sie. [[Yaʿaqov-fils-de-Yits�
 
 Jetzt versteht man auch, wie groß der **mabbūl** wirklich ist. „*Alle Quellen des großen* təhōm *spalteten sich, und die Schleusen der **shāmayim** öffneten sich*“ (*Genesis* 7:11). Natürlich regnet es. Aber das Wasser steigt auch von unten: ==Das Wasser vom Anfang kommt zurück==. Die Trennung hält nicht mehr, und die Welt wird wieder, wie sie war, als nichts einen Rand hatte.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **təhōmōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die 36 Stellen sind dort einzeln gelesen.

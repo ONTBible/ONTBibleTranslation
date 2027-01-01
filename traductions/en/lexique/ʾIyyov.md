@@ -26,7 +26,7 @@ The ONT does not choose.
 
 The book opens on the council on high. **ha-sātān** asks a question there, and it is not *why does he suffer?* — it is: “*is it for nothing that ʾIyyōv stands in the **yiřʾāh** of **ʾĔlohīm**?*” (*ha-ḥinnām yāřéʾ ʾIyyōv ʾĔlohīm*, *Job* 1:9). ==Is it freely given?==
 
-Everything he has is taken from him: the herds, the servants, the sons, then his own **bāsāř**, covered with sores from the soles of his feet to the top of his head. Three friends come, sit down on the ground with him, and keep silent for seven days. Then they speak — and for chapters, they explain to him why he is suffering. ʾIyyōv does not keep silent. He refuses their explanations, and ==he wants to plead his case before **ʾÉl** himself==: “*it is to Shadday that I want to speak*” (*Job* 13:3).
+Everything he has is taken from him: the herds, the servants, the sons, then his own **bāsāř**, covered with sores from the soles of his feet to the top of his head. Three friends come, sit down on the ground with him, and keep silent for seven days. Then they speak — and for chapters, they explain to him why he is suffering. ʾIyyōv does not keep silent. He refuses their explanations, and ==he wants to plead his case before **ʾÉl** himself==: “*it is to* **Shadday** *that I want to speak*” (*Job* 13:3).
 
 ## The answer
 

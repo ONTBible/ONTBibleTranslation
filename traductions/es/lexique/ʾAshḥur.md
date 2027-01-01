@@ -28,7 +28,7 @@ Sus hermanos: [[Ram-fils-de-Ḥetsron|Řām]], [[Yeraḥmeʾel-fils-de-Ḥetsron
 
 Sus mujeres: [[Ḥelʾah|Ḥèlʾāh]] y [[Naʿarah|Naʿăřāh]].
 
-Sus hijos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] y [[Qots|Qōts]].
+Sus hijos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]]; quizá también [[Qots|Qōts]].
 
 ## Cómo lo sabemos
 

@@ -16,7 +16,7 @@
 
 Wayzāthāʾ closes the list of the sons of [[Haman|Hāmān]] (*Esther* 9:9). After him comes the total: “*the ten sons of [[Haman|Hāmān]], son of [[Hammedataʾ|Hammədāthāʾ]]*” (*Esther* 9:10).
 
-The next day, at the request of the queen [[ʾEster|ʾÈstéř]], his body is hanged with those of his brothers (*Esther* 9:14). From this fight a feast is born, Fūřīm. It takes its name from the *pūř*, the lot that [[Haman|Hāmān]] had cast (*Esther* 9:26).
+The next day, at the request of the queen [[ʾEster|ʾÈstéř]], his body is hanged with those of his brothers (*Esther* 9:14). From this fight a feast is born, Pūřīm. It takes its name from the *pūř*, the lot that [[Haman|Hāmān]] had cast (*Esther* 9:26).
 
 ## See also
 

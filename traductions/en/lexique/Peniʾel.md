@@ -19,7 +19,7 @@
 
 ==The ford.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] is coming back from [[Lāvān]]'s house, and his brother [[ʿÉsāw]] is coming to meet him with four hundred men. At night, he sends across the ford of the [[Yabboq]] his two **nāshīm**, his two **shəfāḥōth**, his eleven children, all that he has. “*And [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] was left alone*”, *Genesis* 32:25 (32:24).
 
-==The struggle.== “*An **ʾīsh** struggled with him until the coming up of the dawn.*” The verb, *wa-yéʾāvéq*, sounds like the name of the stream, [[Yabboq|Yabboq]], and like the man's, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — the text lets them be heard together.
+==The struggle.== “[[L-homme-qui-lutte-avec-Yaʿaqov|An]] **ʾīsh** *struggled with him until the coming up of the dawn.*” The verb, *wa-yéʾāvéq*, sounds like the name of the stream, [[Yabboq|Yabboq]], and like the man's, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — the text lets them be heard together.
 
 The **ʾīsh** does not win; he touches the hip of [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], and it goes out of joint. He asks to leave, for the dawn is coming up. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] answers: “*I will not let you go unless you have endowed me*”. He receives another **shém**, [[YisřāʾÉl]]. He asks the **ʾīsh** for his own, but the other refuses: “*why do you ask for my **shém**?*” — and endows him there.
 

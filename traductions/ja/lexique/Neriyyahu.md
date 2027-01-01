@@ -44,8 +44,8 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この名は10回現れ、すべて*エレミヤ書*です。*NéřiYYāh*（ネーリッヤー）が7回、*NéřiYYāhū*（ネーリッヤーフー）が3回です。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נֵרִיָּהוּの項：Bāřūkh（バールーッㇷ）とSəřāyāh（セ˘ラーヤー）の父。
-- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/)。1978年にNahman Avigadが発表した、SəřāYāhū（セ˘ラーヤーフー）の印について。「*書記、NéřiYYāhū（ネーリッヤーフー）の息子Bèřèkhyāhū*（ベレッㇸヤーフー）」の名がある印の跡も二つ知られています。それが本物かどうかは[2014年から疑われていて](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf)、わたしたちはそれをよりどころにしていません。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נֵרִיָּהוּの項：Bāřūkh（バールーッㇷ）とSəřāYāh（セ˘ラーヤー）の父。
+- [Hershel Shanks, *Six Biblical Signatures*](https://cojs.org/six-biblical-signatures/)。1978年にNahman Avigadが発表した、SəřāYāhū（セ˘ラーヤーフー）の印について。「*書記、NéřiYYāhū（ネーリッヤーフー）の息子BèřèkhYāhū*（ベレッㇸヤーフー）」の名がある印の跡も二つ知られています。それが本物かどうかは[2014年から疑われていて](https://repositorio.uca.edu.ar/bitstream/123456789/7509/4/authenticity-berekhyahu-bullae.pdf)、わたしたちはそれをよりどころにしていません。
 
 ## Formes
 

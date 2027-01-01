@@ -14,7 +14,7 @@
 
 ## Ein Mann, der den Namen einer Stadt trägt
 
-Als [[Yisraʾel|YisřāʾÉl]] aus der Wüste kam, griff der König der Stadt ʿĂřād es an und machte Gefangene (*Numeri* 21:1). Jahrhunderte später trägt ein Sohn von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] diesen Namen. Er ist der fünfte von neun Brüdern, im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:15). Nichts sagt, dass seine Familie mit dieser Stadt zu tun hatte. Er ist der einzige Mann der Bibel, der so heißt.
+Als [[Yisraʾel|YisřāʾÉl]] aus der Wüste kam, griff [[Le-roi-de-ʿArad|der König der Stadt ʿĂřād]] es an und machte Gefangene (*Numeri* 21:1). Jahrhunderte später trägt ein Sohn von [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] diesen Namen. Er ist der fünfte von neun Brüdern, im Stamm [[Binyamin|Binyāmin]] (*1. Chronik* 8:15). Nichts sagt, dass seine Familie mit dieser Stadt zu tun hatte. Er ist der einzige Mann der Bibel, der so heißt.
 
 ## Siehe auch
 

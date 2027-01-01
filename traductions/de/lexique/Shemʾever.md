@@ -18,7 +18,7 @@ Man hört darin am Anfang **shém**, den Namen, und am Ende *ʾévèř*, den Fl�
 
 ## Der vierte, und der letzte, der einen Namen hat
 
-In der Liste der fünf Aufständischen ist er der vierte, und ==der letzte, dessen Namen man angibt== (*Genesis* 14:2). Der fünfte ist nur „*der König von [[Bèlaʿ]]*“. Er kämpft im Tal [[Siddīm]], er wird geschlagen, und die Erzählung kommt nicht auf ihn zurück.
+In der Liste der fünf Aufständischen ist er der vierte, und ==der letzte, dessen Namen man angibt== (*Genesis* 14:2). [[Le-roi-de-Belaʿ|Der fünfte]] ist nur „*der König von [[Bèlaʿ]]*“. Er kämpft im Tal [[Siddīm]], er wird geschlagen, und die Erzählung kommt nicht auf ihn zurück.
 
 Seine Stadt wird später fallen. *Deuteronomium* 29:22 (29:23) stellt sie mit [[Sedom|Sədom]], [[ʿĂmořāh]] und [[ʾAdmāh]] zu den Städten, die **YHWH** umgestürzt hat. Man darf die beiden Geschichten nicht vermischen. In Kapitel 14 ist es ein Krieg zwischen Königen, um einen Tribut. ==Kapitel 19 erzählt etwas anderes.==
 

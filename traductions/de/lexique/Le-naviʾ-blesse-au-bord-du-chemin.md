@@ -2,9 +2,9 @@
 
 ## „Schlag mich“
 
-Er gehört zu den „*Söhnen der **nəvīʾīm***“, einer Gruppe von Männern, die das Wort von **YHWH** weitertragen. Auf Befehl von **YHWH** bittet er einen Gefährten: „*Schlag mich, ich bitte dich*“. Der andere weigert sich. Da kündigt er ihm an, dass ein Löwe ihn schlagen wird, weil er nicht gehört hat. Der Mann geht fort. Ein Löwe findet ihn und schlägt ihn (*1. Könige* 20:36).
+Er gehört zu den „*Söhnen der **nəvīʾīm***“, einer Gruppe von Männern, die das Wort von **YHWH** weitertragen. Auf Befehl von **YHWH** bittet er [[Le-compagnon-tue-par-le-lion|einen Gefährten]]: „*Schlag mich, ich bitte dich*“. Der andere weigert sich. Da kündigt er ihm an, dass ein Löwe ihn schlagen wird, weil er nicht gehört hat. Der Mann geht fort. Ein Löwe findet ihn und schlägt ihn (*1. Könige* 20:36).
 
-Er bittet einen zweiten Mann um dasselbe. Der schlägt zu und verwundet ihn. Genau das brauchte er: Man soll ihn für einen Soldaten halten.
+Er bittet [[L-homme-qui-frappe-le-naviʾ|einen zweiten Mann]] um dasselbe. Der schlägt zu und verwundet ihn. Genau das brauchte er: Man soll ihn für einen Soldaten halten.
 
 ## Eine erfundene Geschichte
 

@@ -12,7 +12,7 @@
 
 ## The city of the goddess
 
-Efesos is a great port of [[Asia]], a province of [[Rome|Rōmē]], in present-day Turkey. It is known for one thing: the temple of [[Artemis|Artemis]], its goddess. It is about 130 metres long. Its 127 columns rise to 18 metres. People come from far away to see it. They also leave their money there, because the place is safe.
+Efesos is a great port of [[Asia]], a province of [[Rome|Rōmē]], in present-day Turkey. It is known for one thing: the temple of [[Artemis]], its goddess. It is about 130 metres long. Its 127 columns rise to 18 metres. People come from far away to see it. They also leave their money there, because the place is safe.
 
 Many people make their living from it. Craftsmen sell small silver temples to the visitors.
 
@@ -26,7 +26,7 @@ People who practised magic bring their books and burn them in front of everyone.
 
 [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], who makes the small temples, gathers the craftsmen. [[Shaʾul-de-Tarsos|Shāʾūl]], he tells them, goes around saying that gods made by hand are not gods. If people listen to him, our trade is finished, and so is the goddess (*Acts of the Apostles* 19:24-27).
 
-Anger takes hold of the city. The crowd runs to the theatre and drags [[Gaios-de-Makedonia|Gaios]] and [[Aristarkhos]] along. ==“*Most of them did not know why they had come*”== (*Acts of the Apostles* 19:32). For nearly two hours, they shout: “*Great is the Artemis of the Efesioi!*” The secretary of the city finally calms them down and sends them home (*Acts of the Apostles* 19:34-40).
+Anger takes hold of the city. The crowd runs to the theatre and drags [[Gaios-de-Makedonia|Gaios]] and [[Aristarkhos]] along. ==“*Most of them did not know why they had come*”== (*Acts of the Apostles* 19:32). For nearly two hours, they shout: “*Great is the Artemis of the Efesioi!*” [[Le-secretaire-d-Efesos|The town clerk]] finally calms them down and sends them home (*Acts of the Apostles* 19:34-40).
 
 The ruins of the theatre can still be seen. Of the temple, only the foundations are left, found under the ground in 1870.
 

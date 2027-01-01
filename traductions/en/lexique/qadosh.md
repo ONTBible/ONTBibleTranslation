@@ -9,7 +9,7 @@
 
 ## A room on the roof
 
-A woman of [[Shunem|Shūném]] has noticed a man who often passes by her house. It is [[ʾElishaʿ|ʾĔlīshāʿ]], and she says to her husband: “*I know that he is a man of **ʾĔlohīm**,* qādōsh” (*2 Kings* 4:9).
+A woman of [[Shunem|Shūném]] has noticed a man who often passes by her house. It is [[ʾElishaʿ|ʾĔlīshāʿ]], and she says to [[Le-mari-de-la-femme-de-Shunem|her husband]]: “*I know that he is a man of **ʾĔlohīm**,* qādōsh” (*2 Kings* 4:9).
 
 What does she do about it? She does not pay him compliments. She has a small room built on the roof, with a bed, a table, a seat and a lamp (4:10). ==A man who is not like the others needs a place apart.==
 
@@ -44,6 +44,10 @@ One chapter later, the text explains itself: “*I have separated you from the p
 ## See also
 
 **qodèsh**, what is reserved. *qādash*, the verb: to set apart. **tāhōř**, the state that allows you to come near. **Řūaḥ ha-Qodèsh**.
+
+## The plural
+
+In the plural: **qədoshīm**.
 
 ## How we know this
 

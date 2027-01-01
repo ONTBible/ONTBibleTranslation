@@ -34,7 +34,7 @@ Pasará veinte años lejos de su casa (31:41).
 
 ## La noche en que cambia de nombre
 
-A la vuelta, está solo a la orilla de un vado. Un hombre lucha con él hasta el alba, y lo golpea en la cadera. Yaʿăqov no suelta: no te dejaré ir si no me bendices.
+A la vuelta, está solo a la orilla de un vado. [[L-homme-qui-lutte-avec-Yaʿaqov|Un hombre]] lucha con él hasta el alba, y lo golpea en la cadera. Yaʿăqov no suelta: no te dejaré ir si no me bendices.
 
 ¿Cuál es tu nombre?, pregunta el otro. Tiene que decirlo: *Yaʿăqov*. ==El que suplanta.==
 

@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+The oldest manuscript writes ==марумафъ== (*marumafŭ*).
+
 *muh-roo-mahth* — the text does not say which syllable is stressed.
 
 - *oo*: as in “moon”.
@@ -19,13 +21,13 @@ The young man would like to put him back in his place, but he is too heavy. He g
 
 Look at what is standing now. The head comes from one stone, the body from another. ==And he is still called Merumath.==
 
-A **shém**, in the Hebrew world, says what a thing is and the place it holds. This one gets moved with a chisel, in a single morning.
+A **shém**, in the Hebrew world, says what a thing is and the place it holds. This one gets moved with a chisel.
 
-The book itself makes fun of it. On the road, [[ʾAvřāhām]] thinks about his father: is he not rather “*a god for his gods*”, since it is his tools that make them exist (3:3)? Back at the house, he says it to his face: the gods are blessed by you, “*since you are a god for them, since you made them*” (4:3). ==It is the workman who decides where the god is.==
+The book itself makes fun of it. On the road, [[ʾAvřāhām]] thinks about his father: is he not “*rather the **ʾĔlohīm** of his **ʾĕlohīm***”, since it is his tools that make them exist (3:3)? Back at the house, he says it to his face: let your gods be endowed by you, “*for you, you are their **ʾĔlohīm**, for it is you who made them*” (4:3). ==It is the workman who decides where the god is.==
 
 ## What the name may be hiding
 
-The book now exists only in Slavonic, the old church language of the Slavs. It was probably written in Hebrew or in Aramaic, and the name suffered on the journey.
+The book now exists only in Slavonic, the old church language of the Slavs. It was probably written in Hebrew or in Aramaic, and the name suffered on the journey. The same manuscript almost always writes марумафъ (*marumafŭ*), and once маруматъ (*marumatŭ*).
 
 Two scholars, in 1918, proposed finding in it the Hebrew *ʾèvèn məřūmāh* (אֶבֶן מְרוּמָה), ==“stone of deceit”==. For an idol, you could not dream of anything better. But a more recent translator, Alexander Kulik, restores another form, *Mar-Umath*. ==The first reading is beautiful; it is not certain.==
 
@@ -35,6 +37,7 @@ Two scholars, in 1918, proposed finding in it the Hebrew *ʾèvèn məřūmāh* 
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, pages 32 to 36. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [*Apocalypse of Abraham*, translation by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapter 1, for the whole story, and chapters 3 and 4 for what ʾAvřāhām says of it. The Slavonic writes *Marumafa*; Kulik restores *Mar-Umath(a)*.
 - [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 36, note, for the reading “stone of deceit”.
 - [Andrei Orlov, “The Gods of My Father Terah”, *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, pp. 48-50. He shows that the book calls these statues “bodies”, and that Tèřaḥ plays the part of a creator in it.

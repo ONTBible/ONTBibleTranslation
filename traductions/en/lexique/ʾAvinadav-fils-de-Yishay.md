@@ -17,7 +17,7 @@
 
 ## A soldier of Shāʾūl
 
-The three eldest sons of [[Yishai|Yishay]] go to war with [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv is one of them (*1 Samuel* 17:13). So he is camping in the valley where the giant of the [[Pelishtim|Pəlishtīm]] comes every day to challenge the army. It is to bring roasted grain, loaves and cheeses to his brothers and their commander that young [[Dawid|Dāwid]] arrives there.
+The three eldest sons of [[Yishai|Yishay]] go to war with [[Shaʾul-fils-de-Qish|Shāʾūl]]. ʾĂvīnādāv is one of them (*1 Samuel* 17:13). So he is camping in the valley where the giant of the [[Pelishtim|Pəlishtīm]] comes every day to challenge the army. It is to bring roasted grain, loaves and cheeses to his brothers and [[Le-chef-de-mille-des-freres-de-Dawid|their commander]] that young [[Dawid|Dāwid]] arrives there.
 
 ʾĂvīnādāv does not speak in this scene. The list of the family puts him in the same place, “*the second*” (*1 Chronicles* 2:13).
 

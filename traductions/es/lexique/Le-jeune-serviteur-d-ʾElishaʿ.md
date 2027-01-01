@@ -14,7 +14,7 @@ Vuelve a mirar: «*la montaña estaba llena de caballos y de carros de fuego, al
 
 ## ¿Es Géḥăzī?
 
-El servidor conocido de [[ʾElishaʿ|ʾĔlīshāʿ]] se llama [[Geḥazi|Géḥăzī]]. Un capítulo antes, quedó herido de una enfermedad de la piel y salió de delante de su señor (*2 Reyes* 5:27). Este es, pues, quizá otro. Pero [[Geḥazi|Géḥăzī]] reaparece más adelante, y habla con el **mèlèkh** (*2 Reyes* 8:4). No se puede estar seguro.
+El servidor conocido de [[ʾElishaʿ|ʾĔlīshāʿ]] se llama [[Geḥazi|Géḥăzī]]. Un capítulo antes, quedó herido de una enfermedad de la piel y salió de delante de su señor (*2 Reyes* 5:27). Este es, pues, quizá otro. Pero [[Geḥazi|Géḥăzī]] reaparece más adelante, y habla con [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|el]] **mèlèkh** (*2 Reyes* 8:4). No se puede estar seguro.
 
 ## Ver también
 

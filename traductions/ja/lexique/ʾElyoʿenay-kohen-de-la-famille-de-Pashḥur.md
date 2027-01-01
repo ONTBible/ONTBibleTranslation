@@ -13,7 +13,7 @@
 
 ## 同じ一族から六人
 
-**kohănīm**（コハ˘ニーㇺ）のすべての一族の中で、よその国の女性をめとった男がいちばん多いのは、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族です。六人います。列の最初がʾÈlyōʿénay（エㇽ゚ヨーʿエーナィ）で、次が[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh]]（マʿア˘セーヤー）です（*エズラ記* 10:22）。
+**kohănīm**（コハ˘ニーㇺ）のすべての一族の中で、よその国の女性をめとった男がいちばん多いのは、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の一族です。六人います。列の最初がʾÈlYōʿénay（エㇽ゚ヨーʿエーナィ）で、次が[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|MaʿăséYāh]]（マʿア˘セーヤー）です（*エズラ記* 10:22）。
 
 五節あとに、別の[[ʾElyoʿenay-de-la-famille-de-Zattuʾ|ʾÈlYōʿénay]]（エㇽ゚ヨーʿエーナィ）が一覧に出てきます。そちらは**kohén**（コヘーン）ではなく、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の一族の人です（*エズラ記* 10:27）。
 

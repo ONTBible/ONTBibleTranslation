@@ -34,7 +34,7 @@ But [[ʾAvshalom|ʾAvshālōm]] also wants to hear [[Ḥushay|Ḥūshay]]. [[Ḥ
 
 ## The return to Giloh
 
-ʾĂḥīthofèl sees that he has not been followed. He saddles his donkey and goes home, to his town. He puts the affairs of his house in order. Then he hangs himself. He is buried in his father's tomb (*2 Samuel* 17:23).
+ʾĂḥīthofèl sees that he has not been followed. He saddles his donkey and goes home, to his town. He gives his orders to his household. Then he hangs himself. He is buried in [[Le-pere-d-ʾAḥitofel|his father]]'s tomb (*2 Samuel* 17:23).
 
 The text does not explain his act. Perhaps he had understood that the revolt was lost and that [[Dawid|Dāwid]] would come back. His son [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] is counted among [[Dawid|Dāwid]]'s elite fighters (*2 Samuel* 23:34).
 

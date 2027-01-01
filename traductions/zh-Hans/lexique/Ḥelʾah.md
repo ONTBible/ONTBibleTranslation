@@ -22,7 +22,7 @@
 
 **ʾīsh**（以¯什）：[[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔）。
 
-儿女：[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）、[[ʾEtnan|ʾÈthnan]]（艾思纳恩）和 [[Qots|Qōts]]（廓¯茨）。
+儿女：[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）和 [[ʾEtnan|ʾÈthnan]]（艾思纳恩）；也许还有 [[Qots|Qōts]]（廓¯茨）。
 
 ## 我们从哪里知道
 

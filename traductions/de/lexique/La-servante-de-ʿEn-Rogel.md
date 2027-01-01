@@ -8,7 +8,7 @@
 
 ## Alles, was man weiß
 
-Der Text gibt ihren Namen nicht an und sagt nicht, in welchem Haus sie diente. Er berichtet kein Wort von ihr. Ein Junge sieht schließlich die beiden jungen Männer und verrät sie. Von ihr wird nicht gesagt, dass man sie verdächtigt hätte.
+Der Text gibt ihren Namen nicht an und sagt nicht, in welchem Haus sie diente. Er berichtet kein Wort von ihr. [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Ein Junge]] sieht schließlich die beiden jungen Männer und verrät sie. Von ihr wird nicht gesagt, dass man sie verdächtigt hätte.
 
 ## Woher wir das wissen
 

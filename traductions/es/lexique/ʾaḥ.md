@@ -41,6 +41,10 @@ En dieciséis versículos, del nacimiento al destierro, el relato escribe siete 
 
 Después de las aguas, la respuesta se vuelve una regla para todos: la vida del **ʾĀdām** será reclamada «*de mano del hombre, su* ʾāḥ» (9:5). Es una manera de decir «los unos a los otros». Pero conserva la palabra, y se oye: ==quien mata, mata a un hermano==.
 
+## El plural
+
+En plural: **ʾaḥīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 630 veces, 178 de ellas en el *Génesis*, contadas una por una.

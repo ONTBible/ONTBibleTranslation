@@ -35,7 +35,7 @@ Tres veces, en tres alturas, [[Balaq|Bālāq]] construye siete altares. Tres vec
 
 «*¿Cómo entregaría yo a la desgracia a quien **ʾÉl** no ha entregado a ella?*» (*Números* 23:8). «*He aquí un pueblo que vive aparte, y no se cuenta entre los* **gōyim**» (23:9). «*Qué* **tōv** *son tus tiendas, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], tus moradas, [[Yisraʾel|YisřāʾÉl]]*» (24:5). Y el último: «*lo veo, pero no ahora; lo miro, pero no de cerca: una estrella avanza desde [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], un cetro se levanta desde [[Yisraʾel|YisřāʾÉl]]*» (24:17).
 
-Él mismo se presenta así: «*palabra del hombre del ojo* shəthum; *palabra del que oye las palabras de **ʾÉl**, del que ve la visión de Shadday*» (24:3-4). *Shəthum* solo aparece en estos dos poemas, y los antiguos traductores se contradicen. La Septuaginta entiende ==«el que ve de verdad»==, y Rashi un ojo ==perforado, abierto==. La Vulgata entiende lo contrario: un ojo ==tapado==. El hombre que ve la visión no vio la espada en medio de su camino: el relato lleva las dos cosas. Y el verbo de la visión es *ḥāzāh* — el del **ḥozèh**.
+Él mismo se presenta así: «*palabra del hombre del ojo* shəthum; *palabra del que oye las palabras de **ʾÉl**, del que ve la visión de* **Shadday**» (24:3-4). *Shəthum* solo aparece en estos dos poemas, y los antiguos traductores se contradicen. La Septuaginta entiende ==«el que ve de verdad»==, y Rashi un ojo ==perforado, abierto==. La Vulgata entiende lo contrario: un ojo ==tapado==. El hombre que ve la visión no vio la espada en medio de su camino: el relato lleva las dos cosas. Y el verbo de la visión es *ḥāzāh* — el del **ḥozèh**.
 
 ## Lo que es, y lo que no es
 

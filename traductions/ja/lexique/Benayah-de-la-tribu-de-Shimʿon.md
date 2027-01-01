@@ -21,7 +21,7 @@ BənāYāh（ベ˘ナーヤー）は、七つの名が並ぶ行の最後です�
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāYāh（ベ˘ナーヤー）]]
 - [[Benayah-de-la-famille-de-Nevo|BənāYāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
 - [[Benayah-de-la-famille-de-Parʿosh|BənāYāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
 - [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]

@@ -17,7 +17,7 @@
 
 Die Quelle liegt gleich vor [[Yerushalayim|Yəřūshālayim]], am Fuß der Stadt. Die Grenze zwischen [[Yehudah|Yəhūdāh]] und [[Binyamin|Binyāmin]] verläuft dort (*Josua* 15:7 und 18:16).
 
-[[ʾAvshalom|ʾAvshālōm]] hat seinem Vater [[Dawid|Dāwid]] die Stadt genommen. Zwei Söhne von **kohănīm** sind [[Dawid|Dāwid]] treu geblieben: Yəhōnāthān, Sohn von [[ʾEvyatar|ʾÈvyāthāř]], und [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], Sohn von [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Sie halten sich in ʿÉn-Řogél auf. In der Stadt dürfen sie nicht gesehen werden. [[La-servante-de-ʿEn-Rogel|Eine Dienerin]] kommt und sagt ihnen die Nachricht, und sie laufen damit zu [[Dawid|Dāwid]] (*2. Samuel* 17:17). Eine Frau, die zur Quelle geht, fällt niemandem auf. Aber ein Junge bemerkt die beiden Boten (*2. Samuel* 17:18).
+[[ʾAvshalom|ʾAvshālōm]] hat seinem Vater [[Dawid|Dāwid]] die Stadt genommen. Zwei Söhne von **kohănīm** sind [[Dawid|Dāwid]] treu geblieben: Yəhōnāthān, Sohn von [[ʾEvyatar|ʾÈvyāthāř]], und [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], Sohn von [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Sie halten sich in ʿÉn-Řogél auf. In der Stadt dürfen sie nicht gesehen werden. [[La-servante-de-ʿEn-Rogel|Eine Dienerin]] kommt und sagt ihnen die Nachricht, und sie laufen damit zu [[Dawid|Dāwid]] (*2. Samuel* 17:17). Eine Frau, die zur Quelle geht, fällt niemandem auf. Aber [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|ein Junge]] bemerkt die beiden Boten (*2. Samuel* 17:18).
 
 ## Das unterbrochene Fest
 

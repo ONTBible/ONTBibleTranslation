@@ -13,9 +13,9 @@
 
 ## The child who escapes
 
-Hădad is from the royal family of [[ʾEdom|ʾĔdōm]]. He is still a little boy when [[Dawid|Dāwid]]'s army invades his country. [[Yoʾav|Yōʾāv]], the head of the army, stays there six months and has the men killed (*1 Kings* 11:16).
+Hădad is from the royal family of [[ʾEdom|ʾĔdōm]]. He is still a little boy when [[Dawid|Dāwid]]'s army invades his country. [[Yoʾav|Yōʾāv]], the head of the army, stays there six months and kills all the males (*1 Kings* 11:15-16).
 
-Some of his father's servants take him away. They pass through [[Midyan|Midyān]], then through [[Paʾran|Pāʾřān]], and arrive in [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gives the child a house, bread and a piece of land.
+Some servants of [[Le-pere-de-Hadad-l-ʾAdomi|his father]] take him away. They pass through [[Midyan|Midyān]], then through [[Paʾran|Pāʾřān]], and arrive in [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gives the child a house, bread and a piece of land.
 
 ## “Let me go”
 

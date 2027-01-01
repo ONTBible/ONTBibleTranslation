@@ -15,7 +15,7 @@
 
 ## 責任者の祖父
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）という[[Lewi|Léwī]]（レ゚ーウィー）の人が、町のほかの[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率います。ḤăshavYāh（ʿハ˘シャヴヤー）はその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavyāh（ʿハ˘シャヴヤー）]]が、七節前に、やはり[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（マッタンヤー）ではありません。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）にふたたび人が住むようになると、[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）という[[Lewi|Léwī]]（レ゚ーウィー）の人が、町のほかの[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率います。ḤăshavYāh（ʿハ˘シャヴヤー）はその祖父です（*ネヘミヤ記* 11:22）。この一家は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代から歌ってきました。[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。[[Ḥashavyah-fils-de-Bunni|別のḤăshavYāh（ʿハ˘シャヴヤー）]]が、七節前に、やはり[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）の中に出てきます（*ネヘミヤ記* 11:15）。けれども、その父の名は[[Bunni-pere-de-Ḥashavyah|Būnnī]]（ブーンニー）で、[[Mattanyah-arriere-grand-pere-d-ʿUzzi|MattanYāh]]（マッタンヤー）ではありません。
 
 ## あわせて読む
 

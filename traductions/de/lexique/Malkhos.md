@@ -15,7 +15,7 @@
 
 In der Nacht, in einem Garten, kommt eine Truppe, um [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] festzunehmen. [[Kefaʾ|Kéfāʾ]] hat ein Schwert. Er zieht es und schlägt auf den Knecht des **kohén gādōl** ein: Er schlägt ihm das rechte Ohr ab. „*Der Name des Knechtes war Malkhos*“ (*Johannes* 18:10).
 
-Vier Bücher erzählen von diesem Schwerthieb, und nur *Johannes* nennt die beiden Namen. *Lukas* fügt hinzu, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Ohr berührt und den Mann heilt (*Lukas* 22:51). Etwas später, im Hof, erkennt ein Verwandter von Malkhos [[Kefaʾ|Kéfāʾ]] wieder: „*Habe ich dich nicht im Garten bei ihm gesehen?*“ (*Johannes* 18:26).
+Vier Bücher erzählen von diesem Schwerthieb, und nur *Johannes* nennt die beiden Namen. *Lukas* fügt hinzu, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] das Ohr berührt und den Mann heilt (*Lukas* 22:51). Etwas später, im Hof, erkennt [[Le-parent-de-Malkhos|ein Verwandter von Malkhos]] [[Kefaʾ|Kéfāʾ]] wieder: „*Habe ich dich nicht im Garten bei ihm gesehen?*“ (*Johannes* 18:26).
 
 ## Woher wir das wissen
 

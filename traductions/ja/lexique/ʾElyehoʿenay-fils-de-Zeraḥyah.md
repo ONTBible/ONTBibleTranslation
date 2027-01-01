@@ -15,7 +15,7 @@
 
 ## 率いるべき二百人
 
-[[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]]（ゼ˘ラʿㇵヤー）の息子ʾÈlyəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を発ちます。[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の二百人を率いています（*エズラ記* 8:4）。この旅で、これより人数の多い一族は、ほかに二つしかありません。
+[[Zeraḥyah-pere-d-ʾElyehoʿenay|ZəřaḥYāh]]（ゼ˘ラʿㇵヤー）の息子ʾÈlYəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）を発ちます。[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の二百人を率いています（*エズラ記* 8:4）。この旅で、これより人数の多い一族は、ほかに二つしかありません。
 
 この一族は、最初の帰還のときにも、もう大勢を送り出していました。2812人です（*エズラ記* 2:6）。ʾÈlYəhōʿénay（エㇽ゚イェ˘ホーʿエーナィ）が率いる人々は、それまで[[Bavel|Bāvèl]]（バーヴェㇽ゚）に残っていたのです。
 

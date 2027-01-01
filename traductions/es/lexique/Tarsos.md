@@ -19,7 +19,7 @@ Tarsos es la gran ciudad de [[Kilikia]], al mediodía de la Turquía de hoy. Est
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] nació allí (*Hechos de los Apóstoles* 22:3). En [[Dammeseq|Dammèsèq]], un discípulo, [[Ḥananyah-de-Dammaseq|ḤănanYāh]], tiene que ir a buscarlo. Se lo señalan así: «*busca a uno llamado* [[Shaʾul-de-Tarsos|Shāʾūl]], *de Tarsos*» (*Hechos de los Apóstoles* 9:11).
 
-Más tarde, unos soldados lo detienen en [[Yerushalayim|Yəřūshālayim]] y lo toman por otro. Él responde: «*Soy un [[Ioudaioi|Yəhūdī]], de Tarsos de [[Kilikia]], ciudadano de una ciudad que no carece de renombre*» (*Hechos de los Apóstoles* 21:39).
+Más tarde, unos soldados lo detienen en [[Yerushalayim|Yəřūshālayim]] y lo toman por [[Le-Mitsri-qui-mena-quatre-mille-hommes-au-desert|otro]]. Él responde: «*Soy un [[Ioudaioi|Yəhūdī]], de Tarsos de [[Kilikia]], ciudadano de una ciudad que no carece de renombre*» (*Hechos de los Apóstoles* 21:39).
 
 ## Los años de los que no se sabe nada
 

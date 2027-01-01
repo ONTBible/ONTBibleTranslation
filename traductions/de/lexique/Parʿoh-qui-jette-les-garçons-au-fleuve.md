@@ -30,7 +30,7 @@ Seine eigene Tochter geht zum Fluss hinunter, um sich zu waschen. Sie sieht ein 
 
 ==So wächst das Kind, das der Befehl von Pařʿoh zum Tod verurteilte, als Sohn seiner Tochter auf.==
 
-Als er ein Mann geworden ist, tötet [[Mosheh|Moshèh]] einen [[Mitsri|Mitsřī]], der einen seiner Brüder schlug. Pařʿoh erfährt es und will ihn töten lassen. [[Mosheh|Moshèh]] flieht ins Land [[Midyan|Midyān]] (*Exodus* 2:15).
+Als er ein Mann geworden ist, tötet [[Mosheh|Moshèh]] [[Le-Mitsri-tue-par-Mosheh|einen]] [[Mitsri|Mitsřī]], der [[L-ʿIvri-frappe-par-le-Mitsri|einen seiner Brüder]] schlug. Pařʿoh erfährt es und will ihn töten lassen. [[Mosheh|Moshèh]] flieht ins Land [[Midyan|Midyān]] (*Exodus* 2:15).
 
 Der **mèlèkh** stirbt lange danach. Die Söhne von [[Yisraʾel|YisřāʾÉl]] aber sind immer noch Sklaven, und sie schreien (*Exodus* 2:23).
 

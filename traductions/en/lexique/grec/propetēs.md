@@ -11,7 +11,7 @@
 
 A body leans forward, and it is about to fall. The adjective (*propetēs* / προπετής) comes from the verb *propiptō*, “to fall forward”. The Greeks said it of a drooping shoulder, of an eye that bulges, of a man with a stoop. From there it passed to character: someone who plunges into action headfirst, without looking.
 
-In [[Efesos]], a crowd shouts for about two hours for the goddess [[Artemis|Artémis]]. The town clerk calms it down and concludes: “*you must stay calm, and do nothing* propetes” (*Acts of the Apostles* 19:36).
+In [[Efesos]], a crowd shouts for about two hours for the goddess [[Artemis|Artemis]]. The town clerk calms it down and concludes: “*you must stay calm, and do nothing* propetes” (*Acts of the Apostles* 19:36).
 
 In *2 Timothy* 3:4, the word is aimed at people. It stands in a long list of what human beings will be in the last days, between “*traitors*” and “*blinded by pride*”. “Rash” or “reckless” would fit.
 

@@ -14,13 +14,13 @@
 
 ## ふたたび出会う二つの名
 
-大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代、聖所に仕える一族には、それぞれ長がいます。[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（イィㇽメ˘ヤー）の一族の長が、ḤănanYāh（ʿハ˘ナンヤー）です（*ネヘミヤ記* 12:12）。この二つの名は、捕囚の前にも一度出会っていました。[[Ḥananyah-fils-de-ʿAzzur|別のḤănanyāh（ʿハ˘ナンヤー）]]が、**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）が首にかけていた木のくびきをもぎ取り、砕いたのです（*エレミヤ書* 28:10）。同じ人たちではありません。ここでは、一人がもう一人の名を負って立っています。
+大**kohén**（コヘーン）の[[Yoyaqim|Yōyāqīm]]（ヨーヤーʿキーㇺ）の時代、聖所に仕える一族には、それぞれ長がいます。[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（イィㇽメ˘ヤー）の一族の長が、ḤănanYāh（ʿハ˘ナンヤー）です（*ネヘミヤ記* 12:12）。この二つの名は、捕囚の前にも一度出会っていました。[[Ḥananyah-fils-de-ʿAzzur|別のḤănanYāh（ʿハ˘ナンヤー）]]が、**nāvīʾ**（ナーヴィーʾ）の[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）が首にかけていた木のくびきをもぎ取り、砕いたのです（*エレミヤ書* 28:10）。同じ人たちではありません。ここでは、一人がもう一人の名を負って立っています。
 
 ## 同じ名の人
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanYāh（ʿハ˘ナンヤー）]]
 - [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
 - [[Ḥananyah-compagnon-de-Daniyyeʾl|ḤănanYāh（ʿハ˘ナンヤー）、DāniyyÉʾl（ダーニッイェーʾㇽ゚）の仲間]]

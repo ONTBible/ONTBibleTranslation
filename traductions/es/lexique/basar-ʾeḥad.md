@@ -20,7 +20,7 @@ Y mira lo que dice *Génesis* 2:24:
 
 > «*Por eso un **ʾīsh** deja a su padre y a su madre, **dāvaq** a su **ʾishshāh**, y se vuelven un **bāsāř ʾèḥād**.*»
 
-El primer verbo es fuerte: *ʿāzav*, dejar, abandonar. ==Se va de verdad.== Es también la palabra de [[Boʿaz]] ante [[Rut|Rūth]], la extranjera: «*dejaste a tu padre y a tu madre y la tierra donde naciste*» (*Rut* 2:11).
+El primer verbo es fuerte: *ʿāzav*, dejar, abandonar. ==Se va de verdad.== Es también la palabra de [[Boʿaz]] ante [[Rut|Řūth]], la extranjera: «*dejaste a* [[Le-pere-de-Rut|tu padre]] *y a* [[La-mere-de-Rut|tu madre]] *y la tierra donde naciste*» (*Rut* 2:11).
 
 ## «Tú eres mi hueso y mi bāsāř»
 

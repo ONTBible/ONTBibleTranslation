@@ -36,7 +36,7 @@ ONTはどちらとも決めません。
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は4回あり、すべてレビ記 16章です（8節、10節、26節）。
-- [バビロニア・タルムード、*Yoma* 67b](https://www.sefaria.org/Yoma.67b)、固い崖について。同じ箇所はもう一つの読み方も伝えています。雄山羊は、落ちた二つの存在、ʿUzzāʾ（ʿウッザーʾ）とʿĂzāʾélの過ちをつぐなう、というものです。
+- [バビロニア・タルムード、*Yoma* 67b](https://www.sefaria.org/Yoma.67b)、固い崖について。同じ箇所はもう一つの読み方も伝えています。雄山羊は、落ちた二つの存在、ʿUzzāʾ（ʿウッザーʾ）とʿĂzāʾÉlの過ちをつぐなう、というものです。
 - ヘブライ語の語源辞典==Klein==と、==Ben-Yehuda==の*Thesaurus*、עֲזָאזֵלの項、ほかの読み方について。Ben-Yehudaは、起源は明らかになっていないと記しています。
 - [R. H. Charles, *The Book of Enoch*](https://www.gutenberg.org/ebooks/77935)、1917年、8章と10章。
 - [Andrei Orlov, *Azazel as the Celestial Scapegoat*](https://www.marquette.edu/maqom/azazelscapegoat.html)、2009年。雄山羊と落ちた存在との結びつき、そして*Ḥăzōn ʾAvřāhām*（ʿハ˘ゾーン・アヴラーハーㇺ）の鳥について。

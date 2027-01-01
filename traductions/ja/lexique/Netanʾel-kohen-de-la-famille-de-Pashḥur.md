@@ -23,7 +23,7 @@ NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）も、その前に立ったはずで
 
 ほかに10人がこの名を持っています。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のKana（カナ）のNəthanʾél（ネ˘サ゚ンエーㇽ゚）]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（ガーリ゚ーㇽ゚）のQānāh（ʿカーナー）のNəthanʾÉl（ネ˘サ゚ンエーㇽ゚）]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、YədaʿYāh（イェ˘ダʿァヤー）の第二の一族の人]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Yəhōshāfāt（イェ˘ホーシャーファーㇳ）の時代の長]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、Tsūʿāř（ツゥーʿアーㇽ）の息子]]
@@ -32,7 +32,7 @@ NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）も、その前に立ったはずで
 - [[Netanʾel-frere-de-Konanyahu|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、KōnanYāhū（コーナンヤーフー）の兄弟]]
 - [[Netanʾel-kohen-à-la-trompette|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、ラッパを吹くkohén（コヘーン）]]
 - [[Netanʾel-musicien-à-la-fête-du-mur|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、城壁の祝いの奏者]]
-- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記Shəmaʿyāh（シェ˘マʿァヤー）の父]]
+- [[Netanʾel-pere-du-scribe-Shemaʿyah|NəthanʾÉl（ネ˘サ゚ンエーㇽ゚）、書記ShəmaʿYāh（シェ˘マʿァヤー）の父]]
 
 ## どうして分かるのか
 

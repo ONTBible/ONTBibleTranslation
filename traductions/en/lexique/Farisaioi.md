@@ -24,7 +24,7 @@ They are [[Ioudaioi|Yəhūdīm]]. The historian Josephus, in the first century, 
 
 The stories mostly show disagreements with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He eats with tax collectors (*Mark* 2:16). His disciples, they say, are doing what is not permitted on the day of *shabbāth* (*Mark* 2:24). Some Pəřūshīm look for a way to have him put to death (*Mark* 3:6).
 
-But there is something else. In *Luke*, some Pəřūshīm invite him three times to eat at their homes (*Luke* 7:36, 11:37 and 14:1). One of them is called [[Shimʿon-le-Farisaios|Shimʿōn]]. Others come to tell him to flee: “*[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] wants to kill you*” (*Luke* 13:31). And about the blind man who was healed, they do not agree among themselves (*John* 9:16).
+But there is something else. In *Luke*, some Pəřūshīm invite him three times to eat at their homes (*Luke* 7:36, 11:37 and 14:1). One of them is called [[Shimʿon-le-Farisaios|Shimʿōn]]. Others come to tell him to flee: “[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] *wants to kill you*” (*Luke* 13:31). And about the blind man who was healed, they do not agree among themselves (*John* 9:16).
 
 ## Who is speaking to whom
 

@@ -13,7 +13,7 @@
 
 ## En camino hacia el río
 
-Nəkhō deja su país con un ejército. Sube hacia el [[Prat|Pəřāth]], el gran río del septentrión, hasta la ciudad de [[Karkemish|Kařkəmīsh]] (*2 Crónicas* 35:20). *2 Reyes* 23:29 dice que va «*contra*» el rey de [[ʾAssur|ʾAshshūř]], o bien «*hacia*» él: la pequeña palabra hebrea *ʿal* permite las dos cosas. Los documentos de [[Bavel|Bāvèl]] muestran que [[Mitsrayim|Mitsřayim]] apoyaba entonces a [[ʾAssur|ʾAshshūř]].
+Nəkhō deja su país con un ejército. Sube hacia el [[Prat|Pəřāth]], el gran río del septentrión, hasta la ciudad de [[Karkemish|Kařkəmīsh]] (*2 Crónicas* 35:20). *2 Reyes* 23:29 dice que va «*contra*» [[Le-roi-d-ʾAssur-au-temps-de-Nekho|el rey]] de [[ʾAssur|ʾAshshūř]], o bien «*hacia*» él: la pequeña palabra hebrea *ʿal* permite las dos cosas. Los documentos de [[Bavel|Bāvèl]] muestran que [[Mitsrayim|Mitsřayim]] apoyaba entonces a [[ʾAssur|ʾAshshūř]].
 
 Para llegar allí, debe atravesar el país. [[Yoʾshiyyahu|YoʾshiYYāhū]], el **mèlèkh** de [[Yehudah|Yəhūdāh]], sale a cerrarle el paso.
 

@@ -28,7 +28,7 @@ Die [[Pelishtim|Pəlishtīm]] kommen und lagern in Shūném. Gegenüber sammelt 
 
 Eine reiche Frau aus Shūném lässt auf ihrem Dach ein kleines Zimmer für [[ʾElishaʿ|ʾĔlīshāʿ]] bauen (*2. Könige* 4:8-10). Sie bekommt einen Sohn. Eines Tages stirbt das Kind auf ihren Knien.
 
-Sie lässt eine Eselin satteln und reitet zum Mann von **ʾĔlohīm**, auf den [[Karmel|Kařmèl]]. ==Das sind etwa vierundzwanzig Kilometer, von einem Rand der Ebene zum anderen.== [[ʾElishaʿ|ʾĔlīshāʿ]] sieht sie von weitem kommen: „*Da ist diese Shūnammīth*“ (*2. Könige* 4:25). Er kommt bis zu dem Kind, und das Kind öffnet die Augen wieder (*2. Könige* 4:35).
+Sie sattelt eine Eselin und reitet zum Mann von **ʾĔlohīm**, auf den [[Karmel|Kařmèl]]. ==Das sind etwa vierundzwanzig Kilometer, von einem Rand der Ebene zum anderen.== [[ʾElishaʿ|ʾĔlīshāʿ]] sieht sie von weitem kommen: „*Da ist diese Shūnammīth*“ (*2. Könige* 4:25). Er kommt bis zu dem Kind, und das Kind öffnet die Augen wieder (*2. Könige* 4:35).
 
 ## Siehe auch
 

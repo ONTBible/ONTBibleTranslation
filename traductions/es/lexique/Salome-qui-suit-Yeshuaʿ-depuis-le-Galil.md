@@ -22,11 +22,11 @@ La piedra ya está rodada. Un joven con túnica blanca les dice que [[Yeshuaʿ-d
 
 ## ¿La madre de los hijos de Zavday?
 
-En el mismo lugar, *Mateo* cita a una tercera mujer sin dar su nombre: la madre de los hijos de [[Zavday]] (*Mateo* 27:56). Es ella quien había pedido para sus dos hijos los puestos a la derecha y a la izquierda de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 20:20-21). Muchos piensan que es Salōmē. Ningún versículo lo dice.
+En el mismo lugar, *Mateo* cita a una tercera mujer sin dar su nombre: [[La-mere-des-fils-de-Zavday|la madre de los hijos]] de [[Zavday]] (*Mateo* 27:56). Es ella quien había pedido para sus dos hijos los puestos a la derecha y a la izquierda de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] (*Mateo* 20:20-21). Muchos piensan que es Salōmē. Ningún versículo lo dice.
 
 ## Ver también
 
-Su **ʾīsh**: [[Zavday]].
+Su **ʾīsh**, quizá: [[Zavday]].
 
 ## El mismo nombre
 

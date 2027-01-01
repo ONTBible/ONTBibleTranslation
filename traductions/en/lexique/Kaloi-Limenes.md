@@ -16,7 +16,7 @@ The ship that is taking [[Shaʾul-de-Tarsos|Shāʾūl]] away as a prisoner works
 
 Time goes by. “*The Fast was already over*” (27:9): this is probably the fast of the Day of Atonement, in the fall. The sea is becoming dangerous. [[Shaʾul-de-Tarsos|Shāʾūl]] gives a warning: if they set out again, there will be great losses. He names the cargo, the ship, and also the lives of everyone (27:10).
 
-The centurion, [[Ioulios]], trusts the pilot and the owner of the ship instead. In spite of its name, the harbor is not a good one for the winter. ==Most of them are in favor of setting out again==, to reach [[Foinix]] (27:10-12). The storm catches them on the way.
+The centurion, [[Ioulios]], trusts [[Le-pilote-du-bateau-de-Shaʾul|the pilot]] and the [[Le-patron-du-bateau-de-Shaʾul|owner of the ship]] instead. In spite of its name, the harbor is not a good one for the winter. ==Most of them are in favor of setting out again==, to reach [[Foinix]] (27:10-12). The storm catches them on the way.
 
 ## Where it is
 

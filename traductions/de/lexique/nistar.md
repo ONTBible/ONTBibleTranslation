@@ -62,6 +62,10 @@ Sechs Verse weiter oben im selben Lied steht das Wort schon einmal: „*wə-ʾé
 
 Ein Lied, zwei Stellen: Dem Menschen entgeht etwas an sich selbst, der Sonne auf ihrem Lauf entgeht nichts. ==Der **nistāř** hängt immer davon ab, wer schaut.== Die Sache selbst hat sich nicht bewegt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **nistāřōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis: die 81 Stellen der Wurzel, Form für Form gezählt. Nur drei geben das Wort als Nomen: Deuteronomium 7:20 und 29:28 (29:29), Psalmen 19:13 (19:12). Die Handschrift trägt die zehn Punkte, auf den Wörtern „uns und unseren Söhnen“.

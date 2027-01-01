@@ -12,7 +12,7 @@
 
 ## Dos nombres en un solo versículo
 
-La caravana baja de [[Bet-ʾEl|Béth-ʾÉl]]. Queda un trecho de camino antes de [[ʾEfratah|ʾÈfřāth]], y [[Řāḥél]] da a luz, y el parto es duro. La partera le dice: «*no temas, porque también este es un hijo para ti*». Luego el texto escribe, sin nada entre los dos: «*y como su **nèfèsh** salía — porque se moría — llamó a su **shém** [[Bèn-ʾŌnī]]; y su padre lo llamó Binyāmin*» (*Génesis* 35:18).
+La caravana baja de [[Bet-ʾEl|Béth-ʾÉl]]. Queda un trecho de camino antes de [[ʾEfratah|ʾÈfřāth]], y [[Řāḥél]] da a luz, y el parto es duro. [[L-accoucheuse-de-Raḥel|La partera]] le dice: «*no temas, porque también este es un hijo para ti*». Luego el texto escribe, sin nada entre los dos: «*y como su **nèfèsh** salía — porque se moría — llamó a su **shém** [[Bèn-ʾŌnī]]; y su padre lo llamó Binyāmin*» (*Génesis* 35:18).
 
 ==Un nombre dado por una madre que muere, y reemplazado en la misma frase.== El texto no dice por qué el padre cambia el nombre. Pone los dos uno al lado del otro, y el segundo es el que queda.
 

@@ -19,7 +19,7 @@ Eines Tages, gegen drei Uhr nachmittags, sieht er deutlich, wie ein **malʾākh*
 
 ## Drei Männer unterwegs
 
-Kornēlios ruft zwei Knechte und einen frommen Soldaten. Er erzählt ihnen alles und schickt sie nach [[Yafo|Yāfō]] (*Apostelgeschichte* 10:7-8).
+Kornēlios ruft zwei Knechte und [[Le-soldat-de-Kornelios|einen frommen Soldaten]]. Er erzählt ihnen alles und schickt sie nach [[Yafo|Yāfō]] (*Apostelgeschichte* 10:7-8).
 
 [[Kefaʾ|Kéfāʾ]] wohnt dort bei [[Shimʿon-le-tanneur|Shimʿōn]], dem Gerber. Die Männer stellen ihm ihren Herrn als einen **tsaddīq** vor, einen geraden Mann, von dem das ganze Volk der [[Ioudaioi|Yəhūdīm]] Gutes sagt (*Apostelgeschichte* 10:22).
 

@@ -21,7 +21,7 @@ All through his reign, [[Ḥazaʾel|ḤăzāʾÉl]], **mèlèkh** of [[ʾAram|ʾ
 
 ## A saviour without a name
 
-In the middle of this misfortune, Yəhōʾāḥāz begs **YHWH**, and **YHWH** listens to him, “*for he saw the oppression of [[Yisraʾel|YisřāʾÉl]]*” (*2 Kings* 13:4). He gives the country a saviour. The people can live in their tents again as before.
+In the middle of this misfortune, Yəhōʾāḥāz begs **YHWH**, and **YHWH** listens to him, “*for he saw the oppression of [[Yisraʾel|YisřāʾÉl]]*” (*2 Kings* 13:4). He gives the country [[Le-sauveur-donne-a-Yisraʾel|a saviour]]. The people can live in their tents again as before.
 
 Who is this saviour? The verse does not name him. It adds that nothing changes, for all that, in the way the people behaves. A sacred pole, an [[ʾAsherah|ʾĂshéřāh]], stays standing in [[Shomron|Shoməřōn]] (*2 Kings* 13:6).
 

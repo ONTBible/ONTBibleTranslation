@@ -17,7 +17,7 @@ Dann wacht er auf, und da ist jemand. Er spricht: „*Diese hier wird* **ʾishsh
 
 *ʾĪsh*, *ʾishshāh*: Im Ohr klingt das zweite wie die weibliche Form des ersten. Luther wollte das auf Deutsch retten und schrieb „Männin“, weil sie „vom Manne“ genommen ist. Man hört die Mühe, und man hört eine Frau, die nur ein Mann mit Endung ist. Das Hebräische braucht den Kunstgriff nicht, und die ONT behält beide Wörter, damit der Gleichklang bleibt.
 
-Die Fachleute sagen allerdings, ==dass die zwei gar nicht aus derselben Familie stammen==. *ʾIshshāh* hat überall Verwandte: *aššatu* im Akkadischen, *ʾittətā* im Aramäischen, *ʾunthā* im Arabischen. Woher *ʾīsh* kommt, ist unsicher; das Phönizische und das Moabitische hatten es auch.
+Die Fachleute sagen allerdings, ==dass die zwei gar nicht aus derselben Familie stammen==. *ʾIshshāh* hat überall Verwandte: *aššatu* im Akkadischen, *ʾittəthāʾ* im Aramäischen, *ʾunthā* im Arabischen. Woher *ʾīsh* kommt, ist unsicher; das Phönizische und das Moabitische hatten es auch.
 
 Im Wörterbuch gehören sie also nicht zusammen. ==Erst der Vers bringt sie zusammen.==
 
@@ -38,6 +38,10 @@ Der **ʾādām** ist der Mensch, der aus dem Boden genommen ist. Der **ʾīsh** 
 ## Männer: ʾănāshīm
 
 In der Mehrzahl sieht das Wort ganz anders aus: *ʾănāshīm*. Sie ist von einer anderen Wurzel geborgt. So etwas kommt auch bei uns vor: ein Kaufmann, zwei Kaufleute. [[ʾAvřāhām]] sieht „*drei* ʾănāshīm“ kommen (Genesis 18:2), und der Text hat es nicht eilig zu sagen, wer sie sind.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **ʾănāshīm**.
 
 ## Woher wir das wissen
 

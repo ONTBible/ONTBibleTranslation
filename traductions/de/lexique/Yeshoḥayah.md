@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*Yəshōḥāyāh* / יְשׁוֹחָיָה). Man weiß nicht, was dieser Name bedeutet. Niemand sonst trägt ihn in der Bibel.
+(*Yəshōḥāyāh* / יְשׁוֹחָיָה). Man weiß nicht, was dieser Name bedeutet, und vielleicht ist er falsch abgeschrieben. Niemand sonst trägt ihn in der Bibel.
 
 ## Ein Oberhaupt unter dreizehn
 
@@ -23,6 +23,7 @@ Ihr Gebiet liegt im Süden, um [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], am Rand de
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort יְשׁוֹחָיָה.
+- [Cheyne und Black (Hg.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, Artikel „Jeshohaiah“, für den Abschreibfehler.
 
 ## Source
 

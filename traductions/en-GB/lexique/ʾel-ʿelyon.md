@@ -12,7 +12,7 @@
 
 [[ʾAvraham|ʾAvřām]] is coming back from a battle with plunder and freed prisoners. A king comes to meet him, the king of [[Shalem|Shālém]], with bread and wine. He is called [[Malki-tsedeq|Malkī-Tsèdèq]]. The text says nothing of his family. It says that he is **kohén** of ==**ʾÉl ʿÈlyōn**== (*ʾÉl ʿÈlyōn* / אֵל עֶלְיוֹן), and by this name he blesses [[ʾAvram|ʾAvřām]]: “*blessed be [[ʾAvram|ʾAvřām]] by* **ʾÉl ʿÈlyōn**, *founder and master of the Heavens and the Earth*” (Genesis 14:19).
 
-The name is made of two simple words. **ʾÉl** means “god”, and it is also the name of the father of the gods at Ugarit, on the coast of Syria. *ʿÈlyōn* comes from *ʿālāh*, to go up: ==what is above==. Hebrew also says it of a basket set on top of two others (Genesis 40:17), of a gate or of a pool.
+The name is made of two simple words. **ʾÉl** means “god”, and it is also the name of the father of the gods at Ugarit, on the coast of Syria. **ʿÈlyōn** comes from *ʿālāh*, to go up: ==what is above==. Hebrew also says it of a basket set on top of two others (Genesis 40:17), of a gate or of a pool.
 
 *Founder and master* renders a single word, *qonéh*. Open two English Bibles here: one may say “Creator of heaven and earth”, and the other “Possessor of heaven and earth”. Both are looking at the same word. It speaks of the one who acquires and possesses, and sometimes of the one who brings into being. The wording does not belong to the Bible alone: at Karatepe, in the eighth century BCE, a Phoenician inscription calls on “*ʾÉl, creator of the earth*” with the same verb.
 
@@ -26,7 +26,7 @@ Some readers know a meeting like this from their own history. In Kenya, the firs
 
 ## Where it comes back
 
-The two words together appear only five times: four times in this scene, once in a psalm (Psalms 78:35). *ʿÈlyōn* alone is more frequent. It likes poetry, and high places from which you look down. *ʿÈlyōn* gives the **gōyim** their share (Deuteronomy 32:8). And *ʿÈlyōn* is the one whom the king of [[Bavel|Bāvèl]] dreams of resembling, before his fall (Isaiah 14:14).
+The two words together appear only five times: four times in this scene, once in a psalm (Psalms 78:35). **ʿÈlyōn** alone is more frequent. It likes poetry, and high places from which you look down. **ʿÈlyōn** gives the **gōyim** their share (Deuteronomy 32:8). And **ʿÈlyōn** is the one whom the king of [[Bavel|Bāvèl]] dreams of resembling, before his fall (Isaiah 14:14).
 
 ## Why it stays in Hebrew
 
@@ -34,7 +34,7 @@ The two words together appear only five times: four times in this scene, once in
 
 ## How we know this
 
-- ==The Hebrew text== of the Leningrad Codex, about the year 1008. *ʿÈlyōn* is counted in it 53 times, 23 of them where it is a simple adjective.
+- ==The Hebrew text== of the Leningrad Codex, about the year 1008. **ʿÈlyōn** is counted in it 53 times, 23 of them where it is a simple adjective.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under עֶלְיוֹן and קָנָה.
 - [Neal H. Walls, *El*, *Encyclopedia of Religion*](https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/el), 2005. For **ʾÉl** at Ugarit, and for the comparison between Karatepe and the blessing of Malkī-Tsèdèq.
 - [The Karatepe inscription, text and translation](https://deaps.osu.edu/text_objects/11466), in the database of Phoenician texts of Ohio State University.

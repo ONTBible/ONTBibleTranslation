@@ -4,7 +4,7 @@
 
 她是 [[Taḥpenes|Taḥpənés]]（塔合珀内斯）的妹妹或姐姐，[[Taḥpenes|Taḥpənés]]（塔合珀内斯）是 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）的 [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）家中的大夫人。文本给出了姐妹、丈夫和儿子的名字，偏偏没有给出她的。
 
-[[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）地方一位王的后代，小时候因为战争离开家乡，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）很喜欢他，“*把自己妻子的姐妹给他作 **ʾishshāh***（以什沙¯°）”（*列王纪上* 11:19）。她怎么想，文本没有说。
+[[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德）是 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）王室的一个男孩，很小的时候因为战争离开家乡，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（帕尔俄°）很喜欢他，“*把自己妻子的姐妹给他作 **ʾishshāh***（以什沙¯°）”（*列王纪上* 11:19）。她怎么想，文本没有说。
 
 ## 她的儿子在宫里
 

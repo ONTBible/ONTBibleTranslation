@@ -33,6 +33,10 @@ Un número también puede decir el asombro. [[ʾAvraham|ʾAvřāhām]] se ríe, 
 
 Y puede decir la cosecha que nadie esperaba. [[Yitsḥaq|Yitsḥāq]] siembra en un año de hambre, y saca «méʾāh shəʿāřīm», cien medidas por una (Génesis 26:12). Las Biblias en español lo dicen a veces en tres palabras que han quedado en la lengua: «*ciento por uno*».
 
+## El plural
+
+En plural: **méʾōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El número aparece allí 578 veces.

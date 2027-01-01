@@ -10,7 +10,7 @@
 
 ## Was das Wort sagt
 
-„*Die Stadt füllte sich mit* sunkhuseōs“ (*Apostelgeschichte* 19:29). Wir sind in [[Efesos]]. Wütende Leute haben gerade gerufen, wie groß [[Artemis|Artémis]] ist. Alle zusammen rennen sie ins Theater und schleppen zwei Gefährten von [[Shaʾul-de-Tarsos|Shāʾūl]] mit. Die (*sunkhusis* / σύγχυσις) ist das Nomen zu *sunkheō*, „zusammenschütten“: das Durcheinander, der Tumult.
+„*Die Stadt füllte sich mit* sunkhuseōs“ (*Apostelgeschichte* 19:29). Wir sind in [[Efesos]]. Wütende Leute haben gerade gerufen, wie groß [[Artemis|Artemis]] ist. Alle zusammen rennen sie ins Theater und schleppen zwei Gefährten von [[Shaʾul-de-Tarsos|Shāʾūl]] mit. Die (*sunkhusis* / σύγχυσις) ist das Nomen zu *sunkheō*, „zusammenschütten“: das Durcheinander, der Tumult.
 
 Eine andere Stadt trug auf Griechisch schon diesen Namen. In *Genesis* 11:9 stellt das Hebräische [[Bavel|Bāvèl]] neben *bālal*, „vermengen“, denn dort vermengte **YHWH** die Sprache der ganzen **ʾèřèts**. Um das Wortspiel zu retten, hat die Septuaginta, die griechische Übersetzung der hebräischen Bibel, den Namen der Stadt übersetzt: *Sunkhusis*.
 

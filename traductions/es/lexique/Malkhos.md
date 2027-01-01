@@ -15,7 +15,7 @@
 
 De noche, en un huerto, una tropa viene a detener a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] tiene una espada. La saca y golpea al siervo del **kohén gādōl**: le corta la oreja derecha. «*El nombre del siervo era Malkhos*» (*Juan* 18:10).
 
-Cuatro libros cuentan este golpe de espada, y solo *Juan* da los dos nombres. *Lucas* añade que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toca la oreja y cura al hombre (*Lucas* 22:51). Un poco más tarde, en el patio, un pariente de Malkhos reconoce a [[Kefaʾ|Kéfāʾ]]: «*¿No te vi en el huerto con él?*» (*Juan* 18:26).
+Cuatro libros cuentan este golpe de espada, y solo *Juan* da los dos nombres. *Lucas* añade que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] toca la oreja y cura al hombre (*Lucas* 22:51). Un poco más tarde, en el patio, [[Le-parent-de-Malkhos|un pariente de Malkhos]] reconoce a [[Kefaʾ|Kéfāʾ]]: «*¿No te vi en el huerto con él?*» (*Juan* 18:26).
 
 ## Cómo lo sabemos
 

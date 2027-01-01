@@ -44,7 +44,7 @@ L'aile, le pan, le coin : à chaque fois, ==ce qui s'étend jusqu'au bord==.
 
 ## Le pluriel
 
-Au duel : **kənāfayim**.
+L'hébreu le dit au duel, la forme de ce qui va par deux : **kənāfayim**.
 
 ## D'où nous le savons
 

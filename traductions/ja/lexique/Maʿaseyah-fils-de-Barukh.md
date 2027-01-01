@@ -14,7 +14,7 @@
 
 ## Yəřūshālayim（イェ˘ルーシャーラ゚イィㇺ）に住む人
 
-*ネヘミヤ記*は、城壁を直した後に町に住む長たちの名を挙げます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族では二人です。[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）、それからMaʿăséyāh（マʿア˘セーヤー）で、祖先の名が七つ添えられています（*ネヘミヤ記* 11:5）。
+*ネヘミヤ記*は、城壁を直した後に町に住む長たちの名を挙げます。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族では二人です。[[ʿAtayah|ʿĂthāyāh]]（ʿア˘サ゚ーヤー）、それからMaʿăséYāh（マʿア˘セーヤー）で、祖先の名が七つ添えられています（*ネヘミヤ記* 11:5）。
 
 *歴代誌*の一つの一覧が、これにとてもよく似ています。そこでは、この場所に、[[Shiloh|Shīlōnī]]（シーロ゚ーニー）の集まりの「*長子[[ʿAsayah-aîne-des-Shiloni|ʿĂsāYāh]]*（ʿア˘サーヤー）」の名があります（*歴代誌上* 9:5）。二つの名はよく似ています。同じ人かもしれません。
 
@@ -37,7 +37,7 @@
 - [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
 - [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（マʿア˘セーヤー）、TsəfanYāh（ツェ˘ファンヤー）の父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

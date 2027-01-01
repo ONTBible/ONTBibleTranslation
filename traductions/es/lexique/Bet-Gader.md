@@ -17,7 +17,7 @@ Una lista de [[Yehudah|Yəhūdāh]] ordena unas aldeas como si fueran hijos. [[S
 
 Padre quiere decir aquí, probablemente: aquel de quien vienen los habitantes, o el que fundó el lugar.
 
-No se sabe dónde estaba Béth Gādéř. Se ha pensado en [[Geder|Gèdèř]], cuyo rey se nombra entre los que derrotó [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:13). Nada lo prueba.
+No se sabe dónde estaba Béth Gādéř. Se ha pensado en [[Geder|Gèdèř]], cuyo [[Le-roi-de-Geder|rey]] se nombra entre los que derrotó [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:13). Nada lo prueba.
 
 ## Cómo lo sabemos
 

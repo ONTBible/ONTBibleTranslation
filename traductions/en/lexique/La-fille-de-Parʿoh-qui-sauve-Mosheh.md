@@ -4,11 +4,11 @@
 
 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] has given an order: throw the newborn boys into the river, to weaken the Hebrews. His own daughter goes down to wash in that same river, with her servants. The text does not give her name.
 
-She sees a box among the reeds and sends her servant to get it. She opens it herself. “*And behold, a boy who was crying. She took pity on him and said: This is one of the children of the Hebrews*” (*Exodus* 2:6). So she understands at once. She knows what her father has ordered.
+She sees a box among the reeds and sends [[La-servante-de-la-fille-de-Parʿoh|her servant]] to get it. She opens it herself. “*And behold, a boy who was crying. She took pity on him and said: This is one of the children of the Hebrews*” (*Exodus* 2:6). So she understands at once. She knows what her father has ordered.
 
 ## Nurse him for me
 
-A little girl comes near. It is the baby's sister, who was keeping watch. She offers to go and find a nurse among the women of the Hebrews. [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]'s daughter answers with one word: “*Go*” (*Exodus* 2:8). The sister brings back the child's mother.
+A young girl comes near. It is the baby's sister, who was keeping watch. She offers to go and find a nurse among the women of the Hebrews. [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]'s daughter answers with one word: “*Go*” (*Exodus* 2:8). The sister brings back the child's mother.
 
 “*Take this child away and nurse him for me, and I will give you your wages*” (*Exodus* 2:9). ==The mother is paid to nurse her own son.== The text does not say whether [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]]'s daughter had guessed.
 

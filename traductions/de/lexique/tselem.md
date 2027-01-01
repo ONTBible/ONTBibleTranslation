@@ -53,6 +53,10 @@ Ein alter jüdischer Kommentar zum *Exodus*, die *Mekhilta*, macht daraus eine G
 
 *dəmūth*, die Ähnlichkeit, die oft daneben steht. *řādāh* und *kāvash*, die beiden Verben der Aufgabe. **ʾādām**, der sie bekommt.
 
+## Die Mehrzahl
+
+In der Mehrzahl, vor einem anderen Nomen: **tsalmé**, „die Bilder von“.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008 abgeschrieben. Das Wort steht dort 17-mal, davon fünfmal in der *Genesis*.

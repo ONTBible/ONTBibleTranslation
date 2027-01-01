@@ -24,7 +24,7 @@ Es sind [[Ioudaioi|Yəhūdīm]]. Der Geschichtsschreiber Josephus zählt im 1. J
 
 Die Erzählungen zeigen vor allem, wo sie mit [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] uneins sind. Er isst mit Steuereintreibern (*Markus* 2:16). Seine Jünger tun, sagen sie, was am Tag des *shabbāth* nicht erlaubt ist (*Markus* 2:24). Einige Pəřūshīm suchen einen Weg, ihn zu töten (*Markus* 3:6).
 
-Aber es gibt auch anderes. Bei *Lukas* laden ihn Pəřūshīm dreimal zu sich zum Essen ein (*Lukas* 7:36, 11:37 und 14:1). Einer von ihnen heißt [[Shimʿon-le-Farisaios|Shimʿōn]]. Andere kommen und sagen ihm, er solle fliehen: „*[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] will dich töten*“ (*Lukas* 13:31). Und über den geheilten Blinden sind sie sich untereinander nicht einig (*Johannes* 9:16).
+Aber es gibt auch anderes. Bei *Lukas* laden ihn Pəřūshīm dreimal zu sich zum Essen ein (*Lukas* 7:36, 11:37 und 14:1). Einer von ihnen heißt [[Shimʿon-le-Farisaios|Shimʿōn]]. Andere kommen und sagen ihm, er solle fliehen: „[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] *will dich töten*“ (*Lukas* 13:31). Und über den geheilten Blinden sind sie sich untereinander nicht einig (*Johannes* 9:16).
 
 ## Wer zu wem spricht
 

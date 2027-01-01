@@ -19,7 +19,7 @@ The old name was *Qiřyath ʾAřbaʿ*, and the text recalls it several times (*G
 
 [[Lōt]] has left for the plain. [[ʾAvřām]] is told to walk through the land, the length and the breadth of it. He moves his tent, and he stops “*at the oaks of [[Mamřéʾ]], which are in Ḥèvřōn*”. There he builds a *mizbéaḥ* (*Genesis* 13:18).
 
-It is there that he binds himself to his neighbors, there that people come to tell him that [[Lōt]] is a prisoner. ==The name of the city goes well with what happens there==, even if the text does not make the connection.
+It is there that he binds himself to his neighbors, there that [[Le-rescape-qui-previent-ʾAvram|someone]] comes to tell him that [[Lōt]] is a prisoner. ==The name of the city goes well with what happens there==, even if the text does not make the connection.
 
 Much later, he buys a field and a cave there, at [[Makhpelah|Makhpélāh]], to bury [[Sāřāh]] (23:19). He will be laid there in his turn (25:9), then [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] and [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==The man to whom the whole land was promised owns first of all a tomb in it.==
 

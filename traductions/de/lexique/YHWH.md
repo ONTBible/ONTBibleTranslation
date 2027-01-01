@@ -79,7 +79,7 @@ Achte auf die Vokale. Am Ende steht ein klares ==a==, *yah*. Am Anfang steht ein
 
 Hier ==hilft es, laut zu sprechen==. Im Hebräischen wird ein Vokal in einer offenen Silbe ==schwächer, wenn er weit von der Betonung entfernt ist==. Deshalb heißt es in der Mehrzahl *dəvāřīm*, obwohl das Wort **dāvāř** ist, und *nəvīʾīm* von **nāvīʾ**. Steht *yāh* am Anfang eines langen Namens, ist die Betonung weit weg, und aus dem *a* wird dieses sehr kurze *e*: *yeho-*. Beide Formen lassen sich also mit ein und demselben Namen erklären, gehört an zwei Stellen.
 
-Ein letzter Hinweis ist winzig. Der Name scheint von einem Verb zu kommen, *hăwāh*, sein, werden. Dieses Verb ==ist im ganzen hebräischen Korpus nur sechsmal erhalten==, denn gewöhnlich sagt man *hāyāh*. Und von den sechs hat ==ein einziges== die Form, die der Name hätte:
+Ein letzter Hinweis ist winzig. Der Name scheint von einem Verb zu kommen, *hăwāh*, sein, werden. Dieses Verb ==ist im ganzen hebräischen Korpus nur fünfmal erhalten==, denn gewöhnlich sagt man *hāyāh*. Und von den fünf hat ==ein einziges== die Form, die der Name hätte:
 
 > *yəhūʾ* (יְהוּא), „*dort wird er sein*“ (Kohelet 11:3).
 

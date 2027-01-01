@@ -13,7 +13,7 @@
 
 (*YiřməYāhū* / יִרְמְיָהוּ)（イィㇽメ˘ヤーフー）は、「Yāhūは解く」という意味かもしれません。*Yāhū*は**YHWH**の短い形です。節はもっと短く、YiřməYāh（イィㇽメ˘ヤー）と書いています。
 
-## Dāwid（ダーウィㇳ゙）のもとに、三人のYiřməyāh（イィㇽメ˘ヤー）
+## Dāwid（ダーウィㇳ゙）のもとに、三人のYiřməYāh（イィㇽメ˘ヤー）
 
 逃げている[[Dawid|Dāwid]]（ダーウィㇳ゙）のもとに、この名の人が三人加わります。ほかの二人は[[Gad-fils-de-Yaʿaqov|Gād]]（ガーㇳ゙）の部族の長で、一覧の五番目と十番目です。この人は[[Binyamin|Binyāmin]]（ビンヤーミン）の人です（*歴代誌上* 12:5 (12:4)）。
 
@@ -23,7 +23,7 @@
 
 ほかに4人がこの名を持っています。
 
-- [[Yirmeyahu-de-Livnah|Livnāh（リ゚ヴナー）のYiřməyāhū（イィㇽメ˘ヤーフー）]]
+- [[Yirmeyahu-de-Livnah|Livnāh（リ゚ヴナー）のYiřməYāhū（イィㇽメ˘ヤーフー）]]
 - [[Yirmeyahu-dixieme-des-chefs-de-Gad|YiřməYāhū（イィㇽメ˘ヤーフー）、Gād（ガーㇳ゙）の長たちの十番目]]
 - [[Yirmeyahu|YiřməYāhū（イィㇽメ˘ヤーフー）、ḤilqiYYāhū（ʿヒㇽ゚ʿキッヤーフー）の息子]]
 - [[Yirmeyahu-fils-de-Ḥavatstsinyah|YiřməYāhū（イィㇽメ˘ヤーフー）、Ḥăvatstsinyāh（ʿハ˘ヴァッツィンヤー）の息子]]

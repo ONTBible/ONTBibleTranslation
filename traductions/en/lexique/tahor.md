@@ -43,6 +43,10 @@ In the story, the distinction is older than Sinai. Before the waters come, [[Noa
 
 The **kohănīm** have the task of “*separating between… the tāméʾ and the tāhōř*”, and of teaching this to the people (Leviticus 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] says it again much later (Ezekiel 44:23). To tell one thing from another when the two are touching: that is the very work of **bīnāh**.
 
+## The plural
+
+In the plural: **təhōřīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The adjective *tāhōř* appears in it 93 times, and *tāméʾ* 88 times. “*Tāhōř* gold” comes back 27 times.

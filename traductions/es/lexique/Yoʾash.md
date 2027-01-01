@@ -23,7 +23,7 @@
 
 [[ʿAtalyah|ʿĂthalYāh]] ve que su hijo el rey ha muerto. Se levanta y ==hace perecer toda la semilla de la **mamlākhāh**== (*2 Reyes* 11:1).
 
-Una mujer, [[Yehoshevaʿ|Yəhōshèvaʿ]], hija del rey [[Yoram-fils-de-Yehoshafat|Yōřām]] y hermana del muerto, ==roba== un niño de entre los hijos del rey a los que están degollando. Lo esconde con su nodriza en la habitación de las camas (11:2). Permanece seis años ==escondido en la casa de **YHWH**==, mientras [[ʿAtalyah|ʿĂthalYāh]] reina sobre el país (11:3). El verbo de *2 Crónicas* 22:11 es el del **séthèř**, pues ella lo puso a cubierto.
+Una mujer, [[Yehoshevaʿ|Yəhōshèvaʿ]], hija del rey [[Yoram-fils-de-Yehoshafat|Yōřām]] y hermana del muerto, ==roba== un niño de entre los hijos del rey a los que están degollando. Lo esconde con [[La-nourrice-de-Yoʾash|su nodriza]] en la habitación de las camas (11:2). Permanece seis años ==escondido en la casa de **YHWH**==, mientras [[ʿAtalyah|ʿĂthalYāh]] reina sobre el país (11:3). El verbo de *2 Crónicas* 22:11 es el del **séthèř**, pues ella lo puso a cubierto.
 
 El séptimo año, el **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] reúne a los jefes de la guardia en la casa de **YHWH**, los hace jurar, y ==les muestra al hijo del rey== (*2 Reyes* 11:4). Hace salir al niño, pone sobre él la diadema y el testimonio; lo hacen rey, lo ungen, baten palmas: ==¡viva el rey!== (11:12). [[ʿAtalyah|ʿĂthalYāh]] oye el ruido, entra, ve al niño de pie junto a la columna según la costumbre, se rasga la ropa y grita: ==¡conspiración, conspiración!== (11:14).
 

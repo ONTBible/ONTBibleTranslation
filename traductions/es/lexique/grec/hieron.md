@@ -22,7 +22,7 @@ El griego del Nuevo Testamento tiene una segunda palabra, *naos*, para el edific
 
 ### Rara en la Septuaginta
 
-El *hieron* podía ser la casa de cualquier dios: en [[Efesos]], es el de [[Artemis|Artémis]] (*Hechos de los Apóstoles* 19:27). La Septuaginta, la traducción griega de la Biblia hebrea, casi no emplea la palabra en los libros traducidos del hebreo: solo se han podido comparar dos casos. Se vuelve muy frecuente en los libros de los Macabeos.
+El *hieron* podía ser la casa de cualquier dios: en [[Efesos]], es el de [[Artemis|Artemis]] (*Hechos de los Apóstoles* 19:27). La Septuaginta, la traducción griega de la Biblia hebrea, casi no emplea la palabra en los libros traducidos del hebreo: solo se han podido comparar dos casos. Se vuelve muy frecuente en los libros de los Macabeos.
 
 ## Cómo lo sabemos
 

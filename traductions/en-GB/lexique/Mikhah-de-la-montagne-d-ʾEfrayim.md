@@ -15,17 +15,17 @@
 
 Mīkhāh has stolen eleven hundred pieces of silver from his mother. She cursed the thief in front of him. He confesses: “*The silver is with me; I am the one who took it*” (*Judges* 17:2). At once, she blesses him.
 
-He gives it all back. His mother had promised this silver to **YHWH**, to make an image out of it. She gives two hundred pieces of it to the metalworker. ==The man whose name asks “who is like **YHWH**?” now has a statue in his house.==
+He gives it all back. His mother had promised this silver to **YHWH**, to make an image out of it. She gives two hundred pieces of it to the [[L-orfevre-de-la-mere-de-Mikhah|metalworker]]. ==The man whose name asks “who is like **YHWH**?” now has a statue in his house.==
 
 ## A sanctuary at home
 
-Mīkhāh has a house of **ʾĕlohīm**, a place of worship of his own. He makes an *ʾéfōd*, an object used to consult God, and *tərāfīm*, figures that people keep at home. He takes one of his sons as **kohén** (*Judges* 17:5). The story comments: “*In those days, there was no **mèlèkh** in [[Yisraʾel|YisřāʾÉl]]; each one did what was right in his own eyes*” (*Judges* 17:6).
+Mīkhāh has a house of **ʾĕlohīm**, a place of worship of his own. He makes an *ʾéfōd*, an object used to consult God, and *təřāfīm*, figures that people keep at home. He takes [[Le-fils-de-Mikhah-fait-kohen|one of his sons]] as **kohén** (*Judges* 17:5). The story comments: “*In those days, there was no **mèlèkh** in [[Yisraʾel|YisřāʾÉl]]; each one did what was right in his own eyes*” (*Judges* 17:6).
 
 A young man of [[Lewi|Léwī]] from [[Beit-Leḥem|Béth Lèḥèm]] passes that way. He is looking for a place to settle. Mīkhāh offers him ten pieces of silver a year, clothes and food. Mīkhāh is delighted: “*Now I know that **YHWH** will do me good, since I have the man of [[Lewi|Léwī]] as **kohén***” (*Judges* 17:13).
 
 ## Six hundred armed men
 
-The tribe of [[Dan|Dān]] is looking for land. Five of its men sleep at Mīkhāh's house and notice what he owns. When they come by again, six hundred armed men are with them. They take the statue, the *ʾéfōd*, the *tərāfīm*.
+The tribe of [[Dan|Dān]] is looking for land. Five of its men sleep at Mīkhāh's house and notice what he owns. When they come by again, six hundred armed men are with them. They take the statue, the *ʾéfōd*, the *təřāfīm*.
 
 The young man protests. They tell him to be quiet: is it better to be **kohén** for one man, or for a whole tribe? His **lév** is glad of it, and he leaves with them (*Judges* 18:20).
 

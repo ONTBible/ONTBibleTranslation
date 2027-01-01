@@ -54,6 +54,10 @@ La *gəvīřāh* tiene un rango de verdad. El rey [[ʾAsaʾ|ʾĀsāʾ]] se lo qu
 
 **mèlèkh**, cuyo femenino es esta palabra. **gəvèřèth**, la que manda en una casa. **malkhūth**, el reinado. **shifḥāh**, la criada.
 
+## El plural
+
+En plural: **məlākhōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 35 veces: ocho para Shəvāʾ, veinticinco en Ester, dos en el Cantar, ninguna en la *Tōřāh*. El nombre de ʿĂthalYāhū se ha seguido en 2 Reyes y 2 Crónicas.

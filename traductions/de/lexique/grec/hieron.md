@@ -22,7 +22,7 @@ Das Griechische des Neuen Testaments hat ein zweites Wort, *naos*, für das Geb�
 
 ### Selten in der Septuaginta
 
-Der *hieron* konnte die Wohnstätte jedes beliebigen Gottes sein: In [[Efesos]] ist es der von [[Artemis|Artémis]] (*Apostelgeschichte* 19:27). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort in den aus dem Hebräischen übersetzten Büchern fast nie: Nur zwei Fälle ließen sich vergleichen. Sehr häufig wird es in den Makkabäerbüchern.
+Der *hieron* konnte die Wohnstätte jedes beliebigen Gottes sein: In [[Efesos]] ist es der von [[Artemis|Artemis]] (*Apostelgeschichte* 19:27). Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet das Wort in den aus dem Hebräischen übersetzten Büchern fast nie: Nur zwei Fälle ließen sich vergleichen. Sehr häufig wird es in den Makkabäerbüchern.
 
 ## Woher wir das wissen
 

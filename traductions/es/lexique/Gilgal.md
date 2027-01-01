@@ -30,7 +30,7 @@ Mucho más tarde todavía se ofrecían allí sacrificios. [[ʿAmos-naviʾ-venu-d
 
 ## Varios Gilgāl
 
-Varios lugares llevaban este nombre. [[ʾEliyyahu|ʾÉliYYāhū]] y [[ʾElishaʿ|ʾĔlīshāʿ]] salen de un Gilgāl y *bajan* a [[Bet-ʾEl|Béth-ʾÉl]] (*2 Reyes* 2:1-2): probablemente no es el del [[Yarden|Yařdén]], que está mucho más abajo. *Josué* 12:23 habla de un «*rey de gōyim, en Gilgāl*». Quizá sea un tercer lugar.
+Varios lugares llevaban este nombre. [[ʾEliyyahu|ʾÉliYYāhū]] y [[ʾElishaʿ|ʾĔlīshāʿ]] salen de un Gilgāl y *bajan* a [[Bet-ʾEl|Béth-ʾÉl]] (*2 Reyes* 2:1-2): probablemente no es el del [[Yarden|Yařdén]], que está mucho más abajo. *Josué* 12:23 habla de un «[[Le-roi-des-Goyim-de-Gilgal|rey]] *de gōyim, en Gilgāl*». Quizá sea un tercer lugar.
 
 Para el Gilgāl del [[Yarden|Yařdén]], se ha propuesto un sitio a unos cinco kilómetros de la antigua [[Yeriḥo|Yəřīḥō]], cerca de un estanque de nombre parecido, Jiljuliyeh. No está demostrado.
 

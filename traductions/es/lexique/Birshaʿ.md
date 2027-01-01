@@ -24,7 +24,7 @@ El rey de [[Sedom|Sədom]] reaparece siete versículos más adelante, en pie, al
 
 Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y el rey de [[Bèlaʿ]].
+Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y [[Le-roi-de-Belaʿ|el rey]] de [[Bèlaʿ]].
 
 ## Cómo lo sabemos
 

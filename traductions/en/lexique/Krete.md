@@ -20,7 +20,7 @@ After days without eating, [[Shaʾul-de-Tarsos|Shāʾūl]] stands up: “*Men, y
 
 ## Titos stays on the island
 
-In a letter, [[Shaʾul-de-Tarsos|Shāʾūl]] reminds [[Titos]] that he left him in Krētē. [[Titos]] is to finish what is lacking and appoint elders in every town (*Titus* 1:5). The task is a hard one. The letter quotes a man of the island: “*The people of Krētē are always liars, evil beasts, lazy bellies*” (1:12).
+In a letter, [[Shaʾul-de-Tarsos|Shāʾūl]] reminds [[Titos]] that he left him in Krētē. [[Titos]] is to finish what is lacking and appoint elders in every town (*Titus* 1:5). The task is a hard one. The letter quotes [[L-homme-de-Krete-que-cite-Shaʾul|a man of the island]]: “*The people of Krētē are always liars, evil beasts, lazy bellies*” (1:12).
 
 People from Krētē were also in [[Yerushalayim|Yəřūshālayim]] on the day when everyone heard his own language spoken (*Acts of the Apostles* 2:11).
 

@@ -2,13 +2,13 @@
 
 ## Ein belauschtes Komplott
 
-Dass [[Shaʾul-de-Tarsos|Shāʾūl]] eine Schwester hatte, weiß man nur aus diesem Vers: Dieser junge Mann ist ihr Sohn (*Apostelgeschichte* 23:16). Weder sie noch er haben im Text einen Namen.
+Dass [[Shaʾul-de-Tarsos|Shāʾūl]] [[La-soeur-de-Shaʾul-de-Tarsos|eine Schwester]] hatte, weiß man nur aus diesem Vers: Dieser junge Mann ist ihr Sohn (*Apostelgeschichte* 23:16). Weder sie noch er haben im Text einen Namen.
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] ist Gefangener der Römer, in [[Yerushalayim|Yəřūshālayim]], in der Kaserne. Mehr als vierzig Männer haben geschworen, nichts zu essen und nichts zu trinken, bevor sie ihn getötet haben. Der Neffe erfährt, dass sie einen Hinterhalt vorbereiten. Der Text sagt nicht, wie. Er geht zur Kaserne, tritt ein und warnt seinen Onkel.
 
 ## Allein mit dem Kommandanten
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ruft einen Zenturio und bittet ihn, den jungen Mann zum Kommandanten zu bringen. Dieser „*nahm ihn bei der Hand*“ (*Apostelgeschichte* 23:19), führt ihn beiseite und fragt, was er zu sagen hat.
+[[Shaʾul-de-Tarsos|Shāʾūl]] ruft [[Le-centurion-qui-mene-le-neveu-de-Shaʾul|einen Zenturio]] und bittet ihn, den jungen Mann zum Kommandanten zu bringen. Dieser „*nahm ihn bei der Hand*“ (*Apostelgeschichte* 23:19), führt ihn beiseite und fragt, was er zu sagen hat.
 
 Er sagt alles, der Reihe nach: Morgen wird man dich bitten, [[Shaʾul-de-Tarsos|Shāʾūl]] vor den Rat zu bringen, als wolle man ihn genauer befragen. „*Du aber lass dich nicht überreden, denn mehr als vierzig Männer lauern ihm auf*“ (*Apostelgeschichte* 23:21). Er nennt die Zahl, den Schwur und den Zeitpunkt: Sie sind bereit, sie warten nur noch auf deine Antwort.
 

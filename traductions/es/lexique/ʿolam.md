@@ -33,7 +33,7 @@ De ahí sacan algunos estudiosos el nombre: **ʿōlām** sería el tiempo oculto
 
 La primera imagen va bien con los versículos que acabas de leer. Rashi, en el siglo XI, la oía en el *Eclesiastés* (3:11), donde la palabra está escrita sin vav: lo que está oculto, dice, porque el hombre no conoce el día de su muerte. Ibn Ezra, un poco más tarde, no está de acuerdo. Para él, la palabra nunca dice más que el tiempo y la duración.
 
-A veces se mete en esta familia a *ʿalmāh* (עַלְמָה), la joven de *Isaías* 7:14, y a *ʿèlèm* (עֶלֶם), el joven. Los diccionarios los ponen aparte, con otra raíz: ==estar en la flor de la edad==. El árabe la guarda en *ghulām*, el muchacho. Las letras se parecen; la historia de las palabras es otra.
+A veces se mete en esta familia a *ʿalmāh* (עַלְמָה), [[La-ʿalmah-de-Yeshaʿyahu|la joven]] de *Isaías* 7:14, y a *ʿèlèm* (עֶלֶם), el joven. Los diccionarios los ponen aparte, con otra raíz: ==estar en la flor de la edad==. El árabe la guarda en *ghulām*, el muchacho. Las letras se parecen; la historia de las palabras es otra.
 
 ## La colina
 
@@ -76,6 +76,10 @@ Una *bəřīth-ʿōlām* no es, entonces, un «contrato eterno». Es ==un compro
 ## Ver también
 
 **malʾākh**, al que no siempre se reconoce. **nāvīʾ**, que ve más lejos que los demás. **kāvōd**, para quien se alzan las viejas puertas. **bəřīth**, cuya duración se dice con esta palabra.
+
+## El plural
+
+En plural: **ʿōlāmīm**.
 
 ## Cómo lo sabemos
 

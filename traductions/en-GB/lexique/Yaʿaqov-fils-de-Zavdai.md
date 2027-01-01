@@ -28,7 +28,7 @@ With [[Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], he is one of th
 
 ## The cup
 
-One day, the two brothers ask to sit, one on the right and the other on the left, when the reign comes. Matthew has their mother make the request (Matthew 20:20); Mark puts it in their own mouths (Mark 10:35-37). The ONT keeps both.
+One day, the two brothers ask to sit, one on the right and the other on the left, when the reign comes. Matthew has [[La-mere-des-fils-de-Zavday|their mother]] make the request (Matthew 20:20); Mark puts it in their own mouths (Mark 10:35-37). The ONT keeps both.
 
 The answer is a question: “*can you drink the cup that I drink?*” They say: we can. And they are told: ==you will drink it== (Mark 10:38-39).
 

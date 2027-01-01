@@ -22,7 +22,7 @@ At [[Lustra|Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] makes a man stand up who h
 
 The text explains the choice of [[Hermes-dieu-des-Grecs|Hermēs]]. It does not explain the choice of Zeus.
 
-Zeus has his place in front of the town. The one who serves him brings bulls and wreaths to the gates. With the crowd, he wants to offer a sacrifice (14:13).
+Zeus has his place in front of the town. [[Le-kohen-de-Zeus-de-Lustra|The one who serves him]] brings bulls and wreaths to the gates. With the crowd, he wants to offer a sacrifice (14:13).
 
 [[Barnabas|Barnabas]] and [[Shaʾul-de-Tarsos|Shāʾūl]] tear their clothes and run towards the people. They speak to them of a living **ʾĔlohīm**, “*who made the **shāmayim** and the **ʾèřèts** and the sea*” (14:15). He is the one, they say, who gives the rain from the sky (14:17). ==Even after these words, they have trouble holding the crowd back== (14:18).
 

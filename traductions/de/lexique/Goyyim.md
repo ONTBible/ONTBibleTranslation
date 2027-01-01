@@ -20,13 +20,13 @@ König welcher Völker? ==Man weiß es nicht.== Es gibt mehrere Vorschläge:
 
 Der Name steht dort zweimal, am Anfang und in der Mitte desselben Krieges (*Genesis* 14:1 und 14:9). Vier Könige ziehen gegen fünf herab. Drei kommen aus Ländern, die der Text beim Namen nennt. Der vierte herrscht über „Völker“.
 
-Viel später findet man den Ausdruck wieder: *Josua* 12:23 zählt unter den besiegten Königen einen „*König von gōyim, in Gilgāl*“. Bedeutet es dasselbe? Auch hier erklärt der Text es nicht.
+Viel später findet man den Ausdruck wieder: *Josua* 12:23 zählt unter den besiegten Königen einen „[[Le-roi-des-Goyim-de-Gilgal|König]] *von gōyim, in Gilgāl*“. Bedeutet es dasselbe? Auch hier erklärt der Text es nicht.
 
 ## Siehe auch
 
 Die vier Könige: [[ʾAmrafel|ʾAmřāfèl]], [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] und [[Tidʿal|Tidʿāl]].
 
-Die fünf, die sich aufgelehnt haben: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]] und der König von [[Belaʿ|Bèlaʿ]].
+Die fünf, die sich aufgelehnt haben: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]] und [[Le-roi-de-Belaʿ|der König]] von [[Belaʿ|Bèlaʿ]].
 
 ## Woher wir das wissen
 

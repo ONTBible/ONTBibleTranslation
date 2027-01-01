@@ -52,6 +52,10 @@ Un **kohén** mantiene abierto el paso entre los hombres y **YHWH**. Lo normal e
 
 **mèlèkh**, el que reina. **malkhūth**, el cargo que alguien tiene; en los libros tardíos ocupa el lugar de esta palabra. **məlūkhāh**, la realeza que pasa de una mano a otra. **gōy**, un pueblo con su tierra y su rey. **kohén**, el oficio del que el [[Sinai|Sīnay]] hace un pueblo.
 
+## El plural
+
+En plural: **mamlākhōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 117 usos, 49 en plural, 13 con un posesivo. El mismo episodio dice *mamlākhāh* en *2 Samuel* 7:12 y *malkhūth* en *1 Crónicas* 17:11.

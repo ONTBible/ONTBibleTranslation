@@ -27,7 +27,7 @@ Al lado del palacio está la viña de [[Navot|Nāvōth]]. El rey la quiere. [[Na
 
 ## El vigía en la torre
 
-Pasan los años. El hijo de [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], herido en la guerra, se cura en YizřəʿÈʾl. El vigía ve llegar una tropa. A la cabeza viene [[Yehuʾ|Yéhūʾ]], un comandante del ejército que quiere tomar el trono. El vigía lo reconoce por su manera de llevar el carro: «*conduce como un loco*» (*2 Reyes* 9:20).
+Pasan los años. El hijo de [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], herido en la guerra, se cura en YizřəʿÈʾl. [[Le-guetteur-de-Yizreʿeʾl|El vigía]] ve llegar una tropa. A la cabeza viene [[Yehuʾ|Yéhūʾ]], un comandante del ejército que quiere tomar el trono. El vigía lo reconoce por su manera de llevar el carro: «*conduce como un loco*» (*2 Reyes* 9:20).
 
 ==Se encuentran en el campo de [[Navot|Nāvōth]].== Allí [[Yehuʾ|Yéhūʾ]] mata a [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] de un flechazo. Luego entra en la ciudad. A [[ʾIzevel|ʾĪzèvèl]] la arrojan por una ventana (*2 Reyes* 9:21-33). Las cabezas de setenta hijos de la casa de [[ʾAḥʾav|ʾAḥʾāv]] quedan en dos montones a la puerta (*2 Reyes* 10:7-8).
 

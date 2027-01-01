@@ -48,7 +48,7 @@
 ## どうして分かるのか
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この動詞は966回現れます。ここに挙げた場面は、一つひとつその節で読み直しました。
-- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、לָקַחの項：手に「取る」、いっしょに連れて行く、妻にする、力ずくで取る。またḤănōkh（ʿハ˘ノーッㇹ）とʾÉliyyāhū（エーリ゚ッヤーフー）について「取り去る」の意味。
+- [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、לָקַחの項：手に「取る」、いっしょに連れて行く、妻にする、力ずくで取る。またḤănōkh（ʿハ˘ノーッㇹ）とʾÉliYYāhū（エーリ゚ッヤーフー）について「取り去る」の意味。
 - [Ernest Klein, *A Comprehensive Etymological Dictionary of the Hebrew Language*](https://www.sefaria.org/Klein_Dictionary)、1987年、לקחの項：フェニキア語、ウガリト語（*lqḥ*）、アッカド語（*leqû*）にも同じ動詞があります。
 - [「娶る」（コトバンク）](https://kotobank.jp/word/%E5%A8%B6%E3%82%8B-644148)：「妻（め）取る」から来たという、デジタル大辞泉と精選版 日本国語大辞典の説明。
 

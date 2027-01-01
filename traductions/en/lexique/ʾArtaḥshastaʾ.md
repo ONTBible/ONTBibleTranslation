@@ -29,7 +29,7 @@ He and his seven counselors give silver and gold for the house of God. He writes
 
 Thirteen years later, a man from [[Yehudah|Yəhūdāh]] serves him wine. It is [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. The **mèlèkh** notices his face: “*you are not ill*”, this can only be a sorrow of the **lév**, of the heart (*Nehemiah* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] is afraid, then he answers. The city where his fathers are buried is in ruins, and its gates have burned.
 
-“*What are you asking for?*” says the **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] wants to go and rebuild it. ʾAřtaḥshastāʾ, with his queen seated beside him, asks only how long the journey will take. He grants letters, wood from his forest, officers and horsemen.
+“*What are you asking for?*” says the **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] wants to go and rebuild it. ʾAřtaḥshastāʾ, with [[La-reine-assise-pres-d-ʾArtaḥshastaʾ|his queen]] seated beside him, asks only how long the journey will take. He grants letters, wood from his forest, officers and horsemen.
 
 ## Twelve years of absence
 

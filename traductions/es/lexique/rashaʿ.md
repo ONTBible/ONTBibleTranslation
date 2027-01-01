@@ -10,7 +10,7 @@
 
 ## Dos hombres se pelean
 
-[[Mosheh|Moshèh]] sale y ve a dos hebreos que se pelean. Uno tiene razón y el otro no. Le habla al que no la tiene, y el texto lo llama con una sola palabra: «*Le dice al **řāshāʿ**: ¿por qué golpeas a tu compañero?*» (*Éxodo* 2:13)
+[[Mosheh|Moshèh]] sale y ve a dos hebreos que se pelean. Uno tiene razón y el otro no. Le habla [[L-ʿIvri-qui-repond-a-Mosheh|al que no la tiene]], y el texto lo llama con una sola palabra: «*Le dice al **řāshāʿ**: ¿por qué golpeas a* [[L-ʿIvri-frappe-par-son-compagnon|tu compañero]]*?*» (*Éxodo* 2:13)
 
 Ahí está el sentido básico. **Řāshāʿ** (רָשָׁע) ==es el que no tiene razón, el que ha hecho un daño==. No es un monstruo. Es un hombre que le levantó la mano a otro.
 
@@ -55,6 +55,10 @@ La ONT se queda con ese camino. ==El **řāshāʿ** es un hombre que camina torc
 ## Ver también
 
 **tsaddīq**, el que está frente a él. **mishpāt**, la decisión que los separa. **shofét**, el que la dicta. *shūv*, volver.
+
+## El plural
+
+En plural: **řəshāʿīm**.
 
 ## Cómo lo sabemos
 

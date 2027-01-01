@@ -17,7 +17,7 @@ Taʿnakh liegt auf einem Hügel am Rand der großen Ebene von [[Yizreʿeʾl|Yiz�
 
 ## Ein geschlagener König, eine Stadt, die bleibt
 
-Der **mèlèkh** von Taʿnakh steht auf der Liste der einunddreißig Könige, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt hat (*Josua* 12:21-24). Die Stadt fällt dem Stamm [[Menashsheh|Mənashshèh]] zu. Aber [[Menashsheh|Mənashshèh]] schafft es nicht, die Leute daraus zu vertreiben: „*Der* [[Kenaʿani|Kənaʿănī]] *blieb in diesem Land wohnen*“ (*Josua* 17:12). Später zwingt man sie zur Fronarbeit (*Richter* 1:27-28).
+[[Le-roi-de-Taʿnakh|Der mèlèkh von Taʿnakh]] steht auf der Liste der einunddreißig Könige, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt hat (*Josua* 12:21-24). Die Stadt fällt dem Stamm [[Menashsheh|Mənashshèh]] zu. Aber [[Menashsheh|Mənashshèh]] schafft es nicht, die Leute daraus zu vertreiben: „*Der* [[Kenaʿani|Kənaʿănī]] *blieb in diesem Land wohnen*“ (*Josua* 17:12). Später zwingt man sie zur Fronarbeit (*Richter* 1:27-28).
 
 ## Das Lied von Dəvōřāh
 

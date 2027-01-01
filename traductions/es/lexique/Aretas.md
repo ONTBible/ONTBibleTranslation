@@ -13,7 +13,7 @@
 
 ## La cesta y la muralla
 
-Aretas es **mèlèkh**: reina sobre los nabateos, un pueblo de Arabia. En [[Dammeseq|Dammèsèq]], su gobernador hace vigilar la ciudad para prender a [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corintios* 11:32).
+Aretas es **mèlèkh**: reina sobre los nabateos, un pueblo de Arabia. En [[Dammeseq|Dammèsèq]], [[Le-gouverneur-d-Aretas-a-Dammeseq|su gobernador]] hace vigilar la ciudad para prender a [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corintios* 11:32).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escapa de una manera curiosa: «*Por una ventana, en una cesta, me bajaron a lo largo de la muralla*» (*2 Corintios* 11:33). Cuenta esto para mostrar su debilidad, no su valor. *Hechos de los Apóstoles* 9:23-25 cuenta la misma huida, sin nombrar a Aretas.
 

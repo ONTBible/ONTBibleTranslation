@@ -25,7 +25,7 @@ Von einem Menschen gesagt, meint das Wort, was er kann. „*Ich bin nicht* hikan
 
 ### Das hebräische „genug“
 
-Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es selten. An sechs von vierzehn Stellen gibt es (*day* / דַּי | *hikanos* / ἱκανός) wieder, das, was genügt. Dreimal, im Buch *Ijob*, steht es für *Shadday*, einen der Namen von **ʾĔlohīm**: Das Griechische sagt dann „der, der genügt“.
+Die Septuaginta, die griechische Übersetzung der hebräischen Bibel, verwendet es selten. An sechs von vierzehn Stellen gibt es (*day* / דַּי | *hikanos* / ἱκανός) wieder, das, was genügt. Dreimal, im Buch *Ijob*, steht es für **Shadday**, einen der Namen von **ʾĔlohīm**: Das Griechische sagt dann „der, der genügt“.
 
 ## Woher wir das wissen
 

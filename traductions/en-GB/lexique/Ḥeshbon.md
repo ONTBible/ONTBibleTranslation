@@ -20,7 +20,7 @@
 
 ## A town that changes hands
 
-The people of [[Reʾuven|Řəʾūvén]] rebuild it (*Numbers* 32:37). It is then given to people of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Joshua* 21:39). [[Yiftaḥ|Yiftāḥ]] reminds the king of [[ʿAmmon|ʿAmmōn]] that [[Yisraʾel|YisřāʾÉl]] has been living there for three hundred years (*Judges* 11:26).
+The people of [[Reʾuven|Řəʾūvén]] rebuild it (*Numbers* 32:37). It is then given to people of [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Joshua* 21:39). [[Yiftaḥ|Yiftāḥ]] reminds the [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|king]] of [[ʿAmmon|ʿAmmōn]] that [[Yisraʾel|YisřāʾÉl]] has been living there for three hundred years (*Judges* 11:26).
 
 Then it becomes a city of [[Moʾav|Mōʾāv]] again. [[Yeshaʿyahu|YəshaʿYāhū]] hears it cry out (*Isaiah* 15:4), and its fields have withered (16:8).
 

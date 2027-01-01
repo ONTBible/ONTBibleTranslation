@@ -17,7 +17,7 @@
 
 Sube al trono a los doce años, y reina ==cincuenta y cinco años== en [[Yerushalayim|Yəřūshālayim]] — el reinado más largo de todos los reyes de [[Yehudah|Yəhūdāh]] (*2 Reyes* 21:1). Su madre se llama Ḥèftsī-vāh, *mi placer está en ella*.
 
-*2 Reyes* 21 no dice nada bueno de él. Reconstruye los lugares altos que su padre había derribado, levanta un altar a [[Baʿal]] y una [[ʾĂshéřāh]], y coloca la imagen de *hā-[[ʾAsherah|ʾĂshéřāh]]* en la casa de **YHWH** (21:7). Hace pasar a su hijo por el fuego (21:6), y ==derrama la sangre inocente hasta llenar con ella [[Yerushalayim|Yəřūshālayim]]== — *pèh lā-fèh*, de boca a boca (21:16).
+*2 Reyes* 21 no dice nada bueno de él. Reconstruye los lugares altos que su padre había derribado, levanta un altar a [[Baʿal]] y una [[ʾĂshéřāh]], y coloca la imagen de *hā-[[ʾAsherah|ʾĂshéřāh]]* en la casa de **YHWH** (21:7). Hace pasar a [[Le-fils-de-Menashsheh-passe-par-le-feu|su hijo]] por el fuego (21:6), y ==derrama la sangre inocente hasta llenar con ella [[Yerushalayim|Yəřūshālayim]]== — *pèh lā-fèh*, de boca a boca (21:16).
 
 Cuando la ciudad caiga, el libro escribirá que fue «*a causa de las* **ḥattāʾth** *de Mənashshèh*» (*2 Reyes* 24:3). Y *YiřməYāhū* lo repite: «*a causa de Mənashshèh, hijo de [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *de [[Yehudah|Yəhūdāh]], por lo que hizo en [[Yerushalayim|Yəřūshālayim]]*» (*Jeremías* 15:4).
 
@@ -27,7 +27,7 @@ Cuando la ciudad caiga, el libro escribirá que fue «*a causa de las* **ḥatt�
 
 ==Dos libros, dos relatos del mismo reinado.== Uno calla el cautiverio, el otro hace de él el punto de giro. Nada, en el texto, los pone de acuerdo.
 
-Qumrán ha conservado en hebreo un trozo de oración con este título: «*Oración de Mənashshèh, rey de [[Yehudah|Yəhūdāh]], cuando el rey de [[ʾAssur|ʾAshshūř]] lo encarceló*».
+Qumrán ha conservado en hebreo un trozo de oración con este título: «*Oración de Mənashshèh, rey de [[Yehudah|Yəhūdāh]], cuando* [[Le-roi-d-ʾAssur-qui-prend-Menashsheh|el rey de ʾAshshūř]] *lo encarceló*».
 
 ## Su nombre entre los reyes de ʾAshshūř
 

@@ -20,7 +20,7 @@ Ante lo que lo supera, alguien se detiene y no se atreve. Es el primer sentido g
 
 Los otros ocho usos están en los Hechos. Seis veces, la palabra designa a personas, mujeres y hombres, por lo que veneran. [[Ludia]], vendedora de púrpura, es «sebomenē a **ʾĔlohīm**» (*Hechos de los Apóstoles* 16:14). En [[Thessalonike|Thessalonikē]], es «*una gran multitud de* sebomenōn [[Hellenes|Hellēnes]]» (*Hechos de los Apóstoles* 17:4). Se suele ver en ellos a **gōyim** atraídos por el **ʾĔlohīm** de [[Yisraʾel|YisřāʾÉl]]. Pero un versículo habla de «sebomenōn *prosélitos*» (*Hechos de los Apóstoles* 13:43), y el límite entre los dos grupos no es claro.
 
-El mismo verbo vale para los otros cultos. En [[Efesos]], un platero se preocupa por [[Artemis|Artémis]], «*a la que toda* [[Asia]] *y el mundo habitado* sebetai» (*Hechos de los Apóstoles* 19:27).
+El mismo verbo vale para los otros cultos. En [[Efesos]], un platero se preocupa por [[Artemis|Artemis]], «*a la que toda* [[Asia]] *y el mundo habitado* sebetai» (*Hechos de los Apóstoles* 19:27).
 
 ## Cómo lo sabemos
 

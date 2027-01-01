@@ -14,7 +14,7 @@ Cerca de la ciudad de [[Sukhar]], en el país de [[Shomron|Shoməřōn]], está 
 
 ## Cinco maridos
 
-Él le dice que vaya a buscar a su marido. «*No tengo marido*», responde ella. Él le dice que es verdad: ha tenido cinco, y el hombre con quien vive no es su marido (*Juan* 4:17-18). El texto no dice por qué cinco. Pudieron morir, pudieron repudiarla. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no le hace ningún reproche.
+Él le dice que vaya a buscar a su marido. «*No tengo marido*», responde ella. Él le dice que es verdad: ha tenido cinco, y [[L-homme-que-la-Samaritaine-a-maintenant|el hombre que tiene ahora]] no es su marido (*Juan* 4:17-18). El texto no dice por qué cinco. Pudieron morir, pudieron repudiarla. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no le hace ningún reproche.
 
 Ella ve que es un **nāvīʾ**, un hombre que lleva la palabra de **YHWH**. Le hace entonces la pregunta que divide a sus dos pueblos: ¿dónde hay que postrarse? ¿En la montaña de aquí, como sus padres, o en [[Yerushalayim|Yəřūshālayim]]? Él responde que llega la hora en que no será ni aquí, ni allá, sino «*en **řūaḥ** y en verdad*» (*Juan* 4:23).
 

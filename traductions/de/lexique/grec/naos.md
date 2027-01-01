@@ -12,7 +12,7 @@
 
 Der Tempel von [[Yerushalayim|Yəřūshālayim]] hatte Höfe, in denen sich die Menge bewegte: Diese ganze Anlage ist der *hieron*. In der Mitte stand das Gebäude selbst, der (*naos* / ναός). [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] geht hinein, um das Räucherwerk zu verbrennen. Draußen „*wartete das Volk* […], *und man wunderte sich, dass er so lange im* naō *blieb*“ (*Lukas* 1:21).
 
-Auf Deutsch heißt beides oft „Tempel“. Man bringt *naos* mit *naiō* zusammen, „wohnen“: Dann wäre er die Wohnung des Gottes. Bei den Griechen steht dort sein Bild. Das Wort kann auch etwas winzig Kleines nennen. In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] *naous* der [[Artemis|Artémis]] aus Silber her (*Apostelgeschichte* 19:24).
+Auf Deutsch heißt beides oft „Tempel“. Man bringt *naos* mit *naiō* zusammen, „wohnen“: Dann wäre er die Wohnung des Gottes. Bei den Griechen steht dort sein Bild. Das Wort kann auch etwas winzig Kleines nennen. In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] *naous* der [[Artemis|Artemis]] aus Silber her (*Apostelgeschichte* 19:24).
 
 ### Der *hékhāl*
 

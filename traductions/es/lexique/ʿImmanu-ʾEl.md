@@ -17,7 +17,7 @@
 
 Dos reyes marchan sobre [[Yerushalayim|Yəřūshālayim]]: [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]], y [[Peqaḥ|Pèqaḥ]], **mèlèkh** de [[Yisraʾel|YisřāʾÉl]] (*Isaías* 7:1). El **mèlèkh** [[ʾAḥaz|ʾĀḥāz]] tiene miedo, y todo su pueblo tiembla con él «*como los árboles del bosque ante el viento*» (*Isaías* 7:2). [[Yeshaʿyahu|YəshaʿYāhū]] le ofrece una señal. [[ʾAḥaz|ʾĀḥāz]] se niega a pedirla.
 
-La señal llega de todos modos: «*Mira, la joven está encinta, da a luz un hijo, y lo llama ʿImmānū-ʾÉl*» (*Isaías* 7:14). Antes de que ese niño sepa rechazar el **řaʿ** y elegir el **tōv**, la tierra de los dos reyes que asustan a [[ʾAḥaz|ʾĀḥāz]] quedará abandonada (*Isaías* 7:16).
+La señal llega de todos modos: «*Mira,* [[La-ʿalmah-de-Yeshaʿyahu|la joven]] *está encinta, da a luz un hijo, y lo llama ʿImmānū-ʾÉl*» (*Isaías* 7:14). Antes de que ese niño sepa rechazar el **řaʿ** y elegir el **tōv**, la tierra de los dos reyes que asustan a [[ʾAḥaz|ʾĀḥāz]] quedará abandonada (*Isaías* 7:16).
 
 ## El nombre gritado
 

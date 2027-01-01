@@ -40,7 +40,7 @@ Mira cómo habla el texto de [[Lōt]] en el momento de la partida: «*hijo de H�
 
 El libro de los *Jubileos* (12:12-14) cuenta un incendio: [[ʾAvřām]] quema la casa de los ídolos, Hāřān se lanza adentro para salvarlos, y el fuego lo atrapa. En el siglo I, Flavio Josefo escribe que todavía se mostraba su tumba, en Ur.
 
-En el *Ḥăzōn ʾAvřāhām*, un libro conservado solo en eslavo antiguo, lo encontramos vivo. Allí se llama *Oron*. Su propio **ʾĕlohīm** es [[Zucheus]], una estatua de oro. Varios manuscritos de ese libro añaden también el incendio; ==el más antiguo no lo tiene==.
+En el *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], un libro conservado solo en eslavo antiguo, su nombre aparece de paso, con sus dioses. Allí se escribe *Ora*, luego *Aron*. Su propio **ʾĕlohīm** es [[Zucheus]], una estatua de oro. Varios manuscritos de ese libro añaden también el incendio; ==el más antiguo no lo tiene==.
 
 El *Génesis*, por su parte, calla.
 

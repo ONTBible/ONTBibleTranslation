@@ -26,7 +26,7 @@
 
 [[Shemuʾel|ShəmūʾÉl]] has ʾĂgāg brought near. The word that describes the way he walks is rare: it is understood as “with a cheerful air”, or else as “in chains”. ʾĂgāg says: “*Truly, the bitterness of death has gone away*” (*1 Samuel* 15:32). Does he believe he is saved, or is he ready to die? The text does not decide.
 
-[[Shemuʾel|ShəmūʾÉl]] answers him: “*As your sword has deprived women of their children, so your mother will be deprived of a child among women*” (*1 Samuel* 15:33). And he cuts him to pieces before **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] answers him: “*As your sword has deprived women of their children, so* [[La-mere-d-ʾAgag|your mother]] *will be deprived of a child among women*” (*1 Samuel* 15:33). And he cuts him to pieces before **YHWH**.
 
 ## The byname of Hāmān
 

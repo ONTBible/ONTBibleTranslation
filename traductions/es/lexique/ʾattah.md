@@ -30,7 +30,7 @@ Por eso ya sabes lo que ocurre cuando alguien, de pronto, sí lo dice. *Lo hará
 
 A veces la razón es más sencilla. Hay que decirle a alguien que entre con los suyos, y el verbo solo habla de él. Se repite «tú» para poder ir añadiendo a los demás.
 
-> «*Entrarás en el arca, tú, y tus hijos, y tu **ʾishshāh**, y las **nəshé** de tus hijos contigo.*»
+> «*Entrarás en el arca, tú, tus hijos, tu **ʾishshāh** y las **nāshīm** de tus hijos contigo.*»
 
 Es *Génesis* 6:18. Lo mismo ocurre en la llamada (7:1) y en la salida (8:16). [[Noaḥ]] es el primero de la fila.
 

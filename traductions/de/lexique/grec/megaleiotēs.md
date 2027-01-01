@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], Silberschmied in [[Efesos]], wiegelt die Leute seines Handwerks auf. Wenn [[Shaʾul-de-Tarsos|Shāʾūl]] so weitermacht, sagt er, droht der großen Göttin [[Artemis|Artémis]] der Verlust „*ihrer* megaleiotētos, *sie, die von ganz* [[Asia]] *und der bewohnten Erde verehrt wird*“ (*Apostelgeschichte* 19:27). Die (*megaleiotēs* / μεγαλειότης) ist die Größe, die Eindruck macht, die Majestät. Man hat einen Titel daraus gemacht, und die Griechen haben so die Majestät des römischen Volkes genannt.
+[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], Silberschmied in [[Efesos]], wiegelt die Leute seines Handwerks auf. Wenn [[Shaʾul-de-Tarsos|Shāʾūl]] so weitermacht, sagt er, droht der großen Göttin [[Artemis|Artemis]] der Verlust „*ihrer* megaleiotētos, *sie, die von ganz* [[Asia]] *und der bewohnten Erde verehrt wird*“ (*Apostelgeschichte* 19:27). Die (*megaleiotēs* / μεγαλειότης) ist die Größe, die Eindruck macht, die Majestät. Man hat einen Titel daraus gemacht, und die Griechen haben so die Majestät des römischen Volkes genannt.
 
 Diese Texte verwenden sie nur dreimal, und jedes Mal gehört sie jemand anderem. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat gerade ein Kind geheilt, „*und alle waren überwältigt von der* megaleiotēti *von* **ʾĔlohīm**“ (*Lukas* 9:43).
 

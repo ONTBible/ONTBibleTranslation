@@ -26,7 +26,7 @@ The text follows him through three scenes, and he is not the same man at the end
 
 ==At the side of the road==. The next chapter opens with a departure: *Yəhūdāh went down from his brothers* (*Genesis* 38:1), right after the sale. Later, he leaves his seal, his cord and his staff as a pledge with a woman he has not recognized (38:16-18). When Tamar has them brought to him, she sends him ==the very words== that the brothers had said to their father when they held out [[Yosef-fils-de-Yaʿaqov|Yōséf]]'s tunic to him: *hakkèř nāʾ*, “*recognize, then*” (37:32; 38:25). He **nākhař** — he recognizes — and says: “*she is more just than I am*” (*tsādəqāh mimmènnī* / צָדְקָה מִמֶּנִּי), *Genesis* 38:26. The verb is from the family of **tsèdèq**.
 
-Twins are born to Tamar. The first forces his way through, and his mother names him [[Perets-fils-de-Yehudah|Pèřèts]], ==the breach== (*Genesis* 38:29). The line of [[Dāwid]] will start from him (*Ruth* 4:18-22).
+Twins are born to Tamar. The first forces his way through, and he is named [[Perets-fils-de-Yehudah|Pèřèts]], ==the breach== (*Genesis* 38:29). The line of [[Dāwid]] will start from him (*Ruth* 4:18-22).
 
 ==In [[Mitsřayim]]==, [[Binyamin-fils-de-Yaʿaqov|Binyāmin]] is about to be kept as a slave. Yəhūdāh had made himself answerable for the boy before his father (*Genesis* 43:9). He steps forward — *wa-yiggash ʾélāw Yəhūdāh* (*Genesis* 44:18) — and pleads, for seventeen verses. Then he says: “*let your servant stay in the place of the boy*” (*yéshèv-nāʾ ʿavdəkhā taḥath ha-naʿař*), *Genesis* 44:33. The man who had sold one brother offers himself for the other. And [[Yosef-fils-de-Yaʿaqov|Yōséf]] can no longer hold himself back (45:1).
 

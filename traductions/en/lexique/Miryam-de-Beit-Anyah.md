@@ -31,7 +31,7 @@ When he sees her weeping, and those who followed her weeping with her, [[Yeshua�
 
 Six days before the Pèsaḥ, in [[Beit-Anyah|Béth-ʿAnyāh]], a meal is given for [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Miřyām takes ==a pound of perfume of pure nard, very costly==, anoints the feet of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with it, and wipes them with her hair; ==and the house fills with the scent of the perfume== (*John* 12:1-3). [[Yehudah-ʾIsh-Qeriyyot|Yəhūdāh]], the one who will hand him over, protests against the expense (*John* 12:4-5). The answer defends her: she kept it for the day he would be laid in the tomb (*John* 12:7).
 
-*Mark* and *Matthew* tell of an anointing in [[Beit-Anyah|Béth-ʿAnyāh]], in the house of [[Shimʿon-le-lepreux|Shimʿōn]] the leper, by a woman they do not name, on the head and not on the feet (*Mark* 14:3-9; *Matthew* 26:6-13). *John* names his, and announces it at the very beginning of the story: Miřyām is the one who anointed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with perfume and wiped his feet with her hair (*John* 11:2).
+*Mark* and *Matthew* tell of an anointing in [[Beit-Anyah|Béth-ʿAnyāh]], in the house of [[Shimʿon-le-lepreux|Shimʿōn]] the leper, by [[La-femme-au-nard-de-Beit-ʿAnyah|a woman]] they do not name, on the head and not on the feet (*Mark* 14:3-9; *Matthew* 26:6-13). *John* names his, and announces it at the very beginning of the story: Miřyām is the one who anointed [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] with perfume and wiped his feet with her hair (*John* 11:2).
 
 ## What the text does not say
 

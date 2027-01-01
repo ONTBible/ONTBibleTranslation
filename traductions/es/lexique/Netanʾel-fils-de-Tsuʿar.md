@@ -33,7 +33,7 @@ Su casa: [[Tsuʿar|Tsūʿāř]], su padre.
 
 Otras diez personas lo llevan.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Qānāh en Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl de la segunda familia de YədaʿYāh]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, jefe bajo Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, hijo de Yishay]]

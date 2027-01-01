@@ -20,7 +20,7 @@
 
 Das Haus: [[Qots|Qōts]], der Vater.
 
-Die Brüder: [[ʿAnuv|ʿĀnūv]], [[Harum|Hāřūm]] und [[Yaʿbets|Yaʿbéts]].
+Der Bruder: [[ʿAnuv|ʿĀnūv]]. Vielleicht auch Brüder: [[Harum|Hāřūm]] und [[Yaʿbets|Yaʿbéts]].
 
 ## Woher wir das wissen
 

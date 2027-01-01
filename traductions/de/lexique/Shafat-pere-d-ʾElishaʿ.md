@@ -15,13 +15,13 @@
 
 Shāfāt ist der Vater von [[ʾElishaʿ|ʾĔlīshāʿ]]. Die Familie lebt in [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Sie hat Land und Tiere: Als [[ʾEliyyahu|ʾÉliYYāhū]] kommt, pflügen zwölf Gespanne Rinder, und der Sohn führt das letzte (*1. Könige* 19:19).
 
-[[ʾEliyyahu|ʾÉliYYāhū]] wirft seinen Mantel über den jungen Mann. Das ist ein Ruf, ihm zu folgen. [[ʾElishaʿ|ʾĔlīshāʿ]] bittet nur um eines: „*Lass mich meinen Vater und meine Mutter küssen, dann gehe ich hinter dir her*“ (*1. Könige* 19:20). Dann schlachtet er sein Gespann Rinder, macht den Leuten ein Mahl und geht.
+[[ʾEliyyahu|ʾÉliYYāhū]] wirft seinen Mantel über den jungen Mann. Das ist ein Ruf, ihm zu folgen. [[ʾElishaʿ|ʾĔlīshāʿ]] bittet nur um eines: „*Lass mich meinen Vater und* [[La-mere-d-ʾElishaʿ|meine Mutter]] *küssen, dann gehe ich hinter dir her*“ (*1. Könige* 19:20). Dann schlachtet er sein Gespann Rinder, macht den Leuten ein Mahl und geht.
 
 ## „Sohn von Shāfāt“
 
-Der Name des Vaters folgt dem Sohn danach bis zu den **məlākhīm**. Mitten im Krieg sucht man einen **nāvīʾ**. Ein Diener antwortet: „*Hier ist [[ʾElishaʿ|ʾĔlīshāʿ]], Sohn von Shāfāt*“ (*2. Könige* 3:11).
+Der Name des Vaters folgt dem Sohn danach bis zu den **məlākhīm**. Mitten im Krieg sucht man einen **nāvīʾ**. [[Le-serviteur-qui-indique-ʾElishaʿ|Ein Diener]] antwortet: „*Hier ist [[ʾElishaʿ|ʾĔlīshāʿ]], Sohn von Shāfāt*“ (*2. Könige* 3:11).
 
-Später wird [[Shomron|Shoməřōn]] belagert und verhungert. Der **mèlèkh** ist außer sich und schwört, noch am selben Tag „*den Kopf von [[ʾElishaʿ|ʾĔlīshāʿ]], Sohn von Shāfāt*“, fallen zu lassen (*2. Könige* 6:31). Es wird ihm nicht gelingen.
+Später wird [[Shomron|Shoməřōn]] belagert und verhungert. [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|Der]] **mèlèkh** ist außer sich und schwört, noch am selben Tag „*den Kopf von [[ʾElishaʿ|ʾĔlīshāʿ]], Sohn von Shāfāt*“, fallen zu lassen (*2. Könige* 6:31). Es wird ihm nicht gelingen.
 
 ## Siehe auch
 

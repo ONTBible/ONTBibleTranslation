@@ -13,11 +13,11 @@
 
 ## A king, then a tax
 
-The city had its own king. He is counted among the thirty-one that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] defeated: “*the king of Ḥéfèř, one*” (*Joshua* 12:17). Nothing else is said of him.
+The city had [[Le-roi-de-Ḥefer|its own king]]. He is counted among the thirty-one that [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] defeated: “*the king of Ḥéfèř, one*” (*Joshua* 12:17). Nothing else is said of him.
 
 Under [[Shelomoh|Shəlomoh]], we hear of “*all the land of Ḥéfèř*”. ==It feeds the king's house one month a year.== [[Ben-Ḥesed|Bèn-Ḥèsèd]] is the one who sees to it (*1 Kings* 4:10).
 
-In the list of kings, the city comes right after [[Tappuaḥ|Tappūaḥ]]. We do not know where it was.
+In the list of kings, the city comes right after Tappūaḥ. We do not know where it was.
 
 ## How we know this
 

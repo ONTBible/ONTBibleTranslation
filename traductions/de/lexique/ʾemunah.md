@@ -22,7 +22,7 @@ Schlag in zwei deutschen Bibeln denselben Vers auf, *Habakuk* 2:4. In der Luther
 
 ## Was die Wurzel trägt
 
-Alles, was zu dieser Wurzel gehört, trägt oder hält. Die Frau, die den kleinen Jungen von [[Yehonatan|Yəhōnāthān]] versorgt und ihn auf ihrer Flucht mitnimmt, ist seine *ʾomèneth*, seine Amme (*2. Samuel* 4:4). Die Pfosten der Tempeltür heißen *ʾomənōth* (*2. Könige* 18:16). Und ein Pflock, der an einer Stelle eingeschlagen wird, die *nèʾĕmān* ist, reißt nicht aus: Daran lässt sich das ganze Gewicht eines Hauses hängen (*Jesaja* 22:23).
+Alles, was zu dieser Wurzel gehört, trägt oder hält. Die Frau, die den kleinen Jungen von [[Yehonatan|Yəhōnāthān]] versorgt und ihn auf ihrer Flucht mitnimmt, ist seine *ʾomèneth*, [[La-nourrice-de-Mefivoshet|seine Amme]] (*2. Samuel* 4:4). Die Pfosten der Tempeltür heißen *ʾomənōth* (*2. Könige* 18:16). Und ein Pflock, der an einer Stelle eingeschlagen wird, die *nèʾĕmān* ist, reißt nicht aus: Daran lässt sich das ganze Gewicht eines Hauses hängen (*Jesaja* 22:23).
 
 Auch das *ʾāmén* kommt daher, das „Amen“, das du kennst. Es heißt nicht „Schluss“. Es heißt: ==Das ist fest, darauf stütze ich mich.==
 

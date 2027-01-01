@@ -20,7 +20,7 @@ Después de días sin comer, [[Shaʾul-de-Tarsos|Shāʾūl]] se pone de pie: «*
 
 ## Titos se queda en la isla
 
-En una carta, [[Shaʾul-de-Tarsos|Shāʾūl]] le recuerda a [[Titos]] que lo dejó en Krētē. [[Titos]] tiene que terminar lo que falta y nombrar ancianos en cada ciudad (*Tito* 1:5). La tarea es dura. La carta cita a un hombre de la isla: «*La gente de Krētē es siempre mentirosa, malas bestias, vientres perezosos*» (1:12).
+En una carta, [[Shaʾul-de-Tarsos|Shāʾūl]] le recuerda a [[Titos]] que lo dejó en Krētē. [[Titos]] tiene que terminar lo que falta y nombrar ancianos en cada ciudad (*Tito* 1:5). La tarea es dura. La carta cita a [[L-homme-de-Krete-que-cite-Shaʾul|un hombre de la isla]]: «*La gente de Krētē es siempre mentirosa, malas bestias, vientres perezosos*» (1:12).
 
 También había gente de Krētē en [[Yerushalayim|Yəřūshālayim]] el día en que cada uno oyó hablar en su propia lengua (*Hechos de los Apóstoles* 2:11).
 

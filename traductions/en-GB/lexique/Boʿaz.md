@@ -12,7 +12,7 @@
 
 ## What the corpus does with it
 
-The text introduces him with a full title: *ʾīsh gibbōř ḥayil* — an **ʾīsh**, a **gibbōř** of strength, ==of the family of [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. He has fields, reapers, a foreman.
+The text introduces him with a full title: *ʾīsh gibbōř ḥayil* — an **ʾīsh**, a **gibbōř** of strength, ==of the family of [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. He has fields, reapers, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|a foreman]].
 
 He comes from the town and greets his reapers: “**YHWH** be with you”. They answer: “may **YHWH** bless you”. The first word we hear from him ==names **YHWH**==.
 
@@ -22,13 +22,13 @@ He sees a woman gleaning whom he does not know, and asks whose she is. He alread
 
 At midnight he wakes with a start: ==an **ʾishshāh** is lying at his feet==. “Who are you?” — “I am [[Rut|Řūth]] your servant; spread your wing over your servant, for you are a *goʾél*.”
 
-He answers with a blessing, and with a scruple. There is a *goʾél* closer than he is. ==He will not go ahead of him.==
+He answers with a blessing, and with a scruple. There is [[Le-goʾel-qui-renonce|a]] *goʾél* closer than he is. ==He will not go ahead of him.==
 
 ### The gate
 
 In the morning he goes up to the gate and sits down. The other man passes by. The text ==refuses to give him a name==: Boʿaz calls him *pəlonī ʾalmonī* (*pəlonī ʾalmonī* / פְּלֹנִי אַלְמֹנִי), ==so-and-so==.
 
-Before ten elders, Boʿaz explains: the field of [[ʾĔlīmèlèkh]] is to be bought back. The other man does want the field. But with the field comes [[Rut|Řūth]], and the duty to ==raise up the **shém** of the dead man on his inheritance==. So he withdraws, and takes off his sandal.
+Before ten elders, Boʿaz explains: the field of [[ʾĔlīmèlèkh]] is to be bought back. The other man does want the field. But with the field comes [[Rut|Řūth]], and the duty to ==raise up the **shém** of the dead man on his inheritance==. Who is to take [[Rut|Řūth]]? The Hebrew can be read in two ways (*Ruth* 4:5). The written letters say “*I acquire*”: it will be Boʿaz. The scribes' margin says “*you acquire*”: it will be the other man, along with the field. The other man withdraws, and takes off his sandal.
 
 The man who does not want to keep a dead man's **shém** alive ==has no **shém** in the story==. The corpus does not point it out; it does it.
 

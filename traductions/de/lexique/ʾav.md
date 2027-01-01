@@ -49,6 +49,10 @@ Den Ursprung: „*Ist nicht er dein Vater? Er hat dich gemacht*“ (Deuteronomiu
 
 *bén* und *bath*, Sohn und Tochter, das andere Ende des Bandes. *tōlədoth*, wer von wem kommt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʾāvōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 1.213-mal, davon 208-mal in der *Genesis*, einzeln gezählt.

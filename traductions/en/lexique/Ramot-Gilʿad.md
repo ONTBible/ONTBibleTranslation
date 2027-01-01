@@ -26,7 +26,7 @@ Under [[Shelomoh|Shəlomoh]], the steward [[Ben-Gever|Bèn-Gèvèř]] is station
 
 [[ʾAram|ʾĂřām]] has taken the city. [[ʾAḥʾav|ʾAḥʾāv]], king of [[Yisraʾel|YisřāʾÉl]], wants to take it back. “*Do you know that Řāmoth Gilʿād is ours?*” (*1 Kings* 22:3). [[Yehoshafat|Yəhōshāfāt]], king of [[Yehudah|Yəhūdāh]], comes with him. Four hundred **nəvīʾīm** promise victory. Only one, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], announces the king's death.
 
-[[ʾAḥʾav|ʾAḥʾāv]] disguises himself for the battle. A man draws his bow, aiming at no one. The arrow passes between the pieces of the armor. The king is kept standing in his chariot, facing [[ʾAram|ʾĂřām]], and he dies in the evening (22:34-35).
+[[ʾAḥʾav|ʾAḥʾāv]] disguises himself for the battle. [[L-archer-qui-tire-au-hasard|A man]] draws his bow, aiming at no one. The arrow passes between the pieces of the armor. The king is kept standing in his chariot, facing [[ʾAram|ʾĂřām]], and he dies in the evening (22:34-35).
 
 ## Oil in an inner room
 

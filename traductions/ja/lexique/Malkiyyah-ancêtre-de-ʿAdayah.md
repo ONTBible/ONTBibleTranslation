@@ -13,7 +13,7 @@
 
 ## 血筋の止まるところ
 
-[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みついた**kohén**（コヘーン）です。二つの一覧が彼の祖先を挙げています。一つは短く、一つは長いものです。どちらも、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の父Malkiyyāh（マㇽ゚キッヤー）で終わります（*歴代誌上* 9:12と*ネヘミヤ記* 11:12）。
+[[ʿAdayah-fils-de-Yeroḥam|ʿĂdāYāh]]（ʿア˘ダーヤー）は、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）に住みついた**kohén**（コヘーン）です。二つの一覧が彼の祖先を挙げています。一つは短く、一つは長いものです。どちらも、[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）の父MalkiYYāh（マㇽ゚キッヤー）で終わります（*歴代誌上* 9:12と*ネヘミヤ記* 11:12）。
 
 捕囚の前、*エレミヤ書*には「*MalkiYYāh（マㇽ゚キッヤー）の息子[[Pashḥur-fils-de-Malkiyyah-envoye-par-Tsidqiyyahu|Pashḥūř]]*（パㇱʿフーㇽ）」が出てきます。**mèlèkh**（メレ゚ッㇸ）、つまり王によって、**nāvīʾ**（ナーヴィーʾ）である[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）のもとへ遣わされた人です（*エレミヤ書* 21:1）。父と子の、同じ二つの名です。同じ二人なのかどうか、聖書は語っていません。
 

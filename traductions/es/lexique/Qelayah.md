@@ -9,7 +9,7 @@
 
 ## El **Shém**
 
-(*Qélāyāh* / קֵלָיָה). No se sabe qué significa este nombre.
+(*Qélāyāh* / קֵלָיָה). No se sabe qué significa este nombre. Se lo relaciona con *QōlāYāh*, «voz de Yāh», pero nada lo prueba. Yāh es una forma corta de **YHWH**.
 
 ## El hombre de los dos nombres
 
@@ -21,6 +21,7 @@ Un [[Qelitaʾ|Qəlītāʾ]] explica más tarde al pueblo las instrucciones de [[
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí dos veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada קֵלָיָה.
+- [Cheyne y Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, artículo «Kelaiah», para esta relación.
 
 ## Source
 

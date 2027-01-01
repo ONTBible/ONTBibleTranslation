@@ -26,7 +26,7 @@ La ONT no elige.
 
 El libro se abre con el consejo de lo alto. **ha-sātān** plantea allí una pregunta, y no es *¿por qué sufre?* — es: «*¿acaso por nada se mantiene ʾIyyōv en la **yiřʾāh** de **ʾĔlohīm**?*» (*ha-ḥinnām yāřéʾ ʾIyyōv ʾĔlohīm*, *Job* 1:9). ==¿Es gratuito?==
 
-Todo lo que tiene le es quitado: los rebaños, los servidores, los hijos, y luego su propio **bāsāř**, cubierto de úlceras desde la planta de los pies hasta lo alto de la cabeza. Vienen tres amigos, se sientan en el suelo con él y callan siete días. Luego hablan — y durante capítulos enteros le explican por qué sufre. ʾIyyōv no se calla. Rechaza sus explicaciones, y ==quiere defender su causa ante **ʾÉl** mismo==: «*es a Shadday a quien quiero hablar*» (*Job* 13:3).
+Todo lo que tiene le es quitado: los rebaños, los servidores, los hijos, y luego su propio **bāsāř**, cubierto de úlceras desde la planta de los pies hasta lo alto de la cabeza. Vienen tres amigos, se sientan en el suelo con él y callan siete días. Luego hablan — y durante capítulos enteros le explican por qué sufre. ʾIyyōv no se calla. Rechaza sus explicaciones, y ==quiere defender su causa ante **ʾÉl** mismo==: «*es a* **Shadday** *a quien quiero hablar*» (*Job* 13:3).
 
 ## La respuesta
 

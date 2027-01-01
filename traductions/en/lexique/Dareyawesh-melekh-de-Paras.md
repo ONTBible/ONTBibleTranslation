@@ -28,13 +28,13 @@ And he closes his decree with a threat: ==whoever changes this word==, let a bea
 
 ## The house put into service
 
-The house is finished on the third day of the month of ʾĀdař, ==the sixth year of the reign of King Dāřəyāwèsh== (*Ezra* 6:15). And they hold, with joy, ==the *ḥănukkāh*== of the house (6:16) — from the root *ḥānakh*, to inaugurate. The same verb is used for an ordinary house: “*whoever has built a new house and has not* ḥānakh *it, let him go and return home*”, for fear that another man should do it in his place (*Deuteronomy* 20:5). And here, no sooner has the feast been told than the **kohănīm** and the [[Lewi|Ləwiyyim]] are set at their posts, for the service (*Ezra* 6:18). ==The *ḥănukkāh* is a putting into service==: the day when a thing that has been built begins to do what it was built for.
+The house is finished on the third day of the month of ʾĂdāř, ==the sixth year of the reign of King Dāřəyāwèsh== (*Ezra* 6:15). And they hold, with joy, ==the *ḥănukkāh*== of the house (6:16) — from the root *ḥānakh*, to inaugurate. The same verb is used for an ordinary house: “*whoever has built a new house and has not* ḥānakh *it, let him go and return home*”, for fear that another man should do it in his place (*Deuteronomy* 20:5). And here, no sooner has the feast been told than the **kohănīm** and the [[Lewi|Ləwiyyim]] are set at their posts, for the service (*Ezra* 6:18). ==The *ḥănukkāh* is a putting into service==: the day when a thing that has been built begins to do what it was built for.
 
 ## See also
 
 The same **shém**, borne by another: [[Dareyawesh-le-Madi|Dāřəyāwèsh]] — the king of *Daniel* 6, caught in his own law. ==The text does not confuse them==: one is called king of [[Paras|Pāřas]], the other the [[Madai|Mādī]], son of [[ʾAḥashwerosh|ʾĂḥashwéřōsh]].
 
-Yet the two kings of this name each issue a written order that no one must change, and the text uses ==the same Aramaic verb==, *shénāʾ*, to change (*Ezra* 6:11-12; *Daniel* 6:9 (6:8)). One is caught by it; the other protects a house with it.
+Yet the two kings of this name each issue a written order that no one must change, and the text uses ==the same Aramaic verb==, *shənāʾ*, to change (*Ezra* 6:11-12; *Daniel* 6:9 (6:8)). One is caught by it; the other protects a house with it.
 
 The text also names a *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, who is used to date a register of heads of families and of **kohănīm** (*Nehemiah* 12:22). The text does not say whether he is this one; the dictionary of Brown, Driver and Briggs sees in him a later king, the last of this name.
 

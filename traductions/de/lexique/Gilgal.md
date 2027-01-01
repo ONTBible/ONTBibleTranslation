@@ -30,7 +30,7 @@ Noch viel später brachte man dort Opfer dar. [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿ
 
 ## Mehrere Gilgāl
 
-Mehrere Orte trugen diesen Namen. [[ʾEliyyahu|ʾÉliYYāhū]] und [[ʾElishaʿ|ʾĔlīshāʿ]] brechen von einem Gilgāl auf und gehen nach [[Bet-ʾEl|Béth-ʾÉl]] *hinab* (*2. Könige* 2:1-2): Das ist wohl nicht das Gilgāl am [[Yarden|Yařdén]], das viel tiefer liegt. *Josua* 12:23 spricht von einem „*König von gōyim, in Gilgāl*“. Vielleicht ist das ein dritter Ort.
+Mehrere Orte trugen diesen Namen. [[ʾEliyyahu|ʾÉliYYāhū]] und [[ʾElishaʿ|ʾĔlīshāʿ]] brechen von einem Gilgāl auf und gehen nach [[Bet-ʾEl|Béth-ʾÉl]] *hinab* (*2. Könige* 2:1-2): Das ist wohl nicht das Gilgāl am [[Yarden|Yařdén]], das viel tiefer liegt. *Josua* 12:23 spricht von einem „[[Le-roi-des-Goyim-de-Gilgal|König]] *von gōyim, in Gilgāl*“. Vielleicht ist das ein dritter Ort.
 
 Für das Gilgāl am [[Yarden|Yařdén]] hat man eine Stelle etwa fünf Kilometer vom alten [[Yeriḥo|Yəřīḥō]] vorgeschlagen, bei einem Wasserbecken mit einem ähnlichen Namen, Jiljuliyeh. Bewiesen ist das nicht.
 

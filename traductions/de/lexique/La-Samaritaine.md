@@ -14,7 +14,7 @@ Er sagt, dass der, der von seinem Wasser trinkt, nie mehr Durst haben wird. Sie 
 
 ## Fünf Ehemänner
 
-Er sagt ihr, sie soll ihren Mann holen. „*Ich habe keinen Mann*“, antwortet sie. Er sagt ihr, dass das wahr ist: Sie hat fünf gehabt, und der Mann, mit dem sie lebt, ist nicht ihr Ehemann (*Johannes* 4:17-18). Der Text sagt nicht, warum fünf. Sie können gestorben sein, sie können sie weggeschickt haben. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] macht ihr keinen Vorwurf.
+Er sagt ihr, sie soll ihren Mann holen. „*Ich habe keinen Mann*“, antwortet sie. Er sagt ihr, dass das wahr ist: Sie hat fünf gehabt, und [[L-homme-que-la-Samaritaine-a-maintenant|der Mann, den sie jetzt hat]], ist nicht ihr Ehemann (*Johannes* 4:17-18). Der Text sagt nicht, warum fünf. Sie können gestorben sein, sie können sie weggeschickt haben. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] macht ihr keinen Vorwurf.
 
 Sie sieht, dass er ein **nāvīʾ** ist, ein Mann, der das Wort von **YHWH** trägt. Da stellt sie ihm die Frage, die ihre beiden Völker trennt: Wo soll man sich niederwerfen? Auf dem Berg hier, wie ihre Väter, oder in [[Yerushalayim|Yəřūshālayim]]? Er antwortet, dass die Stunde kommt, in der es weder hier noch dort sein wird, sondern „*in **řūaḥ** und in Wahrheit*“ (*Johannes* 4:23).
 

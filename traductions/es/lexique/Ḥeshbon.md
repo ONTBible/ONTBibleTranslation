@@ -20,7 +20,7 @@
 
 ## Una ciudad que cambia de manos
 
-La gente de [[Reʾuven|Řəʾūvén]] la reconstruye (*Números* 32:37). Después se la dan a gente de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] le recuerda al rey de [[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|YisřāʾÉl]] vive allí desde hace trescientos años (*Jueces* 11:26).
+La gente de [[Reʾuven|Řəʾūvén]] la reconstruye (*Números* 32:37). Después se la dan a gente de [[Lewi-fils-de-Yaʿaqov|Léwī]] (*Josué* 21:39). [[Yiftaḥ|Yiftāḥ]] le recuerda al [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|rey]] de [[ʿAmmon|ʿAmmōn]] que [[Yisraʾel|YisřāʾÉl]] vive allí desde hace trescientos años (*Jueces* 11:26).
 
 Luego vuelve a ser una ciudad de [[Moʾav|Mōʾāv]]. [[Yeshaʿyahu|YəshaʿYāhū]] la oye gritar (*Isaías* 15:4), y sus campos están marchitos (16:8).
 

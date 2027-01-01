@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿĂthāyāh* / עֲתָיָה）（亚˘撒¯雅¯°）。我们不知道这个名字是什么意思。圣经里再没有别人叫这个名字。
+（*ʿĂthāyāh* / עֲתָיָה）（亚˘撒¯雅¯°）。它的意思不清楚。有人提出“Yāh帮助”，但别的学者不下定论。Yāh是 **YHWH** 的简短形式。圣经里再没有别人叫这个名字。
 
 ## 重新立起的城，最早的居民之一
 
@@ -26,6 +26,8 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עֲתָיָה 条。
+- [Orr（主编），*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)，1915 年，见“Athaiah”条：“Yāh帮助”。
+- [Cheyne、Black（主编），*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Athaiah”条：“意思不清楚”。
 
 ## Source
 

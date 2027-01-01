@@ -23,7 +23,7 @@
 
 האחים: [[Maḥli-fils-de-Merari|מחלי]] ו־[[Mushi|מושי]].
 
-הילדים: [[Beno|בנו]], [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|זכור]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
+הילדים: [[Beno|בנו]], [[Shoham|שוהם]], [[Zakkur-fils-de-Yaʿaziyyahu|זכור]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
 
 ## מניין אנחנו יודעים
 

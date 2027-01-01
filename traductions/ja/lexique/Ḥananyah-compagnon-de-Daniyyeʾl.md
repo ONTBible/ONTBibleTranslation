@@ -26,7 +26,7 @@
 
 ## 彼の仲間たち
 
-王が夢を見て、[[Bāvèl]]（バーヴェㇽ゚）の知者をみな滅ぼそうとしたとき、[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、==仲間のḤănanyāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）に、このことを知らせます==。アラム語では*ḥavřōhī*です（*ダニエル書* 2:17）。そして、ほかの知者たちとともに滅びることのないように、*shəmayyāʾ*のʾĔlāhに思いやりを願ってくれと頼みます（2:18）。
+王が夢を見て、[[Bāvèl]]（バーヴェㇽ゚）の知者をみな滅ぼそうとしたとき、[[Daniyyeʾl|DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）は家に帰り、==仲間のḤănanYāh（ʿハ˘ナンヤー）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）に、このことを知らせます==。アラム語では*ḥavřōhī*です（*ダニエル書* 2:17）。そして、ほかの知者たちとともに滅びることのないように、*shəmayyāʾ*のʾĔlāhに思いやりを願ってくれと頼みます（2:18）。
 
 ## もし、そうでなくても
 
@@ -44,7 +44,7 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 
 ## あわせて読む
 
-同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子Ḥănanyāh（ʿハ˘ナンヤー）]]。[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）で、町が落ちる七年前に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）のくびきを砕きます。そして[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、ḤănanYāh（ʿハ˘ナンヤー）]]。*Gəvūřōth（ゲ˘ヴゥーローㇲ゚） ha-Nəvīʾīm*（ネ˘ヴィーイーㇺ）に出てきます。
+同じ**shém**（シェーㇺ）を持つほかの人：[[Ḥananyah-fils-de-ʿAzzur|ʿAzzūř（ʿアッズーㇽ）の息子ḤănanYāh（ʿハ˘ナンヤー）]]。[[Givʿōn]]（ギヴʿオーン）の**nāvīʾ**（ナーヴィーʾ）で、町が落ちる七年前に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）のくびきを砕きます。そして[[Ḥananyah-ʾish-de-Shappira|Shappīřāʾ（シャッピーラーʾ）のʾīsh（イーㇱ）、ḤănanYāh（ʿハ˘ナンヤー）]]。*Gəvūřōth（ゲ˘ヴゥーローㇲ゚） ha-Nəvīʾīm*（ネ˘ヴィーイーㇺ）に出てきます。
 
 彼の仲間：[[DāniyyÉʾl]]（ダーニッイェーʾㇽ゚）、[[Mishaʾel-compagnon-de-Daniyyeʾl|MīshāʾÉl]]（ミーシャーエーㇽ゚）、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĂzařYāh]]（ʿア˘ザㇽヤー）。彼とともに名を変えられ、[[Daniyyeʾl|Bélətshaʾttsař]]（ベーレ゚˘ㇳシャʾㇳツァㇽ）、Méshakh、[[ʿAzaryah-compagnon-de-Daniyyeʾl|ʿĀvèd Nəgō]]（ʿアーヴェㇳ゙・ネ˘ゴー）となります。王：[[Nevukhadnettsar|Nəvūkhadnètstsař]]（ネ˘ヴゥーッハㇳ゙ネッツァㇽ）。町：[[Bāvèl]]（バーヴェㇽ゚）。
 
@@ -56,7 +56,7 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 
 ほかに15人がこの名を持っています。
 
-- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanyāh（ʿハ˘ナンヤー）]]
+- [[Ḥananyah-de-Dammaseq|Dammèsèq（ダㇺメセʿㇰ）のḤănanYāh（ʿハ˘ナンヤー）]]
 - [[Ḥananyah-de-la-famille-de-Bevay|ḤănanYāh（ʿハ˘ナンヤー）、Bévay（ベーヴァィ）の一族の人]]
 - [[Ḥananyah-de-la-famille-de-Yirmeyah|ḤănanYāh（ʿハ˘ナンヤー）、YiřməYāh（イィㇽメ˘ヤー）の一族の人]]
 - [[Ḥananyah-chef-du-peuple-sous-Neḥemyah|ḤănanYāh（ʿハ˘ナンヤー）、NəḥèmYāh（ネ˘ʿヘㇺヤー）の時代の民の長]]
@@ -83,6 +83,6 @@ Shadřakh（シャㇳ゙ラッㇵ）の名で、彼は二人の仲間ととも�
 
 この名を持つ人は何人もいます。2608番は、その全員に共通の番号です。
 
-辞典がこの文字を付けているのは、この名がアラム語で一度だけ使われる*ダニエル書* 2:17で、それがこの人です。ヘブライ語での四回（*ダニエル書* 1:6、7、11、19）は、ʿAzzūřの息子Ḥănanyāhの番号、2608 aのもとに並べられています。
+辞典がこの文字を付けているのは、この名がアラム語で一度だけ使われる*ダニエル書* 2:17で、それがこの人です。ヘブライ語での四回（*ダニエル書* 1:6、7、11、19）は、ʿAzzūřの息子ḤănanYāhの番号、2608 aのもとに並べられています。
 
 Nature : personne

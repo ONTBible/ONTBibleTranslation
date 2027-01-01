@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+The oldest manuscript writes ==фанданꙑ== (*fandany*), “of Fandana”.
+
 *fahn-dah-nah* — the text does not say which syllable is stressed.
 
 - *n*: clearly sounded: say *ah*, then *n*.
@@ -20,7 +22,7 @@ No other book knows a country named Fandana. The translators of the book think o
 
 [[Paddan-ʾAram|Paddan ʾĂřām]] is in *Genesis*, and the family of [[ʾAvřāhām]] has close ties to it. [[Rivqah|Řivqāh]], the wife of [[Yitsḥāq]], comes from there (*Genesis* 25:20). That is where [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] will go to look for a wife, and he will serve there for twenty years (*Genesis* 28:2 and 31:41).
 
-The ONT nevertheless keeps *Fandana*, because that is what the manuscripts write.
+The ONT nevertheless keeps *Fandana*, because that is what the oldest manuscript writes: ѿ фанданꙑ сурьскꙑꙗ (*ot fandany surĭskyja*), “from Fandana the Syrian”. The Volokolamsk copy has фондалы (*fondaly*).
 
 ## A road that *Genesis* knows
 
@@ -34,6 +36,7 @@ So the book places its story ==on an ordinary road, in the middle of business==.
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, page 33 and page 55. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [*Apocalypse of Abraham*, translation by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapter 2, for the whole story. Kulik writes *Paddan Aram* directly.
 - [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page 37, note: Fandana is “*probably*” *Paddan ʾĂřām*.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for *Genesis* 25:20, 28:2, 31:41 and 37:25-28.

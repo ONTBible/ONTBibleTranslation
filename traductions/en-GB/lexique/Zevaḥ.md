@@ -21,7 +21,7 @@ Zèvaḥ is **mèlèkh** of [[Midyan|Midyān]], with [[Tsalmunnaʿ|Tsalmunnāʿ]
 
 [[Gidʿon|Gidʿōn]] has a question for them: “*Where are the men you killed at [[Tavor|Tāvōř]]?*” Zèvaḥ and [[Tsalmunnaʿ|Tsalmunnāʿ]] answer plainly: “*As you are, so were they: each one had the bearing of the sons of the **mèlèkh***” (*Judges* 8:18).
 
-==“*They were my brothers, the sons of my mother*”, says [[Gidʿon|Gidʿōn]].== If they had let them live, he would not kill them (*Judges* 8:19).
+==“*They were my brothers, the sons of* [[La-mere-de-Gidʿon|my mother]]”, says [[Gidʿon|Gidʿōn]].== If they had let them live, he would not kill them (*Judges* 8:19).
 
 ## To die by the hand of a man
 

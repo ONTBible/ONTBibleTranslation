@@ -21,7 +21,7 @@ Ein Wörterbuch ordnet diesen Namen unter *būs* (*būs* / בּוּס) ein, ==�
 
 [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] zieht vorüber, und die Yəvūsī bleiben. Die Söhne von [[Yehudah|Yəhūdāh]] können sie nicht vertreiben (*Josua* 15:63). Die von [[Binyamin|Binyāmin]] auch nicht (*Richter* 1:21). Beide Male fügt der Text hinzu: Sie wohnen dort „*bis zu diesem Tag*“.
 
-Eines Abends kommt ein Reisender vor ihre Mauern. Die Nacht bricht herein, sein Knecht will anhalten. Er selbst weigert sich: Es ist „*eine Stadt von Fremden*“ (*Richter* 19:12).
+Eines Abends kommt ein Reisender vor ihre Mauern. Die Nacht bricht herein, [[Le-serviteur-du-Lewi|sein Knecht]] will anhalten. Er selbst weigert sich: Es ist „*eine Stadt von Fremden*“ (*Richter* 19:12).
 
 Dann kommt [[Dawid|Dāwid]] und nimmt die Stadt ein. Ihre Bewohner hatten ihn verspottet: Selbst Blinde und Lahme würden genügen, um dich zurückzuschlagen (*2. Samuel* 5:6-7).
 

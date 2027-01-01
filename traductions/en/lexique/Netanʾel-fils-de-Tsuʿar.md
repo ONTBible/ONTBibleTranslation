@@ -33,7 +33,7 @@ House: [[Tsuʿar|Tsūʿāř]], the father.
 
 Ten other people bear it.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Qānāh in Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl of the second family of YədaʿYāh]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, leader under Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, son of Yishay]]

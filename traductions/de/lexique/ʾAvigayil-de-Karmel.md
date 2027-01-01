@@ -15,7 +15,7 @@
 
 ʾĂvīgayil ist die **ʾishshāh** (die Frau) von [[Naval|Nāvāl]], einem reichen Viehzüchter aus [[Karmel|Kařmèl]], im Land [[Yehudah|Yəhūdāh]]. Der Text nennt sie schön und von gutem Urteil. Ihr Mann dagegen ist hart.
 
-Ein Knecht kommt, um sie zu warnen. [[Naval|Nāvāl]] hat die Männer von [[Dawid|Dāwid]] beleidigt, die doch seine Herden beschützt hatten. Das Unglück kommt näher, und mit dem Herrn kann niemand reden.
+[[Le-serviteur-qui-avertit-ʾAvigayil|Ein Knecht]] kommt, um sie zu warnen. [[Naval|Nāvāl]] hat die Männer von [[Dawid|Dāwid]] beleidigt, die doch seine Herden beschützt hatten. Das Unglück kommt näher, und mit dem Herrn kann niemand reden.
 
 Sie verliert keine Zeit. Sie lässt zweihundert Brote auf Esel laden, zwei Schläuche Wein, fünf zubereitete Schafe, geröstetes Korn, hundert Rosinenkuchen und zweihundert Feigenkuchen. [[Naval|Nāvāl]] sagt sie nichts (*1. Samuel* 25:18-19).
 
@@ -35,7 +35,7 @@ Da schickt [[Dawid|Dāwid]] Männer und lässt sie bitten, seine **ʾishshāh** 
 
 ## Mit Dāwid
 
-Sie teilt sein Leben als Flüchtling in [[Gat|Gath]], bei den [[Pelishtim|Pəlishtīm]], mit [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], seiner anderen **ʾishshāh**. In [[Tsiqlag|Tsīqəlag]] verschleppen Plünderer aus [[ʿAmaleq|ʿĂmāléq]] die beiden Frauen. [[Dawid|Dāwid]] verfolgt sie und befreit die beiden (*1. Samuel* 30:5-18).
+Sie teilt sein Leben als Flüchtling in [[Gat|Gath]], bei den [[Pelishtim|Pəlishtīm]], mit [[ʾAḥinoʿam-de-Yizreʿeʾl|ʾĂḥīnoʿam]], seiner anderen **ʾishshāh**. In [[Tsiqlag]] verschleppen Plünderer aus [[ʿAmaleq|ʿĂmāléq]] die beiden Frauen. [[Dawid|Dāwid]] verfolgt sie und befreit die beiden (*1. Samuel* 30:5-18).
 
 Danach zieht sie mit ihm nach [[Ḥevron|Ḥèvřōn]] hinauf, wo er **mèlèkh** wird, König. Dort bringt sie einen Sohn zur Welt, den zweiten von [[Dawid|Dāwid]]. Er heißt [[Kilʾav|Kilʾāv]] in *2. Samuel* 3:3 und DāniyyÉʾl in *1. Chronik* 3:1.
 

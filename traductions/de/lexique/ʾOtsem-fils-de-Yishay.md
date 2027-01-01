@@ -16,7 +16,7 @@
 
 „*ʾOtsèm, der sechste; [[Dawid|Dāwid]], der siebte*“ (*1. Chronik* 2:15). ʾOtsèm ist der Bruder, der in der Liste vor [[Dawid|Dāwid]] steht.
 
-Ein anderes Buch zählt anders. Dort hat [[Yishai|Yishay]] acht Söhne, und [[Dawid|Dāwid]] ist der letzte (*1. Samuel* 17:12-14). Es hätte also einen Bruder mehr gegeben, zwischen ʾOtsèm und ihm oder anderswo in der Liste. Die beiden Bücher erklären sich in diesem Punkt nicht.
+Ein anderes Buch zählt anders. Dort hat [[Yishai|Yishay]] acht Söhne, und [[Dawid|Dāwid]] ist der letzte (*1. Samuel* 17:12-14). Es hätte also [[Le-fils-de-Yishay-absent-de-la-liste|einen Bruder mehr]] gegeben, zwischen ʾOtsèm und ihm oder anderswo in der Liste. Die beiden Bücher erklären sich in diesem Punkt nicht.
 
 ## Siehe auch
 

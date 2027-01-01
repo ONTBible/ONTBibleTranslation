@@ -25,7 +25,7 @@ Sie fangen an zu rufen: „*Groß ist die Artemis der [[Efesos|Efesioi]]!*“ Di
 
 ## Der Mann, der die Menge beruhigt
 
-Der Stadtschreiber ergreift das Wort. Jeder weiß doch, sagt er, dass [[Efesos]] den Tempel der großen Artemis hütet „*und das, was vom Himmel gefallen ist*“ (*Apostelgeschichte* 19:35). Gemeint war wohl ihr Bild, von dem man glaubte, es sei von oben gekommen.
+[[Le-secretaire-d-Efesos|Der Stadtschreiber]] ergreift das Wort. Jeder weiß doch, sagt er, dass [[Efesos]] den Tempel der großen Artemis hütet „*und das, was vom Himmel gefallen ist*“ (*Apostelgeschichte* 19:35). Gemeint war wohl ihr Bild, von dem man glaubte, es sei von oben gekommen.
 
 Dann verteidigt er die Gefährten von [[Shaʾul-de-Tarsos|Shāʾūl]]: Sie haben weder einen Tempel geplündert „*noch unsere Göttin beleidigt*“ (*Apostelgeschichte* 19:37). Und er schickt die Menge nach Hause.
 

@@ -26,7 +26,7 @@ Y formula una ==espera==. No profetiza; llama a su hijo con el nombre de lo que 
 
 El texto da dos listas de descendencia antes del **mabbūl**, la de [[Qayin]] y la de [[Shet|Shéth]]. En cada una, después del propio [[Qayin]], ==un solo hombre toma la palabra, y se llama Lèmèkh==. Son ==dos palabras opuestas==.
 
-El de la línea de [[Qayin]] canta: «*maté a un **ʾīsh** por mi herida*» (*Génesis* 4:23) — se atribuye una protección que no se le ha dado y la multiplica por once. El de la línea de [[Shet|Shéth]] espera ser **nāḥam**, y pone esa espera en el nombre de un hijo. El mismo **shém**, dos maneras de estar en un mundo que resiste.
+El de la línea de [[Qayin]] canta: «*maté a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida*» (*Génesis* 4:23) — se atribuye una protección que no se le ha dado y la multiplica por once. El de la línea de [[Shet|Shéth]] espera ser **nāḥam**, y pone esa espera en el nombre de un hijo. El mismo **shém**, dos maneras de estar en un mundo que resiste.
 
 Los números también se responden. El primero se promete una venganza ==siete veces== y ==setenta y siete veces== (*Génesis* 4:24). El segundo vive ==setecientos setenta y siete años== (*Génesis* 5:31). El texto da las cifras y no saca nada de ellas.
 

@@ -55,6 +55,10 @@ This is where the ONT found its name for the book of Acts: *Gəvūřōth ha-Nəv
 
 **gibbōř**, the man who prevails. **gāvař**, the verb. **ʿétsāh**, the purpose that goes with it. **ḥokhmāh**, which the wise man prefers to it.
 
+## The plural
+
+In the plural: **gəvūřōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 61 times, 17 of them in the *Psalms*.

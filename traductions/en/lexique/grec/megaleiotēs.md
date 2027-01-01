@@ -9,7 +9,7 @@
 
 ## What the word says
 
-[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], a silversmith in [[Efesos]], stirs up the men of his trade. If [[Shaʾul-de-Tarsos|Shāʾūl]] goes on, he says, the great goddess [[Artemis|Artémis]] is in danger of being stripped “*of her* megaleiotētos, *she whom all* [[Asia]] *and the inhabited world revere*” (*Acts of the Apostles* 19:27). (*megaleiotēs* / μεγαλειότης) is the greatness that inspires awe, majesty. It was made into a title, and the Greeks used it to name the majesty of the Roman people.
+[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], a silversmith in [[Efesos]], stirs up the men of his trade. If [[Shaʾul-de-Tarsos|Shāʾūl]] goes on, he says, the great goddess [[Artemis|Artemis]] is in danger of being stripped “*of her* megaleiotētos, *she whom all* [[Asia]] *and the inhabited world revere*” (*Acts of the Apostles* 19:27). (*megaleiotēs* / μεγαλειότης) is the greatness that inspires awe, majesty. It was made into a title, and the Greeks used it to name the majesty of the Roman people.
 
 These texts use it only three times, for three different bearers. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has just healed a child, “*and all were struck by the* megaleiotēti *of* **ʾĔlohīm**” (*Luke* 9:43).
 

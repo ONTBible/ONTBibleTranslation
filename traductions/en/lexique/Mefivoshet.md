@@ -19,7 +19,7 @@ Everywhere the same move: ==where the name carried *baʿal*, the text of *Shəm�
 
 ## What the corpus does with it
 
-He is five years old when the news comes from [[Yizreʿeʾl|YizřəʿÈʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Yehonatan|Yəhōnāthān]] are dead. His nurse picks him up and flees. In her haste, he falls, and it leaves him lame (*2 Samuel* 4:4). The verb is *pāsaḥ* (פָּסַח), to limp, which has the same letters as *pèsaḥ*. The text places these three lines in the middle of another story, like a parenthesis: the last heir of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] will no longer walk.
+He is five years old when the news comes from [[Yizreʿeʾl|YizřəʿÈʾl]]: [[Shaʾul-fils-de-Qish|Shāʾūl]] and [[Yehonatan|Yəhōnāthān]] are dead. [[La-nourrice-de-Mefivoshet|His nurse]] picks him up and flees. In her haste, he falls, and it leaves him lame (*2 Samuel* 4:4). The verb is *pāsaḥ* (פָּסַח), to limp, which has the same letters as *pèsaḥ*. The text places these three lines in the middle of another story, like a parenthesis: the heir of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]] is a lame child.
 
 Years later, [[Dāwid]] asks: “*Is there still anyone left of the house of [[Shaʾul-fils-de-Qish|Shāʾūl]], so that I may do **ḥèsèd** with him, because of [[Yehonatan|Yəhōnāthān]]?*” (*2 Samuel* 9:1). It is the answer to what [[Yehonatan|Yəhōnāthān]] had asked of him: ==not to cut off his **ḥèsèd** from his house== (*1 Samuel* 20:15).
 

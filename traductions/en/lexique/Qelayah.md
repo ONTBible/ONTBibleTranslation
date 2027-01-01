@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Qélāyāh* / קֵלָיָה). We do not know what this name means.
+(*Qélāyāh* / קֵלָיָה). We do not know what this name means. It has been compared with *QōlāYāh*, “voice of Yāh”, but nothing proves it. Yāh is a short form of **YHWH**.
 
 ## The man with two names
 
@@ -21,6 +21,7 @@ A [[Qelitaʾ|Qəlītāʾ]] later explains [[Mosheh|Moshèh]]'s instructions to t
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it twice.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under קֵלָיָה.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Kelaiah”, for this comparison.
 
 ## Source
 

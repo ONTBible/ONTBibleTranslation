@@ -27,7 +27,7 @@ Luego [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] compara. Shimʿōn no le dio agua para 
 
 ## Otro Shimʿōn, otro perfume
 
-*Marcos* cuenta una comida en casa de [[Shimʿon-le-lepreux|Shimʿōn el leproso]], donde una mujer derrama también perfume (*Marcos* 14:3). Pero allí lo derrama sobre la cabeza, y la discusión es sobre el precio del perfume (*Marcos* 14:4-5). Algunos ven en ellos dos relatos de una misma escena. El texto no lo dice.
+*Marcos* cuenta una comida en casa de [[Shimʿon-le-lepreux|Shimʿōn el leproso]], donde [[La-femme-au-nard-de-Beit-ʿAnyah|una mujer]] derrama también perfume (*Marcos* 14:3). Pero allí lo derrama sobre la cabeza, y la discusión es sobre el precio del perfume (*Marcos* 14:4-5). Algunos ven en ellos dos relatos de una misma escena. El texto no lo dice.
 
 ## En griego
 

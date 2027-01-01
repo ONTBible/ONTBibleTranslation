@@ -16,7 +16,7 @@ Im Griechischen hat es zwei Seiten. Man kann sich selbst in Gefahr bringen, etwa
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] schreibt: „*Warum* kinduneuomen *auch wir zu jeder Stunde?*“ (*1. Korinther* 15:30). Hier hört man eher das Risiko, das einer auf sich nimmt: Wenn die Toten nicht aufstehen, wozu sich ihm aussetzen?
 
-In [[Efesos]] fällt das Wort zweimal in der Öffentlichkeit. Der Silberschmied [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fürchtet um sein Handwerk und um den Tempel von [[Artemis|Artémis]] (*Apostelgeschichte* 19:27). Dann beruhigt der Stadtschreiber die Menge: „kinduneuomen, *des Aufruhrs angeklagt zu werden*“ (*Apostelgeschichte* 19:40).
+In [[Efesos]] fällt das Wort zweimal in der Öffentlichkeit. Der Silberschmied [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fürchtet um sein Handwerk und um den Tempel von [[Artemis|Artemis]] (*Apostelgeschichte* 19:27). Dann beruhigt der Stadtschreiber die Menge: „kinduneuomen, *des Aufruhrs angeklagt zu werden*“ (*Apostelgeschichte* 19:40).
 
 ## Woher wir das wissen
 

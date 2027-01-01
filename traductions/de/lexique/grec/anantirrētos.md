@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-Die Menge von [[Efesos]] schreit seit zwei Stunden. Der Stadtschreiber beruhigt sie mit einem einfachen Beweisgrund. Jeder weiß, dass die Stadt den Tempel der [[Artemis|Artémis]] hütet: „*Da diese Dinge* anantirrēta *sind, müsst ihr ruhig bleiben*“ (*Apostelgeschichte* 19:36).
+Die Menge von [[Efesos]] schreit seit zwei Stunden. Der Stadtschreiber beruhigt sie mit einem einfachen Beweisgrund. Jeder weiß, dass die Stadt den Tempel der [[Artemis|Artemis]] hütet: „*Da diese Dinge* anantirrēta *sind, müsst ihr ruhig bleiben*“ (*Apostelgeschichte* 19:36).
 
 (*anantirrētos* / ἀναντίρρητος) lässt sich leicht zerlegen: *an-*, „ohne“, *anti*, „gegen“, *rhētos*, „gesagt“. Es ist das, wogegen ==nichts zu sagen ist==. Das Wort beweist nicht, dass die Sache wahr ist. Es stellt fest, dass hier niemand sie bestreitet. Darauf stützt sich der geschickte Schreiber, um alle nach Hause zu schicken.
 

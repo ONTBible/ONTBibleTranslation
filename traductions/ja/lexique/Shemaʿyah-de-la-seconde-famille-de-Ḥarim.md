@@ -15,7 +15,7 @@
 
 ## 二つのḤāřim（ʿハーリㇺ）の一族
 
-[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た家族のうち、二つがḤāřim（ʿハーリㇺ）という名です。[[Ḥarim-kohen-du-troisieme-tour|一つ]]は、聖所で仕える**kohănīm**（コハ˘ニーㇺ）の家族です（*エズラ記* 2:39）。もう一つは、それ以外の民の家族です（*エズラ記* 2:32）。どちらにも、よその国の女と結婚したShəmaʿyāh（シェ˘マʿァヤー）がいます。先に名が挙がるのは、**kohănīm**（コハ˘ニーㇺ）の家族の[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]]（シェ˘マʿァヤー）です（*エズラ記* 10:21）。この項目の人は、その十節後に出てきます。二つ目の家族の四番目で、[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh]]（マㇽ゚キッヤー）と[[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]]（シㇺʿオーン）のあいだです（*エズラ記* 10:31）。
+[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た家族のうち、二つがḤāřim（ʿハーリㇺ）という名です。[[Ḥarim-kohen-du-troisieme-tour|一つ]]は、聖所で仕える**kohănīm**（コハ˘ニーㇺ）の家族です（*エズラ記* 2:39）。もう一つは、それ以外の民の家族です（*エズラ記* 2:32）。どちらにも、よその国の女と結婚したShəmaʿYāh（シェ˘マʿァヤー）がいます。先に名が挙がるのは、**kohănīm**（コハ˘ニーㇺ）の家族の[[Shemaʿyah-kohen-de-la-famille-de-Ḥarim|ShəmaʿYāh]]（シェ˘マʿァヤー）です（*エズラ記* 10:21）。この項目の人は、その十節後に出てきます。二つ目の家族の四番目で、[[Malkiyyah-mari-d-une-etrangere-chez-Ḥarim|MalkiYYāh]]（マㇽ゚キッヤー）と[[Shimʿon-de-la-famille-de-Ḥarim|Shimʿōn]]（シㇺʿオーン）のあいだです（*エズラ記* 10:31）。
 
 ## 同じ名の人
 

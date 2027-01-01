@@ -23,7 +23,7 @@
 
 האחים: [[Bunah|בונה]], [[ʾOren|ארן]], [[ʾOtsem-fils-de-Yeraḥmeʾel|אצם]], [[ʾAḥiyyah-fils-de-Yeraḥmeʾel|אחיה]] ו־[[ʾOnam-fils-de-Yeraḥmeʾel|אונם]].
 
-הילדים: [[Maʿats]], [[Yamin-fils-de-Ram|ימין]] ו־[[ʿEqer|עקר]].
+הילדים: [[Maʿats|מעץ]], [[Yamin-fils-de-Ram|ימין]] ו־[[ʿEqer|עקר]].
 
 ## אותו השם
 

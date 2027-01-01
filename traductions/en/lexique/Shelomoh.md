@@ -12,7 +12,7 @@
 
 (*Shəlomoh* / שְׁלֹמֹה) — built on the root ש־ל־ם, that of **shālōm**: what is whole, what lacks nothing. The corpus itself reads the name this way. Before the birth, **YHWH** says to [[Dāwid]] that his son will be an **ʾīsh** of rest, ==for Shəlomoh will be his name, and I will give **shālōm** and quiet to [[Yisraʾel|YisřāʾÉl]] in his days== (*1 Chronicles* 22:9).
 
-Another reading has been proposed, from the verb of the same root, *shillém* — ==to restore, to make up for==. The child is born after the death of the first son of [[Bat-Shevaʿ|Bath-Shèvaʿ]], and his name would say ==what makes up for== that loss. The story of the birth does not say so.
+Another reading has been proposed, from the verb of the same root, *shillém* — ==to restore, to make up for==. The child is born after the death of the [[Le-premier-fils-de-Bat-Shevaʿ|first son]] of [[Bat-Shevaʿ|Bath-Shèvaʿ]], and his name would say ==what makes up for== that loss. The story of the birth does not say so.
 
 ## Two names, and who gives them
 
@@ -26,7 +26,7 @@ Then the shortest sentence: ==and **YHWH** loved him==. **YHWH** sends [[Natan-l
 
 He is young, and he is king. At [[Givʿōn]], at night, **YHWH** speaks to him in a dream: “*Ask what I should give you*” (*1 Kings* 3:5). He asks neither for years, nor for riches, nor for the death of his enemies. He asks for ==a **lév** that listens== — *lév shoméaʿ* —, to judge the people and ==to tell **tōv** from **řaʿ**== (3:9). The verb is *lə-hāvīn*, that of **bīnāh**: to separate between.
 
-Two women come before him with a living child and a dead child. Each one says: the living one is mine. He asks for a sword and orders the child to be cut in two. One of them cries out, because ==her insides burn for her son==: give him to her, but do not kill him (3:26).
+Two women come before him with [[L-enfant-vivant-que-deux-femmes-reclament|a living child]] and [[L-enfant-mort-dans-la-nuit|a dead child]]. Each one says: the living one is mine. He asks for a sword and orders the child to be cut in two. One of them cries out, because ==her insides burn for her son==: give him to her, but do not kill him (3:26).
 
 All [[Yisraʾel|YisřāʾÉl]] hears of it, and sees ==that the **ḥokhmāh** of **ʾĔlohīm** is in him to do **mishpāt**== (3:28). Here **ḥokhmāh** is not knowledge: it is ==what brings a judgment to its right end==.
 

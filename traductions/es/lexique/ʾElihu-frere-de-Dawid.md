@@ -14,7 +14,7 @@
 
 ## Un hermano que no se encuentra en otra parte
 
-El jefe de la tribu de [[Yehudah|Yəhūdāh]] se llama ʾĔlīhū. Es «*uno de los hermanos de [[Dawid|Dāwid]]*» (*1 Crónicas* 27:18). Ahora bien, el mismo libro da los nombres de los hijos de [[Yishai|Yishay]], el padre de [[Dawid|Dāwid]], y no hay ningún ʾĔlīhū (*1 Crónicas* 2:13-15). El mayor se llama [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Los dos nombres se parecen, y quizá sea él. Pero *1 Samuel* 16:10-11 cuenta ocho hijos, y la lista solo nombra a siete. ʾĔlīhū es quizá el octavo. El texto no decide.
+El jefe de la tribu de [[Yehudah|Yəhūdāh]] se llama ʾĔlīhū. Es «*uno de los hermanos de [[Dawid|Dāwid]]*» (*1 Crónicas* 27:18). Ahora bien, el mismo libro da los nombres de los hijos de [[Yishai|Yishay]], el padre de [[Dawid|Dāwid]], y no hay ningún ʾĔlīhū (*1 Crónicas* 2:13-15). El mayor se llama [[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]. Los dos nombres se parecen, y quizá sea él. Pero *1 Samuel* 16:10-11 cuenta ocho hijos, y la lista solo nombra a siete. ʾĔlīhū es quizá [[Le-fils-de-Yishay-absent-de-la-liste|el octavo]]. El texto no decide.
 
 ## Ver también
 

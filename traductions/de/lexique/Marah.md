@@ -39,7 +39,7 @@ Der folgende Vers führt sie nach [[ʾElim|ʾÉlim]], ==zwölf Quellen und siebz
 
 ## Ein Name, den eine Frau sich geben wird
 
-Viel später kommt eine Witwe nach [[Beit-Leḥem|Béth Lèḥèm]] zurück und sagt zu den Frauen: „*Nennt mich nicht mehr [[Naʿomi|Noʿŏmī]]; nennt mich [[Naʿomi|Māřāʾ]], denn Shadday hat mich sehr bitter gemacht*“ (*Rut* 1:20). Es ist [[Naʿomi|Noʿŏmī]]. Das Wort ist dasselbe, anders geschrieben — mit einem Alef. ==Was Māřāh am dritten Tag für ein Volk war, das sagt sie bei der Rückkehr von sich selbst.==
+Viel später kommt eine Witwe nach [[Beit-Leḥem|Béth Lèḥèm]] zurück und sagt zu den Frauen: „*Nennt mich nicht mehr [[Naʿomi|Noʿŏmī]]; nennt mich [[Naʿomi|Māřāʾ]], denn* **Shadday** *hat mich sehr bitter gemacht*“ (*Rut* 1:20). Es ist [[Naʿomi|Noʿŏmī]]. Das Wort ist dasselbe, anders geschrieben — mit einem Alef. ==Was Māřāh am dritten Tag für ein Volk war, das sagt sie bei der Rückkehr von sich selbst.==
 
 ## Siehe auch
 

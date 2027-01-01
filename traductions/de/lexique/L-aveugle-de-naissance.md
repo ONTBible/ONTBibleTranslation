@@ -14,7 +14,7 @@ Da bringt man ihn zu den *Farisaioi*, einer Gruppe, die die *tōřāh* in allen 
 
 ## Seine Eltern haben Angst
 
-Man lässt seine Eltern kommen. Sie sagen, dass er ihr Sohn ist und dass er blind geboren wurde. Für alles andere: „*Fragt ihn, er ist alt genug*“ (*Johannes* 9:21). Sie schützen sich. Wer sagen würde, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist, würde aus der Synagoge ausgeschlossen (*Johannes* 9:22).
+Man lässt seine Eltern kommen, [[Le-pere-de-l-aveugle-de-naissance|seinen Vater]] und [[La-mere-de-l-aveugle-de-naissance|seine Mutter]]. Sie sagen, dass er ihr Sohn ist und dass er blind geboren wurde. Für alles andere: „*Fragt ihn, er ist alt genug*“ (*Johannes* 9:21). Sie schützen sich. Wer sagen würde, dass [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] der Gesalbte ist, würde aus der Synagoge ausgeschlossen (*Johannes* 9:22).
 
 ## „Nur eines weiß ich“
 

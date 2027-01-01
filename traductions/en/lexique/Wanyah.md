@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Wanyāh* / וַנְיָה): we do not know what this name means.
+(*Wanyāh* / וַנְיָה): we do not know what this name means. The Greek manuscripts each write it in their own way, and the text is perhaps not certain.
 
 ## A rare first letter
 

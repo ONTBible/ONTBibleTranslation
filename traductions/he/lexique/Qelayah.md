@@ -9,7 +9,7 @@
 
 ## **Shém** — השם
 
-השם (*Qélāyāh* / קֵלָיָה): לא ידוע מה פירושו.
+השם (*Qélāyāh* / קֵלָיָה): לא ידוע מה פירושו. מקרבים אותו אל *קוֹלָיָה*, "קול יה", אבל שום דבר לא מוכיח זאת. יה היא צורה קצרה של **YHWH**.
 
 ## האיש בעל שני השמות
 
@@ -21,6 +21,7 @@
 
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעמיים.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך קֵלָיָה.
+- [צ'יין ובלק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, הערך "Kelaiah", להקבלה הזאת.
 
 ## Source
 

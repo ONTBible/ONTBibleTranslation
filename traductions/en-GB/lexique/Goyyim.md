@@ -20,13 +20,13 @@ King of which peoples? ==We do not know.== There are several ideas:
 
 The name appears twice, at the beginning and in the middle of the same war (*Genesis* 14:1 and 14:9). Four kings come down against five. Three come from countries that the text calls by their name. The fourth reigns over “peoples”.
 
-We find the expression again much later: *Joshua* 12:23 counts, among the defeated kings, a “*king of gōyim, at Gilgāl*”. Is it the same meaning? There too, the text does not explain it.
+We find the expression again much later: *Joshua* 12:23 counts, among the defeated kings, a “[[Le-roi-des-Goyim-de-Gilgal|king]] *of gōyim, at Gilgāl*”. Is it the same meaning? There too, the text does not explain it.
 
 ## See also
 
 The four kings: [[ʾAmrafel|ʾAmřāfèl]], [[ʾAryokh|ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]] and [[Tidʿal|Tidʿāl]].
 
-The five who rebelled: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], and the king of [[Belaʿ|Bèlaʿ]].
+The five who rebelled: [[Beraʿ|Bèřaʿ]], [[Birshaʿ|Biřshaʿ]], [[Shinʾav|Shinʾāv]], [[Shemʾever|Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Belaʿ|Bèlaʿ]].
 
 ## How we know this
 

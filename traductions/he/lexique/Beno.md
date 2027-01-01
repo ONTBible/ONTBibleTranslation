@@ -18,7 +18,7 @@
 
 הבית: האב [[Yaʿaziyyahu|יעזיהו]].
 
-האחים: [[Shoham]], [[Zakkur-fils-de-Yaʿaziyyahu|זכור]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
+האחים: [[Shoham|שוהם]], [[Zakkur-fils-de-Yaʿaziyyahu|זכור]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
 
 ## מניין אנחנו יודעים
 

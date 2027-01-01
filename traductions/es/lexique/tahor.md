@@ -39,6 +39,10 @@ En el relato, la distinción es más vieja que el Sinaí. Antes de las aguas, [[
 
 Los **kohănīm** tienen el encargo de «*separar entre… el tāméʾ y el tāhōř*», y de enseñárselo al pueblo (Levítico 10:10-11). [[Yeḥezqeʾl|YəḥèzqÉʾl]] lo repite mucho más tarde (Ezequiel 44:23). Separar dos cosas que se tocan es el gesto mismo de la **bīnāh**.
 
+## El plural
+
+En plural: **təhōřīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El adjetivo *tāhōř* aparece allí 93 veces, y *tāméʾ* 88 veces. «El oro *tāhōř*» aparece 27 veces.

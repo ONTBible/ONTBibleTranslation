@@ -13,9 +13,9 @@
 
 ## Die Hand mit dem roten Faden
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] erwartet Zwillinge. Der Vater ist [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], ihr Schwiegervater. Während der Geburt streckt einer der beiden eine Hand heraus. Die Hebamme bindet einen roten Faden darum: „*Dieser ist als Erster herausgekommen*“ (*Genesis* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] erwartet Zwillinge. Der Vater ist [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], ihr Schwiegervater. Während der Geburt streckt einer der beiden eine Hand heraus. [[L-accoucheuse-de-Tamar|Die Hebamme]] bindet einen roten Faden darum: „*Dieser ist als Erster herausgekommen*“ (*Genesis* 38:28).
 
-Aber das Kind zieht seine Hand zurück, und sein Bruder kommt heraus. Die Hebamme ruft: „*Was für eine Bresche hast du dir gebrochen!*“ (*Genesis* 38:29). ==Man nennt ihn also Pèřèts, Bresche.== Das Kind mit dem roten Faden kommt danach, und man nennt es [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
+Aber das Kind zieht seine Hand zurück, und sein Bruder kommt heraus. Die Hebamme ruft, oder vielleicht [[Tamar-belle-fille-de-Yehudah|Tāmāř]], denn das Hebräische sagt nur „sie“: „*Was für eine Bresche hast du dir gebrochen!*“ (*Genesis* 38:29). ==Man nennt ihn also Pèřèts, Bresche.== Das Kind mit dem roten Faden kommt danach, und man nennt es [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 
 Schon einmal war in der Familie eine Zwillingsgeburt umkämpft gewesen: [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], der Vater von [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], war mit der Ferse seines Bruders in der Hand geboren worden.
 

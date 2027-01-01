@@ -4,7 +4,7 @@
 
 Er ist Zenturio: Er befehligt etwa hundert Soldaten. Er lebt in [[Kefar-Naḥum|Kəfař-Naḥūm]], am Ufer des Sees von [[Galil|Gālīl]]. Er ist nicht aus [[Yisraʾel|YisřāʾÉl]], aber er hat die Synagoge der Stadt bauen lassen (*Lukas* 7:5). Keine der beiden Erzählungen sagt seinen Namen.
 
-Bei ihm zu Hause liegt jemand und wird sterben. *Lukas* 7:2 sagt, dass es ein Knecht ist und dass der Zenturio an ihm hängt. *Matthäus* 8:6 gebraucht ein griechisches Wort, *pais*, das „Kind“ oder „Knecht“ bedeutet. Er ist gelähmt und leidet sehr.
+Bei ihm zu Hause liegt [[Le-serviteur-du-centurion-de-Kefar-Naḥum|jemand]] und wird sterben. *Lukas* 7:2 sagt, dass es ein Knecht ist und dass der Zenturio an ihm hängt. *Matthäus* 8:6 gebraucht ein griechisches Wort, *pais*, das „Kind“ oder „Knecht“ bedeutet. Er ist gelähmt und leidet sehr.
 
 ## Zwei Arten zu erzählen
 

@@ -21,7 +21,7 @@ Während seiner ganzen Herrschaft unterdrückt [[Ḥazaʾel|ḤăzāʾÉl]], der
 
 ## Ein Retter ohne Namen
 
-Mitten in diesem Unglück fleht Yəhōʾāḥāz zu **YHWH**, und **YHWH** hört ihn, „*denn er sah die Unterdrückung von [[Yisraʾel|YisřāʾÉl]]*“ (*2. Könige* 13:4). Er gibt dem Land einen Retter. Die Leute können wieder in ihren Zelten wohnen wie zuvor.
+Mitten in diesem Unglück fleht Yəhōʾāḥāz zu **YHWH**, und **YHWH** hört ihn, „*denn er sah die Unterdrückung von [[Yisraʾel|YisřāʾÉl]]*“ (*2. Könige* 13:4). Er gibt dem Land [[Le-sauveur-donne-a-Yisraʾel|einen Retter]]. Die Leute können wieder in ihren Zelten wohnen wie zuvor.
 
 Wer ist dieser Retter? Der Vers nennt ihn nicht. Er fügt hinzu, dass sich deshalb am Verhalten des Volkes nichts ändert. Ein heiliger Pfahl, eine [[ʾAsherah|ʾĂshéřāh]], bleibt in [[Shomron|Shoməřōn]] stehen (*2. Könige* 13:6).
 

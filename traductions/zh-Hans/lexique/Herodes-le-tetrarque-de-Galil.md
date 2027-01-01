@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（[[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯） / Ἡρώδης）。这是希腊名字。从里面可以认出 *hērōs*，英雄。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）出生时在位的那个 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯），早已叫这个名字。
+（*Hērōdēs* / Ἡρώδης）（亥¯喽¯代¯斯）。这是希腊名字。从里面可以认出 *hērōs*，英雄。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）出生时在位的那个 [[Herodes-melekh-quand-naît-Yeshuaʿ|Hērōdēs]]（亥¯喽¯代¯斯），早已叫这个名字。
 
 ## 监狱里的人
 
@@ -24,7 +24,7 @@ Hērōdēs（亥¯喽¯代¯斯）治理 [[Galil|Gālīl]]（加¯利¯勒），
 
 Hērōdēs（亥¯喽¯代¯斯）过生日，请 [[Galil|Gālīl]]（加¯利¯勒）的大人物吃饭。[[Herodias|Hērōdias]]（亥¯喽¯迪娅斯）的女儿跳舞。他看得入迷，起誓说，她要什么就给什么，“*哪怕是我王国的一半*”（*马可福音* 6:23）。
 
-女孩去问母亲，又急忙回来。她要 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的头，马上就要，放在盘子里。Hērōdēs（亥¯喽¯代¯斯）非常难过。==可是他起了誓，客人都听见了。== 他派一个卫兵去，[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）就在监狱里被砍了头。
+女孩去问母亲，又急忙回来。她要 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的头，马上就要，放在盘子里。Hērōdēs（亥¯喽¯代¯斯）非常难过。==可是他起了誓，客人都听见了。== 他派[[Le-garde-qui-decapite-Yoḥanan|一个卫兵]]去，[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）就在监狱里被砍了头。
 
 ## 据说死人回来了
 

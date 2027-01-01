@@ -45,6 +45,10 @@ Das fünfte Buch beginnt mit „*das sind die **dəvāřīm***“, *Deuteronomiu
 
 In vielen deutschen Bibeln heißt es „5. Mose“, in anderen „Deuteronomium“, und dieser Name hat eine eigene Geschichte. Das Buch verlangt vom König, sich „*eine Abschrift dieser tōřāh*“ schreiben zu lassen, *Deuteronomium* 17:18. Die griechische Bibel hat „Abschrift“ mit *deuteronomion* übersetzt, „zweites Gesetz“. Daraus wurde der Titel. Das Hebräische sprach nur von einem Doppel.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **dəvāřīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort mehr als 1.400 Mal. Die hier genannten Verse wurden dort einzeln nachgelesen.

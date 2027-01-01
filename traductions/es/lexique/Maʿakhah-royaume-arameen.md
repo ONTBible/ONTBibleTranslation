@@ -16,7 +16,7 @@
 
 Es un pequeño reino de [[ʾAram|ʾĂřām]], al pie del [[Ḥermon|Ḥèřmōn]], al oriente del [[Yarden|Yařdén]]. No se conocen sus fronteras exactas.
 
-[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** de [[ʿAmmon|ʿAmmōn]], ha humillado a los enviados de [[Dawid|Dāwid]]. Sabe que viene la guerra, y paga soldados. Los otros reinos envían muchos más. ==El **mèlèkh** de Maʿăkhāh viene con mil hombres== (*2 Samuel* 10:6). Forman en el campo, mientras los de [[ʿAmmon|ʿAmmōn]] guardan la puerta de la ciudad (*2 Samuel* 10:8). [[Yoʾav|Yōʾāv]] se encuentra atrapado entre los dos. Ataca primero a los de [[ʾAram|ʾĂřām]], y ellos huyen (*2 Samuel* 10:13).
+[[Ḥanun-fils-de-Naḥash|Ḥānūn]], **mèlèkh** de [[ʿAmmon|ʿAmmōn]], ha humillado a los enviados de [[Dawid|Dāwid]]. Sabe que viene la guerra, y paga soldados. Los otros reinos envían muchos más. ==El **mèlèkh** [[Le-roi-de-Maʿakhah|de Maʿăkhāh]] viene con mil hombres== (*2 Samuel* 10:6). Forman en el campo, mientras los de [[ʿAmmon|ʿAmmōn]] guardan la puerta de la ciudad (*2 Samuel* 10:8). [[Yoʾav|Yōʾāv]] se encuentra atrapado entre los dos. Ataca primero a los de [[ʾAram|ʾĂřām]], y ellos huyen (*2 Samuel* 10:13).
 
 ## Un reino que quedó en medio
 

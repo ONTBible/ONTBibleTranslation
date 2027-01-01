@@ -16,7 +16,7 @@
 
 Puřāh is [[Gidʿon|Gidʿōn]]'s young servant. The camp of [[Midyan|Midyān]] fills the valley. [[Gidʿon|Gidʿōn]] has only three hundred men, and he must attack.
 
-**YHWH** says to him: “*If you are afraid to go down, go down with Puřāh, your servant*” (*Judges* 7:10). So the two men go to the edge of the enemy camp. There, they hear a soldier telling another a dream that announces the defeat of [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] goes back up reassured. Of Puřāh, the story does not report a single word.
+**YHWH** says to him: “*If you are afraid to go down, go down with Puřāh, your servant*” (*Judges* 7:10). So the two men go to the edge of the enemy camp. There, they hear [[Le-soldat-au-songe-du-pain|a soldier]] telling [[Le-compagnon-qui-explique-le-songe|another]] a dream that announces the defeat of [[Midyan|Midyān]]. [[Gidʿon|Gidʿōn]] goes back up reassured. Of Puřāh, the story does not report a single word.
 
 ## How we know this
 

@@ -24,7 +24,7 @@ Pařʿoh zieht mit seinem Heer gegen [[Gezer|Gèzèř]] hinauf, eine Stadt, aus 
 
 ## Das geflohene Kind
 
-Dasselbe Buch erzählt eine andere Geschichte, die schon zur Zeit von [[Dawid|Dāwid]] begonnen hat. Das Heer von [[Yisraʾel|YisřāʾÉl]] hat die Männer von [[ʾEdom|ʾĔdōm]] getötet. Ein kleiner Junge aus der Königsfamilie, [[Hadad-adversaire-de-Shelomoh|Hădad]], flieht mit Knechten seines Vaters und kommt nach [[Mitsrayim|Mitsřayim]].
+Dasselbe Buch erzählt eine andere Geschichte, die schon zur Zeit von [[Dawid|Dāwid]] begonnen hat. Das Heer von [[Yisraʾel|YisřāʾÉl]] hat die Männer von [[ʾEdom|ʾĔdōm]] getötet. Ein kleiner Junge aus der Königsfamilie, [[Hadad-adversaire-de-Shelomoh|Hădad]], flieht mit Knechten [[Le-pere-de-Hadad-l-ʾAdomi|seines Vaters]] und kommt nach [[Mitsrayim|Mitsřayim]].
 
 Pařʿoh gibt ihm ein Haus, Brot und Land (*1. Könige* 11:18). Er gewinnt ihn lieb und gibt ihm die Schwester von [[Taḥpenes|Taḥpənés]], seiner Königin, zur Frau. Das Kind, das geboren wird, [[Genuvat|Gənuvath]], wächst im Palast mit den Söhnen von Pařʿoh auf.
 

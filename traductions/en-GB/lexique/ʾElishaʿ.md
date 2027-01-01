@@ -26,7 +26,7 @@ Then the corpus lines up his acts, one after another: the widow's oil, the son o
 
 He himself is not carried away: he falls ill ==with the illness he will die of==. King [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] of [[Yisraʾel|YisřāʾÉl]] comes down to weep over his face, and he cries out ==the very words== that ʾĔlīshāʿ had cried when [[ʾEliyyahu|ʾÉliYYāhū]] left: *my father, my father, chariot of [[Yisraʾel|YisřāʾÉl]] and its horsemen*. At his death the disciple receives the words he had given (13:14).
 
-And the story adds one thing, without comment: a dead man thrown hastily into his grave touches his bones, ==and rises to his feet== (13:21).
+And the story adds one thing, without comment: [[Le-mort-qui-revit-au-contact-d-ʾElishaʿ|a dead man]] thrown hastily into his grave touches his bones, ==and rises to his feet== (13:21).
 
 In the *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mentions him at [[Natsrat|Nātsəřath]]: there were many men with *tsāřaʿath* in [[Yisraʾel|YisřāʾÉl]] in the time of the **nāvīʾ** ʾĔlīshāʿ, ==and none was made **tāhōř**, except [[Naʿaman|Naʿămān]] the Aramean== (*Luke* 4:27).
 

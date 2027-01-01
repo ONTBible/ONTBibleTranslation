@@ -33,6 +33,10 @@ Then **YHWH** “*breathed in the soothing smell*” (*Genesis* 8:21). Listen to
 
 “*Take your son, your only one, the one you love, [[Yitsḥaq|Yitsḥāq]]… and make him go up there as an ==**ʿolāh**==*” (*Genesis* 22:2). In Hebrew you hear one word twice, first as a verb and then as a noun: *wə-haʿăléhū… lə-ʿolāh*. That day, a ram goes up in place of the son (*Genesis* 22:13).
 
+## The plural
+
+In the plural: **ʿolōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 287 times, counted one by one.

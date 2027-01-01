@@ -17,7 +17,7 @@ Pèqaḥ, hijo de [[Remalyahu|ŘəmalYāhū]], es oficial de [[Peqaḥyah|Pəqa�
 
 ## Dos trozos de leña que humean
 
-Se alía con [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]]. Juntos marchan contra [[Yerushalayim|Yəřūshālayim]], donde reina [[ʾAḥaz|ʾĀḥāz]]. Quieren poner en su lugar a un hombre suyo, el hijo de [[Taveʾal|Tāvəʾal]] (*Isaías* 7:6).
+Se alía con [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** de [[ʾAram|ʾĂřām]]. Juntos marchan contra [[Yerushalayim|Yəřūshālayim]], donde reina [[ʾAḥaz|ʾĀḥāz]]. Quieren poner en su lugar a [[Le-fils-de-Taveʾal|un hombre suyo]], el hijo de [[Taveʾal|Tāvəʾal]] (*Isaías* 7:6).
 
 En la ciudad, la gente tiembla como los árboles del bosque bajo el viento. El **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] le dice a [[ʾAḥaz|ʾĀḥāz]] que conserve la calma. ==Llama a los dos reyes «*dos cabos de tizones que humean*»==, trozos de leña casi apagados (*Isaías* 7:4). Sitian la ciudad y no la toman (*2 Reyes* 16:5).
 

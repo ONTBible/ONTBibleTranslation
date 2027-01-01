@@ -16,7 +16,7 @@ Das Schiff, das [[Shaʾul-de-Tarsos|Shāʾūl]] als Gefangenen fortbringt, fähr
 
 Die Zeit vergeht. „*Das Fasten war schon vorüber*“ (27:9): Gemeint ist wohl das Fasten am Versöhnungstag, im Herbst. Das Meer wird gefährlich. [[Shaʾul-de-Tarsos|Shāʾūl]] warnt: Wenn man weiterfährt, wird es große Verluste geben. Er nennt die Ladung, das Schiff und auch das Leben aller (27:10).
 
-Der Zenturio [[Ioulios]] glaubt eher dem Steuermann und dem Schiffsherrn. Trotz seines Namens eignet sich der Hafen schlecht für den Winter. ==Die meisten sind dafür, weiterzufahren==, um [[Foinix]] zu erreichen (27:10-12). Unterwegs überfällt sie der Sturm.
+Der Zenturio [[Ioulios]] glaubt eher [[Le-pilote-du-bateau-de-Shaʾul|dem Steuermann]] und [[Le-patron-du-bateau-de-Shaʾul|dem Schiffsherrn]]. Trotz seines Namens eignet sich der Hafen schlecht für den Winter. ==Die meisten sind dafür, weiterzufahren==, um [[Foinix]] zu erreichen (27:10-12). Unterwegs überfällt sie der Sturm.
 
 ## Wo der Ort liegt
 

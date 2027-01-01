@@ -20,7 +20,7 @@
 
 Parents: [[ʾAshḥur|ʾAshḥūř]], the father, and [[Ḥelʾah|Ḥèlʾāh]], the mother.
 
-Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[Qots|Qōts]].
+Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]] and [[Yitsḥar|Yitsḥař]]; perhaps also [[Qots|Qōts]].
 
 ## How we know this
 

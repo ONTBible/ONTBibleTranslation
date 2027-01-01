@@ -29,7 +29,7 @@ El séptimo año de su reinado hace lo contrario. Deja partir de [[Bavel|Bāvèl
 
 Trece años más tarde, un hombre de [[Yehudah|Yəhūdāh]] le sirve el vino. Es [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]. El **mèlèkh** nota su rostro: «*no estás enfermo*», solo puede ser una pena del **lév**, del corazón (*Nehemías* 2:2). [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] se asusta, y luego responde. La ciudad donde están enterrados sus padres está en ruinas, y sus puertas han ardido.
 
-«*¿Qué pides?*», dice el **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] quiere ir a reconstruirla. ʾAřtaḥshastāʾ, con su reina sentada junto a él, pregunta solamente cuánto tiempo durará el viaje. Concede cartas, madera de su bosque, oficiales y jinetes.
+«*¿Qué pides?*», dice el **mèlèkh**. [[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]] quiere ir a reconstruirla. ʾAřtaḥshastāʾ, con [[La-reine-assise-pres-d-ʾArtaḥshastaʾ|su reina]] sentada junto a él, pregunta solamente cuánto tiempo durará el viaje. Concede cartas, madera de su bosque, oficiales y jinetes.
 
 ## Doce años de ausencia
 

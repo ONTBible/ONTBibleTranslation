@@ -23,7 +23,7 @@ The child becomes a people, settled east of the Salt Sea. With [[Yisraʾel|Yisř
 
 - **YHWH** forbids attacking him, for he has given this land “*to the sons of [[Lōt]]*” (*Deuteronomy* 2:9);
 - a king of Mōʾāv rules over [[Yisraʾel|YisřāʾÉl]] for eighteen years (*Judges* 3:14);
-- [[Dawid|Dāwid]], on the run, entrusts his father and mother to the king of Mōʾāv (*1 Samuel* 22:3).
+- [[Dawid|Dāwid]], on the run, entrusts his father and [[La-mere-de-Dawid|his mother]] to the [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|king of Mōʾāv]] (*1 Samuel* 22:3).
 
 Mōʾāv has also spoken, with its own voice. ==A large stone carved by its king [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]== tells how he took his towns back from [[Yisraʾel|YisřāʾÉl]], in the ninth century BCE. It is in the Louvre. Its language is a close relative of Hebrew.
 

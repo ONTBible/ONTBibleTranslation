@@ -21,7 +21,7 @@ Cada uno trae sus dioses. Los Səfařwīm tienen dos, [[ʾAdrammelekh-dieu-des-g
 
 ## Una amenaza
 
-Más tarde, [[ʾAssur|ʾAshshūř]] sitia [[Yerushalayim|Yəřūshālayim]]. Su enviado le grita al pueblo, al pie de la muralla: «*¿Dónde están los dioses de* Səfařwayim?» (*2 Reyes* 18:34). Quiere decir: ningún dios salvó su ciudad, el de ustedes no lo hará mejor. Una carta pregunta después dónde está el rey de Səfařwayim (*2 Reyes* 19:13). La ciudad, pues, ya ha caído.
+Más tarde, [[ʾAssur|ʾAshshūř]] sitia [[Yerushalayim|Yəřūshālayim]]. Su enviado le grita al pueblo, al pie de la muralla: «*¿Dónde están los dioses de* Səfařwayim?» (*2 Reyes* 18:34). Quiere decir: ningún dios salvó su ciudad, el de ustedes no lo hará mejor. Una carta pregunta después dónde está [[Le-roi-de-Sefarwayim|el rey de Səfařwayim]] (*2 Reyes* 19:13). La ciudad, pues, ya ha caído.
 
 ## Dónde está
 

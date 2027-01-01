@@ -27,7 +27,7 @@ Um von Osten in das Land zu kommen, muss man ihn überqueren. [[Yehoshuaʿ-fils-
 
 Der Text sagt selbst, woran das erinnert: **YHWH** hat hier getan, ==was er am Meer von [[Suf|Sūf]] getan hatte== (*Josua* 4:23).
 
-Andere werden ihn überqueren. [[ʾÉliYYāhū]] schlägt mit seinem Mantel auf das Wasser, und es teilt sich (*2. Könige* 2:8). [[Naʿaman|Naʿămān]], ein kranker Befehlshaber, steigt siebenmal hinein, und seine Haut wird wieder ==wie die eines kleinen Jungen== (*2. Könige* 5:14).
+Andere werden ihn überqueren. [[ʾÉliYYāhū]] schlägt mit seinem Mantel auf das Wasser, und es teilt sich (*2. Könige* 2:8). [[Naʿaman|Naʿămān]], ein kranker Befehlshaber, steigt hinein, taucht siebenmal unter, und seine Haut wird wieder ==wie die eines kleinen Jungen== (*2. Könige* 5:14).
 
 ## Auf Griechisch
 

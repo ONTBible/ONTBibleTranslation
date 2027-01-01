@@ -13,11 +13,11 @@
 
 ## Un rey, y luego un impuesto
 
-La ciudad tenía su rey. Se lo cuenta entre los treinta y uno que derrotó [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: «*el rey de Ḥéfèř, uno*» (*Josué* 12:17). No se dice nada más de él.
+La ciudad tenía [[Le-roi-de-Ḥefer|su rey]]. Se lo cuenta entre los treinta y uno que derrotó [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]]: «*el rey de Ḥéfèř, uno*» (*Josué* 12:17). No se dice nada más de él.
 
 Bajo [[Shelomoh|Shəlomoh]], se habla de «*todo el país de Ḥéfèř*». ==Alimenta a la casa del rey un mes al año.== De ello se encarga [[Ben-Ḥesed|Bèn-Ḥèsèd]] (*1 Reyes* 4:10).
 
-En la lista de los reyes, la ciudad viene justo después de [[Tappuaḥ|Tappūaḥ]]. No se sabe dónde se encontraba.
+En la lista de los reyes, la ciudad viene justo después de Tappūaḥ. No se sabe dónde se encontraba.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@
 
 ההורים: האב [[Mered|מרד]] והאם [[Yehudiyyah|יהדיה]].
 
-האחים והאחיות: [[Ḥever-pere-de-Sokho|חבר]], [[Yequtiʾel|יקותיאל]], [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]] ו־[[Yishbaḥ]].
+האחים והאחיות: [[Ḥever-pere-de-Sokho|חבר]], [[Yequtiʾel|יקותיאל]], [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]] ו־[[Yishbaḥ|ישבח]].
 
 ## אותו השם
 

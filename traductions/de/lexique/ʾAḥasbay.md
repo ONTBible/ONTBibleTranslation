@@ -15,7 +15,7 @@
 
 ʾĂḥasbay wird einmal genannt, als Vater von [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]], einem der Dreißig von [[Dawid|Dāwid]]. Der Vers fügt hinzu: „*Sohn des [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]*“ (*2. Samuel* 23:34).
 
-Dieser Beiname bedeutet „aus [[Maʿakhah-royaume-arameen|Maʿăkhāh]]“. Es gab ein kleines Königreich dieses Namens im Norden des Landes. Sein König hatte tausend Mann gegen [[Dawid|Dāwid]] geschickt (*2. Samuel* 10:6). Aber auch eine Stadt von [[Yisraʾel|YisřāʾÉl]] hieß [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. Man weiß nicht, woher die Familie kam.
+Dieser Beiname bedeutet „aus [[Maʿakhah-royaume-arameen|Maʿăkhāh]]“. Es gab ein kleines Königreich dieses Namens im Norden des Landes. [[Le-roi-de-Maʿakhah|Sein König]] hatte tausend Mann gegen [[Dawid|Dāwid]] geschickt (*2. Samuel* 10:6). Aber auch eine Stadt von [[Yisraʾel|YisřāʾÉl]] hieß [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]. Man weiß nicht, woher die Familie kam.
 
 ## Siehe auch
 

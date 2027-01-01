@@ -2,9 +2,9 @@
 
 ## Eine Nacht in einem Haus ohne Zeugen
 
-Sie ist Prostituierte, wie [[La-mere-de-l-enfant-vivant|die Frau]], mit der sie das Haus teilt. Sie haben im Abstand von drei Tagen geboren, beide ganz allein. Der Text gibt ihren Namen nicht an.
+Sie ist Prostituierte, wie [[La-mere-de-l-enfant-vivant|die Frau]], mit der sie das Haus teilt. Sie haben geboren, die eine am dritten Tag nach der anderen, beide ganz allein. Der Text gibt ihren Namen nicht an.
 
-Ihr Sohn stirbt eines Nachts. Nach der Anklage „*hatte sie sich auf ihn gelegt*“ (*1. Könige* 3:19). Ein Unfall, im Schlaf. Sie soll mitten in der Nacht aufgestanden sein, das Kind der anderen genommen und ihr eigenes, das tote, an seine Stelle gelegt haben.
+[[L-enfant-mort-dans-la-nuit|Ihr Sohn]] stirbt eines Nachts. Nach der Anklage „*hatte sie sich auf ihn gelegt*“ (*1. Könige* 3:19). Ein Unfall, im Schlaf. Sie soll mitten in der Nacht aufgestanden sein, [[L-enfant-vivant-que-deux-femmes-reclament|das Kind der anderen]] genommen und ihr eigenes, das tote, an seine Stelle gelegt haben.
 
 Vor dem König wiederholen die beiden Frauen denselben Satz und drehen ihn um: „*Mein Sohn ist der lebende, und dein Sohn ist der tote*“ (*1. Könige* 3:22).
 

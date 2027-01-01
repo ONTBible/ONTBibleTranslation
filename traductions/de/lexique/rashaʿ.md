@@ -10,7 +10,7 @@
 
 ## Zwei Männer schlagen sich
 
-[[Mosheh|Moshèh]] geht hinaus und sieht zwei Hebräer, die sich schlagen. Er spricht den an, der im Unrecht ist, und der Text hat für ihn ein einziges Wort: „*Er sagt zu dem **řāshāʿ**: Warum schlägst du deinen Gefährten?*“ (*Exodus* 2:13)
+[[Mosheh|Moshèh]] geht hinaus und sieht zwei Hebräer, die sich schlagen. Er spricht [[L-ʿIvri-qui-repond-a-Mosheh|den an, der im Unrecht ist]], und der Text hat für ihn ein einziges Wort: „*Er sagt zu dem **řāshāʿ**: Warum schlägst du [[L-ʿIvri-frappe-par-son-compagnon|deinen Gefährten]]?*“ (*Exodus* 2:13)
 
 Damit ist die Grundbedeutung schon da. ==**Řāshāʿ** (רָשָׁע) ist, wer im Unrecht ist.== Der Mann ist kein Ungeheuer. Er hat die Hand gegen einen anderen erhoben.
 
@@ -53,6 +53,10 @@ Beim Bild vom Weg bleibt auch die ONT. ==Der **řāshāʿ** ist ein Mensch auf k
 ## Siehe auch
 
 **tsaddīq**, sein Gegenüber. **mishpāt**, die Entscheidung, die zwischen beiden trennt. **shofét**, der, der sie fällt. *shūv*, umkehren.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **řəshāʿīm**.
 
 ## Woher wir das wissen
 

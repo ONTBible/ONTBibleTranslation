@@ -37,7 +37,7 @@ Er macht es anders. Er lässt dem König von [[ʾAssur|ʾAshshūř]] sagen: ==Ic
 
 Er geht nach [[Dammeseq|Dammèsèq]], um seinen neuen Herrn zu treffen. Dort sieht er einen Altar, und er schickt dem **kohén** [[ʾUriyyah-kohen-au-temps-d-ʾAḥaz|ʾŪřiYYāh]] ==das Modell und den Plan== davon — das Wort ist *tavnīth*, das für den Plan des Mishkān steht, der [[Moshèh]] gezeigt wurde (*Exodus* 25:9). Der Altar ist gebaut, bevor der König zurückkommt (*2. Könige* 16:10-11), und der Bronzealtar, der vor **YHWH** stand, wird zur Seite geschoben, nach Norden (16:14).
 
-Er lässt seinen Sohn durch das Feuer gehen, nach den Gräueln der **gōyim** (16:3) — im Tal von [[Hinnom|Bèn-Hinnom]], präzisiert *2. Chronik* 28:3, wo „*seine Söhne*“ steht.
+Er lässt [[Le-fils-d-ʾAḥaz-passe-par-le-feu|seinen Sohn]] durch das Feuer gehen, nach den Gräueln der **gōyim** (16:3) — im Tal von [[Hinnom|Bèn-Hinnom]], präzisiert *2. Chronik* 28:3, wo „*seine Söhne*“ steht.
 
 ## Was er hinterlässt
 

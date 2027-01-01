@@ -4,11 +4,11 @@
 
 [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] hat einen Befehl gegeben: die neugeborenen Jungen in den Fluss zu werfen, um die Hebräer zu schwächen. Seine eigene Tochter geht zu eben diesem Fluss hinunter, um sich zu waschen, mit ihren Dienerinnen. Der Text gibt ihren Namen nicht an.
 
-Sie sieht ein Kästchen mitten im Schilf und schickt ihre Dienerin, es zu holen. Sie öffnet es selbst. „*Und siehe, ein Junge, der weinte. Sie hatte Mitleid mit ihm und sagte: Das ist eines der Kinder der Hebräer*“ (*Exodus* 2:6). Sie versteht also sofort. Sie weiß, was ihr Vater befohlen hat.
+Sie sieht ein Kästchen mitten im Schilf und schickt [[La-servante-de-la-fille-de-Parʿoh|ihre Dienerin]], es zu holen. Sie öffnet es selbst. „*Und siehe, ein Junge, der weinte. Sie hatte Mitleid mit ihm und sagte: Das ist eines der Kinder der Hebräer*“ (*Exodus* 2:6). Sie versteht also sofort. Sie weiß, was ihr Vater befohlen hat.
 
 ## Stille ihn für mich
 
-Ein kleines Mädchen kommt näher. Es ist die Schwester des Babys, die aufgepasst hatte. Sie schlägt vor, eine Amme bei den Frauen der Hebräer zu holen. Die Tochter von [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] antwortet mit einem Wort: „*Geh*“ (*Exodus* 2:8). Die Schwester bringt die Mutter des Kindes.
+Ein junges Mädchen kommt näher. Es ist die Schwester des Babys, die aufgepasst hatte. Sie schlägt vor, eine Amme bei den Frauen der Hebräer zu holen. Die Tochter von [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] antwortet mit einem Wort: „*Geh*“ (*Exodus* 2:8). Die Schwester bringt die Mutter des Kindes.
 
 „*Nimm dieses Kind mit und stille es für mich, und ich werde dir deinen Lohn geben*“ (*Exodus* 2:9). ==Die Mutter wird dafür bezahlt, ihren eigenen Sohn zu stillen.== Der Text sagt nicht, ob die Tochter von [[Parʿoh-qui-jette-les-garçons-au-fleuve|Pařʿoh]] es erraten hatte.
 

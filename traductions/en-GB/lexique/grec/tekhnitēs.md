@@ -11,7 +11,7 @@
 
 The (*tekhnitēs* / τεχνίτης) has a trade in his hands: potter or goldsmith. He knows the rules of his work, unlike someone who tinkers. The Greeks also gave this name to theatre people, actors and musicians.
 
-In [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes silver temples of [[Artemis|Artémis]] and “*brought the* tekhnitais *a profit that was not small*” (*Acts of the Apostles* 19:24). He is the one who gathers them against the Way, the path of the disciples.
+In [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes silver temples of [[Artemis|Artemis]] and “*brought the* tekhnitais *a profit that was not small*” (*Acts of the Apostles* 19:24). He is the one who gathers them against the Way, the path of the disciples.
 
 The letter to the Hebrews gives this title to **ʾĔlohīm**. [[ʾAvraham|ʾAvřāhām]], who lives in tents, is waiting for “*the city that has the foundations, whose* tekhnitēs *and builder is* **ʾĔlohīm**” (*Hebrews* 11:10).
 

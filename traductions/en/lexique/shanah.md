@@ -54,6 +54,10 @@ No one is certain. The dictionaries compare it to a verb *shānāh*, “to chang
 
 *bén* and *bath*, the son and the daughter. *yōm*, the day. *shənayim*, the double. *tōlədoth*, the formula that organizes the lists. **ʿōlām**, a stretch of time whose end cannot be seen.
 
+## The plural
+
+In the plural: **shānīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 877 times, 161 of them in *Genesis*. The two *shəné* have been counted separately in it.

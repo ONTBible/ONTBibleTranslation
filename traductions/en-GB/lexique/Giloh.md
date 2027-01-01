@@ -17,7 +17,7 @@ Giloh is a town in the hill country of [[Yehudah|Yəhūdāh]] (*Joshua* 15:51). 
 
 [[ʾAvshalom|ʾAvshālōm]] is preparing his revolt against [[Dawid|Dāwid]], his father. He sends for [[ʾAḥitofel|ʾĂḥīthofèl]] “*from his town, from Giloh*” (*2 Samuel* 15:12). The counsellor changes sides.
 
-But one day, his advice is not followed. He saddles his donkey and goes home. He puts the affairs of his house in order, and he hangs himself. ==He is buried in his father's tomb== (*2 Samuel* 17:23).
+But one day, his advice is not followed. He saddles his donkey and goes home. He gives his orders to his house, and he hangs himself. ==He is buried in the tomb of [[Le-pere-d-ʾAḥitofel|his father]]== (*2 Samuel* 17:23).
 
 ## Where it is found
 

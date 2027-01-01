@@ -18,7 +18,7 @@
 
 Los jefes de la ciudad se burlan: ¿acaso ya tienes en la mano a [[Zevaḥ|Zèvaḥ]] y [[Tsalmunnaʿ|Tsalmunnāʿ]], para que demos de comer a tu ejército? (*Jueces* 8:6). No quieren ayudar a quien todavía puede perder.
 
-Gana. A la vuelta, detiene a un joven de la ciudad. ==El muchacho le escribe los nombres: setenta y siete jefes y ancianos== (*Jueces* 8:14). [[Gidʿon|Gidʿōn]] les muestra a los dos reyes prisioneros. Luego los castiga con espinos y cardos del desierto, como había dicho (*Jueces* 8:7, 16).
+Gana. A la vuelta, detiene a [[Le-garcon-de-Sukkot-qui-ecrit-les-noms|un joven de la ciudad]]. ==El muchacho le escribe los nombres: setenta y siete jefes y ancianos== (*Jueces* 8:14). [[Gidʿon|Gidʿōn]] les muestra a los dos reyes prisioneros. Luego los castiga con espinos y cardos del desierto, como había dicho (*Jueces* 8:7, 16).
 
 ## El bronce del Templo
 

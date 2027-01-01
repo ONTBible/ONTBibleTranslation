@@ -27,7 +27,7 @@ Esos príncipes le ofrecen cada uno mil cien piezas de plata por saber ==dónde 
 
 ### Todo su lév
 
-La cuarta vez, ya no pide un secreto. Le reprocha ==su **lév**==: «*¿cómo dices “te amo”, cuando tu **lév** no está conmigo?*» Lo presiona con sus palabras todos los días, hasta que la **nèfèsh** de él ==se acorta hasta morir==. Entonces ==él le dice todo su **lév**== — el texto repite la expresión, y ella misma la vuelve a decir a los príncipes: «*me ha dicho todo su **lév***». Ella lo duerme sobre sus rodillas, llama a un hombre, y el texto escribe en femenino: ==ella rapó== las siete trenzas (*Jueces* 16:19).
+La cuarta vez, ya no pide un secreto. Le reprocha ==su **lév**==: «*¿cómo dices “te amo”, cuando tu **lév** no está conmigo?*» Lo presiona con sus palabras todos los días, hasta que la **nèfèsh** de él ==se acorta hasta morir==. Entonces ==él le dice todo su **lév**== — el texto repite la expresión, y ella misma la vuelve a decir a los príncipes: «*me ha dicho todo su **lév***». Ella lo duerme sobre sus rodillas, llama a [[L-homme-appele-par-Delilah|un hombre]], y el texto escribe en femenino: ==ella rapó== las siete trenzas (*Jueces* 16:19).
 
 Los príncipes habían subido a su casa ==con la plata en la mano== (16:18). Después el relato ya no la nombra. No la juzga, no la castiga.
 

@@ -28,7 +28,7 @@ En el versículo siguiente, su marido toma la palabra, y se dirige a ellas:
 
 > «[[ʿĀdāh]] *y Tsillāh, escuchen mi voz.*» (*Génesis* 4:23)
 
-Ha matado a un hombre por una herida, a un joven por un golpe. Se lo dice a dos mujeres, aquella cuyo nombre evoca el adorno y aquella cuyo nombre evoca el refugio. No se sabe nada de ellas después de ese canto.
+Ha matado a [[L-homme-tue-par-Lamekh|un hombre]] por una herida, a un joven por un golpe. Se lo dice a dos mujeres, aquella cuyo nombre evoca el adorno y aquella cuyo nombre evoca el refugio. No se sabe nada de ellas después de ese canto.
 
 ## Ver también
 

@@ -31,7 +31,7 @@ Después, casi siempre se lo encuentra al lado de [[Kefaʾ|Kéfāʾ]]. Es a ello
 
 Tres grupos de textos están vinculados a este nombre, y no dicen lo mismo de sí mismos.
 
-El libro de visión que cierra la *Bəřīth Ḥădāshāh*, el *maḥăzèh*, nombra al que lo escribe: Yōḥānān, «*su hermano*», en la isla que se llama [[Patmos|Patmos]] (*Apocalipsis* 1:1, 9). La cuarta *bəsōřāh*, en cambio, nunca nombra a su autor: termina señalando «*al discípulo que da testimonio de estas cosas y que las escribió*» (*Juan* 21:24) — aquel a quien llama el discípulo que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] amaba, sin darle nunca un nombre (*Juan* 13:23; 21:20). La primera carta no lleva ningún nombre, y las dos siguientes se abren con un título: «*el anciano*» (*2 Juan* 1; *3 Juan* 1).
+El libro de visión que cierra la *Bəřīth Ḥădāshāh*, el *maḥăzèh*, nombra al que lo escribe: Yōḥānān, «*su hermano*», en la isla que se llama [[Patmos|Patmos]] (*Apocalipsis* 1:1, 9). La cuarta *bəsōřāh*, en cambio, nunca nombra a su autor: termina señalando «*al discípulo que da testimonio de estas cosas y que las escribió*» (*Juan* 21:24) — aquel a quien llama el discípulo que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] amaba, sin darle nunca un nombre (*Juan* 13:23; 21:20). La primera carta no lleva ningún nombre, y las dos siguientes se abren con un título: «[[L-ancien-qui-ecrit-a-Gaios|el anciano]]» (*2 Juan* 1; *3 Juan* 1).
 
 La tradición, desde el final del siglo II, reunió todo esto bajo el hijo de [[Zavday]]. Pero *Papias*, en la primera mitad del mismo siglo, nombra a Yōḥānān entre los discípulos, y luego, aparte, a un «*Yōḥānān el anciano*»; *Eusebios* (Eusebio), que nos transmite este texto, lee en él a dos hombres. Muchos lectores modernos separan los tres grupos, en dos o tres manos.
 

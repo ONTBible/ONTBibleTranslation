@@ -35,7 +35,7 @@
 
 ## מניין אנחנו יודעים
 
-- ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו שמונה פעמים.
+- ==הנוסח== של כתב יד לנינגרד, משנת 1008 לערך: בארמית ב*דניאל* 5 וב־7, בעברית ב*דניאל* 8. השם של דמות זו מופיע בו שמונה פעמים.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך בֵּלְשַׁאצַּר.
 - [הערך "Belshazzar", *International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/B/belshazzar.html): מה שלוחות בבל אומרים עליו.
 

@@ -13,7 +13,7 @@
 
 ## He opens his door
 
-A man who signs only “*the elder*” writes a short letter “*to Gaios the beloved, whom I love in truth*” (*3 John* 1:1). He wishes him good health.
+[[L-ancien-qui-ecrit-a-Gaios|A man]] who signs only “*the elder*” writes a short letter “*to Gaios the beloved, whom I love in truth*” (*3 John* 1:1). He wishes him good health.
 
 Some brothers stopped at Gaios's house. He received them, although they were strangers to him, and they told of it afterward before the assembly. The elder asks him to continue and to help them for the rest of the journey (*3 John* 1:5-6). Nothing allows us to know whether he is one of the other men named Gaios, such as [[Gaios-hôte-de-Shaʾul|the one with whom Shāʾūl stayed]].
 

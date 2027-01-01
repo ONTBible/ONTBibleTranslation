@@ -14,7 +14,7 @@
 
 ## En el Templo
 
-Aparece en la *bəsōřāh* de [[Loukas|Lūqās]]. Hija de [[Penuʾel|PənūʾÉl]], de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], vivió siete años con su marido, y luego quedó viuda. El texto dice que tiene ochenta y cuatro años — o que es viuda desde hace ochenta y cuatro años: ==el griego permite las dos cosas==, y la ONT no decide (*Lucas* 2:36-37). La dice ==avanzada en muchos días==, casi las palabras que *Lucas* 1:7 emplea para [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] y [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
+Aparece en la *bəsōřāh* de [[Loukas|Lūqās]]. Hija de [[Penuʾel|PənūʾÉl]], de la tribu de [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], vivió siete años con [[Le-mari-de-Ḥannah-fille-de-Penuʾel|su marido]], y luego quedó viuda. El texto dice que tiene ochenta y cuatro años — o que es viuda desde hace ochenta y cuatro años: ==el griego permite las dos cosas==, y la ONT no decide (*Lucas* 2:36-37). La dice ==avanzada en muchos días==, casi las palabras que *Lucas* 1:7 emplea para [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] y [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]].
 
 Ya no deja la casa de **YHWH**, ayunando y rezando noche y día. Llega a la hora en que presentan allí a un niño de cuarenta días (*Lucas* 2:22; *Levítico* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Ella alaba, y habla de él a todos los que esperan la liberación de [[Yerushalayim|Yəřūshālayim]] (*Lucas* 2:38). [[Loukas|Lūqās]] le da el título (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — el femenino de **nāvīʾ**.
 

@@ -16,7 +16,7 @@ There is nothing above it: (*hupsistos* / ὕψιστος) is the superlative of
 
 ### The Hebrew name
 
-In the Septuagint, the Greek translation of the Hebrew Bible, 24 of the 32 uses compared have (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==And that Hebrew word always becomes this Greek word== in the passages compared. [[Malki-tsedeq|Malkī-Tsèdèq]] is “**kohén** for **ʾÉl** *ʿÈlyōn*” (*Genesis* 14:18). The letter to the Hebrews says it in Greek: “**kohén** *of* **ʾĔlohīm** *the* hupsistou” (*Hebrews* 7:1).
+In the Septuagint, the Greek translation of the Hebrew Bible, 24 of the 32 uses compared have (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==And that Hebrew word always becomes this Greek word== in the passages compared. [[Malki-tsedeq|Malkī-Tsèdèq]] is “**kohén** for **ʾÉl ʿÈlyōn**” (*Genesis* 14:18). The letter to the Hebrews says it in Greek: “**kohén** *of* **ʾĔlohīm** *the* hupsistou” (*Hebrews* 7:1).
 
 ### In whose mouths
 

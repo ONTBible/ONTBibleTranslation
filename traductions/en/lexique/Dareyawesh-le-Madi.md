@@ -46,7 +46,7 @@ Nor does it present him as the king of [[Paras|Pāřas]] under whom the house of
 
 ## See also
 
-The same **shém**, borne by another: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — the king under whom [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|ZəkhařYāh]] speak, and under whom the house is finished. The two kings of this name each issue a written order that no one must change, and the text uses ==the same Aramaic verb==, *shénāʾ*, to change (*Daniel* 6:9 (6:8); *Ezra* 6:11-12). One is caught by it; the other protects a house with it.
+The same **shém**, borne by another: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — the king under whom [[Ḥaggai|Ḥaggay]] and [[Zekharyah-le-naviʾ|ZəkhařYāh]] speak, and under whom the house is finished. The two kings of this name each issue a written order that no one must change, and the text uses ==the same Aramaic verb==, *shənāʾ*, to change (*Daniel* 6:9 (6:8); *Ezra* 6:11-12). One is caught by it; the other protects a house with it.
 
 The one he cannot save, and who is saved: [[DāniyyÉʾl]]. His people: [[Madai|Māday]], joined with [[Pāřas]]. The kingdom he receives: that of the [[Kasdīm]], after [[Bāvèl]]. The one whom the last verse names with him: [[Kōřèsh]]. The same law, at another court: [[ʾÈstéř]].
 

@@ -24,7 +24,7 @@ Then he turns to [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] himself, and calls h
 
 [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] answers by saying where he comes from: ==I am not a **nāvīʾ**, nor the son of a **nāvīʾ**; I am a herdsman, and I pinch the figs of the sycamores== (7:14). ==And **YHWH** took me from behind the flock==, and **YHWH** said to me: go, prophesy to my people [[Yisraʾel|YisřāʾÉl]] (7:15). The verb is **lāqaḥ**, the seizing that is not negotiated. *2 Samuel* 7:8 says almost the same thing of [[Dāwid]], ==taken from behind the sheep==, with the same verb.
 
-Then he gives him back his own words: ==you, you say: do not prophesy against [[Yisraʾel|YisřāʾÉl]]== (7:16). And the word for ʾĂmatsYāh comes. It falls on everything he has: his **ʾishshāh**, his sons and his daughters, his **ʾădāmāh** divided with the measuring line; ==and you, you will die on an impure **ʾădāmāh**==. [[Yisraʾel|YisřāʾÉl]] will go into exile far from its **ʾădāmāh** (7:17).
+Then he gives him back his own words: ==you, you say: do not prophesy against [[Yisraʾel|YisřāʾÉl]]== (7:16). And the word for ʾĂmatsYāh comes. It falls on everything he has: [[La-femme-d-ʾAmatsyah-kohen-de-Bet-ʾEl|his]] **ʾishshāh**, his sons and his daughters, his **ʾădāmāh** divided with the measuring line; ==and you, you will die on an impure **ʾădāmāh**==. [[Yisraʾel|YisřāʾÉl]] will go into exile far from its **ʾădāmāh** (7:17).
 
 The text stops there. ==We do not know what becomes of ʾĂmatsYāh.==
 

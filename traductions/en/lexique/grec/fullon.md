@@ -9,7 +9,7 @@
 
 ## What the word says
 
-A leaf on a tree is a (*fullon* / φύλλον). Greek also speaks of the leaves of a flower, its petals. In the Septuagint, the Greek translation of the Hebrew Bible, 11 of the 12 uses compared stand for (*ʿālèh* / עָלֶה | *fullon* / φύλλον), “leaf”: this is the word for the fig tree of *Genesis* 3:7 and for the olive branch of *Genesis* 8:11.
+A leaf on a tree is a (*fullon* / φύλλον). Greek also speaks of the leaves of a flower, its petals. In the Septuagint, the Greek translation of the Hebrew Bible, 11 of the 12 uses compared stand for (*ʿālèh* / עָלֶה | *fullon* / φύλλον), “leaf”: this is the word for the fig tree of *Genesis* 3:7 and for the olive leaf of *Genesis* 8:11.
 
 Five uses out of six concern a fig tree. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] is hungry. From a distance, he sees one “*that had* fulla”; he goes up to it, and “*he found nothing but* fulla, *for it was not the time for figs*” (*Mark* 11:13). Elsewhere, the same leaves announce a season: when they come out, “*you know that summer is near*” (*Matthew* 24:32).
 

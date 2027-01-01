@@ -19,7 +19,7 @@
 
 ## Der Zorn des großen Bruders
 
-Einige Zeit später ist ʾĔlīʾāv mit [[Shaʾul-fils-de-Qish|Shāʾūl]] im Krieg, dem Riesen der [[Pelishtim|Pəlishtīm]] gegenüber. [[Dawid|Dāwid]] kommt mit Lebensmitteln ins Lager und stellt den Soldaten Fragen. ʾĔlīʾāv hört ihn und wird wütend: Wem hat er seine paar Schafe überlassen? „*Ich kenne deine Überheblichkeit und das Böse deines **lév***“, wirft er ihm hin (*1. Samuel* 17:28).
+Einige Zeit später ist ʾĔlīʾāv mit [[Shaʾul-fils-de-Qish|Shāʾūl]] im Krieg, dem Riesen der [[Pelishtim|Pəlishtīm]] gegenüber. [[Dawid|Dāwid]] kommt mit Lebensmitteln ins Lager und stellt den Soldaten Fragen. ʾĔlīʾāv hört ihn und wird wütend: [[Le-gardien-des-brebis-de-Dawid|Wem]] hat er seine paar Schafe überlassen? „*Ich kenne deine Überheblichkeit und das Böse deines **lév***“, wirft er ihm hin (*1. Samuel* 17:28).
 
 „*Was habe ich denn jetzt getan?*“, antwortet [[Dawid|Dāwid]]. Dann wendet er sich jemand anderem zu.
 

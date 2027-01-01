@@ -18,7 +18,7 @@ Se oye también en el nombre de [[Tavrimmon|Tavřimmon]], padre de un rey de [[D
 
 [[Naʿaman|Naʿămān]] manda el ejército de [[ʾAram|ʾĂřām]]. [[ʾElishaʿ|ʾĔlīshāʿ]] acaba de curarlo de su enfermedad de la piel. Ya no quiere ofrecer sacrificios más que a **YHWH**.
 
-Pero va a volver a su casa, y piensa en una cosa. Su rey se postra en la casa de Řimmōn, y se apoya en el brazo de [[Naʿaman|Naʿămān]]. Cuando el rey se inclina, [[Naʿaman|Naʿămān]] tiene que inclinarse también. «*Que* **YHWH** *perdone a tu siervo en este asunto*» (*2 Reyes* 5:18).
+Pero va a volver a su casa, y piensa en una cosa. [[Le-roi-d-ʾAram-maitre-de-Naʿaman|Su rey]] se postra en la casa de Řimmōn, y se apoya en el brazo de [[Naʿaman|Naʿămān]]. Cuando el rey se inclina, [[Naʿaman|Naʿămān]] tiene que inclinarse también. «*Que* **YHWH** *perdone a tu siervo en este asunto*» (*2 Reyes* 5:18).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] responde solamente: «*Ve en* **shālōm**» (5:19). No dice ni sí ni no.
 

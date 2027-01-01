@@ -21,7 +21,7 @@ Los dos jóvenes esperan fuera de los muros, en la fuente de [[ʿEn-Rogel|Řogé
 
 ## En el fondo del pozo
 
-Un muchacho los ve y avisa a [[ʾAvshalom|ʾAvshālōm]]. Huyen deprisa hasta [[Baḥurim|Baḥūřīm]], a casa de un hombre que tiene un pozo en su patio. Bajan a él.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un muchacho]] los ve y avisa a [[ʾAvshalom|ʾAvshālōm]]. Huyen deprisa hasta [[Baḥurim|Baḥūřīm]], a casa de [[L-homme-au-puits-de-Baḥurim|un hombre]] que tiene un pozo en su patio. Bajan a él.
 
 La mujer de la casa extiende una manta sobre el pozo y esparce grano encima. Ya no se ve nada. Llegan los servidores de [[ʾAvshalom|ʾAvshālōm]]: «*¿Dónde están ʾĂḥīmaʿats y [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*» Han pasado el agua, responde ella. Los hombres buscan, no encuentran, y vuelven a [[Yerushalayim|Yəřūshālayim]] (*2 Samuel* 17:20).
 
@@ -33,7 +33,7 @@ La batalla está ganada, pero [[ʾAvshalom|ʾAvshālōm]] ha muerto. ʾĂḥīma
 
 ʾĂḥīmaʿats insiste, dos veces: «*Pase lo que pase, quiero correr*» (*2 Samuel* 18:23). [[Yoʾav|Yōʾāv]] cede. El joven toma el camino de la llanura y adelanta al [[Le-Kushi-qui-court-vers-Dawid|Kūshī]].
 
-[[Dawid|Dāwid]] está sentado en la puerta de la ciudad. Desde lo alto del muro, el centinela reconoce al primer corredor por su manera de correr: es la de ʾĂḥīmaʿats. «*Es un hombre **tōv***», dice [[Dawid|Dāwid]]. Seguro que trae una buena noticia (*2 Samuel* 18:27).
+[[Dawid|Dāwid]] está sentado en la puerta de la ciudad. Desde lo alto del muro, [[Le-guetteur-de-Maḥanayim|el centinela]] reconoce al primer corredor por su manera de correr: es la de ʾĂḥīmaʿats. «*Es un hombre **tōv***», dice [[Dawid|Dāwid]]. Seguro que trae una buena noticia (*2 Samuel* 18:27).
 
 ## Lo que no dijo
 

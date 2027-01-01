@@ -9,7 +9,7 @@
 
 ## The **Shém**
 
-(*Yaʿbéts* / יַעְבֵּץ). It is his mother who chooses this name: “*for I gave birth in pain*” (*1 Chronicles* 4:9). Pain is called *ʿotsèv*. The letters are the same, in another order.
+(*Yaʿbéts* / יַעְבֵּץ). It is [[La-mere-de-Yaʿbets|his mother]] who chooses this name: “*for I gave birth in pain*” (*1 Chronicles* 4:9). Pain is called *ʿotsèv*. The letters are the same, in another order.
 
 ## He asks for the opposite of his name
 
@@ -21,9 +21,7 @@ A town of scribes, in [[Yehudah|Yəhūdāh]], is also called [[Yaʿbets-ville-de
 
 ## See also
 
-House: [[Qots|Qōts]], the father.
-
-Brothers: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] and [[Harum|Hāřūm]].
+The verse before speaks of [[Qots|Qōts]] and his family. The text does not say that Yaʿbéts is one of them.
 
 ## How we know this
 

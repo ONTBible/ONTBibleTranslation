@@ -14,7 +14,7 @@ Du siehst in der Bahn ein Gesicht und hast es an der nächsten Station vergessen
 
 Das Deutsche hat dafür zwei Wörter, „sehen“ und „schauen“, auch wenn wir sie im Alltag kaum auseinanderhalten. Das Hebräische hat ebenfalls zwei.
 
-**Ḥozèh** (חֹזֶה) kommt vom zweiten: *ḥāzāh* (*ḥāzāh* / חָזָה), ==schauen, in einer Vision wahrnehmen==. Im Aramäischen ist es das Alltagswort für „sehen“. Im Hebräischen ist es viel seltener und steht fast immer in Gedichten oder Visionen. So sagt [[Bilʿam|Bilʿām]] von sich, dass er „*die Vision von Shadday schaut*“ (*Numeri* 24:4).
+**Ḥozèh** (חֹזֶה) kommt vom zweiten: *ḥāzāh* (*ḥāzāh* / חָזָה), ==schauen, in einer Vision wahrnehmen==. Im Aramäischen ist es das Alltagswort für „sehen“. Im Hebräischen ist es viel seltener und steht fast immer in Gedichten oder Visionen. So sagt [[Bilʿam|Bilʿām]] von sich, dass er „*die Vision von* **Shadday** *schaut*“ (*Numeri* 24:4).
 
 Manchmal geht es auch um eine Wahl, für die man genau hinsehen muss. [[Yitro|Yithřō]] rät [[Mosheh|Moshèh]], er solle „*im ganzen Volk*“ tüchtige Männer „ausersehen“ (*Exodus* 18:21). ==Ein schneller Blick reicht dafür nicht. Dieser Blick bleibt.==
 
@@ -44,6 +44,10 @@ In der Septuaginta sind die drei noch nicht ganz verschmolzen. Der **nāvīʾ** 
 Dieses eine Wort behält ==die Aufgabe, für jemanden zu sprechen==. Verloren geht ==der Unterschied der Blicke==. Wer danach einen Text liest, kann nicht mehr sagen, wovon die Rede ist: von dem, was einer ist, von dem, was er mit den Augen sieht, oder von dem, was er schaut, obwohl es verhüllt ist. Alle drei tragen dasselbe Kleid.
 
 > ==Drei Wörter gehen hinein, und eines kommt heraus.== Und diesem einen sieht man nicht an, dass es zwei andere verschluckt hat.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **ḥozīm**.
 
 ## Woher wir das wissen
 

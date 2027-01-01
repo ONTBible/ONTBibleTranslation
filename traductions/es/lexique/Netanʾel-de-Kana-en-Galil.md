@@ -1,4 +1,4 @@
-# NəthanʾÉl de Kana en Gālīl
+# NəthanʾÉl de Qānāh en Gālīl
 
 ## Pronunciación
 
@@ -17,7 +17,7 @@
 
 [[Filippos-l-un-des-Douze|Filippos]] acaba de encontrar a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Corre a decírselo a NəthanʾÉl: aquel de quien hablan [[Mosheh|Moshèh]] y los **nəvīʾīm**, los que llevaban la palabra de **YHWH**, lo hemos encontrado. Viene de [[Natsrat|Nātsəřath]].
 
-NəthanʾÉl no está convencido: «*¿De [[Natsrat|Nātsəřath]] puede venir algo bueno?*» (*Juan* 1:46). Él mismo es de Kana, un pueblo del mismo [[Galil|Gālīl]] (*Juan* 21:2). [[Filippos-l-un-des-Douze|Filippos]] no discute: «*Ven y mira*».
+NəthanʾÉl no está convencido: «*¿De [[Natsrat|Nātsəřath]] puede venir algo bueno?*» (*Juan* 1:46). Él mismo es de [[Qanah-de-Galil|Qānāh]], un pueblo del mismo [[Galil|Gālīl]] (*Juan* 21:2). [[Filippos-l-un-des-Douze|Filippos]] no discute: «*Ven y mira*».
 
 ## Bajo la higuera
 

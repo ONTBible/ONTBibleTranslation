@@ -12,9 +12,9 @@
 
 (*MaʿăséYāh* / מַעֲשֵׂיָה)（マʿア˘セーヤー）は「**YHWH**のわざ」という意味です。
 
-## 二節へだてて二人のMaʿăséyāh（マʿア˘セーヤー）
+## 二節へだてて二人のMaʿăséYāh（マʿア˘セーヤー）
 
-[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の住民の一覧では、[[Maʿaseyah-fils-de-Barukh|一人目のMaʿăséyāh（マʿア˘セーヤー）]]が、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族を代表しています（*ネヘミヤ記* 11:5）。彼は生きていて、町に住んでいます。二人目は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。五世代さかのぼった、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の祖先です（*ネヘミヤ記* 11:7）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後には、この名の男がたくさんいます。この人は、もっと古い人です。
+[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の住民の一覧では、[[Maʿaseyah-fils-de-Barukh|一人目のMaʿăséYāh（マʿア˘セーヤー）]]が、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の部族を代表しています（*ネヘミヤ記* 11:5）。彼は生きていて、町に住んでいます。二人目は、[[Binyamin|Binyāmin]]（ビンヤーミン）の部族の人です。五世代さかのぼった、[[Salluʾ-descendant-de-Yoʿed|Sallūʾ]]（サッル゚ーʾ）の祖先です（*ネヘミヤ記* 11:7）。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後には、この名の男がたくさんいます。この人は、もっと古い人です。
 
 ## あわせて読む
 
@@ -37,7 +37,7 @@
 - [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
 - [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（マʿア˘セーヤー）、TsəfanYāh（ツェ˘ファンヤー）の父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

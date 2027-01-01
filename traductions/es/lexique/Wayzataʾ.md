@@ -16,7 +16,7 @@
 
 Wayzāthāʾ cierra la lista de los hijos de [[Haman|Hāmān]] (*Ester* 9:9). Después de él viene el total: «*los diez hijos de [[Haman|Hāmān]], hijo de [[Hammedataʾ|Hammədāthāʾ]]*» (*Ester* 9:10).
 
-Al día siguiente, a petición de la reina [[ʾEster|ʾÈstéř]], su cuerpo es colgado con los de sus hermanos (*Ester* 9:14). De ese combate nace una fiesta, Fūřīm. Toma su nombre del *pūř*, la suerte que [[Haman|Hāmān]] había echado (*Ester* 9:26).
+Al día siguiente, a petición de la reina [[ʾEster|ʾÈstéř]], su cuerpo es colgado con los de sus hermanos (*Ester* 9:14). De ese combate nace una fiesta, Pūřīm. Toma su nombre del *pūř*, la suerte que [[Haman|Hāmān]] había echado (*Ester* 9:26).
 
 ## Ver también
 

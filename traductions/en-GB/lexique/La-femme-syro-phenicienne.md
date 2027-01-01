@@ -2,7 +2,7 @@
 
 ## A mother in the country of Tsoř
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has left the [[Galil|Gālīl]] for the country of [[Tsor|Tsoř]], by the sea. He goes into a house and would like no one to know it. He does not succeed. A woman hears of it, arrives and falls at his feet (*Mark* 7:25). At her home, her little daughter is held by a **řūaḥ**, a breath that is not **tāhōř** and that torments her.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] has left the [[Galil|Gālīl]] for the country of [[Tsor|Tsoř]], by the sea. He goes into a house and would like no one to know it. He does not succeed. A woman hears of it, arrives and falls at his feet (*Mark* 7:25). At her home, [[La-fille-de-la-femme-syro-phenicienne|her little daughter]] is held by a **řūaḥ**, a breath that is not **tāhōř** and that torments her.
 
 *Mark* 7:26 says that she is Greek-speaking, born in Syria, in the coastal region that was called Phoenicia. *Matthew* 15:22 says she is from [[Kenaʿan|Kənaʿan]], the old name of the country. Neither of them gives her name.
 
@@ -20,7 +20,7 @@ She does not protest against the image. She makes use of it: “*Lord, even the 
 
 ## “Because of these words”
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to her: “*Because of these words, go: the harm has gone out of your daughter*” (*Mark* 7:29). ==It is her answer that changed everything.== *Matthew* 15:28 tells it differently: “*Woman, your **ʾĕmūnāh** is great*”. **ʾĕmūnāh** is leaning on someone and not letting go.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says to her: “*Because of these words, go: the* daimonion *has gone out of your daughter*” (*Mark* 7:29). ==It is her answer that changed everything.== *Matthew* 15:28 tells it differently: “*Woman, your **ʾĕmūnāh** is great*”. **ʾĕmūnāh** is leaning on someone and not letting go.
 
 She goes home, on the strength of these words. She finds the child lying on the bed, delivered (*Mark* 7:30). The story says nothing more about the mother, or about the daughter.
 

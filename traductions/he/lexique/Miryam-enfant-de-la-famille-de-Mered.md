@@ -21,7 +21,7 @@
 
 ההורים: האב [[Mered|מרד]] והאם [[Bityah|בתיה]].
 
-האחים: [[Shammay-fils-de-Mered|שמי]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
+האחים: [[Shammay-fils-de-Mered|שמי]], [[Yishbaḥ|ישבח]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
 
 ## אותו השם
 

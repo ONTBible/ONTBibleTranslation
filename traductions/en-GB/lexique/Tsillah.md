@@ -28,7 +28,7 @@ In the next verse, their husband speaks, and it is to them that he speaks:
 
 > “[[ʿĀdāh]] *and Tsillāh, listen to my voice.*” (*Genesis* 4:23)
 
-He has killed a man for a wound, a young man for a bruise. It is to two women that he says it, the one whose name suggests adornment and the one whose name suggests shelter. We know nothing of them after this song.
+He has killed [[L-homme-tue-par-Lamekh|a man]] for a wound, a young man for a bruise. It is to two women that he says it, the one whose name suggests adornment and the one whose name suggests shelter. We know nothing of them after this song.
 
 ## See also
 

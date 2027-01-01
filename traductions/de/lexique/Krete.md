@@ -20,7 +20,7 @@ Nach Tagen ohne Essen steht [[Shaʾul-de-Tarsos|Shāʾūl]] auf: „*Männer, ih
 
 ## Titos bleibt auf der Insel
 
-In einem Brief erinnert [[Shaʾul-de-Tarsos|Shāʾūl]] [[Titos]] daran, dass er ihn auf Krētē zurückgelassen hat. [[Titos]] soll zu Ende bringen, was noch fehlt, und in jeder Stadt Älteste einsetzen (*Titus* 1:5). Die Aufgabe ist hart. Der Brief zitiert einen Mann von der Insel: „*Die Leute von Krētē sind immer Lügner, böse Tiere, faule Bäuche*“ (1:12).
+In einem Brief erinnert [[Shaʾul-de-Tarsos|Shāʾūl]] [[Titos]] daran, dass er ihn auf Krētē zurückgelassen hat. [[Titos]] soll zu Ende bringen, was noch fehlt, und in jeder Stadt Älteste einsetzen (*Titus* 1:5). Die Aufgabe ist hart. Der Brief zitiert [[L-homme-de-Krete-que-cite-Shaʾul|einen Mann von der Insel]]: „*Die Leute von Krētē sind immer Lügner, böse Tiere, faule Bäuche*“ (1:12).
 
 Leute aus Krētē waren auch in [[Yerushalayim|Yəřūshālayim]], an dem Tag, an dem jeder seine eigene Sprache sprechen hörte (*Apostelgeschichte* 2:11).
 

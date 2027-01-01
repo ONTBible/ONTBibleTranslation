@@ -26,7 +26,7 @@ En *Lucas*, la llamada viene después de una pesca. En toda la noche no han pesc
 
 Después, ya solo se habla de Zavday para designar a su familia. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] da a los dos hermanos un apodo, *Boanērges*, «*hijos del trueno*» (*Marcos* 3:17). Pero siguen llamándolos los hijos de Zavday.
 
-Un día, «*la madre de los hijos de Zavday*» viene a postrarse delante de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Querría que sus dos muchachos estuvieran sentados a su derecha y a su izquierda en su reino (*Mateo* 20:20-21). Esta mujer está también entre las que miran de lejos cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] muere (*Mateo* 27:56).
+Un día, «*la madre de los hijos de Zavday*» viene a postrarse delante de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Querría que sus dos muchachos estuvieran sentados a su derecha y a su izquierda en su reino (*Mateo* 20:20-21). [[La-mere-des-fils-de-Zavday|Esta mujer]] está también entre las que miran de lejos cuando [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] muere (*Mateo* 27:56).
 
 En el mismo lugar de su relato, *Marcos* nombra a una [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]] (*Marcos* 15:40). Quizá sea ella la **ʾishshāh** de Zavday, pero ningún versículo lo dice.
 
@@ -42,7 +42,7 @@ El griego escribe (*Zebedaios* / Ζεβεδαῖος). La *v* del hebreo se vuel
 
 ## Ver también
 
-Su **ʾishshāh**: [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
+Su **ʾishshāh**: [[La-mere-des-fils-de-Zavday|la madre de sus hijos]], quizá [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
 
 Sus hijos: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 

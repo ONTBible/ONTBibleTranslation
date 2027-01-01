@@ -23,7 +23,7 @@ La Septuaginta eligió la segunda: no lee un nombre, lee «*por mano de su envia
 
 ## Lo que el libro lleva
 
-Se lo oye ==después de la vuelta==. La casa de **YHWH** está reconstruida, el altar funciona, y el pueblo pregunta en qué lo ama **YHWH**. El libro avanza por preguntas — *¿en qué?*, *¿en qué?* — que el pueblo hace y que **YHWH** le devuelve. Los **kohănīm** ofrecen sobre el altar animales ciegos y cojos. ==Vayan, pues, a ofrecérselos a su gobernador==, dice **YHWH** (*Malaquías* 1:8).
+Se lo oye ==después de la vuelta==. La casa de **YHWH** está reconstruida, el altar funciona, y el pueblo pregunta en qué lo ama **YHWH**. El libro avanza por preguntas — *¿en qué?*, *¿en qué?* — que el pueblo hace y que **YHWH** le devuelve. Los **kohănīm** ofrecen sobre el altar animales ciegos y cojos. ==Preséntale, pues, eso a [[Le-gouverneur-au-temps-de-Malʾakhi|tu gobernador]]==, dice **YHWH** (*Malaquías* 1:8).
 
 Luego el anuncio: un enviado que prepara el camino, y de pronto vendrá a su *hékhāl* el señor a quien se busca, y ==el **malʾākh** de la **bəřīth**== (*Malaquías* 3:1).
 

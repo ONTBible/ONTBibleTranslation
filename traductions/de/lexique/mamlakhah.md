@@ -50,6 +50,10 @@ Ein **kohén** hält den Weg zwischen den Menschen und **YHWH** offen. Sonst tun
 
 **mèlèkh**, der herrscht. **malkhūth**, das Amt, das er innehat; in den späten Büchern verdrängt sie dieses Wort. **məlūkhāh**, das Königtum, das von einer Hand in die andere geht. **gōy**, ein Volk mit eigener Ordnung. **kohén**, das Amt, das am [[Sinai|Sīnay]] ein ganzes Volk bekommt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **mamlākhōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008: 117 Stellen, 49 im Plural, 13 mit einem Possessiv. Dieselbe Episode sagt *mamlākhāh* in *2. Samuel* 7:12 und *malkhūth* in *1. Chronik* 17:11.

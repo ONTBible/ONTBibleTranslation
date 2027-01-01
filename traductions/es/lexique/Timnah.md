@@ -19,9 +19,9 @@ Timnāh está en el valle de [[Soreq|Sořéq]], entre las colinas de [[Yehudah|Y
 
 [[Shimshon|Shimshōn]] baja a Timnāh. Ve allí a una mujer y le dice a su padre: «*Tómala para mí, porque me gusta*» (*Jueces* 14:3). En el camino, cerca de las viñas, un león joven ruge ante él. Lo despedaza. Cuando vuelve a pasar, unas abejas han hecho miel en el cadáver (*Jueces* 14:5-9).
 
-De ahí saca un enigma para la boda. Los invitados presionan a su **ʾishshāh** para tener la respuesta. Él pierde, se va furioso, y dan a su **ʾishshāh** a otro (*Jueces* 14:20).
+De ahí saca un enigma para la boda. Los invitados presionan a su **ʾishshāh** para tener la respuesta. Él pierde, se va furioso, y dan a su **ʾishshāh** a [[Le-compagnon-de-noces-de-Shimshon|otro]] (*Jueces* 14:20).
 
-Entonces quema los campos. Los [[Pelishtim|Pəlishtīm]] preguntan quién ha hecho eso. Les responden: «[[Shimshon|Shimshōn]], *el yerno del Timnī*», el hombre de Timnāh. ==Queman a la joven y a su padre== (*Jueces* 15:6).
+Entonces quema los campos. Los [[Pelishtim|Pəlishtīm]] preguntan quién ha hecho eso. Les responden: «[[Shimshon|Shimshōn]], *el yerno del Timnī*», el hombre de Timnāh. ==Queman a la joven y a [[Le-pere-de-la-femme-de-Timnah|su padre]]== (*Jueces* 15:6).
 
 ## El camino de Tāmāř
 

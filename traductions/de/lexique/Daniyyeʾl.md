@@ -37,7 +37,7 @@ Und die Gesandten kommen mit ihrem Namen zu ihm. [[GavřīʾÉl]] erklärt ihm d
 
 ## Vielleicht ein anderer Danʾel
 
-[[Yeḥezqeʾl|YəḥèzqÉʾl]] nennt drei Gerechte: [[Noaḥ]], *Danʾel* und [[ʾIyyōv]] (*Ezechiel* 14:14). Und zum König von [[Tsoř]] sagt er, dieser sei ==weiser als Danʾel== (*Ezechiel* 28:3). Der hebräische Text schreibt ihn ohne das Jod: דנאל.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] nennt drei Gerechte: [[Noaḥ]], *Danʾel* und [[ʾIyyōv]] (*Ezechiel* 14:14). Und zum [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|König]] von [[Tsoř]] sagt er, dieser sei ==weiser als Danʾel== (*Ezechiel* 28:3). Der hebräische Text schreibt ihn ohne das Jod: דנאל.
 
 Zwei Lesarten. ==Es ist unser DāniyyÉʾl==, ein Zeitgenosse von [[Yeḥezqeʾl|YəḥèzqÉʾl]], im Exil schon bekannt. Oder ==es ist ein älterer Gerechter==, eingereiht neben zwei Männer aus der Zeit vor [[YisřāʾÉl]]: Die Tafeln von Ugarit erzählen von einem *Dnil*, der der Witwe und dem Waisenkind Recht verschafft; und das *Yōvəlīm* macht einen Danʾel zum Schwiegervater von [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubiläen* 4:20). ==Die ONT legt sich nicht fest.== Der Text tut es auch nicht.
 

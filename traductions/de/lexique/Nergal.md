@@ -17,7 +17,7 @@ Néřəgal ist der Gott einer Stadt, [[Kutah|Kūthāh]], nahe bei [[Bavel|Bāvè
 
 ## Im Gepäck mitgenommen
 
-Der König von [[ʾAssur|ʾAshshūř]] hat das Land von [[Shomron|Shoməřōn]] entvölkert und siedelt dort Fremde an. Löwen töten mehrere von ihnen. Man sagt dem König: Diese Leute wissen nicht, wie man dem Gott des Landes dient. Er schickt ihnen einen **kohén**, der es ihnen beibringen soll (*2. Könige* 17:25-28).
+Der König von [[ʾAssur|ʾAshshūř]] hat das Land von [[Shomron|Shoməřōn]] entvölkert und siedelt dort Fremde an. Löwen töten mehrere von ihnen. Man sagt dem König: Diese Leute wissen nicht, wie man dem Gott des Landes dient. Er schickt ihnen [[Le-kohen-renvoye-a-Bet-ʾEl|einen]] **kohén**, der es ihnen beibringen soll (*2. Könige* 17:25-28).
 
 Sie lernen es. Aber jede Gruppe macht sich auch wieder den Gott von zu Hause: „*Die Männer von [[Kutah|Kūth]] machten Néřəgal*“ (17:30), ein Bild von ihm. „*Sie fürchteten **YHWH**, und sie dienten ihren Göttern*“ (17:33).
 

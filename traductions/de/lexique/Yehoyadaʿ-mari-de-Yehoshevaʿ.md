@@ -34,7 +34,7 @@ Dann schließt er eine **bəřīth** zwischen **YHWH**, dem **mèlèkh** und dem
 
 Als er erwachsen ist, will [[Yoʾash|Yōʾāsh]] das Haus von **YHWH** ausbessern. Das Geld kommt herein, aber die Arbeiten werden nicht gemacht. Er ruft Yəhōyādāʿ und die anderen **kohănīm** zu sich: „*Warum bessert ihr nicht aus?*“ (*2. Könige* 12:8 (12:7)).
 
-==Yəhōyādāʿ nimmt eine Truhe, bohrt ein Loch in den Deckel und stellt sie neben den Altar.== Jedes Geldstück, das man bringt, fällt hinein. Wenn sie voll ist, zählt man das Geld und bezahlt die Zimmerleute, die Maurer und die Steinmetze. *2. Chronik* 24:8 stellt diese Truhe nach draußen, ans Tor.
+==Yəhōyādāʿ nimmt eine Truhe, bohrt ein Loch in den Deckel und stellt sie neben den Altar.== Jedes Geldstück, das man bringt, fällt hinein. Wenn sie voll ist, zählt man das Geld und bezahlt die Zimmerleute, die Maurer und die Steinmetze. In *2. Chronik* 24:8 ist es der **mèlèkh**, der diese Truhe machen lässt, und man stellt sie nach draußen, ans Tor.
 
 ## Hundertdreißig Jahre
 

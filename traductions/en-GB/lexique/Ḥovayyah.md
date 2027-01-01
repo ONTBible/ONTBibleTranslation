@@ -15,7 +15,7 @@
 
 ## Kohănīm without a register
 
-Three families who came back from [[Bavel|Bāvèl]] say that they are families of **kohănīm**, those who serve in the sanctuary. That of ḤŏvaYYāh is the first, before that of [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Ezra* 2:61; *Nehemiah* 7:63). They look for their names in the registers and do not find them. The governor forbids them to eat the share set aside for the **kohănīm**. They will have to wait until a **kohén** can consult God (*Ezra* 2:62-63).
+Three families who came back from [[Bavel|Bāvèl]] say that they are families of **kohănīm**, those who serve in the sanctuary. That of ḤŏvaYYāh is the first, before that of [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Ezra* 2:61; *Nehemiah* 7:63). They look for their names in the registers and do not find them. [[Le-tirshataʾ-du-premier-retour|The governor]] forbids them to eat the share set aside for the **kohănīm**. They will have to wait until a **kohén** can consult God (*Ezra* 2:62-63).
 
 ## How we know this
 

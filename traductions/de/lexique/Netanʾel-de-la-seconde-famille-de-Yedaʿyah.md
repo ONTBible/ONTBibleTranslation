@@ -21,7 +21,7 @@ NəthanʾÉl schließt die Liste der Oberhäupter der **kohănīm** aus der Zeit
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Qānāh in Gālīl]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, Oberhaupt unter Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, Sohn von Yishay]]

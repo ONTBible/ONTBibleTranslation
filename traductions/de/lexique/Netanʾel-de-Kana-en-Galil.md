@@ -1,4 +1,4 @@
-# NəthanʾÉl von Kana in Gālīl
+# NəthanʾÉl von Qānāh in Gālīl
 
 ## Aussprache
 
@@ -17,7 +17,7 @@
 
 [[Filippos-l-un-des-Douze|Filippos]] ist gerade [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] begegnet. Er läuft zu NəthanʾÉl, um es ihm zu sagen: Den, von dem [[Mosheh|Moshèh]] und die **nəvīʾīm** sprechen, die das Wort von **YHWH** trugen, haben wir gefunden. Er kommt aus [[Natsrat|Nātsəřath]].
 
-NəthanʾÉl ist nicht überzeugt: „*Aus [[Natsrat|Nātsəřath]], kann von dort etwas Gutes kommen?*“ (*Johannes* 1:46). Er selbst ist aus Kana, einem Dorf im selben [[Galil|Gālīl]] (*Johannes* 21:2). [[Filippos-l-un-des-Douze|Filippos]] streitet nicht: „*Komm und sieh*“.
+NəthanʾÉl ist nicht überzeugt: „*Aus [[Natsrat|Nātsəřath]], kann von dort etwas Gutes kommen?*“ (*Johannes* 1:46). Er selbst ist aus [[Qanah-de-Galil|Qānāh]], einem Dorf im selben [[Galil|Gālīl]] (*Johannes* 21:2). [[Filippos-l-un-des-Douze|Filippos]] streitet nicht: „*Komm und sieh*“.
 
 ## Unter dem Feigenbaum
 

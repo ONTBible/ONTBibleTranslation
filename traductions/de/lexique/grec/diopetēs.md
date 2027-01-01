@@ -8,7 +8,7 @@
 
 ## Was das Wort sagt
 
-In [[Efesos]] schreit eine Menge seit zwei Stunden. Der Stadtschreiber beruhigt sie: Wer weiß denn nicht, dass die Stadt die Hüterin des Tempels „*der großen* [[Artemis|Artémis]] *und des* diopetous“ ist (*Apostelgeschichte* 19:35)?
+In [[Efesos]] schreit eine Menge seit zwei Stunden. Der Stadtschreiber beruhigt sie: Wer weiß denn nicht, dass die Stadt die Hüterin des Tempels „*der großen* [[Artemis|Artemis]] *und des* diopetous“ ist (*Apostelgeschichte* 19:35)?
 
 (*Diopetēs* / διοπετής) nennt man einen Gegenstand, der vom Himmel gefallen ist, oder von [[Zeus]] herab: Die Wörterbücher geben beides an. Der Vers nennt den Gegenstand nicht. Man denkt an eine Statue, ein heiliges Bild, dem man diese Herkunft zuschrieb.
 

@@ -42,6 +42,10 @@ After the flood, the same words come back. The **Bəřīth** is not set up with 
 
 Beside a river in a foreign land, [[Yeḥezqeʾl|YəḥèzqÉʾl]] sees four shapes with four faces. He has no name for them, so he writes only this: four *ḥayyōth*, four ==living ones== (Ezekiel 1:5). The name comes later, in front of the Temple: “*and I knew that they were **kəřūvīm***” (Ezekiel 10:20). First he saw that they were alive. Then he understood what they were.
 
+## The plural
+
+In the plural: **ḥayyōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, for all the verses quoted.

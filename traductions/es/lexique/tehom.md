@@ -26,6 +26,10 @@ Este *təhōm* no es, pues, un enemigo. Está echado bajo la tierra y la aliment
 
 Ahora se entiende el tamaño del **mabbūl**. «*Todas las fuentes del gran* təhōm *se partieron, y las esclusas de los **shāmayim** se abrieron*» (*Génesis* 7:11). Llueve, claro. Pero el agua sube también desde abajo: ==vuelve el agua de antes==. La separación cede, y el mundo regresa al estado en que nada tiene borde.
 
+## El plural
+
+En plural: **təhōmōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 36 usos se han leído allí uno por uno.

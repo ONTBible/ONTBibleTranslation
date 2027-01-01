@@ -15,7 +15,7 @@
 
 Massāʾ ist der siebte Sohn von [[Yishmaʿeʾl|YishmāʿÉʾl]] (*Genesis* 25:14). Er gibt einem Volk und dessen Land seinen Namen.
 
-Eine Seite der *Sprüche* kommt vielleicht von dort. Sie beginnt mit [[Lemuʾel|LəmūʾÉl]], einem **mèlèkh**, dem seine Mutter eine Lehre erteilt (*Sprichwörter* 31:1). Das Wort *massāʾ* folgt sofort. Man kann lesen „[[Lemuʾel|LəmūʾÉl]], **mèlèkh** von Massāʾ“ oder aber „[[Lemuʾel|LəmūʾÉl]], **mèlèkh**: ernstes Wort“. Das Hebräische erlaubt beides.
+Eine Seite der *Sprüche* kommt vielleicht von dort. Sie beginnt mit [[Lemuʾel|LəmūʾÉl]], einem **mèlèkh**, dem [[La-mere-de-Lemuʾel|seine Mutter]] eine Lehre erteilt (*Sprichwörter* 31:1). Das Wort *massāʾ* folgt sofort. Man kann lesen „[[Lemuʾel|LəmūʾÉl]], **mèlèkh** von Massāʾ“ oder aber „[[Lemuʾel|LəmūʾÉl]], **mèlèkh**: ernstes Wort“. Das Hebräische erlaubt beides.
 
 ## Siehe auch
 

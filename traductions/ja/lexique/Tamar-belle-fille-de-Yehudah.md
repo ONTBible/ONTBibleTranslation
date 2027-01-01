@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）は、長子の[[ʿEr-fils-de-Yehudah|ʿÉř]]（ʿエーㇽ）にTāmāř（ターマーㇽ）を与えます。[[ʿEr-fils-de-Yehudah|ʿÉř]]（ʿエーㇽ）は死にます。二番目の[[ʾOnan|ʾŌnān]]（オーナーン）は、兄の名のために彼女に子を与えなければなりません。彼はそうならないように仕組み、やはり死にます。
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）は彼女を父の家に帰します。三番目の[[Shelah|Shélāh]]（シェーラ゚ー）が大きくなるまで待つように、と（*創世記* 38:11）。Tāmāř（ターマーㇽ）は待ちます。[[Shelah|Shélāh]]（シェーラ゚ー）は大きくなりますが、だれも彼女を迎えに来ません。
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）は彼女を[[Le-pere-de-Tamar|父]]の家に帰します。三番目の[[Shelah|Shélāh]]（シェーラ゚ー）が大きくなるまで待つように、と（*創世記* 38:11）。Tāmāř（ターマーㇽ）は待ちます。[[Shelah|Shélāh]]（シェーラ゚ー）は大きくなりますが、だれも彼女を迎えに来ません。
 
 ## 覆いと、印と、杖
 
@@ -44,7 +44,9 @@
 
 ## あわせて読む
 
-夫：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）、[[ʿEr-fils-de-Yehudah|ʿÉř]]（ʿエーㇽ）。
+夫：[[ʿEr-fils-de-Yehudah|ʿÉř]]（ʿエーㇽ）、次にその弟[[ʾOnan|ʾŌnān]]（オーナーン）。
+
+子どもたちの父：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（イェ˘フーダー）。
 
 子ども：[[Perets-fils-de-Yehudah|Pèřèts]]（ペレツ）、[[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（ゼラʿㇵ）。
 

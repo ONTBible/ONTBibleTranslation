@@ -21,7 +21,7 @@ Each group brings its gods. The Səfařwīm have two, [[ʾAdrammelekh-dieu-des-g
 
 ## A threat
 
-Later, [[ʾAssur|ʾAshshūř]] besieges [[Yerushalayim|Yəřūshālayim]]. Its envoy shouts to the people, below the wall: “*Where are the gods of* Səfařwayim?” (*2 Kings* 18:34). He means: no god has saved his city, yours will do no better. A letter then asks where the king of Səfařwayim is (*2 Kings* 19:13). So the city has already fallen.
+Later, [[ʾAssur|ʾAshshūř]] besieges [[Yerushalayim|Yəřūshālayim]]. Its envoy shouts to the people, below the wall: “*Where are the gods of* Səfařwayim?” (*2 Kings* 18:34). He means: no god has saved his city, yours will do no better. A letter then asks where [[Le-roi-de-Sefarwayim|the king of Səfařwayim]] is (*2 Kings* 19:13). So the city has already fallen.
 
 ## Where it is
 

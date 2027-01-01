@@ -27,7 +27,7 @@ Se ha entendido de varias maneras, desde hace mucho tiempo:
 
 Los cuatro reyes de la coalición: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y el rey de [[Bèlaʿ]].
+Los cinco reyes sublevados: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], y [[Le-roi-de-Belaʿ|el rey]] de [[Bèlaʿ]].
 
 ## Cómo lo sabemos
 

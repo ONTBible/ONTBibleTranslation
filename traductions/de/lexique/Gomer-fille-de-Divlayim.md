@@ -14,7 +14,7 @@
 
 **YHWH** fordert [[Hosheaʿ|Hōshéaʿ]] auf, eine untreue Frau zu heiraten, weil das Land ihm untreu ist (*Hosea* 1:2). [[Hosheaʿ|Hōshéaʿ]] heiratet Gomèř, und sie schenkt ihm einen Sohn (*Hosea* 1:3).
 
-Danach wird eine Tochter geboren, dann noch ein Junge. Bei jeder Geburt bestimmt **YHWH** den Namen des Kindes, und dieser Name ist eine Botschaft für das ganze Volk. Gomèř hat diese drei Kinder getragen, zur Welt gebracht und gestillt. Das Buch gibt kein Wort von ihr wieder.
+Danach wird eine Tochter geboren, dann noch ein Junge. Bei jeder Geburt bestimmt **YHWH** den Namen des Kindes, und dieser Name ist eine Botschaft für das ganze Volk. Gomèř hat diese drei Kinder getragen und zur Welt gebracht. Der Text sagt auch, dass sie die Tochter entwöhnt hat (*Hosea* 1:8). Das Buch gibt kein Wort von ihr wieder.
 
 ## Siehe auch
 

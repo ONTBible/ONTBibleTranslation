@@ -14,7 +14,7 @@
 
 **YHWH** pide a [[Hosheaʿ|Hōshéaʿ]] que se case con una mujer infiel, porque el país le es infiel a él (*Oseas* 1:2). [[Hosheaʿ|Hōshéaʿ]] se casa con Gomèř, y ella le da un hijo (*Oseas* 1:3).
 
-Después nace una niña, luego otro niño. En cada nacimiento, es **YHWH** quien dicta el nombre del hijo, y ese nombre es un mensaje para todo el pueblo. Gomèř llevó en el vientre, dio a luz y amamantó a estos tres hijos. El libro no recoge ni una palabra de ella.
+Después nace una niña, luego otro niño. En cada nacimiento, es **YHWH** quien dicta el nombre del hijo, y ese nombre es un mensaje para todo el pueblo. Gomèř llevó en el vientre y dio a luz a estos tres hijos. El texto dice también que destetó a la niña (*Oseas* 1:8). El libro no recoge ni una palabra de ella.
 
 ## Ver también
 

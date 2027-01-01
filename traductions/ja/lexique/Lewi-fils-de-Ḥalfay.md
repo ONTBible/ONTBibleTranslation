@@ -18,7 +18,7 @@
 
 するとLéwī（レ゚ーウィー）は、自分の家で大きな宴を開きます。大勢の徴税人が、[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）とその弟子たちといっしょに食卓についています（*マルコ福音書* 2:15、*ルカ福音書* 5:29）。文句を言う人々がいます。なぜあの人たちと食べるのか、と。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（イェーシューァʿ）は答えます。「*医者が必要なのは、丈夫な人ではなく、病人だ*」（*マルコ福音書* 2:17）。
 
-## Léwī（レ゚ーウィー）かMattithyāhū（マッティㇲ゚ヤーフー）か
+## Léwī（レ゚ーウィー）かMattithYāhū（マッティㇲ゚ヤーフー）か
 
 *マタイ福音書*は、同じ場面を語ります。同じ取り立て所で、同じ言葉、「*わたしについて来なさい*」です。けれども、その人の名は[[Mattityahu|MattithYāhū]]（マッティㇲ゚ヤーフー）なのです（*マタイ福音書* 9:9）。一人の人が二つの名を持っていた、とよく考えられてきました。そう言っている本文は一つもありません。*マルコ福音書*と*ルカ福音書*は、十二人の中に[[Mattityahu|MattithYāhū]]（マッティㇲ゚ヤーフー）の名を挙げますが、取り立て所のことにも、Léwī（レ゚ーウィー）のことにも触れません。
 
@@ -50,7 +50,7 @@
 
 - 新約聖書の==ギリシア語本文==、[Society of Biblical Literatureの版](https://www.sblgnt.com/)。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ギリシア語辞典、3018番。
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、Léwī（レ゚ーウィー）とMattithyāhū（マッティㇲ゚ヤーフー）を一人の人としています。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、Léwī（レ゚ーウィー）とMattithYāhū（マッティㇲ゚ヤーフー）を一人の人としています。
 
 ## Source
 

@@ -15,7 +15,7 @@
 
 Desde Alejandro se habla griego de [[Mitsrayim|Mitsřayim]] a Siria, y mucho más allá. Se puede, pues, ser llamado Hellēn sin tener un solo antepasado en Grecia. Basta con tener la lengua y las costumbres.
 
-Cerca de [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|una madre]] le suplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] por su hija. Es «*una Hellēnis, sirofenicia de nacimiento*» (*Marcos* 7:26). Su familia es, pues, de Fenicia, junto a Siria, y aun así la llaman de ese modo.
+Cerca de [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|una madre]] le suplica a [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] por [[La-fille-de-la-femme-syro-phenicienne|su hija]]. Es «*una Hellēnis, sirofenicia de nacimiento*» (*Marcos* 7:26). Su familia es, pues, de Fenicia, junto a Siria, y aun así la llaman de ese modo.
 
 ## Frente a los [[Ioudaioi|Yəhūdīm]]
 

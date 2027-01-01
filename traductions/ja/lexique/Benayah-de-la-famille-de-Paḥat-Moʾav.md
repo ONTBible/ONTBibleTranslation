@@ -11,7 +11,7 @@
 
 (*BənāYāh* / בְּנָיָה)（ベ˘ナーヤー）は「Yāhは建てた」という意味です。Yāhは**YHWH**の短い形です。
 
-## 一覧の四人のBənāyāh（ベ˘ナーヤー）の一人
+## 一覧の四人のBənāYāh（ベ˘ナーヤー）の一人
 
 BənāYāh（ベ˘ナーヤー）という名の四人の男が、四つの違う一族で、よその国の女性をめとりました（*エズラ記* 10:25、30、35と43）。この人は[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）の一族の人です。[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの最初の帰還で、最も人数の多かった一族の一つで、男は2812人です（*エズラ記* 2:6）。彼の行にある八つの名の三番目で、[[ʿAdnaʾ-de-la-famille-de-Paḥat-Moʾav|ʿAdnāʾ]]（ʿアㇳ゙ナーʾ）と[[Kelal|Kəlāl]]（ケ˘ラ゚ーㇽ゚）の後です。聖書は彼について、ほかに何も語っていません。
 
@@ -19,7 +19,7 @@ BənāYāh（ベ˘ナーヤー）という名の四人の男が、四つの違�
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāYāh（ベ˘ナーヤー）]]
 - [[Benayah-de-la-famille-de-Nevo|BənāYāh（ベ˘ナーヤー）、Nəvō（ネ˘ヴォー）の一族の人]]
 - [[Benayah-de-la-famille-de-Parʿosh|BənāYāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
 - [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]

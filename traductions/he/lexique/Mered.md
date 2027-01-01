@@ -27,7 +27,7 @@
 
 נשיו: [[Bityah|בתיה]] ו־[[Yehudiyyah|יהדיה]].
 
-הילדים: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]], [[Yishbaḥ]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
+הילדים: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]], [[Yishbaḥ|ישבח]], [[Yered-pere-de-Gedor|ירד]], [[Ḥever-pere-de-Sokho|חבר]] ו־[[Yequtiʾel|יקותיאל]].
 
 ## מניין אנחנו יודעים
 

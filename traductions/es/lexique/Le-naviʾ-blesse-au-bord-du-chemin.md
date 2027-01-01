@@ -2,9 +2,9 @@
 
 ## «Golpéame»
 
-Forma parte de los «*hijos de los **nəvīʾīm***», un grupo de hombres que llevan la palabra de **YHWH**. Por orden de **YHWH**, le pide a un compañero: «*Golpéame, te lo ruego*». El otro se niega. Entonces le anuncia que un león lo va a golpear, porque no ha escuchado. El hombre se va. Un león lo encuentra y lo golpea (*1 Reyes* 20:36).
+Forma parte de los «*hijos de los **nəvīʾīm***», un grupo de hombres que llevan la palabra de **YHWH**. Por orden de **YHWH**, le pide a [[Le-compagnon-tue-par-le-lion|un compañero]]: «*Golpéame, te lo ruego*». El otro se niega. Entonces le anuncia que un león lo va a golpear, porque no ha escuchado. El hombre se va. Un león lo encuentra y lo golpea (*1 Reyes* 20:36).
 
-Pide lo mismo a un segundo hombre. Este golpea, y lo hiere. Es lo que necesitaba: tiene que pasar por un soldado.
+Pide lo mismo a [[L-homme-qui-frappe-le-naviʾ|un segundo hombre]]. Este golpea, y lo hiere. Es lo que necesitaba: tiene que pasar por un soldado.
 
 ## Una historia inventada
 

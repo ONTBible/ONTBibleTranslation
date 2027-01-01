@@ -40,6 +40,10 @@ An ancient master, Rabbi Aḥa, was puzzled by this, with the verse from Job in 
 
 ==Shém== is also the proper name of one of the sons of [[Noaḥ]]. Hebrew writes the two exactly alike. The ONT tells them apart for you: the proper name opens that man's entry, [[Shem-fils-de-Noaḥ|Shém]], and the golden word opens this one.
 
+## The plural
+
+In the plural: **shémōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex: 864 occurrences of the word, not counting Noaḥ's son.

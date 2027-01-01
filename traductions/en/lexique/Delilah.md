@@ -27,7 +27,7 @@ Each of these princes offers her eleven hundred pieces of silver to find out ==w
 
 ### His whole lév
 
-The fourth time, she no longer asks for a secret. She reproaches him with ==his **lév**==: “*how can you say ‘I love you’, when your **lév** is not with me?*” She presses him with her words every day, until his **nèfèsh** is ==shortened to the point of dying==. Then ==he tells her his whole **lév**== — the text repeats the expression, and she says it again herself to the princes: “*he has told me his whole **lév***”. She puts him to sleep on her knees, she calls a man, and the text writes in the feminine: ==she shaved off== the seven braids (*Judges* 16:19).
+The fourth time, she no longer asks for a secret. She reproaches him with ==his **lév**==: “*how can you say ‘I love you’, when your **lév** is not with me?*” She presses him with her words every day, until his **nèfèsh** is ==shortened to the point of dying==. Then ==he tells her his whole **lév**== — the text repeats the expression, and she says it again herself to the princes: “*he has told me his whole **lév***”. She puts him to sleep on her knees, she calls [[L-homme-appele-par-Delilah|a man]], and the text writes in the feminine: ==she shaved off== the seven braids (*Judges* 16:19).
 
 The princes had come up to her house ==with the silver in their hands== (16:18). After that, the story no longer names her. It does not judge her, it does not punish her.
 

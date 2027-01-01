@@ -33,7 +33,7 @@
 - [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh（マʿア˘セーヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
 - [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（マʿア˘セーヤー）、TsəfanYāh（ツェ˘ファンヤー）の父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

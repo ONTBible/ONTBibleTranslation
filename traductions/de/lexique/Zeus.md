@@ -22,7 +22,7 @@ In [[Lustra|Lustra]] lässt [[Shaʾul-de-Tarsos|Shāʾūl]] einen Mann aufstehen
 
 Der Text erklärt, warum sie auf [[Hermes-dieu-des-Grecs|Hermēs]] kommt. Warum auf Zeus, erklärt er nicht.
 
-Zeus hat seine Stätte vor der Stadt. Der Mann, der ihm dient, bringt Stiere und Kränze an die Tore. Zusammen mit der Menge will er ein Opfer darbringen (14:13).
+Zeus hat seine Stätte vor der Stadt. [[Le-kohen-de-Zeus-de-Lustra|Der Mann, der ihm dient]], bringt Stiere und Kränze an die Tore. Zusammen mit der Menge will er ein Opfer darbringen (14:13).
 
 [[Barnabas|Barnabas]] und [[Shaʾul-de-Tarsos|Shāʾūl]] zerreißen ihre Kleider und laufen zu den Leuten. Sie sprechen zu ihnen von einem lebendigen **ʾĔlohīm**, „*der den **shāmayim** und die **ʾèřèts** und das Meer gemacht hat*“ (14:15). Er ist es, sagen sie, der den Regen vom Himmel gibt (14:17). ==Selbst nach diesen Worten können sie die Menge nur mit Mühe zurückhalten== (14:18).
 

@@ -21,7 +21,7 @@ Una muralla, un águila, los **shāmayim**. ==Nada de eso tiene la culpa de ser 
 
 El español conoce la misma cuesta: de *alto* sacó *altivo*. Y todavía puede decir *una torre altiva* sin reprocharle nada a la torre. El hebreo ni siquiera cambia de palabra: un solo verbo para las dos cosas.
 
-Cuando alguien se crece, decimos que se le subieron los humos, o que el éxito se le subió a la cabeza. En hebreo también sube algo, y casi siempre se dice qué: ==el **lév**==, el lugar donde uno decide. Un rey poderoso entra en el santuario a quemar un incienso que no le corresponde: «*su **lév** subió hasta destruir*» (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Crónicas* 26:16. Al príncipe de [[Tsor|Tsoř]] le dicen: «*tu **lév** ha subido, y has dicho: yo soy **ʾÉl***» (*Ezequiel* 28:2).
+Cuando alguien se crece, decimos que se le subieron los humos, o que el éxito se le subió a la cabeza. En hebreo también sube algo, y casi siempre se dice qué: ==el **lév**==, el lugar donde uno decide. Un rey poderoso entra en el santuario a quemar un incienso que no le corresponde: «*su **lév** subió hasta destruir*» (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Crónicas* 26:16. Al [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|príncipe]] de [[Tsor|Tsoř]] le dicen: «*tu **lév** ha subido, y has dicho: yo soy **ʾÉl***» (*Ezequiel* 28:2).
 
 A veces el verbo basta solo. «*Las hijas de [[Tsiyyon|Tsiyyōn]] son altas*», dice *Isaías* 3:16, «*caminan con el cuello estirado*». Nadie piensa en su estatura.
 

@@ -19,7 +19,7 @@ This Ḥéfèř is the second son of [[ʾAshḥur|ʾAshḥūř]] and [[Naʿarah|
 
 Parents: [[ʾAshḥur|ʾAshḥūř]], the father, and [[Naʿarah|Naʿăřāh]], the mother.
 
-Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] and [[Qots|Qōts]].
+Brothers: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] and [[ʾEtnan|ʾÈthnan]]; perhaps also [[Qots|Qōts]].
 
 ## The same name
 

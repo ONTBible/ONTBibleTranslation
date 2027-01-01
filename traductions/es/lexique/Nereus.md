@@ -13,7 +13,7 @@
 
 ## Tiene una hermana
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] saluda a «*Nēreus y a su hermana*» (*Romanos* 16:15). Ella cuenta lo bastante para recibir un saludo, pero la carta no da su nombre. No lo sabremos.
+[[Shaʾul-de-Tarsos|Shāʾūl]] saluda a «*Nēreus y a* [[La-soeur-de-Nereus|su hermana]]» (*Romanos* 16:15). Ella cuenta lo bastante para recibir un saludo, pero la carta no da su nombre. No lo sabremos.
 
 Los dos forman parte de un grupo de [[Rome|Rōmē]], con [[Filologos]], [[Ioulia]] y [[Olumpas]]. [[Shaʾul-de-Tarsos|Shāʾūl]] añade a «*todos los que están puestos aparte y que están con ellos*»: gente reservada para servir a **ʾĔlohīm**.
 

@@ -63,6 +63,10 @@ Die ONT zählt im **nāvīʾ** fünf Dimensionen: den **řoʿèh**, den **shāl�
 
 [[Hosheaʿ|Hōshéaʿ]] kommt mit einem einzigen Verb vom Hirten zum **nāvīʾ**. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] „*hütete*“ für eine **ʾishshāh** die Herden von [[Lavan|Lāvān]]; und [[Yisraʾel|YisřāʾÉl]] „*wurde durch einen* **nāvīʾ** *gehütet*“ (*Hosea* 12:13-14 (12:12-13)). ==Der **nāvīʾ** trägt die, die man ihm anvertraut.== Im Abendland ist aus dieser einen Dimension ein eigener Beruf geworden: der Pastor.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **řoʿīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Unter dem Verb „weiden“ meinen 91 Stellen den Hirten und 65 die Tätigkeit.

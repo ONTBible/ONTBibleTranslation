@@ -21,7 +21,7 @@ El hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] se llama [[ʾAḥimaʿats-fils-
 
 Los dos hijos esperan junto a la fuente, en [[ʿEn-Rogel|ʿÉn-Řogél]], porque nadie debe verlos entrar en la ciudad. [[La-servante-de-ʿEn-Rogel|Una sirvienta]] les trae el mensaje: que [[Dawid|Dāwid]] pase el [[Yarden|Yařdén]] esa misma noche.
 
-Un muchacho los ha visto. Corren hasta [[Baḥurim|Baḥūřīm]] y bajan al pozo de un patio. [[La-femme-de-Baḥurim|La mujer de la casa]] lo tapa y esparce grano encima. Los que los buscan se vuelven. ==Los dos suben y van a avisar al rey== (*2 Samuel* 17:17-21). Por la mañana, todos han pasado.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un muchacho]] los ha visto. Corren hasta [[Baḥurim|Baḥūřīm]] y bajan al pozo de un patio. [[La-femme-de-Baḥurim|La mujer de la casa]] lo tapa y esparce grano encima. Los que los buscan se vuelven. ==Los dos suben y van a avisar al rey== (*2 Samuel* 17:17-21). Por la mañana, todos han pasado.
 
 ## La noticia que vacía la mesa
 

@@ -1,4 +1,4 @@
-# Gālīl（加¯利¯勒）的 Kana（卡纳）的 NəthanʾÉl（讷撒恩埃勒）
+# Gālīl（加¯利¯勒）的 Qānāh（喀¯纳¯°）的 NəthanʾÉl（讷撒恩埃勒）
 
 ## 读音
 
@@ -17,7 +17,7 @@
 
 [[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）刚刚遇见了 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）。他跑去告诉 NəthanʾÉl（讷撒恩埃勒）：[[Mosheh|Moshèh]]（摩榭°）和 **nəvīʾīm**（讷维¯以¯姆），就是那些传 **YHWH** 的话的人，他们所说的那一位，我们找到了。他来自 [[Natsrat|Nātsəřath]]（纳¯策喇思）。
 
-NəthanʾÉl（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（纳¯策喇思）*能出什么好东西吗？*”（*约翰福音* 1:46）他自己是 Kana（卡纳）人，那也是 [[Galil|Gālīl]]（加¯利¯勒）的一个村子（*约翰福音* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）没有争辩：“*你来看*”。
+NəthanʾÉl（讷撒恩埃勒）不大相信：“[[Natsrat|Nātsəřath]]（纳¯策喇思）*能出什么好东西吗？*”（*约翰福音* 1:46）他自己是 [[Qanah-de-Galil|Qānāh]]（喀¯纳¯°）人，那也是 [[Galil|Gālīl]]（加¯利¯勒）的一个村子（*约翰福音* 21:2）。[[Filippos-l-un-des-Douze|Filippos]]（菲利普波斯）没有争辩：“*你来看*”。
 
 ## 在无花果树下
 

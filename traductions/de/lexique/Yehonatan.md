@@ -25,7 +25,7 @@ Am selben Tag hat sein Vater das Volk schwören lassen, nichts zu essen. Yəhōn
 
 Als [[Dāwid]] aus dem Tal zurückkommt, „*band sich die **nèfèsh** von Yəhōnāthān an die **nèfèsh** von [[Dawid|Dāwid]]*“. Sie schließen eine **bəřīth**. Yəhōnāthān zieht seinen Mantel aus und gibt ihn ihm, dazu seine Kleider, sein Schwert, ==seinen Bogen== und seinen Gürtel (*1. Samuel* 18:1-4). Der Sohn des **mèlèkh** übergibt dem Hirten, was einen Sohn eines **mèlèkh** ausmacht.
 
-Als [[Shaʾul-fils-de-Qish|Shāʾūl]] den Tod von [[Dawid|Dāwid]] will, bittet Yəhōnāthān diesen nur um eines: „*Schneide deinen **ḥèsèd** nicht von meinem Haus ab, **ʿad-ʿōlām***“ (*1. Samuel* 20:15). Das Zeichen, das sie ausgemacht haben, gibt er mit dem Bogen: Pfeile, über den Jungen hinausgeschossen, der sie aufsammelt, und [[Dawid|Dāwid]] weiß, dass er fliehen muss (*1. Samuel* 20:35-42).
+Als [[Shaʾul-fils-de-Qish|Shāʾūl]] den Tod von [[Dawid|Dāwid]] will, bittet Yəhōnāthān diesen nur um eines: „*Schneide deinen **ḥèsèd** nicht von meinem Haus ab, **ʿad-ʿōlām***“ (*1. Samuel* 20:15). Das Zeichen, das sie ausgemacht haben, gibt er mit dem Bogen: Pfeile, über [[Le-garcon-aux-fleches-de-Yehonatan|den Jungen]] hinausgeschossen, der sie aufsammelt, und [[Dawid|Dāwid]] weiß, dass er fliehen muss (*1. Samuel* 20:35-42).
 
 Ein letztes Mal kommt er zu ihm in die Wüste. „*Er stärkte seine Hand in **ʾĔlohīm***“, und er sagt zu ihm: „*Du wirst über [[YisřāʾÉl]] herrschen, und ich werde dein Zweiter sein*“ (*1. Samuel* 23:16-17). Er wird es nicht sein. Er stirbt mit seinem Vater und zweien seiner Brüder auf dem [[Gilboaʿ]] (*1. Samuel* 31:2).
 

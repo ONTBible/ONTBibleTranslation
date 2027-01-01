@@ -31,7 +31,7 @@ Dans le même chant sur [[Tsor|Tsoř]] : [[ʾArwadi|ʾAřwādī]] aux rames, [[T
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît trois fois : *Genèse* 10:4, *1 Chroniques* 1:7 et *Ézéchiel* 27:7.
 - [*Encyclopaedia Judaica*](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/elishah), 2e éd., 2007, à l'article « Elishah » : l'identification habituelle avec Alashiya, Chypre ou une partie de l'île, et les textes anciens qui la nomment.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֱלִישָׁה : les autres propositions.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les Éliséens « *sont maintenant les Éoliens* ».
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : les Éliséens « *sont maintenant les Éoliens* ».
 
 ## Source
 

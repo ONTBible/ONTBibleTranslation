@@ -13,7 +13,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה)（ʿハ˘ヴァッツィンヤー）。この名の意味は分かっていません。
+(*Ḥăvatstsinyāh* / חֲבַצִּנְיָה)（ʿハ˘ヴァッツィンヤー）。この名の意味は分かっていません。ある学者は、写しまちがえられた名ではないかと考えました。[[Qavtseʾel|QavtsəʾÉl]]（ʿカヴツェ˘エーㇽ゚）という町の名です。
 
 ## 天幕に暮らす一族
 
@@ -30,6 +30,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、חֲבַצִּנְיָהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、2262番。
+- [CheyneとBlack編、*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Habaziniah」の項、この推測について。
 
 ## Source
 

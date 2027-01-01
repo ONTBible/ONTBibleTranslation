@@ -36,6 +36,10 @@ Steht hinter *apostolos* von Anfang an *shālīaḥ*? Viele nehmen es an, und de
 
 Die **nəvīʾīm** reden ständig wie Gesandte: „*So spricht* **YHWH**“. Darum trennt die ONT die beiden nicht. Jeder **nāvīʾ** ist geschickt worden, und wer geschickt ist, spricht für einen anderen. Darum heißt auch die Apostelgeschichte bei ihr anders, nämlich *Gəvūřōth ha-Nəvīʾīm*: Die **gəvūřōth** darin gehören **YHWH**, und er vollbringt sie ==durch== die, die er schickt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **shəlīḥīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Verb *shālaḥ* ist dort 847-mal gezählt, und das Nomen kommt dort nicht vor.

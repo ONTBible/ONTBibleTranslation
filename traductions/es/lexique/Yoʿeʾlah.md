@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Yōʿéʾlāh* / יוֹעֵאלָה) quizá significa «¡que sea útil!». Sería un deseo de los padres. Nadie más lleva este nombre.
+(*Yōʿéʾlāh* / יוֹעֵאלָה) quizá significa «¡que sea útil!». Sería un deseo de los padres. Pero quizá el nombre esté mal copiado: se ha propuesto leer *ʾÉlāh*. Nadie más lleva este nombre.
 
 ## El primero de los dos hermanos
 
@@ -28,6 +28,7 @@ Su hermano: [[Zevadyah-fils-de-Yeroḥam|ZəvadYāh]].
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí una vez.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada יוֹעֵאלָה.
+- [Cheyne y Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, artículo «Joelah», para el error de copia.
 
 ## Source
 

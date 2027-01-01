@@ -24,7 +24,7 @@ Del propio Tsippōř no se sabe nada. El texto no dice si había reinado antes q
 
 [[Bilʿam|Bilʿām]] viene, pero solo puede bendecir. Empieza así uno de sus poemas: «*Levántate, [[Balaq|Bālāq]], y escucha; préstame oído, hijo de Tsippōř*» (*Números* 23:18).
 
-El nombre vuelve dos veces más, mucho tiempo después. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le recuerda al pueblo lo que [[Balaq|Bālāq]] quiso hacerle (*Josué* 24:9). [[Yiftaḥ|Yiftāḥ]] le pregunta a un **mèlèkh** enemigo si vale más que [[Balaq|Bālāq]], hijo de Tsippōř (*Jueces* 11:25).
+El nombre vuelve dos veces más, mucho tiempo después. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] le recuerda al pueblo lo que [[Balaq|Bālāq]] quiso hacerle (*Josué* 24:9). [[Yiftaḥ|Yiftāḥ]] le pregunta a un **mèlèkh** [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|enemigo]] si vale más que [[Balaq|Bālāq]], hijo de Tsippōř (*Jueces* 11:25).
 
 ## Ver también
 

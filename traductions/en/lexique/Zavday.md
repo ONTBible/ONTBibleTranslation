@@ -26,7 +26,7 @@ He signals to the other boat to come and help him. The sons of Zavday were the p
 
 After that, Zavday is mentioned only to refer to his family. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gives the two brothers a nickname, *Boanērges*, “*sons of thunder*” (*Mark* 3:17). But people go on calling them the sons of Zavday.
 
-One day, “*the mother of the sons of Zavday*” comes and bows down before [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She would like her two boys to be seated on his right and on his left in his kingdom (*Matthew* 20:20-21). This woman is also among those who watch from a distance when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dies (*Matthew* 27:56).
+One day, “*the mother of the sons of Zavday*” comes and bows down before [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. She would like her two boys to be seated on his right and on his left in his kingdom (*Matthew* 20:20-21). [[La-mere-des-fils-de-Zavday|This woman]] is also among those who watch from a distance when [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dies (*Matthew* 27:56).
 
 At the same place in his story, *Mark* names a [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]] (*Mark* 15:40). Perhaps it is she, the **ʾishshāh** of Zavday, but no verse says so.
 
@@ -42,7 +42,7 @@ Greek writes (*Zebedaios* / Ζεβεδαῖος). The *v* of the Hebrew becomes 
 
 ## See also
 
-**ʾishshāh**: [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
+**ʾishshāh**: [[La-mere-des-fils-de-Zavday|the mother of his sons]], perhaps [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
 
 Children: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 

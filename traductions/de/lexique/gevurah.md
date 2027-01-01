@@ -57,6 +57,10 @@ Daher kommt der Name, den die ONT der Apostelgeschichte gibt: *Gəvūřōth ha-N
 
 **gibbōř**, der Mann, der die Oberhand gewinnt. **gāvař**, das Verb. **ʿétsāh**, der Entschluss, der zu ihr gehört. **ḥokhmāh**, die der Weise ihr vorzieht.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **gəvūřōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 61-mal, davon 17-mal in den *Psalmen*.

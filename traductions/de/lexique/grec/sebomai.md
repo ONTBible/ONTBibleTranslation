@@ -20,7 +20,7 @@ Vor etwas, das größer ist als er, bleibt jemand stehen und wagt es nicht. Das 
 
 Die acht anderen Stellen stehen in der Apostelgeschichte. Sechsmal bezeichnet das Wort Menschen, Frauen und Männer, nach dem, was sie verehren. [[Ludia]], die mit Purpur handelt, ist „sebomenē **ʾĔlohīm**“ (*Apostelgeschichte* 16:14). In [[Thessalonike|Thessalonikē]] ist es „*eine große Menge von* sebomenōn [[Hellenes|Hellēnes]]“ (*Apostelgeschichte* 17:4). Gewöhnlich sieht man in ihnen **gōyim**, die sich vom **ʾĔlohīm** von [[Yisraʾel|YisřāʾÉl]] angezogen fühlen. Aber ein Vers spricht von „sebomenōn *Proselyten*“ (*Apostelgeschichte* 13:43), und die Grenze zwischen den beiden Gruppen ist nicht scharf.
 
-Dasselbe Verb gilt auch für andere Kulte. In [[Efesos]] sorgt sich ein Silberschmied um [[Artemis|Artémis]], „*die ganz* [[Asia]] *und die bewohnte Welt* sebetai“ (*Apostelgeschichte* 19:27).
+Dasselbe Verb gilt auch für andere Kulte. In [[Efesos]] sorgt sich ein Silberschmied um [[Artemis|Artemis]], „*die ganz* [[Asia]] *und die bewohnte Welt* sebetai“ (*Apostelgeschichte* 19:27).
 
 ## Woher wir das wissen
 

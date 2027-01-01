@@ -24,7 +24,7 @@ Hērōdēs regiert den [[Galil|Gālīl]] mit dem Titel eines Tetrarchen: ein kle
 
 An seinem Geburtstag gibt Hērōdēs den Großen von [[Galil|Gālīl]] ein Essen. Die Tochter von [[Herodias|Hērōdias]] tanzt. Er ist bezaubert und schwört, ihr zu geben, was sie will, „*bis zur Hälfte meines Königreichs*“ (*Markus* 6:23).
 
-Das Mädchen fragt seine Mutter um Rat und kommt eilig zurück. Sie will den Kopf von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], sofort, auf einer Schale. Hērōdēs wird sehr traurig. ==Aber er hat geschworen, und seine Gäste haben es gehört.== Er schickt eine Wache, und [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wird im Gefängnis enthauptet.
+Das Mädchen fragt seine Mutter um Rat und kommt eilig zurück. Sie will den Kopf von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], sofort, auf einer Schale. Hērōdēs wird sehr traurig. ==Aber er hat geschworen, und seine Gäste haben es gehört.== Er schickt [[Le-garde-qui-decapite-Yoḥanan|eine Wache]], und [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] wird im Gefängnis enthauptet.
 
 ## Der Tote soll zurückgekommen sein
 

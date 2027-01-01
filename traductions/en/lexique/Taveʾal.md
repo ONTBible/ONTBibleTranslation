@@ -14,7 +14,7 @@
 
 ## A replacement king
 
-The **mèlèkh** of [[ʾAram|ʾĂřām]] and that of [[Yisraʾel|YisřāʾÉl]] have a plan: to go up against [[Yehudah|Yəhūdāh]], open a breach, and make “*the son of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** of [[Yerushalayim|Yəřūshālayim]].
+The **mèlèkh** of [[ʾAram|ʾĂřām]] and that of [[Yisraʾel|YisřāʾÉl]] have a plan: to go up against [[Yehudah|Yəhūdāh]], open a breach, and make “[[Le-fils-de-Taveʾal|the son]] *of Tāvəʾal*” reign there (*Isaiah* 7:6). He would take the place of [[ʾAḥaz|ʾĀḥāz]], the **mèlèkh** of [[Yerushalayim|Yəřūshālayim]].
 
 We do not know who Tāvəʾal is, nor even what his son is called. He was perhaps a man of [[ʾAram|ʾĂřām]]. The answer of **YHWH** follows at once: “*It will not stand, it will not be*” (*Isaiah* 7:7).
 

@@ -39,6 +39,10 @@ El quinto libro se abre con «*estos son los **dəvāřīm***», *Deuteronomio* 
 
 El nombre español tiene otra historia. El libro le manda al rey que se haga escribir «*una copia de esta tōřāh*», *Deuteronomio* 17:18. La Biblia griega tradujo «copia» por *deuteronomion*, «segunda ley». La palabra pasó al título. El hebreo solo hablaba de un duplicado.
 
+## El plural
+
+En plural: **dəvāřīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí más de 1 400 veces. Los versículos citados aquí se releyeron en él uno por uno.

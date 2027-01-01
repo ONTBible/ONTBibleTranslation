@@ -14,7 +14,7 @@ Vor dem Haus weint und schreit man, wie bei einer Trauer. Er sagt zu ihnen: „*
 
 ## Talitha kum
 
-Er geht in das Zimmer mit dem Vater, der Mutter und seinen drei Jüngern. Er nimmt die Hand des Kindes und spricht mit ihm auf Aramäisch, der Sprache des Alltags: „*Talitha kum*“, „*Mädchen, ich sage dir, wach auf*“ (*Markus* 5:41). *Markus* schreibt auf Griechisch, aber er hat diese beiden Wörter so bewahrt, wie sie waren, mit ihrer Übersetzung.
+Er geht in das Zimmer mit dem Vater, [[La-mere-de-la-fille-de-Yaʾir|der Mutter]] und seinen drei Jüngern. Er nimmt die Hand des Kindes und spricht mit ihm auf Aramäisch, der Sprache des Alltags: „*Talitha kum*“, „*Mädchen, ich sage dir, wach auf*“ (*Markus* 5:41). *Markus* schreibt auf Griechisch, aber er hat diese beiden Wörter so bewahrt, wie sie waren, mit ihrer Übersetzung.
 
 Das Mädchen steht auf und geht umher. Die, die dabei sind, können es nicht fassen.
 

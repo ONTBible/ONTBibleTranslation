@@ -55,6 +55,10 @@ Golpea: «*la mano de **YHWH** pesó sobre la gente de [[ʾAshdod|Ashdōd]]*» (
 
 **Nèfèsh**, de la que se piden cuentas a una mano. **mishpāt**, el acto de juzgar. *Nāthān*, el verbo que da y que instala.
 
+## El plural
+
+El hebreo lo dice en dual, la forma de lo que va de dos en dos: **yādayim**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 1617 veces.

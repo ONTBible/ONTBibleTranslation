@@ -11,7 +11,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（[[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]（阿德喇姆麦列赫） / אַדְרַמֶּלֶךְ）。这个名字也许是“Adar 是君王”的意思，Adar 是一个神。[[Sefarwayim|Səfařwayim]]（瑟法尔娃易姆）人有一个神也叫 [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]（阿德喇姆麦列赫）：他们为它烧自己的孩子（*列王纪下* 17:31）。
+（*ʾAdřammèlèkh* / אַדְרַמֶּלֶךְ）（阿德喇姆麦列赫）。这个名字也许是“Adar 是君王”的意思，Adar 是一个神。[[Sefarwayim|Səfařwayim]]（瑟法尔娃易姆）人有一个神也叫 [[ʾAdrammelekh-dieu-des-gens-de-Sefarwayim|ʾAdřammèlèkh]]（阿德喇姆麦列赫）：他们为它烧自己的孩子（*列王纪下* 17:31）。
 
 ## 他杀了自己的父亲
 

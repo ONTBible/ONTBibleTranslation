@@ -26,7 +26,7 @@ Bajo [[Shelomoh|Shəlomoh]], el administrador [[Ben-Gever|Bèn-Gèvèř]] reside
 
 [[ʾAram|ʾĂřām]] tomó la ciudad. [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], quiere recuperarla. «*¿Saben que Řāmoth Gilʿād es nuestra?*» (*1 Reyes* 22:3). [[Yehoshafat|Yəhōshāfāt]], rey de [[Yehudah|Yəhūdāh]], viene con él. Cuatrocientos **nəvīʾīm** prometen la victoria. Uno solo, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]], anuncia la muerte del rey.
 
-[[ʾAḥʾav|ʾAḥʾāv]] se disfraza para la batalla. Un hombre dispara el arco sin apuntar a nadie. La flecha pasa entre las piezas de la coraza. Mantienen al rey de pie en su carro, frente a [[ʾAram|ʾĂřām]], y muere al atardecer (22:34-35).
+[[ʾAḥʾav|ʾAḥʾāv]] se disfraza para la batalla. [[L-archer-qui-tire-au-hasard|Un hombre]] dispara el arco sin apuntar a nadie. La flecha pasa entre las piezas de la coraza. Mantienen al rey de pie en su carro, frente a [[ʾAram|ʾĂřām]], y muere al atardecer (22:34-35).
 
 ## Aceite en una habitación
 

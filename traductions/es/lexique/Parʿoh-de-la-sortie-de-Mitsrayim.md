@@ -36,7 +36,7 @@ Pařʿoh cede poco a poco. Ofrezcan animales a su **ʾĔlohīm**, pero aquí, en
 
 ## La noche de los primogénitos
 
-En medio de la noche, todos los primogénitos de [[Mitsrayim|Mitsřayim]] mueren, «*desde el primogénito de Pařʿoh, sentado en su trono, hasta el primogénito del cautivo*» (*Éxodo* 12:29). No hay casa donde no haya un muerto.
+En medio de la noche, todos los primogénitos de [[Mitsrayim|Mitsřayim]] mueren, «*desde* [[Le-premier-ne-de-Parʿoh|el primogénito de Pařʿoh]], *sentado en su trono, hasta el primogénito del cautivo*» (*Éxodo* 12:29). No hay casa donde no haya un muerto.
 
 Pařʿoh se levanta y manda llamar a [[Mosheh|Moshèh]] y a [[ʾAharon|ʾAhăřon]] en la oscuridad. Váyanse, todos, con los animales. ==Y el hombre que no conocía a **YHWH** añade: «*Bendíganme, a mí también*»== (*Éxodo* 12:32).
 

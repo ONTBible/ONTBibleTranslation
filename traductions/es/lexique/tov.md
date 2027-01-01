@@ -33,6 +33,10 @@ En español, *es bueno* se dice de una persona, y ya estamos en la moral. *Está
 
 Su contrario es **řaʿ**, que sigue el mismo camino: desde el higo que no se puede comer hasta el crimen.
 
+## El plural
+
+En plural: **tōvīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El adjetivo y el nombre aparecen allí unas 500 veces.

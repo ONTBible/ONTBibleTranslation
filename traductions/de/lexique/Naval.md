@@ -20,7 +20,7 @@ Es ist die Zeit der Schafschur, ein Festtag mit gutem Essen. [[Dawid|Dāwid]] le
 
 Nāvāl antwortet: „*Wer ist [[Dawid|Dāwid]]? Wer ist der Sohn von [[Yishai|Yishay]]? Es gibt heute viele Knechte, die ihrem Herrn davonlaufen*“ (*1. Samuel* 25:10). Er weigert sich, sein Brot, sein Wasser und sein Fleisch Leuten zu geben, von denen man nicht weiß, woher sie kommen.
 
-[[Dawid|Dāwid]] lässt vierhundert Mann zu den Schwertern greifen. Bei Nāvāl haben die Knechte Angst. Einer von ihnen sagt, dass die Männer von [[Dawid|Dāwid]] für sie eine Mauer waren, bei Nacht wie bei Tag. Er geht zu [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], denn mit so einem Herrn kann man nicht reden. Sie bricht mit Vorräten auf und hält [[Dawid|Dāwid]] unterwegs auf. ==Nāvāl weiß von all dem nichts.==
+[[Dawid|Dāwid]] lässt vierhundert Mann zu den Schwertern greifen. Bei Nāvāl haben die Knechte Angst. [[Le-serviteur-qui-avertit-ʾAvigayil|Einer von ihnen]] sagt, dass die Männer von [[Dawid|Dāwid]] für sie eine Mauer waren, bei Nacht wie bei Tag. Er geht zu [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], denn mit so einem Herrn kann man nicht reden. Sie bricht mit Vorräten auf und hält [[Dawid|Dāwid]] unterwegs auf. ==Nāvāl weiß von all dem nichts.==
 
 ## Der Morgen nach dem Festmahl
 

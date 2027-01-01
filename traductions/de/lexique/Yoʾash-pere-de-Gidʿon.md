@@ -25,7 +25,7 @@ Der Altar gehörte ihm, und doch stellt er sich auf die Seite seines Sohnes. Ist
 
 ## Das Grab des Vaters
 
-Man sieht Yōʾāsh nicht wieder, aber man nennt [[Gidʿon|Gidʿōn]] weiter mit seinem Namen. Sogar ein feindlicher Soldat, der seinem Kameraden einen Traum erklärt, spricht vom „*Schwert von [[Gidʿon|Gidʿōn]], Sohn von Yōʾāsh*“ (*Richter* 7:14). Am Ende seines Lebens wird [[Gidʿon|Gidʿōn]] in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] begraben, im Grab seines Vaters (*Richter* 8:32).
+Man sieht Yōʾāsh nicht wieder, aber man nennt [[Gidʿon|Gidʿōn]] weiter mit seinem Namen. Sogar [[Le-compagnon-qui-explique-le-songe|ein feindlicher Soldat]], der [[Le-soldat-au-songe-du-pain|seinem Kameraden]] einen Traum erklärt, spricht vom „*Schwert von [[Gidʿon|Gidʿōn]], Sohn von Yōʾāsh*“ (*Richter* 7:14). Am Ende seines Lebens wird [[Gidʿon|Gidʿōn]] in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] begraben, im Grab seines Vaters (*Richter* 8:32).
 
 ## Siehe auch
 

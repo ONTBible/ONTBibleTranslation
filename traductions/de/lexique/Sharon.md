@@ -30,7 +30,7 @@ Viel später lässt [[Kefaʾ|Kéfāʾ]] in [[Lod]] [[Aineas]] aufstehen, einen M
 
 ## Andere Shāřōn
 
-Das Buch der *Chronik* nennt einen Shāřōn, in dem der Stamm von [[Gad-fils-de-Yaʿaqov|Gād]] lebt (*1. Chronik* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] wohnt östlich vom [[Yarden|Yařdén]]: Das wäre also ein anderer Ort. Und einer der Könige, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt, ist „*der König des Shāřōn*“ oder der König einer Stadt namens Lashāřōn (*Josua* 12:18). Der Text lässt sich auf beide Arten lesen.
+Das Buch der *Chronik* nennt einen Shāřōn, in dem der Stamm von [[Gad-fils-de-Yaʿaqov|Gād]] lebt (*1. Chronik* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] wohnt östlich vom [[Yarden|Yařdén]]: Das wäre also ein anderer Ort. Und [[Le-roi-du-Sharon|einer der Könige]], die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] besiegt, ist „*der König des Shāřōn*“ oder der König einer Stadt namens Lashāřōn (*Josua* 12:18). Der Text lässt sich auf beide Arten lesen.
 
 ## Auf Griechisch
 

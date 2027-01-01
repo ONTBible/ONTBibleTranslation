@@ -15,7 +15,7 @@
 
 Sīḥōn ist ein [[ʾEmori|ʾĔmořī]]. Er ist **mèlèkh**, das heißt, er herrscht, östlich des [[Yarden|Yařdén]]. Seine Stadt heißt [[Ḥeshbon|Ḥèshbōn]].
 
-Er hat sie nicht von seinen Vätern bekommen. Er hat gegen einen **mèlèkh** von [[Moʾav|Mōʾāv]] Krieg geführt und ihm dieses ganze Land genommen, bis zum Bach [[ʾArnon|ʾAřnōn]] (*Numeri* 21:26). Die Dichter haben daraus ein Lied gemacht, in dem ein Feuer aus [[Ḥeshbon|Ḥèshbōn]] kommt und [[Moʾav|Mōʾāv]] verzehrt (*Numeri* 21:28).
+Er hat sie nicht von seinen Vätern bekommen. Er hat gegen [[Le-roi-de-Moʾav-vaincu-par-Siḥon|einen]] **mèlèkh** von [[Moʾav|Mōʾāv]] Krieg geführt und ihm dieses ganze Land genommen, bis zum Bach [[ʾArnon|ʾAřnōn]] (*Numeri* 21:26). Die Dichter haben daraus ein Lied gemacht, in dem ein Feuer aus [[Ḥeshbon|Ḥèshbōn]] kommt und [[Moʾav|Mōʾāv]] verzehrt (*Numeri* 21:28).
 
 ## „Lass mich durchziehen“
 

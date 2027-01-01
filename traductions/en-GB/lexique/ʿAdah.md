@@ -29,7 +29,7 @@ So she is the mother of two ways of living. Then she is called one last time, an
 
 > “*ʿĀdāh and [[Tsillāh]], listen to my voice.*” (*Genesis* 4:23)
 
-He sings to them that he has killed a man for a wound. The text does not say what they answered.
+He sings to them that he has killed [[L-homme-tue-par-Lamekh|a man]] for a wound. The text does not say what they answered.
 
 ## Another ʿĀdāh
 

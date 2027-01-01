@@ -4,7 +4,7 @@
 
 彼女は、[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）の[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（パㇽʿオ）の家の大夫人[[Taḥpenes|Taḥpənés]]（タʿㇵペ˘ネーㇲ）の姉妹です。本文は、姉妹と、夫と、息子の名を挙げています。彼女の名は挙げていません。
 
-[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）の地の王の子[[Hadad-adversaire-de-Shelomoh|Hădad]]（ハ˘ダㇳ゙）は、戦いで故郷を追われ、子どものときに[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ来ました。彼は[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（パㇽʿオ）にたいへん気に入られ、[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（パㇽʿオ）は「*自分の妻の姉妹を、彼に**ʾishshāh**（イッシャー）として与えた*」（*列王記上* 11:19）。彼女がそれをどう思ったのかは、書かれていません。
+[[ʾEdom|ʾĔdōm]]（エ˘ドーㇺ）の王家の少年[[Hadad-adversaire-de-Shelomoh|Hădad]]（ハ˘ダㇳ゙）は、戦いで故郷を追われ、まだ幼いうちに[[Mitsrayim|Mitsřayim]]（ミツライィㇺ）へ来ました。彼は[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（パㇽʿオ）にたいへん気に入られ、[[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]]（パㇽʿオ）は「*自分の妻の姉妹を、彼に**ʾishshāh**（イッシャー）として与えた*」（*列王記上* 11:19）。彼女がそれをどう思ったのかは、書かれていません。
 
 ## 宮殿で育つ息子
 

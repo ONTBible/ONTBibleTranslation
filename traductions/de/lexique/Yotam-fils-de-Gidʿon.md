@@ -13,7 +13,7 @@
 
 ## Der, der sich versteckt hat
 
-[[Gidʿon|Gidʿōn]], den man auch [[Gidʿon|Yəřubbaʿal]] nennt, hinterlässt siebzig Söhne. Er hat noch einen anderen, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], von einer Frau aus [[Shekhem|Shəkhèm]] geboren. Dieser will allein herrschen. Er bezahlt skrupellose Männer, geht nach [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] und tötet seine Brüder auf ein und demselben Stein. ==Yōthām, der jüngste, entkommt, weil er sich versteckt hat== (*Richter* 9:5).
+[[Gidʿon|Gidʿōn]], den man auch [[Gidʿon|Yəřubbaʿal]] nennt, hinterlässt siebzig Söhne. Er hat noch einen anderen, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], von [[La-concubine-de-Gidʿon|einer Frau]] aus [[Shekhem|Shəkhèm]] geboren. Dieser will allein herrschen. Er bezahlt skrupellose Männer, geht nach [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] und tötet seine Brüder auf ein und demselben Stein. ==Yōthām, der jüngste, entkommt, weil er sich versteckt hat== (*Richter* 9:5).
 
 ## Die Bäume suchen einen König
 

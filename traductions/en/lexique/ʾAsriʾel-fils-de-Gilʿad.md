@@ -15,7 +15,7 @@
 
 When the tribes are counted on the banks of the [[Yarden|Yařdén]], ʾAsřīʾÉl is the third of the six sons of [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Numbers* 26:31). He keeps the same place when lots are drawn for the land of the families of [[Menashsheh|Mənashshèh]] (*Joshua* 17:2).
 
-*1 Chronicles* 7:14 also mentions an [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], but it calls him a son of [[Menashsheh-fils-de-Yosef|Mənashshèh]], born of his concubine, a woman of [[ʾAram|ʾĂřām]]. Is he another man, or the same one attached differently? The text does not allow us to decide.
+*1 Chronicles* 7:14 also mentions an [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], but it calls him a son of [[Menashsheh-fils-de-Yosef|Mənashshèh]], born of [[ha-ʾArammiyyah-mere-de-Makhir|his concubine]], a woman of [[ʾAram|ʾĂřām]]. Is he another man, or the same one attached differently? The text does not allow us to decide.
 
 ## See also
 

@@ -27,7 +27,7 @@ Sein Sohn [[Yitsḥaq|Yitsḥāq]] findet am selben Ort wieder Wasser, und auch 
 
 ==Hier endet das Land, in dem man sät.== Dahinter kommt nur noch die Wüste, und mehrere gehen von hier aus allein hinein.
 
-[[Hagar|Hāgāř]] verirrt sich dort mit ihrem Sohn [[Yishmaʿeʾl|YishmāʿÉʾl]]. Sie trägt einen Wasserschlauch auf der Schulter, und der Schlauch wird leer (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], von [[ʾIzevel|ʾĪzèvèl]] bedroht, lässt seinen Diener in Bəʾéř Shèvaʿ zurück und geht allein weiter, einen Tagesmarsch weit, um den Tod zu erbitten (*1. Könige* 19:3-4).
+[[Hagar|Hāgāř]] verirrt sich dort mit ihrem Sohn [[Yishmaʿeʾl|YishmāʿÉʾl]]. Sie trägt einen Wasserschlauch auf der Schulter, und der Schlauch wird leer (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], von [[ʾIzevel|ʾĪzèvèl]] bedroht, lässt [[Le-serviteur-d-ʾEliyyahu|seinen Diener]] in Bəʾéř Shèvaʿ zurück und geht allein weiter, einen Tagesmarsch weit, um den Tod zu erbitten (*1. Könige* 19:3-4).
 
 Auch [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] macht hier halt, schon alt, bevor er das Land verlässt. In der Nacht ruft ihn eine Stimme: „*Fürchte dich nicht, nach [[Mitsrayim|Mitsřayim]] hinabzuziehen*“ (*Genesis* 46:3).
 

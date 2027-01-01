@@ -24,7 +24,7 @@ Son [[Ioudaioi|Yəhūdīm]]. El historiador Josefo, en el siglo I, calcula que s
 
 Los relatos muestran sobre todo desacuerdos con [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Come con recaudadores de impuestos (*Marcos* 2:16). Sus discípulos hacen, dicen ellos, lo que no está permitido el día del *shabbāth* (*Marcos* 2:24). Unos Pəřūshīm buscan cómo hacerlo morir (*Marcos* 3:6).
 
-Pero hay otra cosa. En *Lucas*, unos Pəřūshīm lo invitan tres veces a comer en su casa (*Lucas* 7:36, 11:37 y 14:1). Uno de ellos se llama [[Shimʿon-le-Farisaios|Shimʿōn]]. Otros vienen a decirle que huya: «*[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] quiere matarte*» (*Lucas* 13:31). Y sobre el ciego curado no están de acuerdo entre ellos (*Juan* 9:16).
+Pero hay otra cosa. En *Lucas*, unos Pəřūshīm lo invitan tres veces a comer en su casa (*Lucas* 7:36, 11:37 y 14:1). Uno de ellos se llama [[Shimʿon-le-Farisaios|Shimʿōn]]. Otros vienen a decirle que huya: «[[Herodes-le-tetrarque-de-Galil|Hērōdēs]] *quiere matarte*» (*Lucas* 13:31). Y sobre el ciego curado no están de acuerdo entre ellos (*Juan* 9:16).
 
 ## Quién habla a quién
 

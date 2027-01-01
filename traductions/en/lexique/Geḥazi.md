@@ -27,7 +27,7 @@ Then comes [[Naʿămān]]. He has plunged seven times into the [[Yařdén]], he 
 
 The verdict takes the disease of the man who was healed: “the *tsāřaʿath* of [[Naʿaman|Naʿămān]] will cling to you and to your seed, **lə-ʿolām**”. The verb is **dāvaq**, the holding that cannot be undone. The *tsāřaʿath* is not the leprosy of the doctors, for it does not have its signs: it is a broad name for ailments of the skin. It makes a person **loʾ tāhōř**, and makes him live alone, ==outside the camp== (*Leviticus* 13:46). And he goes out from before him ==white as snow== (5:27).
 
-One last passage shows him at court: the king asks him to tell the great deeds of [[ʾElishaʿ|ʾĔlīshāʿ]], and while he is telling how a dead person was given back to life, ==the mother of that child comes in== to claim her land. “*This is the woman, and this is her son*” (8:4-5). The passage comes after his *tsāřaʿath*, and yet Géḥăzī is speaking to the king. The text gives no explanation.
+One last passage shows him at court: [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|the king]] asks him to tell the great deeds of [[ʾElishaʿ|ʾĔlīshāʿ]], and while he is telling how a dead person was given back to life, ==the mother of that child comes in== to claim her land. “*This is the woman, and this is her son*” (8:4-5). The passage comes after his *tsāřaʿath*, and yet Géḥăzī is speaking to the king. The text gives no explanation.
 
 ## See also
 

@@ -26,7 +26,7 @@
 
 [[Shemuʾel|ShəmūʾÉl]] hace acercarse a ʾĂgāg. La palabra que describe su manera de andar es rara: se entiende «con aire alegre», o bien «encadenado». ʾĂgāg dice: «*De verdad, la amargura de la muerte se ha alejado*» (*1 Samuel* 15:32). ¿Se cree salvado, o está dispuesto a morir? El texto no decide.
 
-[[Shemuʾel|ShəmūʾÉl]] le responde: «*Como tu espada privó a mujeres de sus hijos, tu madre será privada de hijo entre las mujeres*» (*1 Samuel* 15:33). Y lo hace pedazos ante **YHWH**.
+[[Shemuʾel|ShəmūʾÉl]] le responde: «*Como tu espada privó a mujeres de sus hijos,* [[La-mere-d-ʾAgag|tu madre]] *será privada de hijo entre las mujeres*» (*1 Samuel* 15:33). Y lo hace pedazos ante **YHWH**.
 
 ## El sobrenombre de Hāmān
 

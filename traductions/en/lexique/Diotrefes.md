@@ -13,7 +13,7 @@
 
 ## The one who wants to be first
 
-“*I wrote something to the assembly; but Diotrefēs, who loves to be first among them, does not receive us*” (*3 John* 1:9). It is a man who calls himself “the elder” who complains of this.
+“*I wrote something to the assembly; but Diotrefēs, who loves to be first among them, does not receive us*” (*3 John* 1:9). It is [[L-ancien-qui-ecrit-a-Gaios|a man]] who calls himself “the elder” who complains of this.
 
 He tells the rest. Diotrefēs speaks ill of him. He refuses to give lodging to the brothers passing through. ==Those who want to welcome them, he stops them and drives them out of the assembly== (*3 John* 1:10). The elder means to come and speak of it in front of everyone. We do not have Diotrefēs's side of the story.
 

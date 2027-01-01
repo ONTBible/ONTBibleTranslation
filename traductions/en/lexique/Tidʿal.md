@@ -27,7 +27,7 @@ It has been understood in several ways, for a long time:
 
 The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and the king of [[Bèlaʿ]].
+The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Bèlaʿ]].
 
 ## How we know this
 

@@ -12,7 +12,7 @@
 
 ## Der **Shém**
 
-(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). Man weiß nicht genau, was dieser Name bedeutet. Er ähnelt dem einer Stadt, [[ʿAnatot|ʿĂnāthōth]].
+(*ʿAnthothiyyāh* / עַנְתֹתִיָּה). Der Name bedeutet vielleicht „der aus [[ʿAnatot|ʿĂnāthōth]]“, einer Stadt. Sicher ist das nicht.
 
 ## Der Name einer Stadt in Binyāmin?
 
@@ -29,6 +29,7 @@ Die Brüder: [[Yishpan|Yishpān]], [[ʿEver-fils-de-Shashaq|ʿÉvèř]], [[ʾEli
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort einmal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort עַנְתֹתִיָּה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 6070.
+- [Orr (Hg.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, Artikel „Anthothijah“: „der zu ʿĂnāthōth gehört“, mit einem Fragezeichen.
 
 ## Source
 

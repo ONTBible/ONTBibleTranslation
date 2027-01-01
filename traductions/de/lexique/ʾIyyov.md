@@ -26,7 +26,7 @@ Die ONT legt sich nicht fest.
 
 Das Buch beginnt beim Rat in der Höhe. **ha-sātān** stellt dort eine Frage, und sie lautet nicht *Warum leidet er?* — sie lautet: „*Steht ʾIyyōv denn umsonst in der **yiřʾāh** von **ʾĔlohīm**?*“ (*ha-ḥinnām yāřéʾ ʾIyyōv ʾĔlohīm*, *Ijob* 1:9). ==Ist es ohne Gegenleistung?==
 
-Alles, was er hat, wird ihm genommen: die Herden, die Knechte, die Söhne, dann sein eigener **bāsāř**, von der Fußsohle bis zum Scheitel mit Geschwüren bedeckt. Drei Freunde kommen, setzen sich mit ihm auf die Erde und schweigen sieben Tage. Dann sprechen sie — und Kapitel um Kapitel erklären sie ihm, warum er leidet. ʾIyyōv schweigt nicht. Er weist ihre Erklärungen zurück, und ==er will seine Sache vor **ʾÉl** selbst vertreten==: „*Mit Shadday will ich reden*“ (*Ijob* 13:3).
+Alles, was er hat, wird ihm genommen: die Herden, die Knechte, die Söhne, dann sein eigener **bāsāř**, von der Fußsohle bis zum Scheitel mit Geschwüren bedeckt. Drei Freunde kommen, setzen sich mit ihm auf die Erde und schweigen sieben Tage. Dann sprechen sie — und Kapitel um Kapitel erklären sie ihm, warum er leidet. ʾIyyōv schweigt nicht. Er weist ihre Erklärungen zurück, und ==er will seine Sache vor **ʾÉl** selbst vertreten==: „*Mit* **Shadday** *will ich reden*“ (*Ijob* 13:3).
 
 ## Die Antwort
 

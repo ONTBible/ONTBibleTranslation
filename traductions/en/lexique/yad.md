@@ -53,6 +53,10 @@ It strikes: “*the hand of **YHWH** weighed on the people of [[ʾAshdod|Ashdōd
 
 **Nèfèsh**, the life for which a hand must answer. **mishpāt**, the act of judging. *Nāthān*, the verb for giving and putting in place.
 
+## The plural
+
+Hebrew uses the dual here, the form for what comes in pairs: **yādayim**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 1,617 times.

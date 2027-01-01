@@ -2,6 +2,8 @@
 
 ## 读音
 
+沃洛科拉姆斯克抄本写作 ==нахона==（*nakhona*）。
+
 *na-hon*——文本没有说重音在哪个音节上。
 
 - *h*：实实在在的一口气，像英语 *house* 的 h，比拼音的 h 轻，喉咙里没有摩擦。
@@ -25,7 +27,7 @@
 
 这卷书今天只剩下教会斯拉夫语的本子，那是斯拉夫人古老的教会用语。抄写的人写的名字并不一样：*Naviison*、*Nahon*（纳荷恩）或 *Nahin*。
 
-写成 *Naviison* 的那个抄本大概是写错了，它的词形意思会是“被起了名的”。==这个名字原来是什么意思，我们不知道。==所以我们没有给它配上希伯来字母。
+最古老的抄本大概是写错了。1863 年的刊印本在那里读作 нарицена（*naritsena*），“被起了名的”，并在注释里更正：这里该是一个专名，нахона（*nakhona*）。==这个名字原来是什么意思，我们不知道。==所以我们没有给它配上希伯来字母。
 
 ## 另见
 
@@ -33,6 +35,7 @@
 
 ## 我们从哪里知道
 
+- [N. Tikhonravov，*Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb)，第 1 卷，1863 年，第 32、33 和 54 页。这是教会斯拉夫语文本的刊印本，依据两份抄本：十四世纪的西尔韦斯特文集，和十五世纪的一份沃洛科拉姆斯克抄本。ONT 已把它转录下来。
 - [*Apocalypse d'Abraham*，Alexander Kulik 的译本](https://www.marquette.edu/maqom/kuliktranslation.html)，第 1 章。他把这个名字写成 *Nakhon*。
 - [G. H. Box 和 J. I. Landsman，*The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)，1918 年，第 36 页，注释：这个名字的三种写法。
 - ==Ryszard Rubinkiewicz==，*Apocalypse of Abraham*，收入 J. H. Charlesworth，*The Old Testament Pseudepigrapha*，第 1 卷，1983 年，第 1 章的注释。他认为最古老的抄本里的写法是笔误，本来是教会斯拉夫语里“被起了名的”那个词。

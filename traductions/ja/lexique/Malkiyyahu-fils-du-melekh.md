@@ -14,7 +14,7 @@
 
 ## 彼の名のついた水ため
 
-力のある四人の男が、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の死を望んでいます。彼らは彼を、「*監視の庭にある、**mèlèkh**（メレ゚ッㇸ）の子Malkiyyāhū（マㇽ゚キッヤーフー）の水ための中へ*」投げこみます（*エレミヤ書* 38:6）。水ためとは、雨水をためておくために掘った穴のことです。そこにはもう泥しかなく、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は泥の中に沈んでいきます。後に[[ʿEved-Melekh|ʿÈvèd-Mèlèkh]]（ʿエヴェㇳ゙＝メレ゚ッㇸ）が、綱で彼を引き上げます（*エレミヤ書* 38:13）。
+力のある四人の男が、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）の死を望んでいます。彼らは彼を、「*監視の庭にある、**mèlèkh**（メレ゚ッㇸ）の子MalkiYYāhū（マㇽ゚キッヤーフー）の水ための中へ*」投げこみます（*エレミヤ書* 38:6）。水ためとは、雨水をためておくために掘った穴のことです。そこにはもう泥しかなく、[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）は泥の中に沈んでいきます。後に[[ʿEved-Melekh|ʿÈvèd-Mèlèkh]]（ʿエヴェㇳ゙＝メレ゚ッㇸ）が、綱で彼を引き上げます（*エレミヤ書* 38:13）。
 
 MalkiYYāhū（マㇽ゚キッヤーフー）自身は、物語の中で何もしません。知られているのは、名と、肩書きと、水ためだけです。
 
@@ -47,7 +47,7 @@ MalkiYYāhū（マㇽ゚キッヤーフー）自身は、物語の中で何も�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、מַלְכִּיָּהוּの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、4441番。
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、このMalkiyyāhū（マㇽ゚キッヤーフー）とPashḥūř（パㇱʿフーㇽ）の父を一人の人としています。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、このMalkiYYāhū（マㇽ゚キッヤーフー）とPashḥūř（パㇱʿフーㇽ）の父を一人の人としています。
 
 ## Source
 

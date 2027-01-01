@@ -14,7 +14,7 @@
 
 „*Grüßt [[Filologos]] und Ioulia*“ (*Römer* 16:15). Ein „und“ verbindet die beiden Namen. Ioulia war vielleicht die **ʾishshāh** von [[Filologos]] oder seine Schwester. Der Text sagt es nicht.
 
-Der Satz geht weiter mit [[Nereus|Nēreus]] und seiner Schwester, dann [[Olumpas]] und allen, die bei ihnen sind. Diese Gruppe ist die letzte, die [[Shaʾul-de-Tarsos|Shāʾūl]] mit Namen grüßt.
+Der Satz geht weiter mit [[Nereus|Nēreus]] und [[La-soeur-de-Nereus|seiner Schwester]], dann [[Olumpas]] und allen, die bei ihnen sind. Diese Gruppe ist die letzte, die [[Shaʾul-de-Tarsos|Shāʾūl]] mit Namen grüßt.
 
 ## Woher wir das wissen
 

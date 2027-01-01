@@ -19,11 +19,11 @@ Justo después viene la historia de [[Yaʿbets|Yaʿbéts]], «*más honrado que 
 
 ## Ver también
 
-Sus padres: [[ʾAshḥur|ʾAshḥūř]], su padre, y [[Ḥelʾah|Ḥèlʾāh]], su madre.
+Sus padres, quizá: [[ʾAshḥur|ʾAshḥūř]], su padre, y [[Ḥelʾah|Ḥèlʾāh]], su madre.
 
-Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]].
+Sus hermanos, quizá: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[ʾAḥashtari|ʾĂḥashtāřī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]].
 
-Sus hijos: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
+Sus hijos: [[ʿAnuv|ʿĀnūv]] y [[Tsovevah|Tsovévāh]]; quizá también [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
 
 ## Cómo lo sabemos
 

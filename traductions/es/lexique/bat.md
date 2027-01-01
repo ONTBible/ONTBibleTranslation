@@ -61,6 +61,10 @@ Hay otro *bath*, una medida para el aceite o el vino (*Isaías* 5:10). Se escrib
 
 *Bén*, el hijo. *ʾāv*, el padre. *shānāh*, el año. *yèlèd*, el niño. **ʾishshāh**. *naḥălāh*, la herencia.
 
+## El plural
+
+En plural: **bānōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 587 veces; la medida, 13 veces.

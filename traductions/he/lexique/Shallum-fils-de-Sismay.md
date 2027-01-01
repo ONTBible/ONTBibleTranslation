@@ -21,7 +21,7 @@
 
 ## ראו גם
 
-הבית: האב [[Sismay]].
+הבית: האב [[Sismay|ססמי]].
 
 הבן: [[Yeqamyah-fils-de-Shallum|יקמיה]].
 

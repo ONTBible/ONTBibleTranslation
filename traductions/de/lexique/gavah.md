@@ -21,7 +21,7 @@ Eine Mauer, ein Adler, die **shāmayim**. ==Nichts davon ist schuldig, nur weil 
 
 In „Hochmut“ hörst du die Höhe noch. Wer so ist, schaut auf andere herab, von oben. Das Deutsche baut dafür ein eigenes Wort. Dem Hebräischen reicht ein einziges Verb für den Turm und für den Menschen.
 
-Meistens steht dabei, was da in die Höhe steigt: ==der **lév**==, der Ort, an dem man entscheidet. Ein mächtiger König geht ins Heiligtum, um Räucherwerk zu verbrennen, und das steht ihm nicht zu: „*Sein **lév** stieg in die Höhe, bis zum Zerstören*“ (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2. Chronik* 26:16. Der Fürst von [[Tsor|Tsoř]] bekommt zu hören: „*Dein **lév** ist in die Höhe gestiegen, und du hast gesagt: Ich bin **ʾÉl***“ (*Ezechiel* 28:2).
+Meistens steht dabei, was da in die Höhe steigt: ==der **lév**==, der Ort, an dem man entscheidet. Ein mächtiger König geht ins Heiligtum, um Räucherwerk zu verbrennen, und das steht ihm nicht zu: „*Sein **lév** stieg in die Höhe, bis zum Zerstören*“ (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2. Chronik* 26:16. [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|Der Fürst]] von [[Tsor|Tsoř]] bekommt zu hören: „*Dein **lév** ist in die Höhe gestiegen, und du hast gesagt: Ich bin **ʾÉl***“ (*Ezechiel* 28:2).
 
 Manchmal genügt das Verb allein. „*Die Töchter von [[Tsiyyon|Tsiyyōn]] sind hoch*“, heißt es in *Jesaja* 3:16, „*sie gehen mit gerecktem Hals*“. Um ihre Körpergröße geht es dabei nicht.
 

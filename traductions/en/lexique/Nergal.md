@@ -17,7 +17,7 @@ Néřəgal is the god of a city, [[Kutah|Kūthāh]], near [[Bavel|Bāvèl]]. His
 
 ## Carried along in the baggage
 
-The king of [[ʾAssur|ʾAshshūř]] has emptied the land of [[Shomron|Shoməřōn]] and is settling foreigners there. Lions kill several of them. The king is told: these people do not know how to serve the god of the land. He sends them a **kohén** to teach them (*2 Kings* 17:25-28).
+The king of [[ʾAssur|ʾAshshūř]] has emptied the land of [[Shomron|Shoməřōn]] and is settling foreigners there. Lions kill several of them. The king is told: these people do not know how to serve the god of the land. He sends them [[Le-kohen-renvoye-a-Bet-ʾEl|a]] **kohén** to teach them (*2 Kings* 17:25-28).
 
 They learn. But each group also makes again the god of its homeland: “*the men of [[Kutah|Kūth]] made Néřəgal*” (17:30), an image of him. “*They feared **YHWH**, and they served their gods*” (17:33).
 

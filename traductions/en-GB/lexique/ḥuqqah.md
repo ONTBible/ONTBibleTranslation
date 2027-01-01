@@ -47,6 +47,10 @@ The ONT uses this name for the texts in which it sets down, once, what it holds 
 
 But an engraver can never ==add== stone. If he makes a mistake, he has to cut deeper, or start again somewhere else. That is why each **ḥuqqāh** of the ONT ends by saying ==the point where it can no longer stand on its own==.
 
+## The plural
+
+In the plural: **ḥuqqōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about 1008. **Ḥuqqāh** appears in it about a hundred times, *ḥoq* about 130. The uses were counted, and the verb *ḥāqaq* looked at verse by verse.

@@ -38,6 +38,10 @@ Nach dem großen Wasser kehren die beiden Wörter wieder. Die **Bəřīth** gilt
 
 [[Yeḥezqeʾl|YəḥèzqÉʾl]] steht am Ufer eines fremden Flusses und sieht vier Gestalten mit vier Gesichtern. Er weiß nicht, wie er sie nennen soll. Also schreibt er nur: vier *ḥayyōth*, vier ==Lebendige== (Ezechiel 1:5). Den Namen findet er später, vor dem Tempel: „*und ich erkannte, dass es **kəřūvīm** waren*“ (Ezechiel 10:20). Zuerst hat er gesehen, dass sie leben. Dann hat er verstanden, was sie sind.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ḥayyōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008, für alle angeführten Verse.

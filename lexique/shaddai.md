@@ -21,7 +21,7 @@ Le texte hébreu le dit 48 fois, et 41 fois sans **ʾEl|ʾÉl**. Dans la *Genès
 
 ## Dans le livre de Job
 
-Trente et une fois sur ces 41 sont dans *Job*. Tous ceux qui parlent longuement l'emploient. [[ʾIyyov|ʾIyyōv]] dit, avec le verbe de [[Naʿomi|Noʿŏmī]] : « Shadday *a rendu amer mon* **nèfèsh** » (*Job* 27:2). Et pourtant, c'est à lui qu'il s'adresse : « *Mais moi, c'est à* Shadday *que je parlerai* » (13:3).
+Trente et une fois sur ces 41 sont dans *Job*. Tous ceux qui parlent longuement l'emploient. [[ʾIyyov|ʾIyyōv]] dit, avec le verbe de [[Naʿomi|Noʿŏmī]] : « Shadday *a rendu amer ma* **nèfèsh** » (*Job* 27:2). Et pourtant, c'est à lui qu'il s'adresse : « *Mais moi, c'est à* Shadday *que je parlerai* » (13:3).
 
 À la fin, **YHWH** répond, et il se nomme ainsi une fois lui-même (40:2).
 

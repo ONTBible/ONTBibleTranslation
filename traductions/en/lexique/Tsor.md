@@ -15,7 +15,7 @@
 
 The corpus first knows it as ==an ally==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], king of Tsoř, sends [[Dāwid]] cedar, carpenters and stonecutters (*2 Samuel* 5:11). Then he sends [[Shelomoh|Shəlomoh]] the timber of the [[Levanon|Ləvānōn]] for the house of **YHWH**, and the two kings make a **bəřīth** (*1 Kings* 5:26 (5:12)).
 
-Another [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], son of a widow and of a father from Tsoř, casts the bronze for the columns of the house (*1 Kings* 7:13-14). ==The house of **YHWH** bears the work of Tsoř.==
+Another [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], son of [[La-mere-de-Ḥiram-l-artisan|a widow]] and of [[Le-pere-de-Ḥiram-l-artisan|a father from Tsoř]], casts the bronze for the columns of the house (*1 Kings* 7:13-14). ==The house of **YHWH** bears the work of Tsoř.==
 
 [[Ḥiram-roi-de-Tsor|Ḥīřām]] calls [[Shelomoh|Shəlomoh]] “*my brother*” (*1 Kings* 9:13). Much later, *Amos* 1:9 will reproach Tsoř for not having remembered “*the* **bəřīth** *of brothers*”.
 
@@ -27,7 +27,7 @@ The city whose name is “rock” will be scraped until it is nothing more ==tha
 
 ## The prince of Tsoř
 
-*Ezekiel* 28 speaks to the one who governs it. His **lév** has risen high, and he has said: “*I am* **ʾÉl***; I sit in the seat of* **ʾĔlohīm** *in the heart of the seas*”. The answer fits in one line: “*and you, you are* **ʾĀdām** *and not* **ʾÉl**” (*Ezekiel* 28:2).
+*Ezekiel* 28 speaks to [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|the one who governs it]]. His **lév** has risen high, and he has said: “*I am* **ʾÉl***; I sit in the seat of* **ʾĔlohīm** *in the heart of the seas*”. The answer fits in one line: “*and you, you are* **ʾādām** *and not* **ʾÉl**” (*Ezekiel* 28:2).
 
 Then the lament over the king of Tsoř tells him things that are not said of a man: that he was in [[ʿÉdèn]], the garden of **ʾĔlohīm**, and “*you were a* **kəřūv**” (*Ezekiel* 28:13-14). The consonants of this last verse can also be read “*with the* **kəřūv**”, and the Septuagint read it that way: “*I placed you with the cherub*”.
 

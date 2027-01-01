@@ -18,7 +18,7 @@ El pueblo lo reconoce: es el hombre que mendigaba en la Puerta Hermosa. Acuden a
 
 ## De pie ante los jueces
 
-[[Kefaʾ|Kéfāʾ]] habla a la multitud de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Los guardias del Templo lo detienen junto con [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], y pasan la noche encerrados. Al día siguiente, los jefes les preguntan en nombre de quién han hecho eso.
+[[Kefaʾ|Kéfāʾ]] habla a la multitud de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-commandant-du-Temple|El comandante del Templo]] llega con unos **kohanim|kohănīm**. Detienen a [[Kefaʾ|Kéfāʾ]] y a [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], y pasan la noche encerrados. Al día siguiente, los jefes les preguntan en nombre de quién han hecho eso.
 
 El hombre también está allí. ==«*Viendo de pie con ellos al hombre curado, no tenían nada que responder*»== (*Hechos de los Apóstoles* 4:14). No dice una palabra, y no se la piden. Los jefes acaban soltando a los dos discípulos. De él, el libro no vuelve a hablar.
 

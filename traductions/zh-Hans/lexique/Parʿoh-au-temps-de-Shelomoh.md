@@ -24,7 +24,7 @@ Pařʿoh（帕尔俄°）带兵上来攻打 [[Gezer|Gèzèř]]（革择尔），
 
 ## 逃难来的孩子
 
-同一卷书还讲了另一件事，是从 [[Dawid|Dāwid]]（达¯威德）的时候开始的。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的军队杀了 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的男人。王族里有一个小男孩 [[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德），和他父亲的几个仆人一起逃走，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。
+同一卷书还讲了另一件事，是从 [[Dawid|Dāwid]]（达¯威德）的时候开始的。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的军队杀了 [[ʾEdom|ʾĔdōm]]（艾˘多¯姆）的男人。王族里有一个小男孩 [[Hadad-adversaire-de-Shelomoh|Hădad]]（哈˘达德），和[[Le-pere-de-Hadad-l-ʾAdomi|他父亲]]的几个仆人一起逃走，来到 [[Mitsrayim|Mitsřayim]]（米茨喇易姆）。
 
 Pařʿoh（帕尔俄°）给他房子、粮食和一块地（*列王纪上* 11:18）。他喜欢这个孩子，后来把王后 [[Taḥpenes|Taḥpənés]]（塔合珀内斯）的姐妹嫁给他。他们生的孩子 [[Genuvat|Gənuvath]]（葛努瓦思）在王宫里长大，和 Pařʿoh（帕尔俄°）的儿子们在一起。
 

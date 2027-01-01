@@ -26,7 +26,7 @@ It is also here that [[Balaq|Bālāq]], worried, comes out to meet [[Bilʿam|Bil
 
 ## Three hundred years later
 
-The king of [[ʿAmmon|ʿAmmōn]] claims this land. [[Yiftaḥ|Yiftāḥ]] answers him that [[Yisraʾel|YisřāʾÉl]] has been living in the towns along the ʾAřnōn for three hundred years: “*why did you not take them back during that time?*” (*Judges* 11:26).
+The [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|king]] of [[ʿAmmon|ʿAmmōn]] claims this land. [[Yiftaḥ|Yiftāḥ]] answers him that [[Yisraʾel|YisřāʾÉl]] has been living in the towns along the ʾAřnōn for three hundred years: “*why did you not take them back during that time?*” (*Judges* 11:26).
 
 The land will change hands again. King [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], of [[Moʾav|Mōʾāv]], had these words carved on a stone: “I made the road of the ʾAřnōn”. That stone is now in Paris, in the Louvre Museum.
 

@@ -34,7 +34,7 @@ Then he makes a **bəřīth** between **YHWH**, the **mèlèkh** and the people.
 
 When he has grown up, [[Yoʾash|Yōʾāsh]] wants to repair the house of **YHWH**. The money comes in, but the work is not done. He summons Yəhōyādāʿ and the other **kohănīm**: “*Why are you not making the repairs?*” (*2 Kings* 12:8 (12:7)).
 
-==Yəhōyādāʿ takes a box, bores a hole in the lid and places it beside the altar.== Every piece that is brought falls into it. When it is full, the money is counted and the carpenters, the masons and the stonecutters are paid. *2 Chronicles* 24:8 places this box outside, at the gate.
+==Yəhōyādāʿ takes a box, bores a hole in the lid and places it beside the altar.== Every piece that is brought falls into it. When it is full, the money is counted and the carpenters, the masons and the stonecutters are paid. In *2 Chronicles* 24:8, it is the **mèlèkh** who has this box made, and it is placed outside, at the gate.
 
 ## A hundred and thirty years
 

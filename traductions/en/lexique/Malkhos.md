@@ -15,7 +15,7 @@
 
 At night, in a garden, a troop comes to arrest [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Kefaʾ|Kéfāʾ]] has a sword. He draws it and strikes the servant of the **kohén gādōl**: he cuts off his right ear. “*The servant's name was Malkhos*” (*John* 18:10).
 
-Four books tell of this blow with the sword, and only *John* gives the two names. *Luke* adds that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] touches the ear and heals the man (*Luke* 22:51). A little later, in the courtyard, a relative of Malkhos recognizes [[Kefaʾ|Kéfāʾ]]: “*Did I not see you in the garden with him?*” (*John* 18:26).
+Four books tell of this blow with the sword, and only *John* gives the two names. *Luke* adds that [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] touches the ear and heals the man (*Luke* 22:51). A little later, in the courtyard, [[Le-parent-de-Malkhos|a relative of Malkhos]] recognizes [[Kefaʾ|Kéfāʾ]]: “*Did I not see you in the garden with him?*” (*John* 18:26).
 
 ## How we know this
 

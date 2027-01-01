@@ -25,7 +25,7 @@ Su marido, [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] el [[Ḥittī]], se niega a vol
 
 Entonces [[Natan-le-naviʾ|Nāthān]] cuenta al **mèlèkh** la historia de un pobre que solo tenía una ovejita. Comía de su pan, bebía de su copa, dormía contra él, «*y era para él como una hija*» — *kə-vath* (2 Samuel 12:3). La parábola no nombra a la mujer. Dice solamente ==la primera mitad de su nombre==.
 
-El niño muere. El texto escribe entonces, por primera vez, «*Bath-Shèvaʿ, su mujer*»: [[Dawid|Dāwid]] la consuela — el verbo es **nāḥam** —, y ella da a luz a [[Shelomoh|Shəlomoh]]. **YHWH** lo ama, y [[Natan-le-naviʾ|Nāthān]] le da un segundo nombre, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
+[[Le-premier-fils-de-Bat-Shevaʿ|El niño]] muere. El texto escribe entonces, por primera vez, «*Bath-Shèvaʿ, su mujer*»: [[Dawid|Dāwid]] la consuela — el verbo es **nāḥam** —, y ella da a luz a [[Shelomoh|Shəlomoh]]. **YHWH** lo ama, y [[Natan-le-naviʾ|Nāthān]] le da un segundo nombre, [[Shelomoh|YədīdəYāh]] (2 Samuel 12:24-25).
 
 Muchos años después, [[Dawid|Dāwid]] es viejo y [[ʾĂdoniYYāh]] se proclama **mèlèkh**. Es ella quien entra en la habitación del **mèlèkh**, con [[Natan-le-naviʾ|Nāthān]], y obtiene el juramento: [[Shelomoh|Shəlomoh]] reinará (1 Reyes 1:11-31). Cuando luego viene a hablar con su hijo, [[Shelomoh|Shəlomoh]] se levanta, se postra ante ella, y hace poner un trono para la madre del **mèlèkh**, ==a su derecha== (1 Reyes 2:19).
 

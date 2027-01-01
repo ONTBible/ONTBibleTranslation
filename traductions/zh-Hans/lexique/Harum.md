@@ -19,9 +19,9 @@
 
 ## 另见
 
-家人：父亲 [[Qots|Qōts]]（廓¯茨）。
+父亲，也许：[[Qots|Qōts]]（廓¯茨）。
 
-兄弟：[[ʿAnuv|ʿĀnūv]]（亚¯努¯弗）、[[Tsovevah|Tsovévāh]]（措韦瓦¯°）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
+兄弟，也许：[[ʿAnuv|ʿĀnūv]]（亚¯努¯弗）、[[Tsovevah|Tsovévāh]]（措韦瓦¯°）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
 
 儿子：[[ʾAḥarḥel|ʾĂḥařḥél]]（阿˘海尔黑勒）。
 

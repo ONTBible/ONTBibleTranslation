@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-En [[Efesos]], una multitud lleva dos horas gritando. El secretario de la ciudad la calma: ¿quién no sabe que la ciudad es la guardiana del templo «*de la gran* [[Artemis|Artémis]] *y del* diopetous»? (*Hechos de los Apóstoles* 19:35).
+En [[Efesos]], una multitud lleva dos horas gritando. El secretario de la ciudad la calma: ¿quién no sabe que la ciudad es la guardiana del templo «*de la gran* [[Artemis|Artemis]] *y del* diopetous»? (*Hechos de los Apóstoles* 19:35).
 
 (*Diopetēs* / διοπετής) se dice de un objeto caído del cielo, o caído de [[Zeus]]: los diccionarios dan las dos cosas. El versículo no nombra el objeto. Se entiende una estatua, una imagen sagrada, a la que se atribuía ese origen.
 

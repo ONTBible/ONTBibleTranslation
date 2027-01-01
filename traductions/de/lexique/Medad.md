@@ -16,7 +16,7 @@
 
 Médād und [[ʾEldad|ʾÈldād]] standen auf der Liste, aber sie sind nicht gekommen. ==Die **řūaḥ** lässt sich trotzdem auf ihnen nieder, mitten im Lager==, und sie fangen an, wie **nəvīʾīm** zu sprechen (*Numeri* 11:26).
 
-Ein Junge läuft, um es [[Mosheh|Moshèh]] zu sagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] möchte, dass man sie aufhält. [[Mosheh|Moshèh]] antwortet, dass er gern das ganze Volk von **YHWH** **nəvīʾīm** werden sähe (*Numeri* 11:29).
+[[Le-garcon-qui-court-avertir-Mosheh|Ein Junge]] läuft, um es [[Mosheh|Moshèh]] zu sagen. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] möchte, dass man sie aufhält. [[Mosheh|Moshèh]] antwortet, dass er gern das ganze Volk von **YHWH** **nəvīʾīm** werden sähe (*Numeri* 11:29).
 
 ## Woher wir das wissen
 

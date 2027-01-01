@@ -19,7 +19,7 @@
 
 ほかに6人がこの名を持っています。
 
-- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāyāh（ベ˘ナーヤー）]]
+- [[Benayah-de-Pirʿaton|Piřʿāthōn（ピㇽʿアーソ゚ーン）のBənāYāh（ベ˘ナーヤー）]]
 - [[Benayah-de-la-famille-de-Parʿosh|BənāYāh（ベ˘ナーヤー）、Pařʿosh（パㇽʿオㇱ）の一族の人]]
 - [[Benayah-de-la-famille-de-Paḥat-Moʾav|BənāYāh（ベ˘ナーヤー）、Paḥath Mōʾāv（パʿハㇲ゚・モーアーヴ）の一族の人]]
 - [[Benayah-de-la-seconde-famille-de-Bani|BənāYāh（ベ˘ナーヤー）、Bānī（バーニー）の第二の一族の人]]

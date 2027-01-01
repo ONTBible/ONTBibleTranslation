@@ -19,7 +19,7 @@ Andere hören darin ein Wort des späteren Hebräisch, *zevel*, den Mist: eher e
 
 ## Was das Korpus daraus macht
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] treibt Geister aus, und Schreiber, die von [[Yerushalayim|Yəřūshālayim]] herabgekommen sind, erklären die Sache: „*Er hat Baʿal-Zəvūl*“, und durch den Anführer der *daimonia* (δαιμόνια) treibe er sie aus (*Markus* 3:22). *Matthäus* 12:24 legt den Satz den Pharisäern in den Mund; *Lukas* 11:15 sagt nur „einige von ihnen“. Er antwortet mit dem Bild eines Hauses: Niemand dringt beim Starken ein, um seinen Besitz zu rauben, ==ohne den Starken zuerst gefesselt zu haben== (*Markus* 3:27).
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] treibt Geister aus, und Schreiber, die von [[Yerushalayim|Yəřūshālayim]] herabgekommen sind, erklären die Sache: „*Er hat Baʿal-Zəvūl*“, und durch den Anführer der *daimonia* (δαιμόνια) treibe er sie aus (*Markus* 3:22). *Matthäus* 12:24 legt den Satz den [[Farisaioi|Pəřūshīm]] in den Mund; *Lukas* 11:15 sagt nur „einige von ihnen“. Er antwortet mit dem Bild eines Hauses: Niemand dringt beim Starken ein, um seinen Besitz zu rauben, ==ohne den Starken zuerst gefesselt zu haben== (*Markus* 3:27).
 
 *MattithYāhū* lässt dasselbe Wort anders hören: „*Wenn sie den Hausherrn Baʿal-Zəvūl genannt haben, wie viel mehr die aus seinem Haus*“ (*Matthäus* 10:25). Das Griechische sagt *oikodespotēs* (οἰκοδεσπότης), ==der Herr des Hauses== — genau das, was *baʿal zəvul* bedeuten kann. Wenn die Lesart *zəvul* richtig ist, spielt der Satz mit dem Namen; das Griechische erlaubt es nicht, das zu behaupten.
 

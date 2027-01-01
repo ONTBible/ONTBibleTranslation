@@ -49,6 +49,10 @@ Deuteronomy had already drawn the line. The *mèlèkh* will be ==a brother among
 
 **tsèdèq**, the just order. **kohén**, the other office, which [[Malkī-Tsèdèq]] holds together with this one. *māshal* and *řādāh*, the two verbs that say “to govern”.
 
+## The plural
+
+In the plural: **məlākhīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: 2,522 uses, including the Aramaic of Daniel and Ezra.

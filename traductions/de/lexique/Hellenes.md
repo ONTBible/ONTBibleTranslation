@@ -15,7 +15,7 @@
 
 Seit Alexander spricht man Griechisch von [[Mitsrayim|Mitsřayim]] bis Syrien und weit darüber hinaus. Man kann also Hellēn genannt werden, ohne einen einzigen Vorfahren in Griechenland zu haben. Es genügt, die Sprache und die Lebensweise zu haben.
 
-In der Nähe von [[Tsor|Tsoř]] fleht [[La-femme-syro-phenicienne|eine Mutter]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] für ihre Tochter an. Sie ist „*eine Hellēnis, von Geburt Syrophönizierin*“ (*Markus* 7:26). Ihre Familie stammt also aus Phönizien, am Rand von Syrien, und trotzdem nennt man sie so.
+In der Nähe von [[Tsor|Tsoř]] fleht [[La-femme-syro-phenicienne|eine Mutter]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] für [[La-fille-de-la-femme-syro-phenicienne|ihre Tochter]] an. Sie ist „*eine Hellēnis, von Geburt Syrophönizierin*“ (*Markus* 7:26). Ihre Familie stammt also aus Phönizien, am Rand von Syrien, und trotzdem nennt man sie so.
 
 ## Gegenüber den [[Ioudaioi|Yəhūdīm]]
 

@@ -27,7 +27,7 @@ Diese Oberhäupter bieten ihr jeder elfhundert Silberstücke, damit sie erfährt
 
 ### Sein ganzer lév
 
-Beim vierten Mal fragt sie nicht mehr nach einem Geheimnis. Sie wirft ihm ==seinen **lév**== vor: „*Wie kannst du sagen ‚ich liebe dich‘, wenn dein **lév** nicht bei mir ist?*“ Sie bedrängt ihn jeden Tag mit ihren Worten, bis seine **nèfèsh** davon ==zu Tode verkürzt== ist. Da ==sagt er ihr seinen ganzen **lév**== — der Text wiederholt den Ausdruck, und sie selbst sagt ihn den Oberhäuptern noch einmal: „*Er hat mir seinen ganzen **lév** gesagt*“. Sie lässt ihn auf ihren Knien einschlafen, sie ruft einen Mann, und der Text schreibt in der weiblichen Form: ==sie schor== die sieben Flechten ab (*Richter* 16:19).
+Beim vierten Mal fragt sie nicht mehr nach einem Geheimnis. Sie wirft ihm ==seinen **lév**== vor: „*Wie kannst du sagen ‚ich liebe dich‘, wenn dein **lév** nicht bei mir ist?*“ Sie bedrängt ihn jeden Tag mit ihren Worten, bis seine **nèfèsh** davon ==zu Tode verkürzt== ist. Da ==sagt er ihr seinen ganzen **lév**== — der Text wiederholt den Ausdruck, und sie selbst sagt ihn den Oberhäuptern noch einmal: „*Er hat mir seinen ganzen **lév** gesagt*“. Sie lässt ihn auf ihren Knien einschlafen, sie ruft [[L-homme-appele-par-Delilah|einen Mann]], und der Text schreibt in der weiblichen Form: ==sie schor== die sieben Flechten ab (*Richter* 16:19).
 
 Die Oberhäupter waren ==mit dem Geld in der Hand== zu ihr heraufgekommen (16:18). Danach nennt die Erzählung sie nicht mehr. Sie verurteilt sie nicht, sie bestraft sie nicht.
 

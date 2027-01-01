@@ -9,7 +9,7 @@
 
 ## Ten men at the gate
 
-Morning, in the town of [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] goes up to the gate and sits down. A relative walks by: “*turn aside, sit down here*”. Then he takes ten of the elders: “*sit down here*” (*Ruth* 4:1-2). There is a field to settle, and a widow. ==It is done there, in front of everyone==, in the passage where people come in and go out.
+Morning, in the town of [[Beit-Leḥem|Béth Lèḥèm]]. [[Boʿaz]] goes up to the gate and sits down. [[Le-goʾel-qui-renonce|A relative]] walks by: “*turn aside, sit down here*”. Then he takes ten of the elders: “*sit down here*” (*Ruth* 4:1-2). There is a field to settle, and a widow. ==It is done there, in front of everyone==, in the passage where people come in and go out.
 
 At the gate, **mishpāt** (*mishpāt* / מִשְׁפָּט) is given: the decision that settles a matter and gives each person back his place. The *Tōřāh* wants **shofətīm** “*in all your gates*” (*Deuteronomy* 16:18). And [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] cries out: “*establish **mishpāt** at the gate*” (*Amos* 5:15).
 
@@ -19,7 +19,7 @@ Older English Bibles often say “judgment” here, and newer ones often say “
 
 There is a better way in. We say that someone has good judgment: she looks carefully, and she sees what is what. **Mishpāt** begins there, and it does not stay in her head. ==It is given==, in one particular matter, by someone who has looked. When it is over, a person walks home with her case settled.
 
-Two women are fighting over a child before King [[Shelomoh|Shəlomoh]]. He listens, he tests them, he says: “*give her the living child, she is his mother*”. And the story ends: “*all [[Yisraʾel|YisřāʾÉl]] heard the **mishpāt** that the king had given*” (*1 Kings* 3:27-28). That one sentence is the **mishpāt**.
+Two women are fighting over [[L-enfant-vivant-que-deux-femmes-reclament|a child]] before King [[Shelomoh|Shəlomoh]]. He listens, he tests them, he says: “*give her the living child, she is his mother*”. And the story ends: “*all [[Yisraʾel|YisřāʾÉl]] heard the **mishpāt** that the king had given*” (*1 Kings* 3:27-28). That one sentence is the **mishpāt**.
 
 From there the word spreads, and it helps to know this as you read:
 
@@ -50,6 +50,10 @@ He is also the one who says in a single line what **YHWH** is looking for: “*t
 ## See also
 
 **shofét**, the one who gives **mishpāt**. **tsədāqāh** and **tsèdèq**, the just order. **řāshāʿ**, the one who is crooked. **nāvīʾ**, the one who calls people back to **mishpāt**.
+
+## The plural
+
+In the plural: **mishpātīm**.
 
 ## How we know this
 

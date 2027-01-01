@@ -14,7 +14,7 @@
 
 ## 「贈り物」という語の好きな一族
 
-この一覧の五人の名が、受け取った贈り物を語っています。二人の[[Mattat-pere-de-ʿEli|Mattāth]]（マッターㇲ゚）、二人のMattithyāh（マッティㇲ゚ヤー）、そして[[Mattattah-fils-de-Natan|Mattattāh]]（マッタッター）です（*ルカ福音書* 3:24-31）。
+この一覧の五人の名が、受け取った贈り物を語っています。二人の[[Mattat-pere-de-ʿEli|Mattāth]]（マッターㇲ゚）、二人のMattithYāh（マッティㇲ゚ヤー）、そして[[Mattattah-fils-de-Natan|Mattattāh]]（マッタッター）です（*ルカ福音書* 3:24-31）。
 
 この人は[[Shimʿi-fils-de-Iosekh|Shimʿī]]（シㇺʿイー）の息子で、[[Maat|Maath]]（マァㇲ゚）の父です。彼の生涯については、何も分かっていません。
 

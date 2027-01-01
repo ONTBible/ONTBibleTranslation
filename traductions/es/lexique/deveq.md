@@ -9,7 +9,7 @@
 
 ## La flecha
 
-Un rey de [[Yisraʾel|YisřāʾÉl]] va a la guerra. Le han anunciado que no volverá, así que se disfraza de simple soldado. «*Un hombre disparó el arco sin apuntar, e hirió al rey de [[Yisraʾel|YisřāʾÉl]] entre los* dəvāqīm *y la coraza*» (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Reyes 22:34. El mismo relato vuelve en 2 Crónicas 18:33.
+Un rey de [[Yisraʾel|YisřāʾÉl]] va a la guerra. Le han anunciado que no volverá, así que se disfraza de simple soldado. «[[L-archer-qui-tire-au-hasard|Un hombre]] *disparó el arco sin apuntar, e hirió al rey de [[Yisraʾel|YisřāʾÉl]] entre los* dəvāqīm *y la coraza*» (*bén ha-dəvāqīm ū-vén ha-shiřyān* / בֵּין הַדְּבָקִים וּבֵין הַשִּׁרְיָן), 1 Reyes 22:34. El mismo relato vuelve en 2 Crónicas 18:33.
 
 ¿Qué son esos *dəvāqīm*? No se sabe exactamente. La Reina-Valera de 1909 escribe «*las junturas de la armadura*», y probablemente es eso: los lugares donde se unen las piezas, o una pieza que se sujeta a ellas.
 
@@ -38,6 +38,10 @@ En el hebreo de los rabinos la palabra pasó del lugar al producto: **dèvèq** 
 ## Ver también
 
 **Dāvaq**, el verbo del que sale: una lengua pegada al paladar, una pareja, un pueblo y **YHWH**.
+
+## El plural
+
+En plural: **dəvāqīm**.
 
 ## Cómo lo sabemos
 

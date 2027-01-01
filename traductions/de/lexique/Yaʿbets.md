@@ -9,7 +9,7 @@
 
 ## Der **Shém**
 
-(*Yaʿbéts* / יַעְבֵּץ). Seine Mutter wählt diesen Namen: „*denn ich habe unter Schmerz geboren*“ (*1. Chronik* 4:9). Schmerz heißt *ʿotsèv*. Die Buchstaben sind dieselben, in anderer Reihenfolge.
+(*Yaʿbéts* / יַעְבֵּץ). [[La-mere-de-Yaʿbets|Seine Mutter]] wählt diesen Namen: „*denn ich habe unter Schmerz geboren*“ (*1. Chronik* 4:9). Schmerz heißt *ʿotsèv*. Die Buchstaben sind dieselben, in anderer Reihenfolge.
 
 ## Er bittet um das Gegenteil seines Namens
 
@@ -21,9 +21,7 @@ Auch eine Stadt der Schreiber in [[Yehudah|Yəhūdāh]] heißt [[Yaʿbets-ville-
 
 ## Siehe auch
 
-Das Haus: [[Qots|Qōts]], der Vater.
-
-Die Brüder: [[ʿAnuv|ʿĀnūv]], [[Tsovevah|Tsovévāh]] und [[Harum|Hāřūm]].
+Der Vers davor spricht von [[Qots|Qōts]] und den Seinen. Der Text sagt nicht, dass Yaʿbéts dazugehört.
 
 ## Woher wir das wissen
 

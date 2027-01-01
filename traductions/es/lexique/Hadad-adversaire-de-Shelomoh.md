@@ -13,9 +13,9 @@
 
 ## El niño que se escapa
 
-Hădad es de la familia real de [[ʾEdom|ʾĔdōm]]. Es todavía un niño pequeño cuando el ejército de [[Dawid|Dāwid]] invade su país. [[Yoʾav|Yōʾāv]], el comandante del ejército, se queda allí seis meses y hace matar a los hombres (*1 Reyes* 11:16).
+Hădad es de la familia real de [[ʾEdom|ʾĔdōm]]. Es todavía un niño pequeño cuando el ejército de [[Dawid|Dāwid]] invade su país. [[Yoʾav|Yōʾāv]], el comandante del ejército, se queda allí seis meses y mata a todos los varones (*1 Reyes* 11:15-16).
 
-Algunos servidores de su padre se lo llevan. Pasan por [[Midyan|Midyān]], luego por [[Paʾran|Pāʾřān]], y llegan a [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] da al niño una casa, pan y una tierra.
+Algunos servidores de [[Le-pere-de-Hadad-l-ʾAdomi|su padre]] se lo llevan. Pasan por [[Midyan|Midyān]], luego por [[Paʾran|Pāʾřān]], y llegan a [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] da al niño una casa, pan y una tierra.
 
 ## «Déjame partir»
 

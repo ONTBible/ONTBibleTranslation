@@ -15,7 +15,7 @@
 
 这个名字是顺带提到的，为的是介绍 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）新立的军队统领 [[ʿAmasaʾ|ʿĂmāsāʾ]]（亚˘玛¯萨¯′）。他的母亲是“[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（阿˘维¯加勒）*，Nāḥāsh（纳¯海¯什）的女儿，[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）的姐妹*”（*撒母耳记下* 17:25）。
 
-在别处，[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）和 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）是 [[Dawid|Dāwid]]（达¯威德）的姐妹，而他的父亲名叫 [[Yishai|Yishay]]（易沙伊；*历代志上* 2:16）。这两种说法怎样合得上呢？Nāḥāsh（纳¯海¯什）也许是 [[Yishai|Yishay]]（易沙伊）的 **ʾishshāh**（以什沙¯°），那就是她们的母亲。或者这是个男人，是她们母亲的第一个丈夫。文本不下定论。
+在别处，[[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgayil]]（阿˘维¯加易勒）和 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）是 [[Dawid|Dāwid]]（达¯威德）的姐妹，而他的父亲名叫 [[Yishai|Yishay]]（易沙伊；*历代志上* 2:16）。这两种说法怎样合得上呢？Nāḥāsh（纳¯海¯什）也许是 [[Yishai|Yishay]]（易沙伊）的 **ʾishshāh**（以什沙¯°），那就是[[La-mere-de-Dawid|她们的母亲]]。或者这是个男人，是她们母亲的第一个丈夫。文本不下定论。
 
 ## 另见
 

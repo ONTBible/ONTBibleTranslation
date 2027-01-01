@@ -16,7 +16,7 @@
 
 Puřāh ist der junge Knecht von [[Gidʿon|Gidʿōn]]. Das Lager von [[Midyan|Midyān]] füllt das Tal. [[Gidʿon|Gidʿōn]] hat nur dreihundert Männer, und er soll angreifen.
 
-**YHWH** sagt zu ihm: „*Wenn du Angst hast hinabzusteigen, dann steig hinab mit Puřāh, deinem Knecht*“ (*Richter* 7:10). Die beiden Männer gehen also bis an den Rand des feindlichen Lagers. Dort hören sie, wie ein Soldat einem anderen einen Traum erzählt, der die Niederlage von [[Midyan|Midyān]] ankündigt. [[Gidʿon|Gidʿōn]] kehrt beruhigt zurück. Von Puřāh überliefert die Erzählung kein Wort.
+**YHWH** sagt zu ihm: „*Wenn du Angst hast hinabzusteigen, dann steig hinab mit Puřāh, deinem Knecht*“ (*Richter* 7:10). Die beiden Männer gehen also bis an den Rand des feindlichen Lagers. Dort hören sie, wie [[Le-soldat-au-songe-du-pain|ein Soldat]] [[Le-compagnon-qui-explique-le-songe|einem anderen]] einen Traum erzählt, der die Niederlage von [[Midyan|Midyān]] ankündigt. [[Gidʿon|Gidʿōn]] kehrt beruhigt zurück. Von Puřāh überliefert die Erzählung kein Wort.
 
 ## Woher wir das wissen
 

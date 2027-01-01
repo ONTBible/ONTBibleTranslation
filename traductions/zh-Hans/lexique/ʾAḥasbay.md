@@ -15,7 +15,7 @@
 
 ʾĂḥasbay（阿˘海斯巴伊）只被提到一次，是作为 [[ʾElifelet-fils-d-ʾAḥasbay|ʾĔlīfèlèt]]（艾˘利¯斐列特）的父亲，他儿子是 [[Dawid|Dāwid]]（达¯威德）的“三十人”之一。这一节又加上“*那个 [[Maʿakhah-royaume-arameen|Maʿăkhāthī]]（玛亚˘桦¯锡¯）人的儿子*”（*撒母耳记下* 23:34）。
 
-这个称呼的意思是“[[Maʿakhah-royaume-arameen|Maʿăkhāh]]（玛亚˘桦¯°）人”。北边有一个小王国叫这个名字，它的王曾经派一千人去打 [[Dawid|Dāwid]]（达¯威德；*撒母耳记下* 10:6）。但 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）也有一座城叫 [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]（阿¯韦勒·贝思·玛亚˘桦¯°）。这家人到底从哪里来，我们不知道。
+这个称呼的意思是“[[Maʿakhah-royaume-arameen|Maʿăkhāh]]（玛亚˘桦¯°）人”。北边有一个小王国叫这个名字，[[Le-roi-de-Maʿakhah|它的王]]曾经派一千人去打 [[Dawid|Dāwid]]（达¯威德；*撒母耳记下* 10:6）。但 [[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）也有一座城叫 [[ʾAvel-Bet-Maʿakhah|ʾĀvél Béth Maʿăkhāh]]（阿¯韦勒·贝思·玛亚˘桦¯°）。这家人到底从哪里来，我们不知道。
 
 ## 另见
 

@@ -9,11 +9,11 @@
 
 ## Der **Shém**
 
-(*Yōřām* / יוֹרָם) — die Kurzform von [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). Vorn *Yəhō-*, die Form, die **YHWH** am Anfang von Namen annimmt; dann *řūm* (רוּם), ==erhaben sein==: ==**YHWH** ist erhaben==. Der hebräische Text nennt ihn auf beide Arten, manchmal nur wenige Verse voneinander entfernt: dreizehnmal *Yōřām*, dreizehnmal [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==Es ist ein einziger Name== und ein einziger Mann.
+(*Yōřām* / יוֹרָם) — die Kurzform von *Yəhōřām* (יְהוֹרָם). Vorn *Yəhō-*, die Form, die **YHWH** am Anfang von Namen annimmt; dann *řūm* (רוּם), ==erhaben sein==: ==**YHWH** ist erhaben==. Der hebräische Text nennt ihn auf beide Arten, manchmal nur wenige Verse voneinander entfernt: dreizehnmal *Yōřām*, dreizehnmal *Yəhōřām*. ==Es ist ein einziger Name== und ein einziger Mann.
 
 ## Zwei Könige zur selben Zeit
 
-Er ist König von [[YisřāʾÉl]], in [[Shomron|Shoməřōn]]: Sohn von [[ʾAḥʾāv]], Bruder von [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], dem er nachfolgt, weil dieser keinen Sohn hat (*2. Könige* 1:17). Er herrscht zwölf Jahre. Und ==zur selben Zeit herrscht ein anderer [[Yoram-fils-de-Yehoshafat|Yōřām]] in [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], König von [[Yehudah|Yəhūdāh]], verheiratet mit einer Tochter des Hauses von [[ʾAḥʾav|ʾAḥʾāv]]. Der Text nennt sie ==im selben Vers==: Im fünften Jahr von Yōřām, Sohn von [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], wird [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]], Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]] (*2. Könige* 8:16). Der Leser hat nur die Väter, um sie auseinanderzuhalten.
+Er ist König von [[YisřāʾÉl]], in [[Shomron|Shoməřōn]]: Sohn von [[ʾAḥʾāv]], Bruder von [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], dem er nachfolgt, weil dieser keinen Sohn hat (*2. Könige* 1:17). Er herrscht zwölf Jahre. Und ==zur selben Zeit herrscht ein anderer [[Yoram-fils-de-Yehoshafat|Yōřām]] in [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], König von [[Yehudah|Yəhūdāh]], verheiratet mit einer Tochter des Hauses von [[ʾAḥʾav|ʾAḥʾāv]]. Der Text nennt sie ==im selben Vers==: Im fünften Jahr von Yōřām, Sohn von [[ʾAḥʾav|ʾAḥʾāv]], König von [[Yisraʾel|YisřāʾÉl]], wird [[Yoram-fils-de-Yehoshafat|Yəhōřām]], Sohn von [[Yehoshafat|Yəhōshāfāt]], König von [[Yehudah|Yəhūdāh]] (*2. Könige* 8:16). Der Leser hat nur die Väter, um sie auseinanderzuhalten.
 
 ## Der König von Shoməřōn
 
@@ -29,7 +29,7 @@ Er wendet und ruft [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]] zu: *Verrat!* Der
 
 ## Ein Stein, der ihn vielleicht nennt
 
-In [[Dan|Dān]] hat man 1993 und 1994 die Bruchstücke einer aramäischen Stele gefunden. Ein König rühmt sich darauf, einen König von [[Yisraʾel|YisřāʾÉl]] getötet zu haben, „*…řam, Sohn von…*“, und einen König aus dem Haus von [[Dāwid]]. Der Anfang des ersten Namens und der Name des Vaters sind verloren. Viele ergänzen: „[[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, Sohn von [[ʾAḥʾav|ʾAḥʾāv]]*“. Wenn das stimmt, sagt die Stele etwas anderes als *2. Könige*: Auf der Stele hat ihn der König von [[ʾAram|ʾĂřām]] getötet, in *2. Könige* war es [[Yehuʾ|Yéhūʾ]].
+In [[Dan|Dān]] hat man 1993 und 1994 die Bruchstücke einer aramäischen Stele gefunden. Ein König rühmt sich darauf, einen König von [[Yisraʾel|YisřāʾÉl]] getötet zu haben, „*…řam, Sohn von…*“, und einen König aus dem Haus von [[Dāwid]]. Der Anfang des ersten Namens und der Name des Vaters sind verloren. Viele ergänzen: „*Yəhōřām, Sohn von [[ʾAḥʾav|ʾAḥʾāv]]*“. Wenn das stimmt, sagt die Stele etwas anderes als *2. Könige*: Auf der Stele hat ihn der König von [[ʾAram|ʾĂřām]] getötet, in *2. Könige* war es [[Yehuʾ|Yéhūʾ]].
 
 ## Siehe auch
 

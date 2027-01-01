@@ -15,7 +15,7 @@
 
 El corpus la conoce primero como ==aliada==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], rey de Tsoř, envía a [[Dāwid]] cedro, carpinteros y canteros (*2 Samuel* 5:11). Luego, a [[Shelomoh|Shəlomoh]], las maderas del [[Levanon|Ləvānōn]] para la casa de **YHWH**, y los dos reyes hacen una **bəřīth** (*1 Reyes* 5:26 (5:12)).
 
-Otro [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda y de un padre de Tsoř, funde el bronce de las columnas de la casa (*1 Reyes* 7:13-14). ==La casa de **YHWH** lleva el trabajo de Tsoř.==
+Otro [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de [[La-mere-de-Ḥiram-l-artisan|una viuda]] y de [[Le-pere-de-Ḥiram-l-artisan|un padre de Tsoř]], funde el bronce de las columnas de la casa (*1 Reyes* 7:13-14). ==La casa de **YHWH** lleva el trabajo de Tsoř.==
 
 [[Ḥiram-roi-de-Tsor|Ḥīřām]] llama a [[Shelomoh|Shəlomoh]] «*mi hermano*» (*1 Reyes* 9:13). Mucho más tarde, *Amós* 1:9 reprochará a Tsoř no haberse acordado de «*la* **bəřīth** *de los hermanos*».
 
@@ -27,7 +27,7 @@ La ciudad que se llama «roca» será raspada hasta no ser más ==que una peña 
 
 ## El príncipe de Tsoř
 
-*Ezequiel* 28 se dirige al que la gobierna. Su **lév** se ha elevado, y ha dicho: «*soy* **ʾÉl***; tengo mi sede en la sede de* **ʾĔlohīm** *en el corazón de los mares*». La respuesta cabe en una línea: «*y tú eres* **ʾĀdām** *y no* **ʾÉl**» (*Ezequiel* 28:2).
+*Ezequiel* 28 se dirige al [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|que la gobierna]]. Su **lév** se ha elevado, y ha dicho: «*soy* **ʾÉl***; tengo mi sede en la sede de* **ʾĔlohīm** *en el corazón de los mares*». La respuesta cabe en una línea: «*y tú eres* **ʾādām** *y no* **ʾÉl**» (*Ezequiel* 28:2).
 
 Luego la lamentación sobre el rey de Tsoř le dice cosas que no se dicen de un hombre: que estaba en [[ʿÉdèn]], el jardín de **ʾĔlohīm**, y «*eras un* **kəřūv**» (*Ezequiel* 28:13-14). Las consonantes de este último versículo pueden leerse también «*con el* **kəřūv**», y la Septuaginta lo leyó así: «*te puse con el querub*».
 

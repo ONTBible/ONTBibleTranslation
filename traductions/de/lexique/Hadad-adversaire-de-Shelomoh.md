@@ -13,9 +13,9 @@
 
 ## Das Kind, das entkommt
 
-Hădad ist aus der Königsfamilie von [[ʾEdom|ʾĔdōm]]. Er ist noch ein kleiner Junge, als das Heer von [[Dawid|Dāwid]] in sein Land einfällt. [[Yoʾav|Yōʾāv]], der Befehlshaber des Heeres, bleibt sechs Monate dort und lässt die Männer töten (*1. Könige* 11:16).
+Hădad ist aus der Königsfamilie von [[ʾEdom|ʾĔdōm]]. Er ist noch ein kleiner Junge, als das Heer von [[Dawid|Dāwid]] in sein Land einfällt. [[Yoʾav|Yōʾāv]], der Befehlshaber des Heeres, bleibt sechs Monate dort und tötet alles, was männlich ist (*1. Könige* 11:15-16).
 
-Einige Diener seines Vaters nehmen ihn mit. Sie ziehen durch [[Midyan|Midyān]], dann durch [[Paʾran|Pāʾřān]] und kommen nach [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gibt dem Kind ein Haus, Brot und ein Stück Land.
+Einige Diener [[Le-pere-de-Hadad-l-ʾAdomi|seines Vaters]] nehmen ihn mit. Sie ziehen durch [[Midyan|Midyān]], dann durch [[Paʾran|Pāʾřān]] und kommen nach [[Mitsrayim|Mitsřayim]]. [[Parʿoh-au-temps-de-Shelomoh|Pařʿoh]] gibt dem Kind ein Haus, Brot und ein Stück Land.
 
 ## „Lass mich gehen“
 

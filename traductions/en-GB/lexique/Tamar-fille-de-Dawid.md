@@ -20,7 +20,7 @@ Tāmāř is the daughter of [[Dawid|Dāwid]] and the sister of [[ʾAvshalom|ʾAv
 
 She refuses, and she speaks clearly. “*No, my brother, do not do violence to me, for this is not done in [[Yisraʾel|YisřāʾÉl]]*” (*2 Samuel* 13:12). She asks where she would carry her shame. She tells him to speak to their father, the **mèlèkh**. [[ʾAmnon-fils-de-Dawid|ʾAmnōn]] will not listen to her. ==He is stronger than she is, and he rapes her== (*2 Samuel* 13:14).
 
-Right afterwards, he begins to hate her. He orders her to leave. She protests again: to drive her out would be worse than what he has just done (*2 Samuel* 13:16). He has her thrown out, and a servant bolts the door.
+Right afterwards, he begins to hate her. He orders her to leave. She protests again: to drive her out would be worse than what he has just done (*2 Samuel* 13:16). He has her thrown out, and [[Le-serviteur-d-ʾAmnon|a servant]] bolts the door.
 
 ## The torn robe
 

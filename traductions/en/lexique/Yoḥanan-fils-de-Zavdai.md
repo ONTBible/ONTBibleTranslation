@@ -31,7 +31,7 @@ After that, we find him almost always at [[Kefaʾ|Kéfāʾ]]'s side. The two of 
 
 Three groups of texts are attached to this name, and they do not say the same thing about themselves.
 
-The book of vision that closes the *Bəřīth Ḥădāshāh*, the *maḥăzèh*, names the one who writes it: Yōḥānān, “*your brother*”, on the island called [[Patmos|Patmos]] (*Revelation* 1:1, 9). The fourth *bəsōřāh* never names its author: it ends by pointing to “*the disciple who bears witness to these things and who wrote them*” (*John* 21:24) — the one it calls the disciple whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] loved, without ever giving him a name (*John* 13:23; 21:20). The first letter bears no name, and the two that follow open with a title: “*the elder*” (*2 John* 1; *3 John* 1).
+The book of vision that closes the *Bəřīth Ḥădāshāh*, the *maḥăzèh*, names the one who writes it: Yōḥānān, “*your brother*”, on the island called [[Patmos|Patmos]] (*Revelation* 1:1, 9). The fourth *bəsōřāh* never names its author: it ends by pointing to “*the disciple who bears witness to these things and who wrote them*” (*John* 21:24) — the one it calls the disciple whom [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] loved, without ever giving him a name (*John* 13:23; 21:20). The first letter bears no name, and the two that follow open with a title: “[[L-ancien-qui-ecrit-a-Gaios|the elder]]” (*2 John* 1; *3 John* 1).
 
 Tradition, from the end of the 2nd century, gathered all this under the son of [[Zavday]]. But *Papias*, in the first half of the same century, names Yōḥānān among the disciples, then, separately, a “*Yōḥānān the elder*”; *Eusebios* (Eusebius), who passes this text on to us, reads two men in it. Many modern readers separate the three groups, into two or three hands.
 

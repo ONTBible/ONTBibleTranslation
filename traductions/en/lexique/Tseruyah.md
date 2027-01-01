@@ -12,13 +12,13 @@
 
 ## The **Shém**
 
-(*Tsəřūyāh* / צְרוּיָה). We do not know what this name means.
+(*Tsəřūyāh* / צְרוּיָה). The name may mean “perfumed with balsam”, from a Hebrew word for the resin that smells sweet. This is not certain.
 
 ## A mother in the father's place
 
-Usually, a man is introduced by his father. The three sons of Tsəřūyāh are always introduced by their mother: “[[Yoʾav|Yōʾāv]]*, son of Tsəřūyāh*”. Their father is not named anywhere. We know only that he had a tomb at [[Beit-Leḥem|Béth Lèḥèm]], where [[ʿAsahʾel|ʿĂsāhʾÉl]] was buried (*2 Samuel* 2:32).
+Usually, a man is introduced by his father. The three sons of Tsəřūyāh are always introduced by their mother: “[[Yoʾav|Yōʾāv]]*, son of Tsəřūyāh*”. [[Le-pere-de-Yoʾav|Their father]] is not named anywhere. We know only that he had a tomb at [[Beit-Leḥem|Béth Lèḥèm]], where [[ʿAsahʾel|ʿĂsāhʾÉl]] was buried (*2 Samuel* 2:32).
 
-The reason is perhaps in the family: Tsəřūyāh is counted as the sister of [[Dawid|Dāwid]] (*1 Chronicles* 2:16). Her sons are therefore the nephews of the **mèlèkh**. Another verse makes things less simple. It says that her sister [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] is “*daughter of [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]*”, and not of [[Yishai|Yishay]] (*2 Samuel* 17:25). The two women were perhaps born from a first marriage of their mother, but the text does not explain it.
+The reason is perhaps in the family: Tsəřūyāh is counted as the sister of [[Dawid|Dāwid]] (*1 Chronicles* 2:16). Her sons are therefore the nephews of the **mèlèkh**. Another verse makes things less simple. It says that her sister [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] is “*daughter of [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]*”, and not of [[Yishai|Yishay]] (*2 Samuel* 17:25). The two women were perhaps born from a first marriage of [[La-mere-de-Dawid|their mother]], but the text does not explain it.
 
 ## Three soldiers
 
@@ -49,6 +49,7 @@ Children: [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] and [[ʿAsahʾel|ʿĂs�
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it 26 times.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under צְרוּיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 6870.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Zeruiah”, for this reading, with a question mark.
 
 ## Source
 

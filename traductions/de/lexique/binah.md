@@ -8,7 +8,7 @@
 
 ## Zwei Frauen und ein einziges Kind
 
-Zwei Frauen stehen vor dem König. Sie wohnen im selben Haus. Sie haben im Abstand von drei Tagen geboren, und eines der Kinder ist in der Nacht gestorben. Jede sagt: Das lebende ist meins. „*Kein Fremder war mit uns im Haus*“ (*1. Könige* 3:18). Es gibt keinen Zeugen, nur zwei Aussagen, und sie widersprechen sich genau.
+Zwei Frauen stehen vor dem König. Sie wohnen im selben Haus. Sie haben im Abstand von drei Tagen geboren, und [[L-enfant-mort-dans-la-nuit|eines der Kinder]] ist in der Nacht gestorben. Jede sagt: [[L-enfant-vivant-que-deux-femmes-reclament|Das lebende]] ist meins. „*Kein Fremder war mit uns im Haus*“ (*1. Könige* 3:18). Es gibt keinen Zeugen, nur zwei Aussagen, und sie widersprechen sich genau.
 
 Kurz zuvor durfte [[Shelomoh|Shəlomoh]] sich im Traum etwas wünschen. Er wollte kein langes Leben, keinen Reichtum und nicht den Tod seiner Feinde. Er bat um „*einen **lév**, der hört […], um zwischen dem **tōv** und dem **řaʿ** zu unterscheiden*“ (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1. Könige* 3:9.
 

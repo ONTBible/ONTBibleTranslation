@@ -14,7 +14,7 @@
 
 Ein Schiff ist an der Insel [[Melite|Melitē]] zerschellt, dem heutigen Malta. Die Reisenden sind durchnässt, es regnet, und es ist kalt. Poplios ist „*der Erste der Insel*“, wohl der, der sie leitet. Er hat ganz in der Nähe Land. Er nimmt die Schiffbrüchigen drei Tage lang freundlich auf (*Apostelgeschichte* 28:7).
 
-Sein Vater liegt im Bett, mit Fieber und krankem Bauch. [[Shaʾul-de-Tarsos|Shāʾūl]] tritt ein, betet, legt ihm die Hände auf und heilt ihn (*Apostelgeschichte* 28:8). Da kommen auch die anderen Kranken der Insel.
+[[Le-pere-de-Poplios|Sein Vater]] liegt im Bett, mit Fieber und krankem Bauch. [[Shaʾul-de-Tarsos|Shāʾūl]] tritt ein, betet, legt ihm die Hände auf und heilt ihn (*Apostelgeschichte* 28:8). Da kommen auch die anderen Kranken der Insel.
 
 ## Woher wir das wissen
 

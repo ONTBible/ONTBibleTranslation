@@ -14,9 +14,9 @@
 
 ## いちばん初めの名
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）と一族の長たちは三か月のあいだ座って、よその国の女性との結婚を調べました。その結果が、長い一覧です。==それは一人の**kohén**（コヘーン）から、大**kohén**（コヘーン）の[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）の一族のMaʿăséyāh（マʿア˘セーヤー）から始まります==（*エズラ記* 10:18）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）と一族の長たちは三か月のあいだ座って、よその国の女性との結婚を調べました。その結果が、長い一覧です。==それは一人の**kohén**（コヘーン）から、大**kohén**（コヘーン）の[[Yehoshuaʿ-fils-de-Yehotsadaq|Yéshūaʿ]]（イェーシューァʿ）の一族のMaʿăséYāh（マʿア˘セーヤー）から始まります==（*エズラ記* 10:18）。
 
-**kohănīm**（コハ˘ニーㇺ）のほかの二つの一族でも、この調べはMaʿăséyāh（マʿア˘セーヤー）を見つけます。[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|一人]]は[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（ʿハーリㇺ）に、[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|もう一人]]は[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）にいます。この頃、とてもよくある名だったのです。
+**kohănīm**（コハ˘ニーㇺ）のほかの二つの一族でも、この調べはMaʿăséYāh（マʿア˘セーヤー）を見つけます。[[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|一人]]は[[Ḥarim-kohen-du-troisieme-tour|Ḥāřim]]（ʿハーリㇺ）に、[[Maʿaseyah-kohen-de-la-famille-de-Pashḥur|もう一人]]は[[Pashḥur-ancêtre-d-une-famille-de-kohanim|Pashḥūř]]（パㇱʿフーㇽ）にいます。この頃、とてもよくある名だったのです。
 
 ## 同じ名の人
 
@@ -33,7 +33,7 @@
 - [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
 - [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（マʿア˘セーヤー）、TsəfanYāh（ツェ˘ファンヤー）の父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

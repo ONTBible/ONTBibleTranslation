@@ -14,7 +14,7 @@
 
 ## „Ein einziger Mann“
 
-[[Gidʿon|Gidʿōn]] hat siebzig Söhne, von mehreren Frauen geboren. ʾĂvīmèlèkh dagegen ist von einer Nebenfrau geboren, die in [[Shekhem|Shəkhèm]] lebt (*Richter* 8:31). Als der Vater stirbt, geht er zur Familie seiner Mutter und lässt der ganzen Stadt eine Frage stellen: Ist es besser, dass siebzig Männer euch regieren, oder ein einziger? „*Denkt daran, dass ich euer Gebein und euer Fleisch bin*“ (*Richter* 9:2).
+[[Gidʿon|Gidʿōn]] hat siebzig Söhne, von mehreren Frauen geboren. ʾĂvīmèlèkh dagegen ist von [[La-concubine-de-Gidʿon|einer Nebenfrau]] geboren, die in [[Shekhem|Shəkhèm]] lebt (*Richter* 8:31). Als der Vater stirbt, geht er zur Familie seiner Mutter und lässt der ganzen Stadt eine Frage stellen: Ist es besser, dass siebzig Männer euch regieren, oder ein einziger? „*Denkt daran, dass ich euer Gebein und euer Fleisch bin*“ (*Richter* 9:2).
 
 ## Ein einziger Stein
 

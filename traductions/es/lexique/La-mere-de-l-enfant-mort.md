@@ -2,9 +2,9 @@
 
 ## Una noche, en una casa sin testigos
 
-Es prostituta, como [[La-mere-de-l-enfant-vivant|la mujer]] con quien comparte la casa. Dieron a luz con tres días de diferencia, las dos solas. El texto no da su nombre.
+Es prostituta, como [[La-mere-de-l-enfant-vivant|la mujer]] con quien comparte la casa. Dieron a luz, una al tercer día después de la otra, las dos solas. El texto no da su nombre.
 
-Su hijo muere una noche. Según la acusación, «*ella se había acostado sobre él*» (*1 Reyes* 3:19). Un accidente, mientras dormía. Se habría levantado en medio de la noche, habría tomado al hijo de la otra y habría dejado al suyo, muerto, en su lugar.
+[[L-enfant-mort-dans-la-nuit|Su hijo]] muere una noche. Según la acusación, «*ella se había acostado sobre él*» (*1 Reyes* 3:19). Un accidente, mientras dormía. Se habría levantado en medio de la noche, habría tomado al [[L-enfant-vivant-que-deux-femmes-reclament|hijo de la otra]] y habría dejado al suyo, muerto, en su lugar.
 
 Ante el rey, las dos mujeres repiten la misma frase invirtiéndola: «*Mi hijo es el vivo, y tu hijo es el muerto*» (*1 Reyes* 3:22).
 

@@ -15,7 +15,7 @@
 
 在 [[Yarden|Yařdén]]（雅尔代恩）河边数点各支派的时候，ʾAsřīʾÉl（阿斯哩¯埃勒）是 [[Gilʿad-fils-de-Makhir|Gilʿād]]（吉勒亚¯德）六个儿子里的第三个（*民数记* 26:31）。后来给 [[Menashsheh|Mənashshèh]]（默纳什榭°）各家抽签分地，他的位置没有变（*约书亚记* 17:2）。
 
-*历代志上* 7:14 也提到一个 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（阿斯哩¯埃勒），却说他是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子，是他的妾，一个 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）女子生的。这是另一个人，还是同一个人归到了别处？从文本里定不下来。
+*历代志上* 7:14 也提到一个 [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]]（阿斯哩¯埃勒），却说他是 [[Menashsheh-fils-de-Yosef|Mənashshèh]]（默纳什榭°）的儿子，是[[ha-ʾArammiyyah-mere-de-Makhir|他的妾]]，一个 [[ʾAram|ʾĂřām]]（阿˘喇¯姆）女子生的。这是另一个人，还是同一个人归到了别处？从文本里定不下来。
 
 ## 另见
 

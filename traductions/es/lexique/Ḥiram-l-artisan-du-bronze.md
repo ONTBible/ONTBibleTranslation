@@ -14,7 +14,7 @@
 
 ## El hijo de una viuda
 
-[[Shelomoh|Shəlomoh]] construye la casa de **YHWH**. Hace venir a Ḥīřām de [[Tsor|Tsoř]], una ciudad extranjera a la orilla del mar. Su padre, un hombre de [[Tsor|Tsoř]], ya trabajaba el bronce. Su madre es una viuda de la tribu de [[Naftali|Naftālī]] (*1 Reyes* 7:14). *2 Crónicas* 2:13 (2:14) la relaciona con la tribu de [[Dan|Dān]]; los dos libros no coinciden.
+[[Shelomoh|Shəlomoh]] construye la casa de **YHWH**. Hace venir a Ḥīřām de [[Tsor|Tsoř]], una ciudad extranjera a la orilla del mar. [[Le-pere-de-Ḥiram-l-artisan|Su padre]], un hombre de [[Tsor|Tsoř]], ya trabajaba el bronce. [[La-mere-de-Ḥiram-l-artisan|Su madre]] es una viuda de la tribu de [[Naftali|Naftālī]] (*1 Reyes* 7:14). *2 Crónicas* 2:13 (2:14) la relaciona con la tribu de [[Dan|Dān]]; los dos libros no coinciden.
 
 Está «*lleno de sabiduría, de inteligencia y de conocimiento*», y todo ese saber está en sus manos: sabe hacer cualquier obra de bronce.
 

@@ -10,11 +10,11 @@
 
 ## The **Shém**
 
-(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). The name means “my kinsman is Shadday”. Shadday is one of the names of God.
+(*ʿAmmīshaddāy* / עַמִּישַׁדָּי). The name means “my kinsman is **Shadday**”. **Shadday** is one of the names of God.
 
 ## The name the fathers knew
 
-Speaking to [[Mosheh|Moshèh]], **YHWH** says that he showed himself to [[ʾAvraham|ʾAvřāhām]], to [[Yitsḥaq|Yitsḥāq]] and to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] under the name of **ʾÉl** Shadday (*Exodus* 6:3). ʿAmmīshaddāy was born in the time when the people still lived in [[Mitsrayim|Mitsřayim]]. His family knew this name, since they gave it to a child.
+Speaking to [[Mosheh|Moshèh]], **YHWH** says that he showed himself to [[ʾAvraham|ʾAvřāhām]], to [[Yitsḥaq|Yitsḥāq]] and to [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] under the name of **ʾÉl Shadday** (*Exodus* 6:3). ʿAmmīshaddāy was born in the time when the people still lived in [[Mitsrayim|Mitsřayim]]. His family knew this name, since they gave it to a child.
 
 The beginning, *ʿammī*, speaks of kinship. To call God “my kinsman” is to count him as one of the family. Two other fathers in the same list have a name that begins this way: [[ʿAmminadav-fils-de-Ram|ʿAmmīnādāv]] and [[ʿAmmihud-fils-de-Laʿdan|ʿAmmīhūd]].
 

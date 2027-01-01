@@ -2,7 +2,7 @@
 
 ## 井里的两个人
 
-有个少年告发了 [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）和 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。他们带着给 [[Dawid|Dāwid]]（达¯威德）的消息，[[Dawid|Dāwid]]（达¯威德）正在逃避自己的儿子 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。两个人跑到 [[Baḥurim|Baḥūřīm]]（巴户¯哩¯姆），进了一户人家，院子里有一口井。他们就下到井里。
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|有个少年]]告发了 [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]（耶荷¯纳¯撒¯恩）和 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。他们带着给 [[Dawid|Dāwid]]（达¯威德）的消息，[[Dawid|Dāwid]]（达¯威德）正在逃避自己的儿子 [[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）。两个人跑到 [[Baḥurim|Baḥūřīm]]（巴户¯哩¯姆），进了[[L-homme-au-puits-de-Baḥurim|一个人]]的家，他院子里有一口井。他们就下到井里。
 
 接下来的事，是这家的女人做的。文本只说“那女人”，没有给出她的名字。
 

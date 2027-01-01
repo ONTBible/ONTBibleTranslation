@@ -19,7 +19,7 @@
 
 ==Die Furt.== [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] kommt von [[Lāvān]] zurück, und sein Bruder [[ʿÉsāw]] kommt ihm mit vierhundert Männern entgegen. In der Nacht bringt er seine zwei **nāshīm**, seine zwei **shəfāḥōth**, seine elf Kinder und alles, was er hat, durch die Furt des [[Yabboq]]. „*Und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] blieb allein zurück*“, *Genesis* 32:25 (32:24).
 
-==Der Kampf.== „*Ein **ʾīsh** rang mit ihm, bis die Morgenröte heraufzog.*“ Das Verb, *wa-yéʾāvéq*, klingt wie der Name des Flusses, [[Yabboq|Yabboq]], und wie der des Mannes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — der Text lässt sie zusammen hören.
+==Der Kampf.== „[[L-homme-qui-lutte-avec-Yaʿaqov|Ein]] **ʾīsh** *rang mit ihm, bis die Morgenröte heraufzog.*“ Das Verb, *wa-yéʾāvéq*, klingt wie der Name des Flusses, [[Yabboq|Yabboq]], und wie der des Mannes, [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] — der Text lässt sie zusammen hören.
 
 Der **ʾīsh** gewinnt nicht die Oberhand; er berührt die Hüfte von [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]], und sie renkt sich aus. Er bittet, gehen zu dürfen, denn die Morgenröte zieht herauf. [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] antwortet: „*Ich lasse dich nicht gehen, ehe du mich ausgestattet hast*“. Er bekommt einen anderen **shém**, [[YisřāʾÉl]]. Er fragt den **ʾīsh** nach seinem, und der verweigert ihn: „*Warum fragst du nach meinem **shém**?*“ — und stattet ihn dort aus.
 

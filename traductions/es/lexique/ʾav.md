@@ -47,6 +47,10 @@ El origen: «*¿No es él tu padre? Él es quien te hizo*» (Deuteronomio 32:6).
 
 *bén* y *bath*, el hijo y la hija, el otro extremo del lazo. *tōlədoth*, los engendramientos.
 
+## El plural
+
+En plural: **ʾāvōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 1213 veces, 208 de ellas en el *Génesis*, contadas una por una.

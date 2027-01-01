@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-La multitud de [[Efesos]] lleva dos horas gritando. El secretario de la ciudad la calma con un argumento sencillo. Todo el mundo sabe que la ciudad guarda el templo de [[Artemis|Artémis]]: «*siendo estas cosas* anantirrēta, *es preciso que ustedes se queden tranquilos*» (*Hechos de los Apóstoles* 19:36).
+La multitud de [[Efesos]] lleva dos horas gritando. El secretario de la ciudad la calma con un argumento sencillo. Todo el mundo sabe que la ciudad guarda el templo de [[Artemis|Artemis]]: «*siendo estas cosas* anantirrēta, *es preciso que ustedes se queden tranquilos*» (*Hechos de los Apóstoles* 19:36).
 
 (*anantirrētos* / ἀναντίρρητος) se desmonta fácilmente: *an-*, «sin», *anti*, «contra», *rhētos*, «dicho». Es aquello contra lo que ==no hay nada que decir==. La palabra no prueba que la cosa sea verdad. Hace constar que nadie, aquí, la discute. El hábil secretario se apoya en eso para mandar a cada uno a su casa.
 

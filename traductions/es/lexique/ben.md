@@ -66,6 +66,10 @@ Se la ha relacionado con el verbo *bānāh*, construir: el hijo sería lo que co
 
 *bath*, su femenino exacto. *ʾāv*, que hace el mismo trabajo desde el otro extremo. *yèlèd*, el nacido. *bayith*, la casa de la que se es *bén*. *tōlədoth*, la fórmula que ordena las listas. **shém**, que hace existir lo que la lista nombra.
 
+## El plural
+
+En plural: **bānīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí cerca de 5 000 veces. Para los usos de la lista: *Eclesiastés* 2:7 y *Génesis* 15:3, 17:12, 18:7, 17:17, 11:5, 6:2, luego *Jonás* 4:10.

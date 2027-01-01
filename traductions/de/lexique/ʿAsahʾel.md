@@ -25,7 +25,7 @@ Am Teich von [[Givʿōn]] wendet sich die Schlacht gegen [[ʾAvner|ʾAvnéř]], 
 
 [[ʾAvner|ʾAvnéř]] stößt ihm das hintere Ende seiner Lanze in den Bauch, und die Lanze kommt am Rücken heraus. Er fällt dort und stirbt auf der Stelle. „*Und alle, die an den Ort kamen, wo ʿĂsāhʾÉl gefallen und gestorben war, blieben stehen*“ (*2. Samuel* 2:23). Die Erzählung ==hält alle an diesem Ort an==, und den Leser mit ihnen.
 
-Man trägt ihn in das Grab seines Vaters, nach [[Beit-Leḥem|Béth Lèḥèm]] (*2. Samuel* 2:32). Sein Tod zeichnet vor, was folgt: [[Yoʾav|Yōʾāv]] wird [[ʾAvner|ʾAvnéř]] töten, „*für das Blut von ʿĂsāhʾÉl, seinem Bruder*“ (*2. Samuel* 3:27), und der **mèlèkh** wird es tragen müssen.
+Man trägt ihn in das Grab [[Le-pere-de-Yoʾav|seines Vaters]], nach [[Beit-Leḥem|Béth Lèḥèm]] (*2. Samuel* 2:32). Sein Tod zeichnet vor, was folgt: [[Yoʾav|Yōʾāv]] wird [[ʾAvner|ʾAvnéř]] töten, „*für das Blut von ʿĂsāhʾÉl, seinem Bruder*“ (*2. Samuel* 3:27), und der **mèlèkh** wird es tragen müssen.
 
 Die Listen behalten ihn nach seinem Tod. Er steht an der Spitze der Dreißig, der Helden von [[Dawid|Dāwid]] (*2. Samuel* 23:24). Und *1. Chronik* 27:7 vertraut ihm das Heer des vierten Monats an, „*und [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh]], sein Sohn, nach ihm*“. Dabei war er schon ganz am Anfang der Herrschaft gestorben: Man hat gedacht, dass die Liste seinen Namen behält, um ihn zu ehren.
 

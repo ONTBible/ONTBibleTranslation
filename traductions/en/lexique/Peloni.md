@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Pəlōnī* / פְּלוֹנִי), also written *Pəlonī* (פְּלֹנִי). ==In Hebrew, this word means “so-and-so”==. [[Boʿaz]] uses it that way, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], for a man the book refuses to name: “*Come and sit down here, so-and-so*” (*Ruth* 4:1).
+(*Pəlōnī* / פְּלוֹנִי), also written *Pəlonī* (פְּלֹנִי). ==In Hebrew, this word means “so-and-so”==. [[Boʿaz]] uses it that way, at the gate of [[Beit-Leḥem|Béth Lèḥèm]], for [[Le-goʾel-qui-renonce|a man]] the book refuses to name: “*Come and sit down here, so-and-so*” (*Ruth* 4:1).
 
 ## Two fighters, one byname
 

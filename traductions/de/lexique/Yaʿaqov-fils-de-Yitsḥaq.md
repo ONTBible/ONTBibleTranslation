@@ -34,7 +34,7 @@ Er wird zwanzig Jahre weit weg von zu Hause bleiben (31:41).
 
 ## Die Nacht, in der er seinen Namen wechselt
 
-Auf dem Rückweg ist er allein am Ufer einer Furt. Ein Mann ringt mit ihm bis zum Morgengrauen und schlägt ihn auf die Hüfte. Yaʿăqov lässt nicht los: Ich lasse dich nicht gehen, wenn du mich nicht segnest.
+Auf dem Rückweg ist er allein am Ufer einer Furt. [[L-homme-qui-lutte-avec-Yaʿaqov|Ein Mann]] ringt mit ihm bis zum Morgengrauen und schlägt ihn auf die Hüfte. Yaʿăqov lässt nicht los: Ich lasse dich nicht gehen, wenn du mich nicht segnest.
 
 Was ist dein Name?, fragt der andere. Er muss ihn sagen: *Yaʿăqov*. ==Der, der verdrängt.==
 

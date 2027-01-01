@@ -10,7 +10,7 @@
 
 ## **Shém** — השם
 
-השם (*ʿĂthāyāh* / עֲתָיָה): לא ידוע מה פירושו. איש אחר במקרא אינו נושא אותו.
+השם (*ʿĂthāyāh* / עֲתָיָה): פירושו סתום. הוצע "יה עוזר", אבל חוקרים אחרים אינם מכריעים. *יָהּ* היא צורה קצרה של **YHWH**. איש אחר במקרא אינו נושא אותו.
 
 ## אחד התושבים הראשונים של העיר שקמה מחדש
 
@@ -26,6 +26,8 @@
 
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך עֲתָיָה.
+- [ג'יימס אור (עורך), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, בערך "Athaiah": "יה עוזר".
+- [צ'יין ובלאק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, בערך "Athaiah": "פירוש סתום".
 
 ## Source
 

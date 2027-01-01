@@ -14,7 +14,7 @@
 
 ## 同じ一覧に四度
 
-MattanYāh（マッタンヤー）という名の四人の男が、よその国の女性と結婚したために名を書きとめられています。四つの別々の一族の人です（*エズラ記* 10:26、27、30、37）。この人はその最初です。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族で、身内の列の先頭にいます。ほかの三人は、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）、[[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]（バーニー）の一族にいます。一覧は父の名を挙げていません。どのMattanyāh（マッタンヤー）のことなのかは、一族によってしか分かりません。
+MattanYāh（マッタンヤー）という名の四人の男が、よその国の女性と結婚したために名を書きとめられています。四つの別々の一族の人です（*エズラ記* 10:26、27、30、37）。この人はその最初です。[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の一族で、身内の列の先頭にいます。ほかの三人は、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）、[[Paḥat-Moʾav-ancêtre-d-une-famille-du-premier-retour|Paḥath Mōʾāv]]（パʿハㇲ゚・モーアーヴ）、[[Mattanyah-de-la-seconde-famille-de-Bani|Bānī]]（バーニー）の一族にいます。一覧は父の名を挙げていません。どのMattanYāh（マッタンヤー）のことなのかは、一族によってしか分かりません。
 
 ## 同じ名の人
 

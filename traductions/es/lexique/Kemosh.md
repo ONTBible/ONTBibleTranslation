@@ -15,7 +15,7 @@
 
 [[Mōʾāv]] es ==el pueblo de Kəmōsh==: *ʿam Kəmōsh* (עַם כְּמוֹשׁ), dice un canto que la *Tōřāh* cita (*Números* 21:29). Y ese canto cuenta de un dios que ==entrega a sus propios hijos como fugitivos y a sus hijas en cautiverio== a [[Siḥon|Sīḥōn]], rey de los [[ʾĔmořī]].
 
-[[Yiftaḥ|Yiftāḥ]], que juzga a [[YisřāʾÉl]], habla al rey de los hijos de [[ʿAmmōn]] en la lengua de la frontera: «Lo que Kəmōsh tu **ʾĕlohīm** te da en posesión, ¿no lo posees? Y todo lo que **YHWH** nuestro **ʾĔlohīm** ha desposeído delante de nosotros, nosotros lo poseemos» (*Jueces* 11:24). Lo extraño es que Kəmōsh es el dios de [[Moʾav|Mōʾāv]], y no de [[ʿAmmon|ʿAmmōn]]; varios estudiosos ven en ello un error de copia o de relato. El texto no da explicación. Deja que un hombre argumente con las palabras del otro, sin corregirlo por ello.
+[[Yiftaḥ|Yiftāḥ]], que juzga a [[YisřāʾÉl]], habla al [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|rey]] de los hijos de [[ʿAmmōn]] en la lengua de la frontera: «Lo que Kəmōsh tu **ʾĕlohīm** te da en posesión, ¿no lo posees? Y todo lo que **YHWH** nuestro **ʾĔlohīm** ha desposeído delante de nosotros, nosotros lo poseemos» (*Jueces* 11:24). Lo extraño es que Kəmōsh es el dios de [[Moʾav|Mōʾāv]], y no de [[ʿAmmon|ʿAmmōn]]; varios estudiosos ven en ello un error de copia o de relato. El texto no da explicación. Deja que un hombre argumente con las palabras del otro, sin corregirlo por ello.
 
 Luego [[Yirmeyahu|YiřməYāhū]] pronuncia su final: Kəmōsh ==partirá al exilio, con sus **kohănīm** y sus jefes== (*Jeremías* 48:7). El dios que debía llevar a su pueblo es llevado con él. Y [[Mōʾāv]] se avergonzará de Kəmōsh ==como la casa de [[YisřāʾÉl]] se avergonzó de [[Bet-ʾEl|Béth-ʾÉl]]==, su confianza (48:13) — el texto pone al dios del vecino y al santuario de [[YisřāʾÉl]] en la misma línea.
 
@@ -27,7 +27,7 @@ La piedra es un bloque de basalto negro. Se encontró en Dhiban, al oriente del 
 
 Es una de las menciones más antiguas de **YHWH** fuera del corpus. Y es ==el mismo razonamiento que el de *Shofətīm*==, sostenido desde el otro lado de la frontera: un pueblo es entregado cuando su dios se aparta de él, y levantado cuando vuelve.
 
-El texto hebreo, por su parte, cuenta la revuelta del mismo rey y la campaña que la sigue (*2 Reyes* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], asediado, ofrece a su hijo primogénito en **ʿolāh** sobre la muralla, ==«y hubo una gran cólera contra [[YisřāʾÉl]]»== (3:27). El texto no dice de quién.
+El texto hebreo, por su parte, cuenta la revuelta del mismo rey y la campaña que la sigue (*2 Reyes* 3:4-27). [[Meshaʿ-roi-de-Moʾav|Méshaʿ]], asediado, ofrece a [[Le-fils-premier-ne-de-Meshaʿ|su hijo primogénito]] en **ʿolāh** sobre la muralla, ==«y hubo una gran cólera contra [[YisřāʾÉl]]»== (3:27). El texto no dice de quién.
 
 ## Ver también
 

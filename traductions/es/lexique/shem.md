@@ -41,6 +41,10 @@ A un maestro antiguo, Rabbi Aḥa, eso le extrañaba. Tenía en la mano el vers�
 
 ==Shém== es también el nombre propio de uno de los hijos de [[Noaḥ]], Sem en muchas Biblias. El hebreo escribe los dos exactamente igual. La ONT los distingue para ti: el nombre propio abre la ficha de ese hombre, [[Shem-fils-de-Noaḥ|Shém]], y la palabra dorada abre esta.
 
+## El plural
+
+En plural: **shémōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado: 864 empleos de la palabra, sin contar al hijo de Noaḥ.

@@ -25,7 +25,7 @@ Sa maison : [[Yafet|Yèfèth]] son père ; ses frères [[Gomer|Gomèř]], [[Mago
 ## D'où nous le savons
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:2 et *1 Chroniques* 1:5.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Thiras aurait donné son nom aux Thraces.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Thiras aurait donné son nom aux Thraces.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/T/tiras.html), éd. James Orr, 1939, à l'article « Tiras » : pourquoi le rapprochement avec les Thraces est fragile, et l'idée des *Turusha*, connus sous le pharaon Mérenptah.
 - [*Encyclopedia of the Bible*](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Tiras), éditions Zondervan, à l'article « Tiras » : aucune proposition n'est acceptée par tous.
 

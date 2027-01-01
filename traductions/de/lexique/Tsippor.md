@@ -24,7 +24,7 @@ Da lässt [[Balaq|Bālāq]] von weit her [[Bilʿam|Bilʿām]] holen, damit er di
 
 [[Bilʿam|Bilʿām]] kommt, aber er kann nur segnen. Eines seiner Gedichte beginnt er so: „*Steh auf, [[Balaq|Bālāq]], und höre; leih mir dein Ohr, Sohn von Tsippōř*“ (*Numeri* 23:18).
 
-Der Name kommt noch zweimal wieder, lange danach. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] erinnert das Volk daran, was [[Balaq|Bālāq]] ihm antun wollte (*Josua* 24:9). [[Yiftaḥ|Yiftāḥ]] fragt einen feindlichen **mèlèkh**, ob er mehr wert sei als [[Balaq|Bālāq]], Sohn von Tsippōř (*Richter* 11:25).
+Der Name kommt noch zweimal wieder, lange danach. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] erinnert das Volk daran, was [[Balaq|Bālāq]] ihm antun wollte (*Josua* 24:9). [[Yiftaḥ|Yiftāḥ]] fragt einen [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|feindlichen]] **mèlèkh**, ob er mehr wert sei als [[Balaq|Bālāq]], Sohn von Tsippōř (*Richter* 11:25).
 
 ## Siehe auch
 

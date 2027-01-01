@@ -11,7 +11,7 @@
 
 ## A man is running
 
-[[Dawid|Dāwid]] is sitting between the two gates of the city. The battle is far away, in a forest, and his son is on the other side. On the roof of the gate, the watchman looks up: “*look, a man running, alone*” (*2 Samuel* 18:24).
+[[Dawid|Dāwid]] is sitting between the two gates of the city. The battle is far away, in a forest, and his son is on the other side. On the roof of the gate, [[Le-guetteur-de-Maḥanayim|the watchman]] looks up: “*look, a man running, alone*” (*2 Samuel* 18:24).
 
 One man, alone. If the army had broken, there would be many of them. The king says: “*there is news in his mouth*”.
 

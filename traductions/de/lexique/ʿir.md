@@ -51,6 +51,10 @@ Der Stadt gegenüber gibt es ==das Zelt==.
 
 Zwei Arten, irgendwo zu sein. Die eine lässt sich zusammenfalten; die andere bleibt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʿāřīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 1.093-mal. Das Gesetz über die Häuser steht in *Levitikus* 25:29-31, die offenen Städte in *Deuteronomium* 3:5.

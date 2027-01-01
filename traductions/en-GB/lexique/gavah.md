@@ -21,7 +21,7 @@ A wall, an eagle, the **shāmayim**. ==None of them is guilty of being high.==
 
 English says *high* for the wall and *haughty* for the king. The second word came through French, from a word that also meant *high*, but few people hear the hill in it any more. Hebrew keeps one verb for both.
 
-Most often, it tells you what is rising: ==the **lév**==, the place where a person decides. A powerful king walks into the sanctuary to burn incense that is not his to burn: “*his **lév** rose to the point of ruin*” (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chronicles* 26:16. The prince of [[Tsor|Tsoř]] is told: “*your **lév** has risen, and you have said: I am **ʾÉl***” (*Ezekiel* 28:2).
+Most often, it tells you what is rising: ==the **lév**==, the place where a person decides. A powerful king walks into the sanctuary to burn incense that is not his to burn: “*his **lév** rose to the point of ruin*” (*gāvah libbō* / גָּבַהּ לִבּוֹ), *2 Chronicles* 26:16. [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|The prince]] of [[Tsor|Tsoř]] is told: “*your **lév** has risen, and you have said: I am **ʾÉl***” (*Ezekiel* 28:2).
 
 Sometimes the verb needs no help. “*The daughters of [[Tsiyyon|Tsiyyōn]] are high*”, says *Isaiah* 3:16, “*they walk with outstretched necks*”. No one thinks that they are tall.
 

@@ -40,7 +40,7 @@
 - [[Mitspah-de-Gilʿad|Gilʿād（吉勒亚¯德）的 Mitspāh（米茨帕¯°）]]，[[Yiftaḥ|Yiftāḥ]]（易夫塔¯合）住的那一处。
 - [[Ḥermon|Ḥèřmōn]]（鹤尔摩¯恩）山脚下的一处山谷（*约书亚记* 11:3, 8）。
 - [[Yehudah|Yəhūdāh]]（耶胡¯达¯°）低矮丘陵上的一座城（*约书亚记* 15:38）。
-- [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的一座城，[[Dawid|Dāwid]]（达¯威德）去那里把父母托付给王（*撒母耳记上* 22:3）。
+- [[Moʾav|Mōʾāv]]（摩¯阿¯弗）的一座城，[[Dawid|Dāwid]]（达¯威德）去那里把父亲和[[La-mere-de-Dawid|母亲]]托付给[[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|王]]（*撒母耳记上* 22:3）。
 
 ## 另见
 

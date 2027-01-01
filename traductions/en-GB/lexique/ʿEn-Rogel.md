@@ -17,7 +17,7 @@
 
 The spring is just outside [[Yerushalayim|Yəřūshālayim]], at the foot of the city. The border between [[Yehudah|Yəhūdāh]] and [[Binyamin|Binyāmin]] passes there (*Joshua* 15:7 and 18:16).
 
-[[ʾAvshalom|ʾAvshālōm]] has taken the city from his father [[Dawid|Dāwid]]. Two sons of **kohănīm** have stayed loyal to [[Dawid|Dāwid]]: Yəhōnāthān, son of [[ʾEvyatar|ʾÈvyāthāř]], and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. They wait at ʿÉn-Řogél. They must not be seen in the city. [[La-servante-de-ʿEn-Rogel|A servant girl]] comes to tell them the news, and they run to carry it to [[Dawid|Dāwid]] (*2 Samuel* 17:17). A woman on her way to the spring surprises no one. But a boy catches sight of the two messengers (*2 Samuel* 17:18).
+[[ʾAvshalom|ʾAvshālōm]] has taken the city from his father [[Dawid|Dāwid]]. Two sons of **kohănīm** have stayed loyal to [[Dawid|Dāwid]]: Yəhōnāthān, son of [[ʾEvyatar|ʾÈvyāthāř]], and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. They wait at ʿÉn-Řogél. They must not be seen in the city. [[La-servante-de-ʿEn-Rogel|A servant girl]] comes to tell them the news, and they run to carry it to [[Dawid|Dāwid]] (*2 Samuel* 17:17). A woman on her way to the spring surprises no one. But [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|a boy]] catches sight of the two messengers (*2 Samuel* 17:18).
 
 ## The feast cut short
 

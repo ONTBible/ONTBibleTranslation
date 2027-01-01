@@ -15,7 +15,7 @@
 
 ## 音楽をする家族
 
-この家族は、父から子へと、奏で、歌ってきました。先祖は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が歌のために選んだ[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）です。ShəmaʿYāh（シェ˘マʿァヤー）の孫[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁の上でラッパを吹きます（*ネヘミヤ記* 12:35）。同じ行列の中で、[[Shemaʿyah-musicien-à-la-fête-du-mur|別のShəmaʿyāh（シェ˘マʿァヤー）]]が楽器を奏でています。もし[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の兄弟なら、祖父の名をもらったことになります（*ネヘミヤ記* 12:36）。
+この家族は、父から子へと、奏で、歌ってきました。先祖は、[[Dawid|Dāwid]]（ダーウィㇳ゙）が歌のために選んだ[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）です。ShəmaʿYāh（シェ˘マʿァヤー）の孫[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁の上でラッパを吹きます（*ネヘミヤ記* 12:35）。同じ行列の中で、[[Shemaʿyah-musicien-à-la-fête-du-mur|別のShəmaʿYāh（シェ˘マʿァヤー）]]が楽器を奏でています。もし[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）の兄弟なら、祖父の名をもらったことになります（*ネヘミヤ記* 12:36）。
 
 ## あわせて読む
 

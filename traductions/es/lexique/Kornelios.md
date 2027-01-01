@@ -19,7 +19,7 @@ Un día, hacia las tres de la tarde, ve con claridad a un **malʾākh**, un envi
 
 ## Tres hombres en camino
 
-Kornēlios llama a dos servidores y a un soldado piadoso. Se lo cuenta todo y los envía a [[Yafo|Yāfō]] (*Hechos de los Apóstoles* 10:7-8).
+Kornēlios llama a dos servidores y a [[Le-soldat-de-Kornelios|un soldado piadoso]]. Se lo cuenta todo y los envía a [[Yafo|Yāfō]] (*Hechos de los Apóstoles* 10:7-8).
 
 [[Kefaʾ|Kéfāʾ]] se aloja allí, en casa de [[Shimʿon-le-tanneur|Shimʿōn]] el curtidor. Los hombres le presentan a su señor como un **tsaddīq**, un hombre recto, de quien todo el pueblo de los [[Ioudaioi|Yəhūdīm]] habla bien (*Hechos de los Apóstoles* 10:22).
 

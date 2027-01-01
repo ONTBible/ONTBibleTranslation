@@ -13,7 +13,7 @@
 
 In [[Lustra]] ist gerade ein Gelähmter aufgestanden und geht. Die Menge ruft auf Lykaonisch: „*Die* theoi *sind Menschen ähnlich geworden und zu uns herabgestiegen*“ (*Apostelgeschichte* 14:11). Sie nennt [[Barnabas]] [[Zeus]] und [[Shaʾul-de-Tarsos|Shāʾūl]] [[Hermes-dieu-des-Grecs|Hermēs]].
 
-(*theos* / θεός) ist das Wort, mit dem die Griechen ihre Götter bezeichneten. Es steht in der Einzahl, in der Mehrzahl und sogar als weibliches Wort: [[Artemis|Artémis]] heißt „*unsere* theon“ (*Apostelgeschichte* 19:37). Man hat es auch Königen und Kaisern gegeben. Woher kommt das Wort? Man weiß es nicht.
+(*theos* / θεός) ist das Wort, mit dem die Griechen ihre Götter bezeichneten. Es steht in der Einzahl, in der Mehrzahl und sogar als weibliches Wort: [[Artemis|Artemis]] heißt „*unsere* theon“ (*Apostelgeschichte* 19:37). Man hat es auch Königen und Kaisern gegeben. Woher kommt das Wort? Man weiß es nicht.
 
 ### Hinter dem Griechischen: ʾĔlohīm
 

@@ -20,7 +20,7 @@ That is ==ḥèsèd== (*ḥèsèd* / חֶסֶד): ==doing good to someone you ar
 
 In Hebrew, people do not talk much about *feeling* ḥèsèd. They ==do== it, and they do it ==with== someone. There is a bond behind it: family, friendship, a guest under your roof, an oath, a **bəřīth**.
 
-And whoever has received some is expected to give some back. [[Raḥav|Řāḥāv]] has hidden two men on her roof, and she asks them at once to swear: “*I have done ḥèsèd with you; you too, do it with the house of my father*” (Joshua 2:12).
+And whoever has received some is expected to give some back. [[Raḥav|Řāḥāv]] has hidden two men on her roof, and she asks them at once to swear: “*I have done ḥèsèd with you; you too, do it with the house of* [[Le-pere-de-Raḥav|my father]]” (Joshua 2:12).
 
 ## One word, and many English ones
 
@@ -44,6 +44,10 @@ And [[Naʿomi|Noʿŏmī]], a widow who has lost her sons, says to her two daught
 ## The first time
 
 The word first appears in the mouth of a man who is running for his life. [[Lot|Lōt]] comes out of [[Sedom|Sədom]] and says: “*you have made great the ḥèsèd that you have done with me, by keeping my **nèfèsh** alive*” (Genesis 19:19). Someone took him by the hand, and he is alive.
+
+## The plural
+
+In the plural: **ḥăsādīm**.
 
 ## How we know this
 

@@ -20,7 +20,7 @@ El texto lo nombra siempre por su padre: *bén [[Kenaʿanah-pere-de-Tsidqiyyahu|
 
 A la puerta de [[Shomron|Shoməřōn]], en la era, dos reyes están sentados cada uno en su trono, vestidos con sus ropas: [[ʾAḥʾāv]] de [[Yisraʾel|YisřāʾÉl]] y [[Yehoshafat|Yəhōshāfāt]] de [[Yehudah|Yəhūdāh]]. Cuatrocientos **nəvīʾīm** profetizan ante ellos: sube a [[Ramot-Gilʿad|Řāmoth]] [[Gilʿād]], **ʾĂdonāy** la entregará en la mano del rey (*1 Reyes* 22:6, 10).
 
-TsidqiYYāhū, hijo de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], se ha hecho ==unos cuernos de hierro==. Y dice: «*Así habla **YHWH**: con estos cornearás a [[ʾAram|ʾĂřām]] hasta acabar con él*» (22:11). *Cornear*: el verbo es *naggāḥ* (*tənaggaḥ* / תְּנַגַּח). Es, con otra forma, el verbo del buey que hiere con el cuerno, en el derecho de la *Tōřāh* (*Éxodo* 21:28). *Acabar*: **kālāh**, llevar a su término. El gesto es una señal, y la frase lleva el nombre de **YHWH**.
+TsidqiYYāhū, hijo de [[Kenaʿanah-pere-de-Tsidqiyyahu|Kənaʿănāh]], se ha hecho ==unos cuernos de hierro==. Y dice: «*Así habla **YHWH**: con estos cornearás a [[ʾAram|ʾĂřām]] hasta acabar con él*» (22:11). *Cornear*: el verbo es *nāgaḥ* (*tənaggaḥ* / תְּנַגַּח). Es, con otra forma, el verbo del buey que hiere con el cuerno, en el derecho de la *Tōřāh* (*Éxodo* 21:28). *Acabar*: **kālāh**, llevar a su término. El gesto es una señal, y la frase lleva el nombre de **YHWH**.
 
 Justo después, los demás cambian de palabra. Los cuatrocientos decían **ʾĂdonāy** (22:6); después de sus cuernos, ==todos dicen **YHWH**==: sube y triunfa, **YHWH** la entregará (22:12).
 

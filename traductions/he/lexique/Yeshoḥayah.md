@@ -11,7 +11,7 @@
 
 ## **Shém** — השם
 
-השם (*Yəshōḥāyāh* / יְשׁוֹחָיָה): לא ידוע מה פירושו. איש אחר במקרא אינו נושא אותו.
+השם (*Yəshōḥāyāh* / יְשׁוֹחָיָה): לא ידוע מה פירושו, ואולי נפלה בו טעות של מעתיק. איש אחר במקרא אינו נושא אותו.
 
 ## ראש אחד מתוך שלושה־עשר
 
@@ -23,6 +23,7 @@
 
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך יְשׁוֹחָיָה.
+- [צ'יין ובלק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, בערך "Jeshohaiah", לטעות של המעתיק.
 
 ## Source
 

@@ -18,7 +18,7 @@
 
 Die Oberhäupter der Stadt spotten: Hast du [[Zevaḥ|Zèvaḥ]] und [[Tsalmunnaʿ|Tsalmunnāʿ]] denn schon in der Hand, dass wir dein Heer ernähren sollen? (*Richter* 8:6). Sie wollen keinem helfen, der noch verlieren kann.
 
-Er siegt. Auf dem Rückweg hält er einen jungen Mann aus der Stadt an. ==Der Junge schreibt ihm die Namen auf: siebenundsiebzig Oberhäupter und Älteste== (*Richter* 8:14). [[Gidʿon|Gidʿōn]] zeigt ihnen die beiden gefangenen Könige. Dann bestraft er sie mit Dornen und Disteln aus der Wüste, wie er es gesagt hatte (*Richter* 8:7, 16).
+Er siegt. Auf dem Rückweg hält er [[Le-garcon-de-Sukkot-qui-ecrit-les-noms|einen jungen Mann aus der Stadt]] an. ==Der Junge schreibt ihm die Namen auf: siebenundsiebzig Oberhäupter und Älteste== (*Richter* 8:14). [[Gidʿon|Gidʿōn]] zeigt ihnen die beiden gefangenen Könige. Dann bestraft er sie mit Dornen und Disteln aus der Wüste, wie er es gesagt hatte (*Richter* 8:7, 16).
 
 ## Die Bronze des Tempels
 

@@ -2,7 +2,7 @@
 
 ## Un hijo que no habla
 
-Un hombre sale de la multitud. Ha traído a su hijo. Una **řūaḥ**, un soplo malo, lo deja mudo. Cuando se apodera de él, lo tira al suelo. Echa espuma, rechina los dientes y se queda rígido (*Marcos* 9:18). *Lucas* 9:38 dice que es su único hijo. El padre no tiene nombre en el texto, y el hijo tampoco.
+Un hombre sale de la multitud. Ha traído a [[L-enfant-qui-tombe|su hijo]]. Una **řūaḥ**, un soplo malo, lo deja mudo. Cuando se apodera de él, lo tira al suelo. Echa espuma, rechina los dientes y se queda rígido (*Marcos* 9:18). *Lucas* 9:38 dice que es su único hijo. El padre no tiene nombre en el texto, y el hijo tampoco.
 
 Pidió ayuda a los discípulos. No pudieron hacer nada. Hay allí unos escribas, y se discute (*Marcos* 9:14).
 

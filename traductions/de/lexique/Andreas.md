@@ -13,7 +13,7 @@
 
 ## „Kommt und seht“
 
-Andreas ist zuerst ein Jünger von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute im Wasser untertaucht. Eines Tages sieht [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vorbeigehen und sagt: „*Seht, das Lamm Gottes*“ (*Johannes* 1:36). Andreas und ein anderer Jünger gehen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nach.
+Andreas ist zuerst ein Jünger von [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]], der die Leute im Wasser untertaucht. Eines Tages sieht [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vorbeigehen und sagt: „*Seht, das Lamm* von **ʾĔlohīm**“ (*Johannes* 1:36). Andreas und [[Le-disciple-venu-avec-ʾAndreas|ein anderer Jünger]] gehen [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nach.
 
 Er dreht sich um: „*Was sucht ihr?*“ Sie fragen, wo er wohnt. „*Kommt, und ihr werdet sehen.*“ Sie bleiben an diesem Tag bei ihm. Es war um die zehnte Stunde, mitten am Nachmittag.
 

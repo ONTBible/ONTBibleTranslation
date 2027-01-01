@@ -21,7 +21,7 @@ En el versículo, este nombre está escrito con el artículo: «*el ʾĂḥasht�
 
 Sus padres: [[ʾAshḥur|ʾAshḥūř]], su padre, y [[Naʿarah|Naʿăřāh]], su madre.
 
-Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] y [[Qots|Qōts]].
+Sus hermanos: [[ʾAḥuzzam|ʾĂḥuzzām]], [[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]], [[Temeni|Témənī]], [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]]; quizá también [[Qots|Qōts]].
 
 ## Cómo lo sabemos
 

@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*ʿIvřī* / עִבְרִי) means “Hebrew”. It is the word used for [[ʾAvram|ʾAvřām]] when a fugitive comes to find him (*Genesis* 14:13).
+(*ʿIvřī* / עִבְרִי) means “Hebrew”. It is the word used for [[ʾAvram|ʾAvřām]] when [[Le-rescape-qui-previent-ʾAvram|a fugitive]] comes to find him (*Genesis* 14:13).
 
 ## A Hebrew named Hebrew
 

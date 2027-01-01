@@ -21,7 +21,7 @@ Esa ḥokhmāh es la palabra que casi siempre se traduce por «sabiduría». Y a
 ## Quién la tiene
 
 - ==Las mujeres que hilan.== Para esa misma Morada, hilan «*en ḥokhmāh*» el pelo de cabra (Éxodo 35:26).
-- ==El fundidor de bronce.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de una viuda, viene de [[Tsor|Tsoř]] a trabajar para [[Shelomoh|Shəlomoh]]. Está lleno de ḥokhmāh, de *təvūnāh* y de **daʿath** (1 Reyes 7:14), las tres palabras de [[Betsalʾel|BətsalʾÉl]], en el mismo orden.
+- ==El fundidor de bronce.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], hijo de [[La-mere-de-Ḥiram-l-artisan|una viuda]], viene de [[Tsor|Tsoř]] a trabajar para [[Shelomoh|Shəlomoh]]. Está lleno de ḥokhmāh, de *təvūnāh* y de **daʿath** (1 Reyes 7:14), las tres palabras de [[Betsalʾel|BətsalʾÉl]], en el mismo orden.
 - ==Los marineros.== En plena tempestad dan vueltas y se tambalean como borrachos, «*y toda su ḥokhmāh es tragada*» (Salmos 107:27). El oficio ya no les sirve de nada.
 - ==Una mujer en una ciudad sitiada.== Les habla a todos «*con su ḥokhmāh*», y el ejército levanta el sitio (2 Samuel 20:22).
 

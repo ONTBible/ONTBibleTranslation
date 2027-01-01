@@ -29,7 +29,7 @@ Gilʿād es también ==el país del bálsamo==, el *tsŏřī* (*tsŏřī* / צֳ
 
 ## Los que vienen de allí
 
-Tres hombres, por lo menos, vienen de ese país del otro lado del río. [[Yiftaḥ|Yiftāḥ]] el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliYYāhū]] el [[Tishbi|Tishbī]], ==uno de los residentes de Gilʿād== — *toshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
+Tres hombres, por lo menos, vienen de ese país del otro lado del río. [[Yiftaḥ|Yiftāḥ]] el Gilʿādī, hijo de una *zōnāh*, echado por sus hermanos y vuelto a llamar por los ancianos de Gilʿād (*Jueces* 11). [[Yaʾir-de-Gilʿad|Yāʾīř]] de Gilʿād, que ejerce la función de **shofét** (*Jueces* 10:3). Y [[ʾÉliYYāhū]] el [[Tishbi|Tishbī]], ==uno de los residentes de Gilʿād== — *tōshāv*, el que habita un lugar sin tener tierra en él —, que se planta ante [[ʾAḥʾāv]] sin que el relato lo haya presentado (*1 Reyes* 17:1).
 
 ## Ver también
 

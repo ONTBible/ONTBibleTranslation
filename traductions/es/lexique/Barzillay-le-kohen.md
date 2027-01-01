@@ -13,7 +13,7 @@
 
 ## Tomó el nombre de la familia de su ʾishshāh
 
-Este hombre es un **kohén**: sirve en el santuario. No se conoce su primer nombre. Se casó con una hija de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] el [[Gilʿad|Gilʿādī]], y «*fue llamado con el nombre de ellos*» (*Esdras* 2:61; *Nehemías* 7:63). Aquel [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] era un hombre muy importante. Había alimentado a [[Dawid|Dāwid]] en su huida (*2 Samuel* 17:27-29 y 19:33 (19:32)).
+Este hombre es un **kohén**: sirve en el santuario. No se conoce su primer nombre. Se casó con [[La-fille-de-Barzillay-epouse-d-un-kohen|una hija]] de [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] el [[Gilʿad|Gilʿādī]], y «*fue llamado con el nombre de ellos*» (*Esdras* 2:61; *Nehemías* 7:63). Aquel [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] era un hombre muy importante. Había alimentado a [[Dawid|Dāwid]] en su huida (*2 Samuel* 17:27-29 y 19:33 (19:32)).
 
 A la vuelta de [[Bavel|Bāvèl]], sus descendientes buscan sus nombres en los registros de los **kohănīm**. No los encuentran, y los apartan del servicio (*Esdras* 2:62).
 

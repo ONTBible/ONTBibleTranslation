@@ -23,7 +23,7 @@
 
 [[ʿAtalyah|ʿĂthalYāh]] sees that her son the king is dead. She rises and ==destroys all the seed of the **mamlākhāh**== (*2 Kings* 11:1).
 
-A woman, [[Yehoshevaʿ|Yəhōshèvaʿ]], daughter of king [[Yoram-fils-de-Yehoshafat|Yōřām]] and sister of the dead man, ==steals== a child from among the king's sons who are being slaughtered. She hides him with his nurse in the room of the beds (11:2). He stays six years ==hidden in the house of **YHWH**==, while [[ʿAtalyah|ʿĂthalYāh]] reigns over the country (11:3). The verb in *2 Chronicles* 22:11 is that of the **séthèř** — she put him under cover.
+A woman, [[Yehoshevaʿ|Yəhōshèvaʿ]], daughter of king [[Yoram-fils-de-Yehoshafat|Yōřām]] and sister of the dead man, ==steals== a child from among the king's sons who are being slaughtered. She hides him with [[La-nourrice-de-Yoʾash|his nurse]] in the room of the beds (11:2). He stays six years ==hidden in the house of **YHWH**==, while [[ʿAtalyah|ʿĂthalYāh]] reigns over the country (11:3). The verb in *2 Chronicles* 22:11 is that of the **séthèř** — she put him under cover.
 
 In the seventh year, the **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] gathers the leaders of the guard in the house of **YHWH**, makes them swear, and ==shows them the king's son== (*2 Kings* 11:4). He brings the child out, places on him the diadem and the testimony; they make him king, they anoint him, they clap their hands: ==long live the king!== (11:12). [[ʿAtalyah|ʿĂthalYāh]] hears the noise, comes in, sees the child standing near the pillar according to the custom, tears her clothes and cries out: ==conspiracy, conspiracy!== (11:14).
 

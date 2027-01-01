@@ -18,7 +18,7 @@
 
 The leaders of the town make fun of him: do you already have [[Zevaḥ|Zèvaḥ]] and [[Tsalmunnaʿ|Tsalmunnāʿ]] in your hand, that we should feed your army? (*Judges* 8:6). They do not want to help a man who may still lose.
 
-He wins. On the way back, he stops a young man from the town. ==The boy writes down the names for him: seventy-seven leaders and elders== (*Judges* 8:14). [[Gidʿon|Gidʿōn]] shows them the two captive kings. Then he punishes them with thorns and thistles from the desert, as he had said he would (*Judges* 8:7, 16).
+He wins. On the way back, he stops [[Le-garcon-de-Sukkot-qui-ecrit-les-noms|a young man from the town]]. ==The boy writes down the names for him: seventy-seven leaders and elders== (*Judges* 8:14). [[Gidʿon|Gidʿōn]] shows them the two captive kings. Then he punishes them with thorns and thistles from the desert, as he had said he would (*Judges* 8:7, 16).
 
 ## The bronze of the Temple
 

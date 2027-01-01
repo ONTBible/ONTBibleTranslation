@@ -14,7 +14,7 @@
 
 ## Im Tempel
 
-Sie kommt in der *bəsōřāh* von [[Loukas|Lūqās]] vor. Sie ist die Tochter von [[Penuʾel|PənūʾÉl]], aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], hat sieben Jahre mit ihrem Mann gelebt und ist dann Witwe geblieben. Der Text sagt, dass sie vierundachtzig Jahre alt ist — oder dass sie seit vierundachtzig Jahren Witwe ist: ==Das Griechische lässt beides zu==, und die ONT legt sich nicht fest (*Lukas* 2:36-37). Er nennt sie ==vorgerückt in vielen Tagen==, fast mit den Worten, die *Lukas* 1:7 für [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] und [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] gebraucht.
+Sie kommt in der *bəsōřāh* von [[Loukas|Lūqās]] vor. Sie ist die Tochter von [[Penuʾel|PənūʾÉl]], aus dem Stamm [[ʾAsher-fils-de-Yisraʾel|ʾĂshèř]], hat sieben Jahre mit [[Le-mari-de-Ḥannah-fille-de-Penuʾel|ihrem Mann]] gelebt und ist dann Witwe geblieben. Der Text sagt, dass sie vierundachtzig Jahre alt ist — oder dass sie seit vierundachtzig Jahren Witwe ist: ==Das Griechische lässt beides zu==, und die ONT legt sich nicht fest (*Lukas* 2:36-37). Er nennt sie ==vorgerückt in vielen Tagen==, fast mit den Worten, die *Lukas* 1:7 für [[ʾElishevaʿ-mère-de-Yoḥanan|ʾĔlīshèvaʿ]] und [[Zekharyah-père-de-Yoḥanan|ZəkhařYāh]] gebraucht.
 
 Sie verlässt das Haus von **YHWH** nicht mehr, fastet und betet Nacht und Tag. Sie kommt genau zu der Stunde dazu, in der man dort ein vierzig Tage altes Kind bringt (*Lukas* 2:22; *Levitikus* 12:2-4), [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Sie lobt, und sie spricht von ihm zu allen, die auf die Befreiung von [[Yerushalayim|Yəřūshālayim]] warten (*Lukas* 2:38). [[Loukas|Lūqās]] gibt ihr den Titel (*nəvīʾāh* / נְבִיאָה | *profētis* / προφῆτις) — die weibliche Form von **nāvīʾ**.
 

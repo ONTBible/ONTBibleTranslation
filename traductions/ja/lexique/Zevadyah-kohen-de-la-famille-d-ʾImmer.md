@@ -14,9 +14,9 @@
 
 ## いちばん短い行
 
-**kohănīm**（コハ˘ニーㇺ）の中で、よその国の女性と結婚した男たちの一覧は、家族ごとに進みます。[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（イㇺメーㇽ）の家族は、一行に収まります。名は二つだけ、[[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]]（ʿハ˘ナーニー）とZəvadyāh（ゼ˘ヴァㇳ゙ヤー）です（*エズラ記* 10:20）。
+**kohănīm**（コハ˘ニーㇺ）の中で、よその国の女性と結婚した男たちの一覧は、家族ごとに進みます。[[ʾImmer-kohen-du-seizieme-tour|ʾImméř]]（イㇺメーㇽ）の家族は、一行に収まります。名は二つだけ、[[Ḥanani-kohen-de-la-famille-d-ʾImmer|Ḥănānī]]（ʿハ˘ナーニー）とZəvadYāh（ゼ˘ヴァㇳ゙ヤー）です（*エズラ記* 10:20）。
 
-このZəvadyāh（ゼ˘ヴァㇳ゙ヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た、同じ名の[[Zevadyah-fils-de-Mikhaʾel|長]]ではありません。その人は別の一族の人で、それは**kohănīm**（コハ˘ニーㇺ）の家族ではありません。
+このZəvadYāh（ゼ˘ヴァㇳ゙ヤー）は、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）とともに[[Bavel|Bāvèl]]（バーヴェㇽ゚）から帰って来た、同じ名の[[Zevadyah-fils-de-Mikhaʾel|長]]ではありません。その人は別の一族の人で、それは**kohănīm**（コハ˘ニーㇺ）の家族ではありません。
 
 ## 同じ名の人
 

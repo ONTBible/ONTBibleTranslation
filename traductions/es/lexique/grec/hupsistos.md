@@ -16,7 +16,7 @@ No hay nada por encima: (*hupsistos* / ὕψιστος) es la forma extrema de �
 
 ### El nombre hebreo
 
-En la Septuaginta, la traducción griega de la Biblia hebrea, 24 de los 32 usos comparados tienen (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Y esa palabra hebrea pasa siempre a esta palabra griega== en los pasajes comparados. [[Malki-tsedeq|Malkī-Tsèdèq]] es «**kohén** para **ʾÉl** *ʿÈlyōn*» (*Génesis* 14:18). La carta a los Hebreos lo dice en griego: «**kohén** de **ʾĔlohīm** *el* hupsistou» (*Hebreos* 7:1).
+En la Septuaginta, la traducción griega de la Biblia hebrea, 24 de los 32 usos comparados tienen (*ʿèlyōn* / עֶלְיוֹן | *hupsistos* / ὕψιστος). ==Y esa palabra hebrea pasa siempre a esta palabra griega== en los pasajes comparados. [[Malki-tsedeq|Malkī-Tsèdèq]] es «**kohén** para **ʾÉl ʿÈlyōn**» (*Génesis* 14:18). La carta a los Hebreos lo dice en griego: «**kohén** de **ʾĔlohīm** *el* hupsistou» (*Hebreos* 7:1).
 
 ### En qué bocas
 

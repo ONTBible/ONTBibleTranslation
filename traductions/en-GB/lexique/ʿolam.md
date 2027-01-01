@@ -53,7 +53,7 @@ Some scholars draw the noun from it: **ʿōlām** would be hidden time. Others c
 
 The first image fits the verses you have just read. Rashi, in the eleventh century, heard it in *Ecclesiastes* (3:11), where the word is written without the letter vav: something is hidden, he says, because human beings do not know the day of their death. Ibn Ezra, a little later, disagrees. For him, the word only ever speaks of time and duration.
 
-People often add two more words to this family: *ʿalmāh* (עַלְמָה), the young woman of *Isaiah* 7:14, and *ʿèlèm* (עֶלֶם), the young man. The dictionaries place them elsewhere, under another root, ==to be in the prime of life==, which Arabic keeps in *ghulām*, the boy. The letters look alike. The words have different histories.
+People often add two more words to this family: *ʿalmāh* (עַלְמָה), [[La-ʿalmah-de-Yeshaʿyahu|the young woman]] of *Isaiah* 7:14, and *ʿèlèm* (עֶלֶם), the young man. The dictionaries place them elsewhere, under another root, ==to be in the prime of life==, which Arabic keeps in *ghulām*, the boy. The letters look alike. The words have different histories.
 
 ## What Greek made of it
 
@@ -86,6 +86,10 @@ So a *bəřīth-ʿōlām* is not an “eternal contract”. It is ==a promise wh
 ## See also
 
 **malʾākh**, who is not always recognized. **nāvīʾ**, who sees further than others. **kāvōd**, for which the old gates are lifted up. **bəřīth**, whose duration is told by this word.
+
+## The plural
+
+In the plural: **ʿōlāmīm**.
 
 ## How we know this
 

@@ -13,7 +13,7 @@
 
 ## Abre su puerta
 
-Un hombre que solo firma «*el anciano*» escribe una breve carta «*a Gaios el amado, a quien amo en verdad*» (*3 Juan* 1:1). Le desea que esté bien.
+[[L-ancien-qui-ecrit-a-Gaios|Un hombre]] que solo firma «*el anciano*» escribe una breve carta «*a Gaios el amado, a quien amo en verdad*» (*3 Juan* 1:1). Le desea que esté bien.
 
 Unos hermanos han pasado por casa de Gaios. Él los recibió, aunque para él eran extraños, y ellos lo contaron después ante la asamblea. El anciano le pide que continúe y que los ayude para el resto del viaje (*3 Juan* 1:5-6). Nada permite saber si es uno de los otros Gaios, como [[Gaios-hôte-de-Shaʾul|el que alojaba a Shāʾūl]].
 

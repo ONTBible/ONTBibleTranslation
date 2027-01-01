@@ -28,13 +28,13 @@ Y cierra su decreto con una amenaza: ==a quien cambie esta palabra==, que le arr
 
 ## La casa puesta en servicio
 
-La casa se termina el tercer día del mes de ʾĀdař, ==el sexto año del reinado del rey Dāřəyāwèsh== (*Esdras* 6:15). Y se hace, con alegría, ==la *ḥănukkāh*== de la casa (6:16) — de la raíz *ḥānakh*, inaugurar. El mismo verbo sirve para una simple casa: «*quien haya construido una casa nueva y no la haya* ḥānakh, *que se vaya y vuelva a su casa*», no sea que otro lo haga en su lugar (*Deuteronomio* 20:5). Y aquí, apenas contada la fiesta, se instala a los **kohănīm** y a los [[Lewi|Ləwiyyim]] en su puesto, para el servicio (*Esdras* 6:18). ==La *ḥănukkāh* es una puesta en servicio==: el día en que una cosa construida empieza a hacer aquello para lo que fue construida.
+La casa se termina el tercer día del mes de ʾĂdāř, ==el sexto año del reinado del rey Dāřəyāwèsh== (*Esdras* 6:15). Y se hace, con alegría, ==la *ḥănukkāh*== de la casa (6:16) — de la raíz *ḥānakh*, inaugurar. El mismo verbo sirve para una simple casa: «*quien haya construido una casa nueva y no la haya* ḥānakh, *que se vaya y vuelva a su casa*», no sea que otro lo haga en su lugar (*Deuteronomio* 20:5). Y aquí, apenas contada la fiesta, se instala a los **kohănīm** y a los [[Lewi|Ləwiyyim]] en su puesto, para el servicio (*Esdras* 6:18). ==La *ḥănukkāh* es una puesta en servicio==: el día en que una cosa construida empieza a hacer aquello para lo que fue construida.
 
 ## Ver también
 
 El mismo **shém**, llevado por otro: [[Dareyawesh-le-Madi|Dāřəyāwèsh]] — el rey de *Daniel* 6, atrapado en su propia ley. ==El texto no los confunde==: a uno lo llama rey de [[Paras|Pāřas]], al otro el [[Madai|Mādī]], hijo de [[ʾAḥashwerosh|ʾĂḥashwéřōsh]].
 
-Los dos reyes de este nombre ponen, sin embargo, cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shénāʾ*, cambiar (*Esdras* 6:11-12; *Daniel* 6:9 (6:8)). Uno queda atrapado en él; el otro protege con él una casa.
+Los dos reyes de este nombre ponen, sin embargo, cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shənāʾ*, cambiar (*Esdras* 6:11-12; *Daniel* 6:9 (6:8)). Uno queda atrapado en él; el otro protege con él una casa.
 
 El texto nombra además a un *Dāřəyāwèsh ha-[[Paras|Pāřəsī]]*, que sirve para fechar un registro de jefes de familias y de **kohănīm** (*Nehemías* 12:22). El texto no dice si es este; el diccionario de Brown, Driver y Briggs ve en él a un rey más tardío, el último de este nombre.
 

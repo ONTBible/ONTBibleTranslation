@@ -10,7 +10,7 @@
 
 ## A belt, a pot, a tree
 
-Take a linen belt. [[Yirmeyahu|YiřməYāhū]] buries it near a river, comes back a long time after and digs it up again. It is *nishḥath*, ruined, “*it is no longer good for anything*” (*Jeremiah* 13:7). Then go to the potter's house. The vessel he is turning spoils in his hand. Hebrew uses the same verb, and he makes another one out of the same clay (*Jeremiah* 18:4).
+Take a linen belt. [[Yirmeyahu|YiřməYāhū]] buries it near a river, comes back a long time after and digs it up again. It is *nishḥath*, ruined, “*it is no longer good for anything*” (*Jeremiah* 13:7). Then go to the house of [[Le-potier-chez-qui-descend-Yirmeyahu|the potter]]. The vessel he is turning spoils in his hand. Hebrew uses the same verb, and he makes another one out of the same clay (*Jeremiah* 18:4).
 
 *Shāḥath* (שָׁחַת) means ==to ruin, to spoil==. It serves for all kinds of things:
 

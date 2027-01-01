@@ -14,9 +14,9 @@
 
 ## 一覧でいちばん古い人
 
-民みなの前で語ろうとする[[Yaḥaziʾel|YaḥăzīʾÉl]]（ヤʿハ˘ズィーエーㇽ゚）を紹介するために、この書は子から父へとさかのぼります。[[Zekharyahu-fils-de-Benayah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Benayah-fils-de-Yeʿiʾel|BənāYāh]]（ベ˘ナーヤー）、[[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）、それからMattanyāh（マッタンヤー）です。一覧は彼のところで止まり、「[[Lewi|Léwī]]（レ゚ーウィー）*の者、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子らの一人*」と言い添えます（*歴代誌下* 20:14）。
+民みなの前で語ろうとする[[Yaḥaziʾel|YaḥăzīʾÉl]]（ヤʿハ˘ズィーエーㇽ゚）を紹介するために、この書は子から父へとさかのぼります。[[Zekharyahu-fils-de-Benayah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）、[[Benayah-fils-de-Yeʿiʾel|BənāYāh]]（ベ˘ナーヤー）、[[Yeʿiʾel-fils-de-Mattanyah|YəʿīʾÉl]]（イェ˘ʿイーエーㇽ゚）、それからMattanYāh（マッタンヤー）です。一覧は彼のところで止まり、「[[Lewi|Léwī]]（レ゚ーウィー）*の者、[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子らの一人*」と言い添えます（*歴代誌下* 20:14）。
 
-この言葉がMattanyāh（マッタンヤー）のことなのか、[[Yaḥaziʾel|YaḥăzīʾÉl]]（ヤʿハ˘ズィーエーㇽ゚）のことなのかは、よく分かりません。どちらでも大きな違いはありません。一族はみな[[Lewi|Léwī]]（レ゚ーウィー）の部族で、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。
+この言葉がMattanYāh（マッタンヤー）のことなのか、[[Yaḥaziʾel|YaḥăzīʾÉl]]（ヤʿハ˘ズィーエーㇽ゚）のことなのかは、よく分かりません。どちらでも大きな違いはありません。一族はみな[[Lewi|Léwī]]（レ゚ーウィー）の部族で、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫なのです。
 
 ## あわせて読む
 

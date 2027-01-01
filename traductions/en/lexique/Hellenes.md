@@ -15,7 +15,7 @@
 
 From the time of Alexander on, people spoke Greek from [[Mitsrayim|Mitsřayim]] to Syria, and far beyond. So a person could be called a Hellēn without a single ancestor in Greece. Having the language and the customs was enough.
 
-Near [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|a mother]] pleads with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] for her daughter. She is “*a Hellēnis, Syrophoenician by birth*” (*Mark* 7:26). Her family, then, is from Phoenicia, on the edge of Syria, and still she is called by this name.
+Near [[Tsor|Tsoř]], [[La-femme-syro-phenicienne|a mother]] pleads with [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] for [[La-fille-de-la-femme-syro-phenicienne|her daughter]]. She is “*a Hellēnis, Syrophoenician by birth*” (*Mark* 7:26). Her family, then, is from Phoenicia, on the edge of Syria, and still she is called by this name.
 
 ## Facing the [[Ioudaioi|Yəhūdīm]]
 

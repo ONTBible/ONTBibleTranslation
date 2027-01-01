@@ -20,7 +20,7 @@ Aún no ha terminado de hablar cuando llega [[Rivqah|Řivqāh]], con el cántaro
 
 Saca un anillo de oro y dos brazaletes. Se entera de que ella es de la familia de [[ʾAvraham|ʾAvřāhām]]. Entonces se inclina y bendice a **YHWH** (*Génesis* 24:26-27).
 
-En casa de ella le ponen de comer delante. Él se niega: «*No comeré antes de haber dicho mis palabras*» (*Génesis* 24:33). Lo cuenta todo, desde el juramento hasta el pozo. La familia dice que sí. Él se inclina otra vez hasta el suelo, y luego saca la plata, el oro y los vestidos para [[Rivqah|Řivqāh]], y regalos para su hermano y su madre.
+En casa de ella le ponen de comer delante. Él se niega: «*No comeré antes de haber dicho mis palabras*» (*Génesis* 24:33). Lo cuenta todo, desde el juramento hasta el pozo. La familia dice que sí. Él se inclina otra vez hasta el suelo, y luego saca la plata, el oro y los vestidos para [[Rivqah|Řivqāh]], y regalos para su hermano y [[La-mere-de-Rivqah|su madre]].
 
 ## No me retrasen
 

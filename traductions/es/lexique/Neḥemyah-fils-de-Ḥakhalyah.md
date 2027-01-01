@@ -21,7 +21,7 @@ El texto le da dos títulos del gobierno de [[Pāřas]]: *ha-tiřshāthāʾ*, el
 
 ## La noticia
 
-Está en [[Shushan|Shūshan]], la ciudadela del rey de [[Paras|Pāřas]], en el mes de Kisləw. Llegan unos hombres de [[Yehudah|Yəhūdāh]], y entre ellos [[Ḥănānī]], su hermano. Les pregunta cómo están los que se quedaron, y cómo está la ciudad.
+Está en [[Shushan|Shūshan]], la ciudadela del rey de [[Paras|Pāřas]], en el mes de Kisléw. Llegan unos hombres de [[Yehudah|Yəhūdāh]], y entre ellos [[Ḥănānī]], su hermano. Les pregunta cómo están los que se quedaron, y cómo está la ciudad.
 
 ==El muro de [[Yerushalayim|Yəřūshālayim]] está abierto, y sus puertas están quemadas por el fuego== (1:3).
 

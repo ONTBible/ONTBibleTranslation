@@ -14,7 +14,7 @@ Dieselben Buchstaben bilden das Verb *bālaʿ*, ==schlucken, verschlingen==. *Be
 
 ## Die Stadt, deren König keinen Namen hat
 
-Fünf Könige lehnen sich auf. Vier haben einen Namen. ==Der fünfte ist nur „*der König von Bèlaʿ*“== (*Genesis* 14:2 und 14:8). Die Erzählung hat der Stadt zwei Namen gegeben und ihrem König keinen.
+Fünf Könige lehnen sich auf. Vier haben einen Namen. ==[[Le-roi-de-Belaʿ|Der fünfte]] ist nur „*der König von Bèlaʿ*“== (*Genesis* 14:2 und 14:8). Die Erzählung hat der Stadt zwei Namen gegeben und ihrem König keinen.
 
 Warum zwei Namen? Weil der Leser sie brauchen wird. Fünf Kapitel weiter flieht [[Lōt]] im Morgengrauen aus [[Sedom|Sədom]]. Er wird es nicht bis in die Berge schaffen, das weiß er. Da zeigt er mit dem Finger auf eine Stadt: Sie ist ganz nah, sie ist klein, *mitsʿāř*. Er bittet, sich dorthin retten zu dürfen, und man gewährt es ihm. „*Darum hat man die Stadt [[Tsoʿař]] genannt*“ (19:22), die Kleine.
 

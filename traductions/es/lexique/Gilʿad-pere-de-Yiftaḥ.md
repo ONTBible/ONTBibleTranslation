@@ -14,7 +14,7 @@
 
 ## Dos mujeres, hijos enemigos
 
-Gilʿād tuvo a [[Yiftaḥ|Yiftāḥ]] de una prostituta. Su **ʾishshāh** le da otros hijos. Cuando son grandes, echan a su medio hermano: «*No tendrás parte en la casa de nuestro padre, porque eres hijo de otra mujer*» (*Jueces* 11:2). El texto no dice qué piensa de ello Gilʿād, ni si vive todavía.
+Gilʿād tuvo a [[Yiftaḥ|Yiftāḥ]] de [[La-mere-de-Yiftaḥ|una prostituta]]. Su **ʾishshāh** le da otros hijos. Cuando son grandes, echan a su medio hermano: «*No tendrás parte en la casa de nuestro padre, porque eres hijo de otra mujer*» (*Jueces* 11:2). El texto no dice qué piensa de ello Gilʿād, ni si vive todavía.
 
 Lleva el nombre del país donde vive. Por eso algunos se preguntan si «Gilʿād» es aquí un hombre, o una manera de decir que el padre de [[Yiftaḥ|Yiftāḥ]] era alguien de Gilʿād. Pero el versículo le da una casa y una **ʾishshāh**.
 

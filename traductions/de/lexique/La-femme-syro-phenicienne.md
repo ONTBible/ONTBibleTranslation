@@ -2,7 +2,7 @@
 
 ## Eine Mutter im Land von Tsoř
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat den [[Galil|Gālīl]] verlassen und ist in das Land von [[Tsor|Tsoř]] gegangen, am Meer. Er geht in ein Haus und möchte, dass es niemand erfährt. Das misslingt. Eine Frau hört davon, kommt und fällt ihm zu Füßen (*Markus* 7:25). Bei ihr zu Hause ist ihre kleine Tochter in der Gewalt einer **řūaḥ**, eines Hauchs, der nicht **tāhōř** ist und der sie quält.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] hat den [[Galil|Gālīl]] verlassen und ist in das Land von [[Tsor|Tsoř]] gegangen, am Meer. Er geht in ein Haus und möchte, dass es niemand erfährt. Das misslingt. Eine Frau hört davon, kommt und fällt ihm zu Füßen (*Markus* 7:25). Bei ihr zu Hause ist [[La-fille-de-la-femme-syro-phenicienne|ihre kleine Tochter]] in der Gewalt einer **řūaḥ**, eines Hauchs, der nicht **tāhōř** ist und der sie quält.
 
 *Markus* 7:26 sagt, dass sie Griechisch spricht und in Syrien geboren ist, in der Gegend an der Küste, die man Phönizien nannte. *Matthäus* 15:22 sagt, dass sie aus [[Kenaʿan|Kənaʿan]] ist, dem alten Namen des Landes. Keiner von beiden gibt ihren Namen an.
 
@@ -20,7 +20,7 @@ Sie wehrt sich nicht gegen das Bild. Sie benutzt es: „*Herr, sogar die kleinen
 
 ## „Wegen dieses Wortes“
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihr: „*Wegen dieses Wortes, geh: Das Übel ist aus deiner Tochter ausgefahren*“ (*Markus* 7:29). ==Es ist ihre Antwort, die alles geändert hat.== *Matthäus* 15:28 erzählt es anders: „*Frau, deine **ʾĕmūnāh** ist groß*“. Die **ʾĕmūnāh**, das heißt, sich auf jemanden zu stützen und nicht loszulassen.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt zu ihr: „*Wegen dieses Wortes, geh: Das* daimonion *ist aus deiner Tochter ausgefahren*“ (*Markus* 7:29). ==Es ist ihre Antwort, die alles geändert hat.== *Matthäus* 15:28 erzählt es anders: „*Frau, deine **ʾĕmūnāh** ist groß*“. Die **ʾĕmūnāh**, das heißt, sich auf jemanden zu stützen und nicht loszulassen.
 
 Sie geht nach Hause, auf dieses Wort hin. Sie findet das Kind auf dem Bett liegen, befreit (*Markus* 7:30). Die Erzählung sagt nichts weiter über die Mutter und auch nicht über die Tochter.
 

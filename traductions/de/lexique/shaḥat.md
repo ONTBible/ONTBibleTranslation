@@ -10,7 +10,7 @@
 
 ## Aus Werkstatt und Feld
 
-Ein Gürtel aus Leinen. [[Yirmeyahu|YiřməYāhū]] vergräbt ihn an einem Fluss, kommt lange danach zurück und holt ihn heraus: Er ist *nishḥath*, verdorben, „*er taugt zu nichts mehr*“ (*Jeremia* 13:7). Oder geh zum Töpfer. Das Gefäß auf seiner Scheibe verdirbt ihm unter der Hand, wieder dasselbe Verb, und er macht aus dem Ton ein anderes (*Jeremia* 18:4).
+Ein Gürtel aus Leinen. [[Yirmeyahu|YiřməYāhū]] vergräbt ihn an einem Fluss, kommt lange danach zurück und holt ihn heraus: Er ist *nishḥath*, verdorben, „*er taugt zu nichts mehr*“ (*Jeremia* 13:7). Oder geh [[Le-potier-chez-qui-descend-Yirmeyahu|zum Töpfer]]. Das Gefäß auf seiner Scheibe verdirbt ihm unter der Hand, wieder dasselbe Verb, und er macht aus dem Ton ein anderes (*Jeremia* 18:4).
 
 *Shāḥath* (שָׁחַת) bedeutet ==verderben==, und das deutsche Wort passt erstaunlich gut. Der Fisch verdirbt. Zu viel Salz verdirbt das Essen. Bei schlechtem Licht verdirbst du dir die Augen. Und wer ins Verderben rennt, den erwartet Schlimmeres als ein verdorbener Magen. So weit reicht auch das hebräische Verb:
 

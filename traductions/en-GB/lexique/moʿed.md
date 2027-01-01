@@ -49,6 +49,10 @@ The stork is on time. The people have forgotten their own appointments.
 
 *məʾořoth*, the lights that mark the times. **qodèsh**, the state of what is set apart. *shāvath*, to cease, the act of the seventh day. **kohén**, the one who serves in the tent.
 
+## The plural
+
+In the plural: **mōʿădīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 223 times, including 146 in the name of the tent.

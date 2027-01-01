@@ -23,7 +23,7 @@ Der Name ist alt. Ein Papyrus aus [[Mitsrayim|Mitsřayim]], vom Ende des 13. Jah
 
 ==Ein Bruder, der vor dem anderen Könige hat.== *Genesis* 36 gibt die Liste der Könige, die in ʾĔdōm geherrscht haben, „*bevor irgendein König über die Söhne von [[YisřāʾÉl]] herrschte*“ (36:31). Das Buch verflucht sie nicht: Es zählt sie.
 
-==Die verweigerte Straße.== In der Wüste schickt [[Moshèh]] Boten (*malʾākhīm*) von [[Qādésh]] zum König von ʾĔdōm: „*So spricht dein Bruder [[YisřāʾÉl]]*“ (*Numeri* 20:14). Er bittet nur darum, auf der Straße des Königs durchziehen zu dürfen, ohne die Brunnen anzurühren. ʾĔdōm lehnt ab und zieht ihm bewaffnet entgegen; [[YisřāʾÉl]] macht den Umweg.
+==Die verweigerte Straße.== In der Wüste schickt [[Moshèh]] Boten (*malʾākhīm*) von [[Qādésh]] zum [[Le-roi-d-ʾEdom-au-temps-de-Mosheh|König von ʾĔdōm]]: „*So spricht dein Bruder [[YisřāʾÉl]]*“ (*Numeri* 20:14). Er bittet nur darum, auf der Straße des Königs durchziehen zu dürfen, ohne Wasser aus den Brunnen zu trinken. ʾĔdōm lehnt ab und zieht ihm bewaffnet entgegen; [[YisřāʾÉl]] macht den Umweg.
 
 ==Das Gesetz bewahrt die Bindung.== „*Du sollst den ʾĂdomī nicht verabscheuen, denn er ist dein Bruder*“ (*Deuteronomium* 23:8 (23:7)).
 

@@ -15,7 +15,7 @@
 
 Shélāh（谢拉¯°）有两个哥哥，两个都先后娶了 [[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）作 **ʾishshāh**（以什沙¯°），也都死了。现在轮到他来给这个家添一个孩子。
 
-他的父亲 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）害怕了。他把 [[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）打发回娘家，“*等我儿子 Shélāh（谢拉¯°）长大*”。他心里想的却是：“*免得他也像他两个哥哥一样死去*”（*创世记* 38:11）。
+他的父亲 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）害怕了。他把 [[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）打发回[[Le-pere-de-Tamar|她自己的父亲]]家，“*等我儿子 Shélāh（谢拉¯°）长大*”。他心里想的却是：“*免得他也像他两个哥哥一样死去*”（*创世记* 38:11）。
 
 Shélāh（谢拉¯°）长大了，什么也没有发生。[[Tamar-belle-fille-de-Yehudah|Tāmāř]]（塔¯玛¯尔）看出来，人家没有把她嫁给他（*创世记* 38:14），就自己动手了。后来 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）承认自己错了：“*我没有把她给我儿子 Shélāh*（谢拉¯°）”（*创世记* 38:26）。
 

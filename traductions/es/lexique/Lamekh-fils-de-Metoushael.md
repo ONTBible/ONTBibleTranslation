@@ -12,14 +12,14 @@ El nombre se escribe (*Lèmèkh* / לֶמֶךְ), y su etimología se escapa —
 
 ## El primero que rompe la medida
 
-Es el primero de quien el texto dice que toma ==dos **ʾishshāh**== (*Génesis* 4:19) — [[ʿĀdāh]] y [[Tsillāh]] — cuando todo el relato mantenía el lazo entre dos, *ʾīsh* y *ʾishshāh*, hueso de mis huesos. El texto lo cuenta sin una palabra de juicio. Es su manera cuando tiene entre manos algo grave: lo pone ahí, y espera a que lo que sigue hable.
+Es el primero de quien el texto dice que toma ==dos **nāshīm**== (*Génesis* 4:19) — [[ʿĀdāh]] y [[Tsillāh]] — cuando todo el relato mantenía el lazo entre dos, *ʾīsh* y *ʾishshāh*, hueso de mis huesos. El texto lo cuenta sin una palabra de juicio. Es su manera cuando tiene entre manos algo grave: lo pone ahí, y espera a que lo que sigue hable.
 
 ## Un canto de sangre
 
-Y lo que sigue habla. El primer canto del corpus, el **ʾĀdām** lo había dicho ante su **ʾishshāh**: hueso de mis huesos (*Génesis* 2:23). Este también se dirige a unas **ʾishshāh**, y esto es lo que canta (*Génesis* 4:23-24):
+Y lo que sigue habla. El primer canto del corpus, el **ʾĀdām** lo había dicho ante su **ʾishshāh**: hueso de mis huesos (*Génesis* 2:23). Este también se dirige a unas **nāshīm**, y esto es lo que canta (*Génesis* 4:23-24):
 
-> «*Maté a un **ʾīsh** por mi herida, a un niño por mi magulladura.*»
-> «*Si [[Qayin]] es vengado siete veces, ==Lèmèkh== lo será setenta y siete veces.*»
+> «*Porque maté a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida, y a un joven por mi magulladura.*»
+> «*Porque [[Qayin]] será vengado siete veces, y ==Lèmèkh== setenta y siete veces.*»
 
 Hay que medir lo que hace ahí. **YHWH** había puesto una señal sobre su antepasado — una ==protección==, para que quien lo encontrara no lo golpeara, y la venganza séptuple era su garantía (*Génesis* 4:15). Era un acto de **YHWH**, recibido por un desterrado que no había pedido nada.
 
@@ -39,7 +39,7 @@ El corpus no dice que lo uno cause lo otro. Los pone uno al lado del otro, y cal
 
 El mismo **shém**, llevado por otro: el [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] de la línea de [[Shet|Shéth]], padre de [[Noaḥ]] — el que pone nombre a su hijo diciendo que los **nāḥam**ará. El texto hebreo no dice nada del encuentro de los dos nombres. Pero los números se responden: uno se quiere vengado «*setenta y siete veces*», el otro vive setecientos setenta y siete años (*Génesis* 5:31). Y un maestro antiguo hizo que las dos casas se unieran. Rabbi Abba bar Kahana dice que [[Naʿamah|Naʿămāh]], la hija de este, llegó a ser la **ʾishshāh** de [[Noaḥ]], el hijo del otro. Otros maestros no estaban de acuerdo. ==Para Rabbi Abba, los dos linajes terminan en la misma arca.==
 
-Su casa: [[Metoushaʾel|MəthūshāʾÉl]], su padre; [[ʿĀdāh]] y [[Tsillāh]], sus **ʾishshāh**, y los cuatro hijos de estas.
+Su casa: [[Metoushaʾel|MəthūshāʾÉl]], su padre; [[ʿĀdāh]] y [[Tsillāh]], sus **nāshīm**, y los cuatro hijos de estas.
 
 Lo que toca su canto: la señal puesta sobre [[Qayin]], y el *ḥāmās* que llenará la Tierra antes del **mabbūl**.
 

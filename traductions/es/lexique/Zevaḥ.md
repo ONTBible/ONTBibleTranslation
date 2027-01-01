@@ -21,7 +21,7 @@ Zèvaḥ es **mèlèkh** de [[Midyan|Midyān]], con [[Tsalmunnaʿ|Tsalmunnāʿ]]
 
 [[Gidʿon|Gidʿōn]] tiene una pregunta para ellos: «*¿Dónde están los hombres que ustedes mataron en [[Tavor|Tāvōř]]?*» Zèvaḥ y [[Tsalmunnaʿ|Tsalmunnāʿ]] responden sin rodeos: «*Como tú, así eran ellos: cada uno tenía el porte de los hijos del **mèlèkh***» (*Jueces* 8:18).
 
-==«*Eran mis hermanos, los hijos de mi madre*», dice [[Gidʿon|Gidʿōn]].== Si los hubieran dejado con vida, no los mataría (*Jueces* 8:19).
+==«*Eran mis hermanos, los hijos de* [[La-mere-de-Gidʿon|mi madre]]», dice [[Gidʿon|Gidʿōn]].== Si los hubieran dejado con vida, no los mataría (*Jueces* 8:19).
 
 ## Morir a manos de un hombre
 

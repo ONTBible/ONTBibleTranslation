@@ -36,7 +36,7 @@ Su ejército es reducido de treinta y dos mil hombres a trescientos, para que [[
 
 Cuando le ofrecen reinar, a él y a sus hijos después de él, se niega en tres tiempos: «no gobernaré sobre ustedes, y mi hijo no gobernará sobre ustedes: **YHWH** gobernará sobre ustedes» (*Jueces* 8:23). Luego se hace un efod con el oro del botín, y ==eso se convierte en una trampa para su casa==. El corpus sostiene las dos cosas juntas, sin hacerlas concordar.
 
-Y al hijo que tiene de una concubina de [[Shekhem|Shəkhèm]], ==le da por **shém** [[ʾĂvīmèlèkh]]== — mi padre es **mèlèkh**. El hombre que se negó a reinar llama así a su hijo, y ese hijo querrá reinar. El texto pone las dos cosas a ocho versículos de distancia, y no dice nada de ello.
+Y al hijo que tiene de [[La-concubine-de-Gidʿon|una concubina]] de [[Shekhem|Shəkhèm]], ==le da por **shém** [[ʾĂvīmèlèkh]]== — mi padre es **mèlèkh**. El hombre que se negó a reinar llama así a su hijo, y ese hijo querrá reinar. El texto pone las dos cosas a ocho versículos de distancia, y no dice nada de ello.
 
 ## En griego
 

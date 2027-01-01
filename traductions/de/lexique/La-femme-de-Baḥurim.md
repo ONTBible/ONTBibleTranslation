@@ -2,7 +2,7 @@
 
 ## Zwei Männer im Brunnen
 
-Ein Junge hat [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] und [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] verraten. Sie tragen eine Nachricht für [[Dawid|Dāwid]], der vor seinem Sohn [[ʾAvshalom|ʾAvshālōm]] auf der Flucht ist. Sie laufen bis nach [[Baḥurim|Baḥūřīm]] und gehen in das Haus eines Mannes, der einen Brunnen in seinem Hof hat. Sie steigen hinein.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Ein Junge]] hat [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] und [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]] verraten. Sie tragen eine Nachricht für [[Dawid|Dāwid]], der vor seinem Sohn [[ʾAvshalom|ʾAvshālōm]] auf der Flucht ist. Sie laufen bis nach [[Baḥurim|Baḥūřīm]] und gehen in das Haus [[L-homme-au-puits-de-Baḥurim|eines Mannes]], der einen Brunnen in seinem Hof hat. Sie steigen hinein.
 
 Was dann kommt, macht die Frau des Hauses. Der Text sagt nur „die Frau“ und gibt ihren Namen nicht an.
 

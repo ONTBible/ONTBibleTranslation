@@ -18,7 +18,7 @@
 
 [[ʿAtalyah|ʿĂthalYāhū]] learns of the death of her son, the **mèlèkh** of [[Yehudah|Yəhūdāh]]. She has the whole royal family killed and takes power.
 
-Yəhōshèvaʿ is the sister of the dead **mèlèkh**. In the middle of the massacre, she takes a little boy, [[Yoʾash|Yōʾāsh]], and hides him with his nurse in the bedchamber (*2 Kings* 11:2). ==The child stays hidden for six years in the house of **YHWH**.==
+Yəhōshèvaʿ is the sister of the dead **mèlèkh**. In the middle of the massacre, she takes a little boy, [[Yoʾash|Yōʾāsh]], and hides him with [[La-nourrice-de-Yoʾash|his nurse]] in the bedchamber (*2 Kings* 11:2). ==The child stays hidden for six years in the house of **YHWH**.==
 
 *2 Chronicles* 22:11 adds that she is the **ʾishshāh** of [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], the **kohén**. At the age of seven, the child she saved becomes **mèlèkh**.
 

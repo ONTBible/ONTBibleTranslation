@@ -44,6 +44,10 @@ Más tarde, en el hebreo de los rabinos, **gōy** designará a un solo hombre: u
 
 En el *Sefar Gibbaraya*, [[Gilgamesh]] aparece entre los **gibbarayaʾ** juzgados. ==Al que unos **gōyim** cantaron como héroe, el libro lo pone entre los desmesurados.== No juzga a los pueblos. Juzga lo que ellos elevan.
 
+## El plural
+
+En plural: **gōyim**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 561 veces.

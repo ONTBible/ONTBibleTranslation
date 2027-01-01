@@ -15,7 +15,7 @@
 
 [[Yishai|Yishay]]（イィシャィ）の七人の息子の後、*歴代誌上*は「*その姉妹*」の名を挙げます。[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）とʾĂvīgayil（ア˘ヴィーガイィㇽ゚）です（*歴代誌上* 2:16）。つまり彼女は、[[Dawid|Dāwid]]（ダーウィㇳ゙）の姉妹です。
 
-*サムエル記下* 17:25は、別の紹介をしています。「[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）*の娘、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）の姉妹*」。[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）は、母の最初の夫でしょうか。それとも、その母の名でしょうか。本文は語っていません。
+*サムエル記下* 17:25は、別の紹介をしています。「[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）*の娘、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）の姉妹*」。[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）は、[[La-mere-de-Dawid|母]]の最初の夫でしょうか。それとも、その母の名でしょうか。本文は語っていません。
 
 ## 向かい合う二人の従兄弟
 
@@ -25,7 +25,7 @@
 
 ## あわせて読む
 
-両親：父[[Yishai|Yishay]]（イィシャィ）、母[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）。
+両親：[[Yishai|Yishay]]（イィシャィ）、そして父か母の[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（ナーʿハーㇱ）。
 
 兄弟姉妹：[[Dawid|Dāwid]]（ダーウィㇳ゙）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（エ˘リ゚ーアーヴ）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（ア˘ヴィーナーダーヴ）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（シㇺʿアー）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（ネ˘サ゚ンエーㇽ゚）、[[Radday|Řadday]]（ラッダィ）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（オツェㇺ）、[[Tseruyah|Tsəřūyāh]]（ツェ˘ルーヤー）。
 

@@ -14,7 +14,7 @@
 
 ## 「Mīkhāh（ミーッハー）の兄弟」
 
-[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）は[[Mosheh|Moshèh]]（モシェ）のおじです。その家には、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、第二がYishshiyyāh（イィッシッヤー）です（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）*の兄弟、YishshiYYāh*（イィッシッヤー）」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiyyāh（イィッシッヤー）]]がいます。[[Mosheh|Moshèh]]（モシェ）の血を引く家の長です（*歴代誌上* 24:21）。
+[[ʿUzziʾel-fils-de-Qehat|ʿUzzīʾÉl]]（ʿウッズィーエーㇽ゚）は[[Mosheh|Moshèh]]（モシェ）のおじです。その家には、[[Dawid|Dāwid]]（ダーウィㇳ゙）の時代に二人の長がいます。第一が[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）、第二がYishshiYYāh（イィッシッヤー）です（*歴代誌上* 23:20）。次の一覧では、彼は兄によって紹介されます。「[[Mikhah-fils-de-ʿUzziʾel|Mīkhāh]]（ミーッハー）*の兄弟、YishshiYYāh*（イィッシッヤー）」。その後に、息子として[[Zekharyahu-fils-de-Yishshiyyah|ZəkhařYāhū]]（ゼ˘ッハㇽヤーフー）が挙げられています（*歴代誌上* 24:25）。同じ所に、[[Yishshiyyah-fils-de-Reḥavyah|もう一人のYishshiYYāh（イィッシッヤー）]]がいます。[[Mosheh|Moshèh]]（モシェ）の血を引く家の長です（*歴代誌上* 24:21）。
 
 ## あわせて読む
 

@@ -21,7 +21,7 @@ Die Szene ist mit der von [[Malkī-Tsèdèq]] verwoben. Der König von [[Sedom|S
 
 ## Siehe auch
 
-Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und der König von [[Bèlaʿ]].
+Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]]. Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und [[Le-roi-de-Belaʿ|der König]] von [[Bèlaʿ]].
 
 ## Woher wir das wissen
 

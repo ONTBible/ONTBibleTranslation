@@ -37,7 +37,7 @@ Y los enviados vienen a él con su nombre. [[GavřīʾÉl]] le explica la visió
 
 ## Otro Danʾel, quizá
 
-[[Yeḥezqeʾl|YəḥèzqÉʾl]] nombra a tres justos: [[Noaḥ]], *Danʾel* y [[ʾIyyōv]] (*Ezequiel* 14:14). Y dice al rey de [[Tsoř]] que es ==más sabio que Danʾel== (*Ezequiel* 28:3). El texto hebreo lo escribe sin la yod: דנאל.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] nombra a tres justos: [[Noaḥ]], *Danʾel* y [[ʾIyyōv]] (*Ezequiel* 14:14). Y dice al [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|rey]] de [[Tsoř]] que es ==más sabio que Danʾel== (*Ezequiel* 28:3). El texto hebreo lo escribe sin la yod: דנאל.
 
 Dos lecturas. ==Es nuestro DāniyyÉʾl==, contemporáneo de [[Yeḥezqeʾl|YəḥèzqÉʾl]], ya conocido en el exilio. O ==es un justo más antiguo==, puesto junto a dos hombres anteriores a [[YisřāʾÉl]]: las tablillas de Ugarit cuentan la historia de un *Dnil* que hace justicia a la viuda y al huérfano; y el *Yōvəlīm* hace de un Danʾel el suegro de [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubileos* 4:20). ==La ONT no decide.== El texto tampoco lo hace.
 

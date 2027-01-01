@@ -14,7 +14,7 @@ Lo llevan entonces ante los *Farisaioi*, un grupo que quiere guardar la *tōřā
 
 ## Sus padres tienen miedo
 
-Hacen venir a sus padres. Ellos dicen que es su hijo y que nació ciego. En cuanto a lo demás: «*Pregúntenle a él, ya es bastante mayor*» (*Juan* 9:21). Se protegen. Quien dijera que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido sería expulsado de la sinagoga (*Juan* 9:22).
+Hacen venir a sus padres, [[Le-pere-de-l-aveugle-de-naissance|el padre]] y [[La-mere-de-l-aveugle-de-naissance|la madre]]. Ellos dicen que es su hijo y que nació ciego. En cuanto a lo demás: «*Pregúntenle a él, ya es bastante mayor*» (*Juan* 9:21). Se protegen. Quien dijera que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] es el Ungido sería expulsado de la sinagoga (*Juan* 9:22).
 
 ## «Solo sé una cosa»
 

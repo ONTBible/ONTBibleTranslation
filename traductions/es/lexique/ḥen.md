@@ -21,7 +21,7 @@ La palabra aparece 69 veces, y 43 de ellas va con el verbo «hallar».
 
 - «*Y* [[Noaḥ]] *halló ḥén a los ojos de **YHWH***» (Génesis 6:8). Hay una Biblia en español que lo cuenta así: Dios «miraba a Noé con buenos ojos».
 - «*Tu servidor ha hallado ḥén a tus ojos*», les dice [[Lot|Lōt]] a los que lo sacaron de la ciudad (Génesis 19:19).
-- En la cárcel, **YHWH** se ocupa de [[Yosef-fils-de-Yaʿaqov|Yōséf]]: «*puso su ḥén a los ojos del jefe de la cárcel*» (Génesis 39:21).
+- En la cárcel, **YHWH** se ocupa de [[Yosef-fils-de-Yaʿaqov|Yōséf]]: «*puso su ḥén a los ojos del* [[Le-chef-de-la-prison-de-Yosef|jefe de la cárcel]]» (Génesis 39:21).
 
 El verbo de la misma raíz, *ḥānan*, es ==acoger bien, compadecerse==. **YHWH** lo usa para hablar de sí mismo: «*muestro mi favor a quien muestro mi favor*» (Éxodo 33:19).
 

@@ -49,6 +49,10 @@ La carta a los Efesios, escrita en griego, reparte los oficios: unos enviados, o
 
 De ahí también que la ONT llame *Gəvūřōth ha-Nəvīʾīm* al libro que solemos llamar «Hechos de los Apóstoles». Las **gəvūřōth** son las de **YHWH**, cumplidas ==a través de== sus enviados.
 
+## El plural
+
+En plural: **nəvīʾīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 316 veces, 95 de ellas en YiřməYāhū; *nəvīʾāh*, 6 veces.

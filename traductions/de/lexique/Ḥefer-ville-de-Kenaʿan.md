@@ -13,11 +13,11 @@
 
 ## Ein König, dann eine Abgabe
 
-Die Stadt hatte ihren eigenen König. Er zählt zu den einunddreißig, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschlagen hat: „*der König von Ḥéfèř, einer*“ (*Josua* 12:17). Sonst wird nichts über ihn gesagt.
+Die Stadt hatte [[Le-roi-de-Ḥefer|ihren eigenen König]]. Er zählt zu den einunddreißig, die [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] geschlagen hat: „*der König von Ḥéfèř, einer*“ (*Josua* 12:17). Sonst wird nichts über ihn gesagt.
 
 Unter [[Shelomoh|Shəlomoh]] ist vom „*ganzen Land Ḥéfèř*“ die Rede. ==Es ernährt das Haus des Königs einen Monat im Jahr.== Dafür sorgt [[Ben-Ḥesed|Bèn-Ḥèsèd]] (*1. Könige* 4:10).
 
-In der Liste der Könige kommt die Stadt gleich nach [[Tappuaḥ|Tappūaḥ]]. Man weiß nicht, wo sie lag.
+In der Liste der Könige kommt die Stadt gleich nach Tappūaḥ. Man weiß nicht, wo sie lag.
 
 ## Woher wir das wissen
 

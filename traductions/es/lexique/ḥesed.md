@@ -24,7 +24,7 @@ En español, uno *cumple con* los suyos. El hebreo habla parecido. Pocas veces d
 
 Solo que uno puede cumplir por compromiso, para que no digan. ==El ḥèsèd busca el bien del otro.==
 
-Y del que lo ha recibido se espera que responda. [[Raḥav|Řāḥāv]] escondió a los dos enviados en su azotea, y enseguida les pide que juren: «*he hecho con ustedes ḥèsèd; ustedes también, háganlo con la casa de mi padre*» (Josué 2:12).
+Y del que lo ha recibido se espera que responda. [[Raḥav|Řāḥāv]] escondió a los dos enviados en su azotea, y enseguida les pide que juren: «*he hecho con ustedes ḥèsèd; ustedes también, háganlo con la casa de* [[Le-pere-de-Raḥav|mi padre]]» (Josué 2:12).
 
 ## Por qué nuestras palabras se quedan cortas
 
@@ -43,6 +43,10 @@ Y [[Naʿomi|Noʿŏmī]], viuda, sin hijos, les dice a sus dos nueras: «*que **Y
 ## La primera vez
 
 La primera vez, la palabra la dice un hombre que huye. [[Lot|Lōt]] acaba de salir de [[Sedom|Sədom]]: «*has hecho grande el ḥèsèd que has hecho conmigo, al guardar con vida mi **nèfèsh***» (Génesis 19:19). Alguien lo tomó de la mano, y está vivo.
+
+## El plural
+
+En plural: **ḥăsādīm**.
 
 ## Cómo lo sabemos
 

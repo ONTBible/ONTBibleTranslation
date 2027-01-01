@@ -2,6 +2,8 @@
 
 ## 発音
 
+ヴォロコラムスクの写しは==нахона==（*nakhona*）と書いています。
+
 *na-hon* — どの音節を強く発音するのか、本文からは分かりません。
 
 - *h*：はっきりした息の音。「ハ」や「ホ」の最初の音です。
@@ -25,7 +27,7 @@
 
 この書は、もうスラヴ語でしか残っていません。スラヴの人々が教会で使ってきた古い言葉です。書き写した人たちは、みなが同じ名を書いてはいません。*Naviison*、*Nahon*（ナホン）、*Nahin*とあります。
 
-*Naviison*と書く写本は、おそらく間違えたのでしょう。その形は「名づけられた」という意味になってしまいます。==この名がもともと何を言っていたのかは、分かっていません。==だから、わたしたちはこの名にヘブライ文字をつけません。
+いちばん古い写本は、おそらく間違えたのでしょう。1863年の刊本は、そこをнарицена（*naritsena*）、「名づけられた」と読み、注で直しています。ここには固有の名、нахона（*nakhona*）が必要だ、というのです。==この名がもともと何を言っていたのかは、分かっていません。==だから、わたしたちはこの名にヘブライ文字をつけません。
 
 ## あわせて読む
 
@@ -33,6 +35,7 @@
 
 ## どうして分かるのか
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb)、第1巻、1863年、32、33、54ページ。スラヴ語本文の刊本で、二つの写本によっています。14世紀のシリヴェストル文集と、15世紀のヴォロコラムスクの写しです。ONTがこれを書き写しました。
 - [*Apocalypse d'Abraham*、Alexander Kulikによる翻訳](https://www.marquette.edu/maqom/kuliktranslation.html)、第1章。この訳は名を*Nakhon*と書いています。
 - [G. H. Box et J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg)、1918年、36ページの注。名の三つの形について。
 - ==Ryszard Rubinkiewicz==、*Apocalypse of Abraham*、J. H. Charlesworth, *The Old Testament Pseudepigrapha*第1巻所収、1983年、第1章の注。いちばん古い写本の形を、スラヴ語の「名づけられた」という語との書き誤りだと説明しています。

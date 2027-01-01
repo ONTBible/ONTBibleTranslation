@@ -31,7 +31,7 @@ In der Bibel ist der Morgen oft die Stunde der Antworten.
 
 - Das Meer kehrt „*bei der Wende zum Morgen*“ an seinen Platz zurück, und das Heer von [[Mitsrayim|Mitsřayim]] kommt nicht durch (*Exodus* 14:27).
 - Die Nahrung in der Wüste sammelt man am Morgen ein, und „*am Morgen werdet ihr die **kāvōd** von **YHWH** sehen*“ (*Exodus* 16:7).
-- Eine Mutter betrachtet „*am Morgen*“ ein totes Kind und sieht, dass es nicht ihres ist (*1. Könige* 3:21).
+- Eine Mutter betrachtet „*am Morgen*“ [[L-enfant-mort-dans-la-nuit|ein totes Kind]] und sieht, dass es nicht ihres ist (*1. Könige* 3:21).
 
 So lernt, wer leidet, auf ihn zu warten. „*Am Abend kehrt das Weinen ein; und am Morgen ein Freudenschrei*“ (*Psalmen* 30:6 (30:5)).
 

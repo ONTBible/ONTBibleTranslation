@@ -30,7 +30,7 @@ Und wenn er sie nicht zurückgibt: *mōth tāmūth*, ==sterben, du wirst sterben
 
 ʾĂvīmèlèkh steht früh auf, gibt [[Sāřāh]] zurück und ==verlangt Rechenschaft== von [[ʾAvřāhām]]: „*Was hast du gesehen, dass du so etwas getan hast?*“ Der **gōy** macht hier den Vorwurf, und der Mann der Verheißung muss sich erklären.
 
-Da betet [[ʾAvřāhām]], und **ʾĔlohīm** ==heilt== ʾĂvīmèlèkh, seine **ʾishshāh** und seine Dienerinnen — das Verb ist *řāfāʾ*, das man im **shém** von [[ŘāfāʾÉl]] hört. Denn **YHWH** hatte jeden Schoß in seinem Haus verschlossen.
+Da betet [[ʾAvřāhām]], und **ʾĔlohīm** ==heilt== ʾĂvīmèlèkh, [[La-femme-d-ʾAvimelekh|seine]] **ʾishshāh** und seine Dienerinnen — das Verb ist *řāfāʾ*, das man im **shém** von [[ŘāfāʾÉl]] hört. Denn **YHWH** hatte jeden Schoß in seinem Haus verschlossen.
 
 ## Was folgt
 

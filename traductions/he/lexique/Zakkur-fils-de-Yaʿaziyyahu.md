@@ -20,7 +20,7 @@
 
 הבית: האב [[Yaʿaziyyahu|יעזיהו]].
 
-האחים: [[Beno|בנו]], [[Shoham]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
+האחים: [[Beno|בנו]], [[Shoham|שוהם]] ו־[[ʿIvri-fils-de-Yaʿaziyyahu|עברי]].
 
 ## אותו השם
 

@@ -17,7 +17,7 @@
 
 He comes to the throne at twelve years old, and he reigns ==fifty-five years== in [[Yerushalayim|Yəřūshālayim]] — the longest reign of all the kings of [[Yehudah|Yəhūdāh]] (*2 Kings* 21:1). His mother is called Ḥèftsī-vāh, *my pleasure is in her*.
 
-*2 Kings* 21 says nothing good of him. He rebuilds the high places his father had torn down, sets up an altar to [[Baʿal]] and an [[ʾĂshéřāh]], and places the image of *hā-[[ʾAsherah|ʾĂshéřāh]]* in the house of **YHWH** (21:7). He makes his son pass through the fire (21:6), and ==sheds innocent blood until [[Yerushalayim|Yəřūshālayim]] is filled with it== — *pèh lā-fèh*, from mouth to mouth (21:16).
+*2 Kings* 21 says nothing good of him. He rebuilds the high places his father had torn down, sets up an altar to [[Baʿal]] and an [[ʾĂshéřāh]], and places the image of *hā-[[ʾAsherah|ʾĂshéřāh]]* in the house of **YHWH** (21:7). He makes [[Le-fils-de-Menashsheh-passe-par-le-feu|his son]] pass through the fire (21:6), and ==sheds innocent blood until [[Yerushalayim|Yəřūshālayim]] is filled with it== — *pèh lā-fèh*, from mouth to mouth (21:16).
 
 When the city falls, the book will write that it was “*because of the* **ḥattāʾth** *of Mənashshèh*” (*2 Kings* 24:3). And *YiřməYāhū* says it again: “*because of Mənashshèh, son of [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *of [[Yehudah|Yəhūdāh]], for what he did in [[Yerushalayim|Yəřūshālayim]]*” (*Jeremiah* 15:4).
 
@@ -27,7 +27,7 @@ When the city falls, the book will write that it was “*because of the* **ḥat
 
 ==Two books, two accounts of the same reign.== One is silent about the captivity, the other makes it the turning point. Nothing in the text makes them agree.
 
-Qumran has preserved in Hebrew a piece of a prayer under this title: “*Prayer of Mənashshèh, king of [[Yehudah|Yəhūdāh]], when the king of [[ʾAssur|ʾAshshūř]] imprisoned him*”.
+Qumran has preserved in Hebrew a piece of a prayer under this title: “*Prayer of Mənashshèh, king of [[Yehudah|Yəhūdāh]], when* [[Le-roi-d-ʾAssur-qui-prend-Menashsheh|the king of ʾAshshūř]] *imprisoned him*”.
 
 ## His name among the kings of ʾAshshūř
 

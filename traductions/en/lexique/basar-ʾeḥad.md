@@ -20,7 +20,7 @@ Now listen to *Genesis* 2:24 —
 
 > “*That is why an **ʾīsh** leaves his father and his mother, he **dāvaq** to his **ʾishshāh**, and they become a **bāsāř ʾèḥād**.*”
 
-The first verb is strong: *ʿāzav*, to leave, to abandon. ==He really goes.== [[Boʿaz]] uses the same word when he speaks to [[Rut|Řūth]], the foreigner: “*you left your father and your mother and the land where you were born*” (*Ruth* 2:11).
+The first verb is strong: *ʿāzav*, to leave, to abandon. ==He really goes.== [[Boʿaz]] uses the same word when he speaks to [[Rut|Řūth]], the foreigner: “*you left* [[Le-pere-de-Rut|your father]] *and* [[La-mere-de-Rut|your mother]] *and the land where you were born*” (*Ruth* 2:11).
 
 ## My own flesh and blood
 

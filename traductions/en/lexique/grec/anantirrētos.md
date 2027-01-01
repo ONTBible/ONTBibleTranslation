@@ -9,7 +9,7 @@
 
 ## What the word says
 
-The crowd of [[Efesos]] has been shouting for two hours. The town clerk calms it with a simple argument. Everyone knows that the city keeps the temple of [[Artemis|Artémis]]: “*since these things are* anantirrēta, *you must stay calm*” (*Acts of the Apostles* 19:36).
+The crowd of [[Efesos]] has been shouting for two hours. The town clerk calms it with a simple argument. Everyone knows that the city keeps the temple of [[Artemis|Artemis]]: “*since these things are* anantirrēta, *you must stay calm*” (*Acts of the Apostles* 19:36).
 
 (*anantirrētos* / ἀναντίρρητος) comes apart easily: *an-*, “without”, *anti*, “against”, *rhētos*, “said”. It is what ==nothing can be said against==. The word does not prove that the thing is true. It notes that no one, here, disputes it. The clever clerk leans on that to send everyone home.
 

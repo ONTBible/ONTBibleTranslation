@@ -42,7 +42,7 @@ Ce que l'un d'eux y nomme : **ʾÉl ʿÈlyōn**. Ce qu'il est : un **kohén**.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ, lu pour *Genèse* 14 et *2 Samuel* 18:18.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée שָׁוֵה : « *plaine, terrain plat* ».
-- [Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), traduction de William Whiston, livre I, chapitre 10, pour la rencontre dans la « vallée du roi », et livre VII, chapitre 10, pour la distance.
+- [Flavius Josèphe, *Antiquités juives*](https://www.gutenberg.org/ebooks/2848), traduction de William Whiston, livre I, chapitre 10, pour la rencontre dans la « vallée du roi », et livre VII, chapitre 10, pour la distance.
 - [Rashi, *Commentaire de la Genèse*, 14:17](https://www.sefaria.org/Rashi_on_Genesis.14.17), onzième siècle, pour les nations qui se mettent d'accord. Il le tient de [*Bəřéʾshīth Řabbāh*, 43:5](https://www.sefaria.org/Bereishit_Rabbah.43.5). Il donne aussi le sens simple : une plaine dégagée, sans arbres.
 
 ## Source

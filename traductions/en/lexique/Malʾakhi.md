@@ -23,7 +23,7 @@ The Septuagint chose the second: it does not read a name, it reads “*by the ha
 
 ## What the book carries
 
-We hear it ==after the return==. The house of **YHWH** has been rebuilt, the altar is in use, and the people ask in what way **YHWH** loves them. The book moves forward by questions — *in what way?*, *in what way?* — that the people ask and that **YHWH** gives back to them. The **kohănīm** offer blind and lame animals on the altar. ==Go and offer them to your governor==, says **YHWH** (*Malachi* 1:8).
+We hear it ==after the return==. The house of **YHWH** has been rebuilt, the altar is in use, and the people ask in what way **YHWH** loves them. The book moves forward by questions — *in what way?*, *in what way?* — that the people ask and that **YHWH** gives back to them. The **kohănīm** offer blind and lame animals on the altar. ==Present that, then, to [[Le-gouverneur-au-temps-de-Malʾakhi|your governor]]==, says **YHWH** (*Malachi* 1:8).
 
 Then the announcement: a messenger who prepares the way, and suddenly the master whom people are seeking will come to his *hékhāl*, and ==the **malʾākh** of the **bəřīth**== (*Malachi* 3:1).
 

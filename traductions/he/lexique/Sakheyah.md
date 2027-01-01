@@ -10,7 +10,7 @@
 
 ## **Shém** — השם
 
-השם (*Sākhəyāh* / שָׂכְיָה) נכתב במקרא פעם אחת בלבד. לא ידוע מה פירושו.
+השם (*Sākhəyāh* / שָׂכְיָה) נכתב במקרא פעם אחת בלבד, וכתבי היד חלוקים באות השנייה שלו: כ או ב. לכן לא ידוע מה פירושו. הוצע "יה שכח", בלי ודאות. יה היא צורה קצרה של **YHWH**.
 
 ## בין שני אחים
 
@@ -27,6 +27,7 @@
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך שָׂכְיָה.
 - [סטרונג, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, המילון העברי, מספר 7634.
+- [צ'יין ובלק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, הערך "Shachia", לחילופי הנוסח ולקריאה הזאת.
 
 ## Source
 

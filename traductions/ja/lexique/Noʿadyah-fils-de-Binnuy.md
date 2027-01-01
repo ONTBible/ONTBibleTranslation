@@ -13,7 +13,7 @@
 
 ## 金のための四人の証人
 
-[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の旅は終わりました。四日目に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から持ち帰った銀と金と器が量られます。それを受け取るために、四人の男がいます。[[Binnuy-pere-de-Noʿadyah|Binnūy]]（ビンヌーィ）の息子Nōʿadyāh（ノーʿアㇳ゙ヤー）は、最後に名を挙げられます。[[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]]（ヨーザーヴァーㇳ゙）と同じく、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です（*エズラ記* 8:33）。
+[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）の旅は終わりました。四日目に、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から持ち帰った銀と金と器が量られます。それを受け取るために、四人の男がいます。[[Binnuy-pere-de-Noʿadyah|Binnūy]]（ビンヌーィ）の息子NōʿadYāh（ノーʿアㇳ゙ヤー）は、最後に名を挙げられます。[[Yozavad-fils-de-Yeshuaʿ|Yōzāvād]]（ヨーザーヴァーㇳ゙）と同じく、[[Lewi|Léwī]]（レ゚ーウィー）の部族の人です（*エズラ記* 8:33）。
 
 この名を持つ女もいます。神の名によって語り、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）をおびえさせようとする[[Noʿadyah-qui-veut-effrayer-Neḥemyah|NōʿadYāh]]（ノーʿアㇳ゙ヤー）です（*ネヘミヤ記* 6:14）。
 

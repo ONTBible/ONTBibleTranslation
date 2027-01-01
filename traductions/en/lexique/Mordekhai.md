@@ -17,7 +17,7 @@ A son of the exile would then bear the name of the god of the empire that deport
 
 “*There was in [[Shushan|Shūshan]], the citadel, a Yəhūdī; his name was Mořdŏkhay, son of [[Yaʾir-pere-de-Mordokhay|Yāʾīř]], son of [[Shimʿi-grand-pere-de-Mordokhay|Shimʿī]], son of [[Qish-ancêtre-de-Mordokhay|Qīsh]], a [[Binyamin|Yəmīnī]]*” (*Esther* 2:5) — that is, a man of [[Binyamin|Binyāmin]]. The next verse goes on: “*who had been exiled from* [[Yerushalayim|Yəřūshālayim]] *with [[Yehoyakhin|YəkhonYāh]]*”, in the time of [[Nevukhadnettsar|Nəvūkhadnètstsař]] (*Esther* 2:6). The Hebrew sentence can attach this “who” to Mořdŏkhay or to his ancestor [[Qish-ancêtre-de-Mordokhay|Qīsh]]. The grammar allows both. The dates point rather to [[Qish-ancêtre-de-Mordokhay|Qīsh]]: the exile of [[Yehoyakhin|YəkhonYāh]] is from 597, and the king of *Esther* is usually recognized as Xerxes, who reigns from 486 on.
 
-He brings up [[ʾÈstéř]], his uncle's daughter, left without father or mother, and takes her as his daughter.
+He brings up [[ʾÈstéř]], his uncle's daughter, left without father or [[La-mere-d-ʾEster|mother]], and takes her as his daughter.
 
 ### The man who does not bow
 
@@ -37,7 +37,7 @@ And he adds: “*who knows whether it is not for a time like this one that you h
 
 One night, the king does not sleep. The book of the chronicles is read to him, and he comes upon the plot reported by Mořdŏkhay, ==never rewarded== (*Esther* 6:1-3). The next day, it is [[Haman|Hāmān]] who must lead Mořdŏkhay on horseback through the city.
 
-He ends with the king's ring on his finger, dressed in blue and white, a great golden crown on his head (*Esther* 8:2, 15). He writes to fix the days of Purim. The book closes on him: ==he seeks the **tōv** of his people and speaks **shālōm** to all his descendants== (*Esther* 10:3).
+He ends with the king's ring on his finger, dressed in blue and white, a great golden crown on his head (*Esther* 8:2, 15). He writes to fix the days of Pūřīm. The book closes on him: ==he seeks the **tōv** of his people and speaks **shālōm** to all his descendants== (*Esther* 10:3).
 
 ## The other Mořdŏkhay
 

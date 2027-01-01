@@ -41,6 +41,10 @@ Zweimal schreibt der Text eine andere Endung: *ḥattāʾāh* (חַטָּאָה)
 
 Bei [[Sedom|Sədom]] und [[ʿAmorah|ʿĂmořāh]] steht wieder die gewöhnliche Form: „*Ihre* **ḥattāʾth** *ist sehr schwer*“ (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genesis 18:20. Das Hebräische gibt ihr ein Gewicht, wie einer Last.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ḥattāʾōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die 294 Stellen sind dort eine nach der anderen gezählt, davon 292 als *ḥattāʾth* und 2 als *ḥattāʾāh*.

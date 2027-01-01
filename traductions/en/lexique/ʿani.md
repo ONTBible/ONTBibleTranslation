@@ -54,6 +54,10 @@ And the king they are waiting for? *Zechariah* 9:9 shows him entering the city: 
 
 **ʿānāw**, the one who stays bent down. **ʿānāh**, the verb. **ʿŏnī**, misery itself. **mishpāt**, the right that is owed to him.
 
+## The plural
+
+In the plural: **ʿăniyyīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 76 times. The word written and the word read differ there in *Psalms* 9:13 (9:12), 10:12, *Proverbs* 3:34, 14:21 and 16:19, then, the other way round, in *Isaiah* 32:7, *Amos* 8:4 and *Psalms* 9:19 (9:18).

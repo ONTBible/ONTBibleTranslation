@@ -1,4 +1,4 @@
-# Le marié de Kana
+# Le marié de Qānāh
 
 ## Un vin qu'il n'a pas gardé
 

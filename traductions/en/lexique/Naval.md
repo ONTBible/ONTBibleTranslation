@@ -20,7 +20,7 @@ It is the season when the animals are shorn, a day of celebration and good meals
 
 Nāvāl answers: “*Who is [[Dawid|Dāwid]]? Who is the son of [[Yishai|Yishay]]? There are many servants today who run away from their master*” (*1 Samuel* 25:10). He refuses to give his bread, his water and his meat to people who have come from who knows where.
 
-[[Dawid|Dāwid]] has four hundred men take their swords. In Nāvāl's house, the servants are afraid. One of them says that [[Dawid|Dāwid]]'s men were a wall for them, by night as well as by day. He goes to find [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], because one cannot speak to such a master. She leaves with food and stops [[Dawid|Dāwid]] on the way. ==Nāvāl knows nothing of all this.==
+[[Dawid|Dāwid]] has four hundred men take their swords. In Nāvāl's house, the servants are afraid. [[Le-serviteur-qui-avertit-ʾAvigayil|One of them]] says that [[Dawid|Dāwid]]'s men were a wall for them, by night as well as by day. He goes to find [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], because one cannot speak to such a master. She leaves with food and stops [[Dawid|Dāwid]] on the way. ==Nāvāl knows nothing of all this.==
 
 ## The morning after the feast
 

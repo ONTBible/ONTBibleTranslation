@@ -46,6 +46,10 @@ Wing, hem, corner: each time, ==what stretches to the edge==.
 
 *ʿōf*, what flies. **kəřūv**, the guardian with outspread wings. **bəřīth**, the commitment that goes with the gesture of the cloak in [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
+## The plural
+
+Hebrew uses the dual here, the form for what comes in pairs: **kənāfayim**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 109 times.

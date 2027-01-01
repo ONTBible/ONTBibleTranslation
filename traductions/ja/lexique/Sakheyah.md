@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Sākhəyāh* / שָׂכְיָה)（サーッヘ˘ヤー）。この名の意味は分かっていません。聖書に一度書かれているだけです。
+(*Sākhəyāh* / שָׂכְיָה)（サーッヘ˘ヤー）。聖書に一度書かれているだけで、写本は二番目の文字を*kh*とするか*v*とするかで分かれています。ですから、この名の意味は分かっていません。「Yāhは忘れた」という説がありますが、確かではありません。Yāhは**YHWH**の短い形です。
 
 ## 二人の兄弟の間に
 
@@ -27,6 +27,7 @@ Sākhəyāh（サーッヘ˘ヤー）の名は、[[Yeʿuts|Yəʿūts]]（イェ�
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、שָׂכְיָהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、7634番。
+- [Cheyne et Black（編）, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Shachia」の項。写本の違いと、この読み方について。
 
 ## Source
 

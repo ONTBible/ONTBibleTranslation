@@ -34,7 +34,7 @@ Aber [[ʾAvshalom|ʾAvshālōm]] will auch [[Ḥushay|Ḥūshay]] hören. Der sc
 
 ## Die Rückkehr nach Giloh
 
-ʾĂḥīthofèl sieht, dass man ihm nicht gefolgt ist. Er sattelt seinen Esel und kehrt nach Hause zurück, in seine Stadt. Er ordnet die Angelegenheiten seines Hauses. Dann erhängt er sich. Man begräbt ihn im Grab seines Vaters (*2. Samuel* 17:23).
+ʾĂḥīthofèl sieht, dass man ihm nicht gefolgt ist. Er sattelt seinen Esel und kehrt nach Hause zurück, in seine Stadt. Er gibt seinem Haus seine Anweisungen. Dann erhängt er sich. Man begräbt ihn im Grab [[Le-pere-d-ʾAḥitofel|seines Vaters]] (*2. Samuel* 17:23).
 
 Der Text erklärt seine Tat nicht. Vielleicht hatte er verstanden, dass der Aufstand verloren war und dass [[Dawid|Dāwid]] zurückkommen würde. Sein Sohn [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] wird zu den besten Kämpfern von [[Dawid|Dāwid]] gezählt (*2. Samuel* 23:34).
 

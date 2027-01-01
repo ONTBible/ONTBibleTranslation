@@ -36,7 +36,7 @@ Pařʿoh gives way bit by bit. Offer animals to your **ʾĔlohīm**, but here, i
 
 ## The night of the firstborn
 
-In the middle of the night, all the firstborn of [[Mitsrayim|Mitsřayim]] die, “*from the firstborn of Pařʿoh, seated on his throne, to the firstborn of the captive*” (*Exodus* 12:29). There is not a house without someone dead.
+In the middle of the night, all the firstborn of [[Mitsrayim|Mitsřayim]] die, “*from* [[Le-premier-ne-de-Parʿoh|the firstborn of Pařʿoh]], *seated on his throne, to the firstborn of the captive*” (*Exodus* 12:29). There is not a house without someone dead.
 
 Pařʿoh gets up and sends for [[Mosheh|Moshèh]] and [[ʾAharon|ʾAhăřon]] in the dark. Go away, all of you, with the animals. ==And the man who did not know **YHWH** adds: “*Bless me, me too*”== (*Exodus* 12:32).
 

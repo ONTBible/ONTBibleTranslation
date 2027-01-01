@@ -16,7 +16,7 @@
 
 Bèn-Hădad gathers all his army and surrounds [[Shomron|Shoməřōn]] (*2 Kings* 6:24). The hunger becomes so great that a donkey's head sells for eighty pieces of silver.
 
-One night, his soldiers think they hear chariots and horses. They think a foreign army is arriving and flee, leaving their tents, their donkeys and their provisions (*2 Kings* 7:6-7). The city is saved.
+One evening, his soldiers think they hear chariots and horses. They think a foreign army is arriving and flee, leaving their tents, their donkeys and their provisions (*2 Kings* 7:6-7). The city is saved.
 
 ## “Shall I live?”
 

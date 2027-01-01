@@ -41,6 +41,10 @@ Einmal bringen zweihundertfünfzig Männer Räucherwerk dar, obwohl es ihnen nic
 
 *qādōsh*, das Eigenschaftswort dazu. *qādash*, das Verb. **tāhōř**, der Zustand, in dem man näher kommen darf. **Řūaḥ ha-Qodèsh**, die dieses Wort in ihrem Namen trägt.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **qodāshīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, geschrieben um das Jahr 1008. Das Wort steht dort 466-mal. Die erste Stelle ist *Exodus* 3:5; keine ist in der *Genesis*.

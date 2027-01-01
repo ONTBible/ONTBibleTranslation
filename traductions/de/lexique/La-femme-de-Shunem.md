@@ -4,7 +4,7 @@
 
 Sie lebt in [[Shunem|Shūném]]. Der Text sagt „*eine große Frau*“ (*2. Könige* 4:8), das heißt reich und geachtet. Er gibt ihren Namen nicht an.
 
-[[ʾElishaʿ|ʾĔlīshāʿ]] kommt oft dort vorbei. Sie besteht darauf, dass er bei ihr isst. Dann schlägt sie ihrem Mann vor, ihm oben ein kleines Zimmer zu bauen: „*Stellen wir dort ein Bett, einen Tisch, einen Stuhl und eine Lampe für ihn hinein*“ (*2. Könige* 4:10).
+[[ʾElishaʿ|ʾĔlīshāʿ]] kommt oft dort vorbei. Sie besteht darauf, dass er bei ihr isst. Dann schlägt sie [[Le-mari-de-la-femme-de-Shunem|ihrem Mann]] vor, ihm oben ein kleines Zimmer zu bauen: „*Stellen wir dort ein Bett, einen Tisch, einen Stuhl und eine Lampe für ihn hinein*“ (*2. Könige* 4:10).
 
 [[ʾElishaʿ|ʾĔlīshāʿ]] will ihr danken. Soll man für dich mit dem König sprechen oder mit dem Befehlshaber des Heeres? Sie antwortet: „*Ich wohne mitten unter meinem Volk*“ (*2. Könige* 4:13). Sie hat die Ihren, sie bittet um nichts.
 
@@ -30,7 +30,7 @@ Der Stab bewirkt nichts. [[ʾElishaʿ|ʾĔlīshāʿ]] schließt sich mit dem Kin
 
 ## Ihr Haus und ihr Feld
 
-Später warnt [[ʾElishaʿ|ʾĔlīshāʿ]] sie vor einer Hungersnot. Sie geht mit den Ihren für sieben Jahre zu den [[Pelishtim|Pəlishtīm]]. Bei der Rückkehr muss sie vom König ihr Haus und ihr Feld zurückfordern.
+Später warnt [[ʾElishaʿ|ʾĔlīshāʿ]] sie vor einer Hungersnot. Sie geht mit den Ihren für sieben Jahre zu den [[Pelishtim|Pəlishtīm]]. Bei der Rückkehr muss sie vom [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|König]] ihr Haus und ihr Feld zurückfordern.
 
 An eben diesem Tag erzählt [[Geḥazi|Géḥăzī]] dem König gerade ihre Geschichte. „*Das ist die Frau, und das ist ihr Sohn*“ (*2. Könige* 8:5). Der König befragt sie, sie erzählt. Er lässt ihr alles zurückgeben, mit den Ernten der sieben Jahre.
 

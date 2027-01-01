@@ -25,7 +25,7 @@ El texto no dice qué fabricaba. Unos sabios judíos pensaron en las armas: [[Qa
 
 ## Justo antes del canto
 
-En el versículo siguiente, su padre [[Lamekh-fils-de-Metoushael|Lèmèkh]] toma la palabra: «*he matado a un **ʾīsh** por mi herida*» (*Génesis* 4:23). El texto pone la forja y el canto uno al lado del otro. No dice que la una explique al otro.
+En el versículo siguiente, su padre [[Lamekh-fils-de-Metoushael|Lèmèkh]] toma la palabra: «*he matado a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida*» (*Génesis* 4:23). El texto pone la forja y el canto uno al lado del otro. No dice que la una explique al otro.
 
 ==La tienda, la música, el metal==: estos tres comienzos vienen de la casa de [[Qayin]]. El texto no los condena. Los cuenta, y cuenta también la sangre.
 

@@ -12,13 +12,13 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Tsəřūyāh* / צְרוּיָה）（策噜¯雅¯°）。我们不知道这个名字是什么意思。
+（*Tsəřūyāh* / צְרוּיָה）（策噜¯雅¯°）。这个名字的意思也许是“带着香脂香气的”，出自一个希伯来词，说的是那种好闻的树脂。这一点不能确定。
 
 ## 写父亲的地方，写了母亲
 
-平常介绍一个人，说的是他父亲是谁。Tsəřūyāh（策噜¯雅¯°）的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]（约¯阿¯弗）*，Tsəřūyāh（策噜¯雅¯°）的儿子*”。他们的父亲叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）有一座坟，[[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）就葬在那里（*撒母耳记下* 2:32）。
+平常介绍一个人，说的是他父亲是谁。Tsəřūyāh（策噜¯雅¯°）的三个儿子，却总是用母亲来介绍：“[[Yoʾav|Yōʾāv]]（约¯阿¯弗）*，Tsəřūyāh（策噜¯雅¯°）的儿子*”。他们的[[Le-pere-de-Yoʾav|父亲]]叫什么，哪里都没有写。我们只知道他在 [[Beit-Leḥem|Béth Lèḥèm]]（贝思·列鹤姆）有一座坟，[[ʿAsahʾel|ʿĂsāhʾÉl]]（亚˘萨¯贺埃勒）就葬在那里（*撒母耳记下* 2:32）。
 
-原因也许在这个家族里：Tsəřūyāh（策噜¯雅¯°）被算作 [[Dawid|Dāwid]]（达¯威德）的姐妹（*历代志上* 2:16）。所以她的儿子是 **mèlèkh**（麦列赫）的外甥。另有一节把事情弄复杂了。它说她的姐妹 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（阿˘维¯加勒）是“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿*”，不是 [[Yishai|Yishay]]（易沙伊）的（*撒母耳记下* 17:25）。也许这两个女人是她们母亲头一次婚姻生的，但文本没有解释。
+原因也许在这个家族里：Tsəřūyāh（策噜¯雅¯°）被算作 [[Dawid|Dāwid]]（达¯威德）的姐妹（*历代志上* 2:16）。所以她的儿子是 **mèlèkh**（麦列赫）的外甥。另有一节把事情弄复杂了。它说她的姐妹 [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]]（阿˘维¯加勒）是“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿*”，不是 [[Yishai|Yishay]]（易沙伊）的（*撒母耳记下* 17:25）。也许这两个女人是她们[[La-mere-de-Dawid|母亲]]头一次婚姻生的，但文本没有解释。
 
 ## 三个当兵的
 
@@ -49,6 +49,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现 26 次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 צְרוּיָה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6870。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899 至 1903 年，见“Zeruiah”条：这种读法出自那里，书里打了一个问号。
 
 ## Source
 

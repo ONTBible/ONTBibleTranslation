@@ -14,7 +14,7 @@ The same letters make the verb *bālaʿ*, ==to swallow, to engulf==. *Bereshit R
 
 ## The city with no named king
 
-Five kings rebel. Four have a name. ==The fifth is only “*the king of Bèlaʿ*”== (*Genesis* 14:2 and 14:8). The story has given two names to the city, and none to its king.
+Five kings rebel. Four have a name. ==[[Le-roi-de-Belaʿ|The fifth]] is only “*the king of Bèlaʿ*”== (*Genesis* 14:2 and 14:8). The story has given two names to the city, and none to its king.
 
 Why two names? Because the reader will need them. Five chapters later, [[Lōt]] flees [[Sedom|Sədom]] at dawn. He will not make it to the mountain, and he knows it. So he points to a city: it is very near, it is small, *mitsʿāř*. He asks to escape there, and it is granted him. “*That is why the city was called [[Tsoʿař]]*” (19:22), the small one.
 

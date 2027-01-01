@@ -21,7 +21,7 @@ Unter den Oberhäuptern der [[Lewi|Ləwiyyim]] gibt es drei Brüder: [[Konanyahu
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Qānāh in Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl aus der zweiten Familie von YədaʿYāh]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, Oberhaupt unter Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]

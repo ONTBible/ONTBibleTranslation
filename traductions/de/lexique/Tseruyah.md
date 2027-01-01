@@ -12,13 +12,13 @@
 
 ## Der **Shém**
 
-(*Tsəřūyāh* / צְרוּיָה). Man weiß nicht, was dieser Name bedeutet.
+(*Tsəřūyāh* / צְרוּיָה). Der Name bedeutet vielleicht „mit Balsam parfümiert“, nach einem hebräischen Wort für das Harz, das gut riecht. Sicher ist das nicht.
 
 ## Eine Mutter an der Stelle des Vaters
 
-Gewöhnlich wird ein Mann durch seinen Vater vorgestellt. Die drei Söhne von Tsəřūyāh werden immer durch ihre Mutter vorgestellt: „[[Yoʾav|Yōʾāv]]*, Sohn von Tsəřūyāh*“. Ihr Vater wird nirgends genannt. Man weiß nur, dass er ein Grab in [[Beit-Leḥem|Béth Lèḥèm]] hatte, in dem [[ʿAsahʾel|ʿĂsāhʾÉl]] begraben wurde (*2. Samuel* 2:32).
+Gewöhnlich wird ein Mann durch seinen Vater vorgestellt. Die drei Söhne von Tsəřūyāh werden immer durch ihre Mutter vorgestellt: „[[Yoʾav|Yōʾāv]]*, Sohn von Tsəřūyāh*“. [[Le-pere-de-Yoʾav|Ihr Vater]] wird nirgends genannt. Man weiß nur, dass er ein Grab in [[Beit-Leḥem|Béth Lèḥèm]] hatte, in dem [[ʿAsahʾel|ʿĂsāhʾÉl]] begraben wurde (*2. Samuel* 2:32).
 
-Der Grund liegt vielleicht in der Familie: Tsəřūyāh wird als Schwester von [[Dawid|Dāwid]] gezählt (*1. Chronik* 2:16). Ihre Söhne sind also die Neffen des **mèlèkh**. Ein anderer Vers macht die Sache schwieriger. Er sagt, dass ihre Schwester [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] „*Tochter von [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]*“ ist und nicht von [[Yishai|Yishay]] (*2. Samuel* 17:25). Vielleicht stammten die beiden Frauen aus einer ersten Ehe ihrer Mutter, aber der Text erklärt es nicht.
+Der Grund liegt vielleicht in der Familie: Tsəřūyāh wird als Schwester von [[Dawid|Dāwid]] gezählt (*1. Chronik* 2:16). Ihre Söhne sind also die Neffen des **mèlèkh**. Ein anderer Vers macht die Sache schwieriger. Er sagt, dass ihre Schwester [[ʾAvigayil-mere-d-ʿAmasaʾ|ʾĂvīgal]] „*Tochter von [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]*“ ist und nicht von [[Yishai|Yishay]] (*2. Samuel* 17:25). Vielleicht stammten die beiden Frauen aus einer ersten Ehe [[La-mere-de-Dawid|ihrer Mutter]], aber der Text erklärt es nicht.
 
 ## Drei Soldaten
 
@@ -49,6 +49,7 @@ Die Kinder: [[ʾAvishay|ʾĂvīshay]], [[Yoʾav|Yōʾāv]] und [[ʿAsahʾel|ʿĂ
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Der Name dieser Person steht dort 26-mal.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort צְרוּיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, hebräisches Wörterbuch, Nummer 6870.
+- [Cheyne und Black (Hg.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, Artikel „Zeruiah“, für diese Lesart, mit einem Fragezeichen.
 
 ## Source
 

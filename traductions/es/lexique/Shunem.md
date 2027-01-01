@@ -28,7 +28,7 @@ Los [[Pelishtim|Pəlishtīm]] vienen a acampar en Shūném. Enfrente, [[Shaʾul-
 
 Una mujer rica de Shūném hace construir una pequeña habitación en su azotea para [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Reyes* 4:8-10). Le nace un hijo. Un día, el niño se le muere en las rodillas.
 
-Ella hace ensillar una burra y va a buscar al hombre de **ʾĔlohīm** al [[Karmel|Kařmèl]]. ==Hay unos veinticuatro kilómetros, de un borde al otro de la llanura.== [[ʾElishaʿ|ʾĔlīshāʿ]] la ve venir de lejos: «*Ahí está esa Shūnammīth*» (*2 Reyes* 4:25). Él llega hasta el niño, y el niño vuelve a abrir los ojos (*2 Reyes* 4:35).
+Ella ensilla una burra y va a buscar al hombre de **ʾĔlohīm** al [[Karmel|Kařmèl]]. ==Hay unos veinticuatro kilómetros, de un borde al otro de la llanura.== [[ʾElishaʿ|ʾĔlīshāʿ]] la ve venir de lejos: «*Ahí está esa Shūnammīth*» (*2 Reyes* 4:25). Él llega hasta el niño, y el niño vuelve a abrir los ojos (*2 Reyes* 4:35).
 
 ## Ver también
 

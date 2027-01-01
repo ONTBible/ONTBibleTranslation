@@ -10,7 +10,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʿĂthāyāh* / עֲתָיָה)（ʿア˘サ゚ーヤー）。この名の意味は分かっていません。聖書の中で、ほかにこの名を持つ人はいません。
+(*ʿĂthāyāh* / עֲתָיָה)（ʿア˘サ゚ーヤー）。意味ははっきりしません。「Yāhは助ける」という案が出されていますが、ほかの学者たちは判断を控えています。Yāhは**YHWH**の短い形です。聖書の中で、ほかにこの名を持つ人はいません。
 
 ## 立て直された町の、最初の住民の一人
 
@@ -26,6 +26,8 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、עֲתָיָהの項。
+- [Orr編、*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)、1915年、「Athaiah」の項：「Yāhは助ける」。
+- [CheyneとBlack編、*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Athaiah」の項：「意味ははっきりしない」。
 
 ## Source
 

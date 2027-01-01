@@ -27,7 +27,7 @@ His city will leave a deeper trace than he does. *Deuteronomy* 29:22 (29:23) cou
 
 The four kings of the coalition: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and the king of [[Bèlaʿ]].
+The five kings in revolt: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], and [[Le-roi-de-Belaʿ|the king]] of [[Bèlaʿ]].
 
 ## How we know this
 

@@ -17,7 +17,7 @@
 
 这处泉就在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）城外，在城的脚下。[[Yehudah|Yəhūdāh]]（耶胡¯达¯°）和 [[Binyamin|Binyāmin]]（比恩雅¯米恩）的边界从这里经过（*约书亚记* 15:7 和 18:16）。
 
-[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）从父亲 [[Dawid|Dāwid]]（达¯威德）手里夺了城。有两个 **kohănīm**（科哈˘尼¯姆）的儿子仍然忠于 [[Dawid|Dāwid]]（达¯威德）：[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）的儿子 Yəhōnāthān（耶荷¯纳¯撒¯恩），和 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）的儿子 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。他们守在 ʿÉn-Řogél（蔼恩-啰盖勒），不能让人看见他们进城。[[La-servante-de-ʿEn-Rogel|一个女仆]]来把消息告诉他们，他们就跑去报给 [[Dawid|Dāwid]]（达¯威德；*撒母耳记下* 17:17）。女人到泉边去，谁也不会觉得奇怪。可是有一个少年看见了这两个报信的人（*撒母耳记下* 17:18）。
+[[ʾAvshalom|ʾAvshālōm]]（阿弗沙¯罗¯姆）从父亲 [[Dawid|Dāwid]]（达¯威德）手里夺了城。有两个 **kohănīm**（科哈˘尼¯姆）的儿子仍然忠于 [[Dawid|Dāwid]]（达¯威德）：[[ʾEvyatar|ʾÈvyāthāř]]（艾弗雅¯撒¯尔）的儿子 Yəhōnāthān（耶荷¯纳¯撒¯恩），和 [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]（察¯多¯刻）的儿子 [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]（阿˘希¯玛亚茨）。他们守在 ʿÉn-Řogél（蔼恩-啰盖勒），不能让人看见他们进城。[[La-servante-de-ʿEn-Rogel|一个女仆]]来把消息告诉他们，他们就跑去报给 [[Dawid|Dāwid]]（达¯威德；*撒母耳记下* 17:17）。女人到泉边去，谁也不会觉得奇怪。可是[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|有一个少年]]看见了这两个报信的人（*撒母耳记下* 17:18）。
 
 ## 半途散掉的宴席
 

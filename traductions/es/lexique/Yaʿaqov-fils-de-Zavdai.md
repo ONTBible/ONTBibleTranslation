@@ -28,7 +28,7 @@ Con [[Kéfāʾ]] y [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], es de aquellos a q
 
 ## La copa
 
-Un día, los dos hermanos piden sentarse, uno a la derecha y otro a la izquierda, cuando venga el reino. Mateo pone la petición en boca de la madre de ellos (Mateo 20:20); Marcos la pone en la de ellos mismos (Marcos 10:35-37). La ONT conserva las dos.
+Un día, los dos hermanos piden sentarse, uno a la derecha y otro a la izquierda, cuando venga el reino. Mateo pone la petición en boca de [[La-mere-des-fils-de-Zavday|la madre de ellos]] (Mateo 20:20); Marcos la pone en la de ellos mismos (Marcos 10:35-37). La ONT conserva las dos.
 
 La respuesta es una pregunta: «*¿pueden beber la copa que yo bebo?*» Ellos dicen: podemos. Y se les responde: ==la beberán== (Marcos 10:38-39).
 

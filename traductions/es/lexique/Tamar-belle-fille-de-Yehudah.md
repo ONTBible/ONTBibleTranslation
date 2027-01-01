@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] da a Tāmāř a su hijo mayor, [[ʿEr-fils-de-Yehudah|ʿÉř]]. Él muere. El segundo, [[ʾOnan|ʾŌnān]], debe darle un hijo en nombre de su hermano. Se las arregla para no hacerlo, y muere también.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] la envía de vuelta a casa de su padre. Que espere a que el tercero, [[Shelah|Shélāh]], sea mayor (*Génesis* 38:11). Tāmāř espera. [[Shelah|Shélāh]] crece, y nadie viene a buscarla.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] la envía de vuelta a casa de [[Le-pere-de-Tamar|su padre]]. Que espere a que el tercero, [[Shelah|Shélāh]], sea mayor (*Génesis* 38:11). Tāmāř espera. [[Shelah|Shélāh]] crece, y nadie viene a buscarla.
 
 ## El velo, el sello y el bastón
 
@@ -44,7 +44,9 @@ El árbol, en cambio, ya no se oye: en griego, *thamar* no dice «palmera».
 
 ## Ver también
 
-Sus maridos: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] y [[ʿEr-fils-de-Yehudah|ʿÉř]].
+Su marido: [[ʿEr-fils-de-Yehudah|ʿÉř]], luego el hermano de este, [[ʾOnan|ʾŌnān]].
+
+El padre de sus hijos: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
 Sus hijos: [[Perets-fils-de-Yehudah|Pèřèts]] y [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

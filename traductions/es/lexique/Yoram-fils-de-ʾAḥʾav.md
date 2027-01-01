@@ -9,11 +9,11 @@
 
 ## El **Shém**
 
-(*Yōřām* / יוֹרָם) — la forma breve de [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto hebreo lo nombra de las dos maneras, a veces a pocos versículos de distancia: trece veces *Yōřām*, trece veces [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]. ==Es un solo nombre==, y un solo hombre.
+(*Yōřām* / יוֹרָם) — la forma breve de *Yəhōřām* (יְהוֹרָם). Al principio, *Yəhō-*, la forma que toma **YHWH** al comienzo de los nombres; luego *řūm* (רוּם), ==ser elevado==: ==**YHWH** es elevado==. El texto hebreo lo nombra de las dos maneras, a veces a pocos versículos de distancia: trece veces *Yōřām*, trece veces *Yəhōřām*. ==Es un solo nombre==, y un solo hombre.
 
 ## Dos reyes al mismo tiempo
 
-Es rey de [[YisřāʾÉl]], en [[Shomron|Shoməřōn]]: hijo de [[ʾAḥʾāv]], hermano de [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], a quien sucede porque este no tiene hijos (*2 Reyes* 1:17). Reina doce años. Y ==durante ese tiempo, otro [[Yoram-fils-de-Yehoshafat|Yōřām]] reina en [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de [[Yehudah|Yəhūdāh]], casado con una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]]. El texto los nombra ==en el mismo versículo==: en el quinto año de Yōřām hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], [[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
+Es rey de [[YisřāʾÉl]], en [[Shomron|Shoməřōn]]: hijo de [[ʾAḥʾāv]], hermano de [[ʾAḥazyah-fils-de-ʾAḥʾav|ʾĂḥazYāh]], a quien sucede porque este no tiene hijos (*2 Reyes* 1:17). Reina doce años. Y ==durante ese tiempo, otro [[Yoram-fils-de-Yehoshafat|Yōřām]] reina en [[Yerushalayim|Yəřūshālayim]]==: [[Yoram-fils-de-Yehoshafat|Yōřām]], rey de [[Yehudah|Yəhūdāh]], casado con una hija de la casa de [[ʾAḥʾav|ʾAḥʾāv]]. El texto los nombra ==en el mismo versículo==: en el quinto año de Yōřām hijo de [[ʾAḥʾav|ʾAḥʾāv]], rey de [[Yisraʾel|YisřāʾÉl]], [[Yoram-fils-de-Yehoshafat|Yəhōřām]] hijo de [[Yehoshafat|Yəhōshāfāt]] llega a ser rey de [[Yehudah|Yəhūdāh]] (*2 Reyes* 8:16). El lector solo tiene a los padres para distinguirlos.
 
 ## El rey de Shoməřōn
 
@@ -29,7 +29,7 @@ Da la vuelta gritándole a [[ʾAḥazyah-fils-de-Yoram|ʾĂḥazYāh]]: *¡traic
 
 ## Una piedra que quizá lo nombra
 
-En [[Dan|Dān]] se encontraron en 1993 y 1994 los trozos de una estela en arameo. Un rey se jacta en ella de haber matado a un rey de [[Yisraʾel|YisřāʾÉl]], «*…řam, hijo de…*», y a un rey de la casa de [[Dāwid]]. El principio del primer nombre y el del padre se han perdido. Muchos completan: «[[Yehoram-kohen-sous-Yehoshafat|Yəhōřām]]*, hijo de [[ʾAḥʾav|ʾAḥʾāv]]*». Si es así, la estela dice otra cosa que *2 Reyes*: en la estela, quien lo mató es el rey de [[ʾAram|ʾĂřām]]; en *2 Reyes*, es [[Yehuʾ|Yéhūʾ]].
+En [[Dan|Dān]] se encontraron en 1993 y 1994 los trozos de una estela en arameo. Un rey se jacta en ella de haber matado a un rey de [[Yisraʾel|YisřāʾÉl]], «*…řam, hijo de…*», y a un rey de la casa de [[Dāwid]]. El principio del primer nombre y el del padre se han perdido. Muchos completan: «*Yəhōřām, hijo de [[ʾAḥʾav|ʾAḥʾāv]]*». Si es así, la estela dice otra cosa que *2 Reyes*: en la estela, quien lo mató es el rey de [[ʾAram|ʾĂřām]]; en *2 Reyes*, es [[Yehuʾ|Yéhūʾ]].
 
 ## Ver también
 

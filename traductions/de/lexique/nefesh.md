@@ -44,6 +44,10 @@ Gemeint ist nicht ein besonders edler Teil von dir. ==Hier liebt alles, was in d
 
 **nəshāmāh**, der Atem, der in die Nase gehaucht wird. **řūaḥ**, Wind und Atem. *tsèlèm*, was den **ʾādām** unterscheidet. **bāsāř**, das Fleisch.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **nəfāshōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008: 754 Stellen, davon 144 in den *Psalmen*.

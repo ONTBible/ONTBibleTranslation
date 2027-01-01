@@ -12,9 +12,9 @@ Ella lo encuentra otra vez allí. Ahora ya no se dirige a él, habla a la gente 
 
 ## La de la puerta
 
-*Juan* cuenta la escena de un modo un poco distinto. La sirvienta guarda la puerta. Un discípulo conocido en la casa le ha hablado para hacer entrar a [[Kefaʾ|Kéfāʾ]]. Es al abrirle cuando ella pregunta: «*¿No eres tú también uno de los discípulos de ese hombre?*» Él responde: «*No lo soy*» (*Juan* 18:17).
+*Juan* cuenta la escena de un modo un poco distinto. La sirvienta guarda la puerta. [[Le-disciple-connu-du-kohen-gadol|Un discípulo conocido en la casa]] le ha hablado para hacer entrar a [[Kefaʾ|Kéfāʾ]]. Es al abrirle cuando ella pregunta: «*¿No eres tú también uno de los discípulos de ese hombre?*» Él responde: «*No lo soy*» (*Juan* 18:17).
 
-¿Es la misma mujer? En *Mateo* 26:71 son dos las que lo reconocen, una después de otra. Ningún relato da un nombre.
+¿Es la misma mujer? En *Mateo* 26:71 son dos las que lo reconocen, una después de [[L-autre-servante-de-la-cour|otra]]. Ningún relato da un nombre.
 
 ## Cómo lo sabemos
 

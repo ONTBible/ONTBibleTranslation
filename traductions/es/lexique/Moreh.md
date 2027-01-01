@@ -17,7 +17,7 @@ Son dos gestos distintos, y el hebreo nombra el segundo.
 
 **Mōřèh** (מוֹרֶה) viene de *yāřāh* (*yāřāh* / יָרָה) — y el primer sentido de ese verbo no es enseñar. Es ==arrojar, lanzar, disparar==. El canto del mar lo emplea para lo que se hace con un ejército: *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — lo ==arrojó== al mar (*Éxodo* 15:4). Nada de un profesor.
 
-Y la propia palabra **mōřèh**, exactamente bajo esta forma, designa ==al arquero mientras dispara==. [[Yehonatan|Yəhōnāthān]] envía a su muchacho a buscar las flechas *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — las que disparo —, y el final del versículo repite el verbo desnudo: disparó la flecha (*1 Samuel* 20:36). El participio y el verbo se responden en el mismo aliento, y solo hablan de trayectoria.
+Y la propia palabra **mōřèh**, exactamente bajo esta forma, designa ==al arquero mientras dispara==. [[Yehonatan|Yəhōnāthān]] envía a [[Le-garcon-aux-fleches-de-Yehonatan|su muchacho]] a buscar las flechas *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — las que disparo —, y el final del versículo repite el verbo desnudo: disparó la flecha (*1 Samuel* 20:36). El participio y el verbo se responden en el mismo aliento, y solo hablan de trayectoria.
 
 La misma forma sirve en otro lugar para un hombre despreciable que ==hace señas con los dedos==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), en el libro de los *Proverbios* (6:13). ==Señala==, y eso basta para designar.
 
@@ -65,7 +65,7 @@ No «esto es lo que está prohibido», sino ==«aquí es donde hay que mirar, po
 
 ## El que enseña
 
-La palabra designa también a una persona. Cuando unos colonos extranjeros pueblan Samaria, les envían a un **kohén** deportado, y él es entre ellos ==*mōřèh*==: les muestra cómo estar ante **YHWH** (*2 Reyes* 17:28).
+La palabra designa también a una persona. Cuando unos colonos extranjeros pueblan Samaria, les envían a [[Le-kohen-renvoye-a-Bet-ʾEl|un]] **kohén** deportado, y él es entre ellos ==*mōřèh*==: les muestra cómo estar ante **YHWH** (*2 Reyes* 17:28).
 
 El pasaje más hermoso está en *YəshaʿYāhū*. «*Tus ojos verán a tu **mōřèh**, y tus oídos oirán una palabra detrás de ti: este es el camino, caminen por él*» (*Isaías* 30:20-21). El que enseña está primero delante, donde se lo ve. Luego pasa detrás, y solo queda su voz, que dice ==por dónde==. La enseñanza sigue siendo un camino que se muestra.
 

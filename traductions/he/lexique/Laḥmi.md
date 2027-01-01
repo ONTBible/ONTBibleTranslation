@@ -20,7 +20,7 @@
 
 הבית: האב [[Rafah-l-ancêtre-des-guerriers-de-Gat|רפה]].
 
-האחים: [[Golyat|גלית]], [[Yishbo-Benov|ישבו בנב]] ו־[[Saf]].
+האחים: [[Golyat|גלית]], [[Yishbo-Benov|ישבו בנב]] ו־[[Saf|סף]].
 
 ## מניין אנחנו יודעים
 

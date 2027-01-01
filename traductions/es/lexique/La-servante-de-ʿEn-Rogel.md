@@ -8,7 +8,7 @@
 
 ## Todo lo que se sabe
 
-El texto no da su nombre y no dice en qué casa servía. No recoge ninguna palabra suya. Un muchacho acaba viendo a los dos jóvenes y los denuncia. De ella no se dice que sospecharan.
+El texto no da su nombre y no dice en qué casa servía. No recoge ninguna palabra suya. [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un muchacho]] acaba viendo a los dos jóvenes y los denuncia. De ella no se dice que sospecharan.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@
 
 另有十个人也叫这个名字。
 
-- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Kana（卡纳）的 NəthanʾÉl（讷撒恩埃勒）]]
+- [[Netanʾel-de-Kana-en-Galil|Gālīl（加¯利¯勒）的 Qānāh（喀¯纳¯°）的 NəthanʾÉl（讷撒恩埃勒）]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|第二个 YədaʿYāh（耶达鄂雅¯°）家族的 NəthanʾÉl（讷撒恩埃勒）]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl（讷撒恩埃勒），Tsūʿāř（楚¯亚¯尔）的儿子]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl（讷撒恩埃勒），Yishay（易沙伊）的儿子]]

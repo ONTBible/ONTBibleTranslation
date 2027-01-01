@@ -14,7 +14,7 @@
 
 ## 町の父
 
-「*そして[[Givʿon|Givʿōn]]（ギヴʿオーン）には、[[Givʿon|Givʿōn]]（ギヴʿオーン）の父Yəʿīʾél（イェ˘ʿイーエーㇽ゚）が住んでいた。その**ʾishshāh**（イッシャー）の名は[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）といった*」（*歴代誌上* 9:35）。[[Givʿon|Givʿōn]]（ギヴʿオーン）は[[Binyamin|Binyāmin]]（ビンヤーミン）の町です。町の「父」とは、町を興した人、あるいはそこに住む人々の長のことです。
+「*そして[[Givʿon|Givʿōn]]（ギヴʿオーン）には、[[Givʿon|Givʿōn]]（ギヴʿオーン）の父YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）が住んでいた。その**ʾishshāh**（イッシャー）の名は[[Maʿakhah-femme-du-pere-de-Givʿon|Maʿăkhāh]]（マʿア˘ッハー）といった*」（*歴代誌上* 9:35）。[[Givʿon|Givʿōn]]（ギヴʿオーン）は[[Binyamin|Binyāmin]]（ビンヤーミン）の町です。町の「父」とは、町を興した人、あるいはそこに住む人々の長のことです。
 
 同じ一覧が一つ前の章にもありますが、そこに名はありません。ただ「[[Givʿon|Givʿōn]]（ギヴʿオーン）*の父*」とだけあります（*歴代誌上* 8:29）。名を知らせてくれるのは9章です。
 
@@ -49,7 +49,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は1回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、יְעִיאֵלの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、3273番。
-- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）とʾĂvīʾél（ア˘ヴィーエーㇽ゚）を同じ一人の人としています。
+- [STEPBible, *Translators Individualised Proper Names*](https://github.com/STEPBible/STEPBible-Data)、Tyndale House、ケンブリッジ。この一覧は、YəʿīʾÉl（イェ˘ʿイーエーㇽ゚）とʾĂvīʾÉl（ア˘ヴィーエーㇽ゚）を同じ一人の人としています。
 
 ## Source
 

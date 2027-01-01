@@ -12,7 +12,7 @@
 
 ## Was das Korpus daraus macht
 
-Der Text stellt ihn mit einer vollen Wendung vor: *ʾīsh gibbōř ḥayil* — ein **ʾīsh**, ein **gibbōř** voller Kraft, ==aus der Familie von [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. Er hat Felder, Erntearbeiter, einen Verwalter.
+Der Text stellt ihn mit einer vollen Wendung vor: *ʾīsh gibbōř ḥayil* — ein **ʾīsh**, ein **gibbōř** voller Kraft, ==aus der Familie von [[ʾĔlīmèlèkh]]==, in [[Beit-Leḥem|Béth Lèḥèm]]. Er hat Felder, Erntearbeiter, [[Le-serviteur-de-Boʿaz-a-la-tete-des-moissonneurs|einen Verwalter]].
 
 Er kommt aus der Stadt und grüßt seine Erntearbeiter: „**YHWH** sei mit euch“. Sie antworten: „**YHWH** segne dich“. Das erste Wort, das man von ihm hört, ==nennt **YHWH**==.
 
@@ -22,13 +22,13 @@ Er sieht eine Ährenleserin, die er nicht kennt, und fragt, zu wem sie gehört. 
 
 Um Mitternacht schreckt er auf: ==Eine **ʾishshāh** liegt zu seinen Füßen==. „Wer bist du?“ — „Ich bin [[Rut|Řūth]], deine Dienerin; breite deinen Flügel über deine Dienerin, denn du bist *goʾél*.“
 
-Er antwortet mit einem Segen und mit einem Bedenken. Es gibt einen *goʾél*, der näher verwandt ist als er. ==Er wird sich nicht vordrängen.==
+Er antwortet mit einem Segen und mit einem Bedenken. Es gibt [[Le-goʾel-qui-renonce|einen]] *goʾél*, der näher verwandt ist als er. ==Er wird sich nicht vordrängen.==
 
 ### Das Tor
 
 Am Morgen steigt er zum Tor hinauf und setzt sich. Der andere kommt vorbei. Der Text ==weigert sich, ihm einen Namen zu geben==: Boʿaz nennt ihn *pəlonī ʾalmonī* (*pəlonī ʾalmonī* / פְּלֹנִי אַלְמֹנִי), ==Herr Soundso==.
 
-Vor zehn Ältesten legt Boʿaz die Sache dar: Das Feld von [[ʾĔlīmèlèkh]] ist zurückzukaufen. Der andere will das Feld gern. Aber mit dem Feld kommt [[Rut|Řūth]] und die Pflicht, ==den **shém** des Toten auf seinem Erbe wieder aufzurichten==. Da zieht er sich zurück und zieht seine Sandale aus.
+Vor zehn Ältesten legt Boʿaz die Sache dar: Das Feld von [[ʾĔlīmèlèkh]] ist zurückzukaufen. Der andere will das Feld gern. Aber mit dem Feld kommt [[Rut|Řūth]] und die Pflicht, ==den **shém** des Toten auf seinem Erbe wieder aufzurichten==. Wer soll [[Rut|Řūth]] nehmen? Das Hebräische lässt sich auf zwei Arten lesen (*Rut* 4:5). Die geschriebenen Buchstaben sagen „*ich erwerbe*“: Dann ist es Boʿaz. Der Rand der Schreiber sagt „*du erwirbst*“: Dann ist es der andere, zusammen mit dem Feld. Der andere zieht sich zurück und zieht seine Sandale aus.
 
 Der Mann, der den **shém** eines Toten nicht weiterleben lassen will, ==hat in der Erzählung keinen **shém**==. Das Korpus betont es nicht; es tut es.
 

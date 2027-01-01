@@ -12,7 +12,7 @@
 
 (*Yəřémōth* / יְרֵמוֹת)（イェ˘レーモーㇲ゚）：この名の意味は分かっていません。
 
-## ʿAvdī（ʿアヴディー）とʾÉliyyāh（エーリ゚ッヤー）のあいだ
+## ʿAvdī（ʿアヴディー）とʾÉliYYāh（エーリ゚ッヤー）のあいだ
 
 Yəřémōth（イェ˘レーモーㇲ゚）は、よその国の女性を妻にした[[ʿElam-ancêtre-d-une-famille-du-premier-retour|ʿÉlām]]（ʿエーラ゚ーㇺ）の家の六人のうち、最後から二番目です（*エズラ記* 10:26）。父も、町も、妻がどの民の人だったのかも、分かっていません。次の節では、別の[[Yeremot-de-la-famille-de-Zattuʾ|Yəřémōth]]（イェ˘レーモーㇲ゚）が、別の家、[[Zattuʾ-ancêtre-d-une-famille-du-premier-retour|Zattūʾ]]（ザットゥーʾ）の家に挙げられています。さらに[[Bani-ancêtre-d-une-famille-du-premier-retour|Bānī]]（バーニー）の家に[[Yeremot-de-la-famille-de-Bani|三人目]]が続きます。三人は別々の人で、[[Bavel|Bāvèl]]（バーヴェㇽ゚）からの帰還の後、同じ調べで書き出されました。
 

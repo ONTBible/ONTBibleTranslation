@@ -15,7 +15,7 @@
 
 Sīḥōn is an [[ʾEmori|ʾĔmořī]]. He is **mèlèkh**, that is, he reigns, east of the [[Yarden|Yařdén]]. His city is called [[Ḥeshbon|Ḥèshbōn]].
 
-He did not receive it from his fathers. He made war on a **mèlèkh** of [[Moʾav|Mōʾāv]] and took all this land from him, as far as the torrent of the [[ʾArnon|ʾAřnōn]] (*Numbers* 21:26). The poets made a song of it, in which a fire comes out of [[Ḥeshbon|Ḥèshbōn]] and devours [[Moʾav|Mōʾāv]] (*Numbers* 21:28).
+He did not receive it from his fathers. He made war on [[Le-roi-de-Moʾav-vaincu-par-Siḥon|a]] **mèlèkh** of [[Moʾav|Mōʾāv]] and took all this land from him, as far as the torrent of the [[ʾArnon|ʾAřnōn]] (*Numbers* 21:26). The poets made a song of it, in which a fire comes out of [[Ḥeshbon|Ḥèshbōn]] and devours [[Moʾav|Mōʾāv]] (*Numbers* 21:28).
 
 ## “Let me pass”
 

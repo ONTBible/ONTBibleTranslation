@@ -33,7 +33,7 @@ Man wälzt den Stein weg. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ruft mit lauter Sti
 
 ### Das Duftöl
 
-Kurz vor Pèsaḥ gibt man ihm in Béth-ʿAnyāh ein Essen. *Markus* erzählt, dass eine Frau ein Fläschchen mit reiner Narde zerbricht und es über seinen Kopf gießt (*Markus* 14:3-9). *Johannes* nennt sie beim Namen — es ist [[Miryam-de-Beit-Anyah|Miřyām]] — und sagt, dass sie seine Füße salbt und sie mit ihren Haaren trocknet. ==Das Haus füllt sich mit dem Duft des Öls== (*Johannes* 12:1-8).
+Kurz vor Pèsaḥ gibt man ihm in Béth-ʿAnyāh ein Essen. *Markus* erzählt, dass [[La-femme-au-nard-de-Beit-ʿAnyah|eine Frau]] ein Fläschchen mit reiner Narde zerbricht und es über seinen Kopf gießt (*Markus* 14:3-9). *Johannes* erzählt von einem ähnlichen Essen und nennt die Frau beim Namen: Es ist [[Miryam-de-Beit-Anyah|Miřyām]]. Er sagt, dass sie seine Füße salbt und sie mit ihren Haaren trocknet. ==Das Haus füllt sich mit dem Duft des Öls== (*Johannes* 12:1-8).
 
 Und *Lukas* lässt seine *bəsōřāh* dort enden (*Lukas* 24:50): [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] führt die Seinen ==„bis nahe an Béth-ʿAnyāh“==, hebt die Hände und trennt sich von ihnen.
 

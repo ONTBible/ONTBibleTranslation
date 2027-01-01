@@ -28,7 +28,7 @@
 
 נשיו: [[Ḥelʾah|חלאה]] ו־[[Naʿarah|נערה]].
 
-הילדים: [[ʾAḥuzzam|אחוזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[Temeni|תימני]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]], [[Yitsḥar|יצחר]], [[ʾEtnan|אתנן]] ו[[Qots|קוץ]].
+הילדים: [[ʾAḥuzzam|אחוזם]], [[Ḥefer-fils-de-ʾAshḥur|חפר]], [[Temeni|תימני]], [[ʾAḥashtari|אחשתרי]], [[Tseret|צרת]], [[Yitsḥar|יצחר]] ו[[ʾEtnan|אתנן]]; אולי גם [[Qots|קוץ]].
 
 ## מניין אנחנו יודעים
 

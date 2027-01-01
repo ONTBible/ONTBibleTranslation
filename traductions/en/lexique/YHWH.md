@@ -84,7 +84,7 @@ Look at the vowels, and not at the letters. The piece at the end has a clear ==a
 
 This is where ==speech helps==. In Hebrew, a vowel that is far from the stress, in an open syllable, ==weakens as it passes through the mouth==: this is what makes *dəvāřīm* the plural of **dāvāř**, and *nəvīʾīm* the plural of **nāvīʾ**. English mouths do something similar: say “photo”, then “photography”, and listen to the first *o*. The *a* of *yāh*, placed at the front of a long name, is far from the stress, and it becomes this very short *e*: *yeho-*. So one and the same name explains both, heard in two places.
 
-One last clue, and it is tiny. The verb from which the Name seems to come — *hăwāh*, to be, to become — ==survives in only six examples== in the whole Hebrew corpus, since ordinary usage says *hāyāh*. And of these six, ==only one== has the form that the Name would have:
+One last clue, and it is tiny. The verb from which the Name seems to come — *hăwāh*, to be, to become — ==survives in only five examples== in the whole Hebrew corpus, since ordinary usage says *hāyāh*. And of these five, ==only one== has the form that the Name would have:
 
 > *yəhūʾ* (יְהוּא), “*there it will be*” (Ecclesiastes 11:3).
 

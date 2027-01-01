@@ -41,6 +41,10 @@ One day, two hundred and fifty men present incense without having the right to, 
 
 *qādōsh*, the word that describes. *qādash*, the verb. **tāhōř**, the state that allows you to come near. **Řūaḥ ha-Qodèsh**, which carries this word in its name.
 
+## The plural
+
+In the plural: **qodāshīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, copied about the year 1008. The word appears in it 466 times. The first is in *Exodus* 3:5; none is in *Genesis*.

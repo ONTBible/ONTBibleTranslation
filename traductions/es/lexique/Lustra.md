@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y [[Barnabas|Barnabas]] llegan a Lustra, una ciudad de [[Lukaonia|Lukaonia]]. Hay un hombre sentado que nunca ha caminado. [[Shaʾul-de-Tarsos|Shāʾūl]] le dice que se levante. El hombre da un salto.
 
-La multitud grita en la lengua del país: «*¡Los **ʾĕlohīm** se han hecho semejantes a hombres y han bajado hasta nosotros!*» (*Hechos de los Apóstoles* 14:11). Toma a [[Barnabas|Barnabas]] por [[Zeus]], el primero de los dioses griegos, y a [[Shaʾul-de-Tarsos|Shāʾūl]], el que habla, por [[Hermes-dieu-des-Grecs|Hermēs]], su mensajero. El que sirve en el templo de Zeus trae toros y coronas. Los dos hombres se rasgan la ropa: «*Nosotros también somos hombres, como ustedes*» (14:15).
+La multitud grita en la lengua del país: «*¡Los **ʾĕlohīm** se han hecho semejantes a hombres y han bajado hasta nosotros!*» (*Hechos de los Apóstoles* 14:11). Toma a [[Barnabas|Barnabas]] por [[Zeus]], el primero de los dioses griegos, y a [[Shaʾul-de-Tarsos|Shāʾūl]], el que habla, por [[Hermes-dieu-des-Grecs|Hermēs]], su mensajero. [[Le-kohen-de-Zeus-de-Lustra|El que sirve en el templo de Zeus]] trae toros y coronas. Los dos hombres se rasgan la ropa: «*Nosotros también somos hombres, como ustedes*» (14:15).
 
 ## Las coronas, y luego las piedras
 

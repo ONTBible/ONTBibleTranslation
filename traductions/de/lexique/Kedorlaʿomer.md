@@ -26,7 +26,7 @@ Auf dem Rückweg nimmt er [[Lōt]] mit. Diese Einzelheit, und nichts anderes, br
 
 Die vier Könige des Bündnisses: [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und der König von [[Bèlaʿ]].
+Die fünf aufständischen Könige: [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]] und [[Le-roi-de-Belaʿ|der König]] von [[Bèlaʿ]].
 
 Die Städte, die er beherrschte: [[Sedom|Sədom]], [[ʿĂmořāh]], [[ʾAdmāh]], [[Tsevoyim|Tsəvoyīm]] und [[Bèlaʿ]].
 

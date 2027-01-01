@@ -17,7 +17,7 @@
 
 El manantial está justo fuera de [[Yerushalayim|Yəřūshālayim]], al pie de la ciudad. La frontera entre [[Yehudah|Yəhūdāh]] y [[Binyamin|Binyāmin]] pasa por allí (*Josué* 15:7 y 18:16).
 
-[[ʾAvshalom|ʾAvshālōm]] le ha tomado la ciudad a su padre [[Dawid|Dāwid]]. Dos hijos de **kohănīm** siguen fieles a [[Dawid|Dāwid]]: Yəhōnāthān, hijo de [[ʾEvyatar|ʾÈvyāthāř]], y [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Se quedan en ʿÉn-Řogél. No deben ser vistos en la ciudad. [[La-servante-de-ʿEn-Rogel|Una sirvienta]] viene a decirles la noticia, y ellos corren a llevársela a [[Dawid|Dāwid]] (*2 Samuel* 17:17). Una mujer que va al manantial no le extraña a nadie. Pero un muchacho ve a los dos mensajeros (*2 Samuel* 17:18).
+[[ʾAvshalom|ʾAvshālōm]] le ha tomado la ciudad a su padre [[Dawid|Dāwid]]. Dos hijos de **kohănīm** siguen fieles a [[Dawid|Dāwid]]: Yəhōnāthān, hijo de [[ʾEvyatar|ʾÈvyāthāř]], y [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], hijo de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Se quedan en ʿÉn-Řogél. No deben ser vistos en la ciudad. [[La-servante-de-ʿEn-Rogel|Una sirvienta]] viene a decirles la noticia, y ellos corren a llevársela a [[Dawid|Dāwid]] (*2 Samuel* 17:17). Una mujer que va al manantial no le extraña a nadie. Pero [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|un muchacho]] ve a los dos mensajeros (*2 Samuel* 17:18).
 
 ## La fiesta interrumpida
 

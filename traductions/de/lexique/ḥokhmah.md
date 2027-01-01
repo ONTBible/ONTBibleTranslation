@@ -19,7 +19,7 @@ Gewöhnlich übersetzt man das Wort mit „Weisheit“, und vielleicht siehst du
 ## Wer sie hat
 
 - ==Die Frauen, die spinnen.== Für dieselbe Wohnung spinnen sie „*mit ḥokhmāh*“ das Ziegenhaar (Exodus 35:26).
-- ==Der Bronzegießer.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], der Sohn einer Witwe, kommt aus [[Tsor|Tsoř]], um für [[Shelomoh|Shəlomoh]] zu arbeiten. Er ist erfüllt mit ḥokhmāh, mit *təvūnāh* und mit **daʿath** (1. Könige 7:14). Es sind die drei Wörter von [[Betsalʾel|BətsalʾÉl]], in derselben Reihenfolge.
+- ==Der Bronzegießer.== [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], der Sohn [[La-mere-de-Ḥiram-l-artisan|einer Witwe]], kommt aus [[Tsor|Tsoř]], um für [[Shelomoh|Shəlomoh]] zu arbeiten. Er ist erfüllt mit ḥokhmāh, mit *təvūnāh* und mit **daʿath** (1. Könige 7:14). Es sind die drei Wörter von [[Betsalʾel|BətsalʾÉl]], in derselben Reihenfolge.
 - ==Die Seeleute.== Im Sturm schwanken und taumeln sie wie Betrunkene, „*und ihre ganze ḥokhmāh ist verschlungen*“ (Psalmen 107:27). Alles, was sie gelernt haben, hilft nicht mehr.
 - ==Eine Frau in einer belagerten Stadt.== Sie redet mit allen „*mit ihrer ḥokhmāh*“, und das Heer zieht ab (2. Samuel 20:22).
 

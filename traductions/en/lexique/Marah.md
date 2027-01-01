@@ -39,7 +39,7 @@ The next verse leads them to [[ʾElim|ʾÉlim]], ==twelve springs and seventy pa
 
 ## A name a woman will give herself
 
-Much later, a widow comes back to [[Beit-Leḥem|Béth Lèḥèm]] and says to the women: “*do not call me [[Naʿomi|Noʿŏmī]] anymore; call me [[Naʿomi|Māřāʾ]], for Shadday has made me very bitter*” (*Ruth* 1:20). This is [[Naʿomi|Noʿŏmī]]. The word is the same, written differently — with an alef. ==What Māřāh was for a people on the third day, she says of herself on her return.==
+Much later, a widow comes back to [[Beit-Leḥem|Béth Lèḥèm]] and says to the women: “*do not call me [[Naʿomi|Noʿŏmī]] anymore; call me [[Naʿomi|Māřāʾ]], for* **Shadday** *has made me very bitter*” (*Ruth* 1:20). This is [[Naʿomi|Noʿŏmī]]. The word is the same, written differently — with an alef. ==What Māřāh was for a people on the third day, she says of herself on her return.==
 
 ## See also
 

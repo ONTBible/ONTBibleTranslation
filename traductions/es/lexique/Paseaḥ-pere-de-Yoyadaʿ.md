@@ -14,7 +14,7 @@
 
 ## ¿Un apodo vuelto nombre?
 
-El mismo verbo, cojear, sirve para contar el accidente de [[Mefivoshet|Məfīvoshèth]], el nieto de [[Shaʾul-fils-de-Qish|Shāʾūl]]: a los cinco años, cae de los brazos de su nodriza (*2 Samuel* 4:4). De Pāséaḥ no se sabe si cojeaba. Se conoce a su hijo, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], que rehace la puerta de la Yəshānāh en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6). Una familia de servidores del Templo se llama también [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
+El mismo verbo, cojear, sirve para contar el accidente de [[Mefivoshet|Məfīvoshèth]], el nieto de [[Shaʾul-fils-de-Qish|Shāʾūl]]: a los cinco años, cae mientras [[La-nourrice-de-Mefivoshet|su nodriza]] huye con él (*2 Samuel* 4:4). De Pāséaḥ no se sabe si cojeaba. Se conoce a su hijo, [[Yoyadaʿ-fils-de-Paseaḥ|Yōyādāʿ]], que rehace la puerta de la Yəshānāh en [[Yerushalayim|Yəřūshālayim]] (*Nehemías* 3:6). Una familia de servidores del Templo se llama también [[Paseaḥ-ancêtre-de-serviteurs-du-temple|Pāséaḥ]] (*Esdras* 2:49).
 
 ## Ver también
 

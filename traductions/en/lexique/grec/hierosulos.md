@@ -11,9 +11,9 @@
 
 ## What the word says
 
-In [[Efesos]], the crowd has dragged two companions of [[Shaʾul-de-Tarsos|Shāʾūl]] into the theater, shouting the name of [[Artemis|Artémis]]. The city secretary calms the people and speaks up for the two men: “*You have brought these men here, who are neither* hierosulous *nor blasphemers of our goddess*” (*Acts of the Apostles* 19:37).
+In [[Efesos]], the crowd has dragged two companions of [[Shaʾul-de-Tarsos|Shāʾūl]] into the theater, shouting the name of [[Artemis|Artemis]]. The town clerk calms the people and speaks up for the two men: “*You have brought these men here, who are neither* hierosulous *nor blasphemers of our goddess*” (*Acts of the Apostles* 19:37).
 
-A (*hierosulos* / ἱερόσυλος) is a temple robber. The word widens to anyone who attacks what is consecrated. The city calls itself the guardian of the temple of [[Artemis|Artémis]], the secretary reminds them (*Acts of the Apostles* 19:35). Yet he dismisses the accusation in front of everyone.
+A (*hierosulos* / ἱερόσυλος) is a temple robber. The word widens to anyone who attacks what is consecrated. The city calls itself the guardian of the temple of [[Artemis|Artemis]], the secretary reminds them (*Acts of the Apostles* 19:35). Yet he dismisses the accusation in front of everyone.
 
 ## How we know this
 

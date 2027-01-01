@@ -15,9 +15,9 @@
 
 ## とくに多くの人が持つ名
 
-ShəmaʿYāh（シェ˘マʿァヤー）という名の人は、二十人以上います。このShəmaʿyāh（シェ˘マʿァヤー）を見分けるには、家族を知る必要があります。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）の息子です（*歴代誌上* 3:22）。
+ShəmaʿYāh（シェ˘マʿァヤー）という名の人は、二十人以上います。このShəmaʿYāh（シェ˘マʿァヤー）を見分けるには、家族を知る必要があります。[[Dawid|Dāwid]]（ダーウィㇳ゙）の家の、[[Shekhanyah-descendant-de-Zerubbavel|ShəkhanYāh]]（シェ˘ッハンヤー）の息子です（*歴代誌上* 3:22）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直すとき、[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəkhanYāh（シェ˘ッハンヤー）の子Shəmaʿyāh（シェ˘マʿァヤー）]]という人も働いています。東の門を守る人です（*ネヘミヤ記* 3:29）。同じ名で、父の名も同じです。一人の人なのかどうか、本文は語っていません。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）が[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の城壁を建て直すとき、[[Shemaʿyah-gardien-de-la-porte-de-l-Orient|ShəkhanYāh（シェ˘ッハンヤー）の子ShəmaʿYāh（シェ˘マʿァヤー）]]という人も働いています。東の門を守る人です（*ネヘミヤ記* 3:29）。同じ名で、父の名も同じです。一人の人なのかどうか、本文は語っていません。
 
 ## あわせて読む
 

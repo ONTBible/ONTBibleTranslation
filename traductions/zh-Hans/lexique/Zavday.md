@@ -26,7 +26,7 @@ Zavday（扎弗达伊）在 [[Galil|Gālīl]]（加¯利¯勒）的海上打鱼�
 
 后来再提到 Zavday（扎弗达伊），都只是为了说明是谁家的人。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）给两兄弟起了个外号，*Boanērges*，“*雷的儿子*”（*马可福音* 3:17）。可是大家还是叫他们 Zavday（扎弗达伊）的儿子。
 
-有一天，“*Zavday（扎弗达伊）儿子们的母亲*”来到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）面前俯伏下拜。她想让两个儿子在他的国里坐在他的右边和左边（*马太福音* 20:20-21）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）死的时候，远远看着的女人里也有她（*马太福音* 27:56）。
+有一天，“*Zavday（扎弗达伊）儿子们的母亲*”来到 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）面前俯伏下拜。她想让两个儿子在他的国里坐在他的右边和左边（*马太福音* 20:20-21）。[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）死的时候，远远看着的女人里也有[[La-mere-des-fils-de-Zavday|她]]（*马太福音* 27:56）。
 
 *马可福音* 的故事讲到同一个地方，写的是一个 [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（萨罗¯梅¯；*马可福音* 15:40）。也许就是她，Zavday（扎弗达伊）的 **ʾishshāh**（以什沙¯°），但没有哪一节这样说。
 
@@ -42,7 +42,7 @@ Zavday（扎弗达伊）在 [[Galil|Gālīl]]（加¯利¯勒）的海上打鱼�
 
 ## 另见
 
-**ʾishshāh**（以什沙¯°）：[[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（萨罗¯梅¯）。
+**ʾishshāh**（以什沙¯°）：[[La-mere-des-fils-de-Zavday|他儿子们的母亲]]，也许就是 [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]]（萨罗¯梅¯）。
 
 儿女：[[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]]（雅亚˘廓弗）和 [[Yoḥanan-fils-de-Zavdai|Yōḥānān]]（约¯海¯纳¯恩）。
 

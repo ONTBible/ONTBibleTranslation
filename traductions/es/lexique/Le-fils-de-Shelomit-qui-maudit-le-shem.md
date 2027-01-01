@@ -2,9 +2,9 @@
 
 ## Una disputa en el campamento
 
-Se conoce el nombre de su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], hija de [[Divri|Divřī]], de la tribu de [[Dan|Dān]]. Se sabe que su padre es un hombre de [[Mitsrayim|Mitsřayim]]. De él, el texto no da el nombre.
+Se conoce el nombre de su madre, [[Shelomit-fille-de-Divri|Shəlomīth]], hija de [[Divri|Divřī]], de la tribu de [[Dan|Dān]]. Se sabe que [[Le-pere-Mitsri-du-fils-de-Shelomit|su padre]] es un hombre de [[Mitsrayim|Mitsřayim]]. De él, el texto no da el nombre.
 
-El pueblo está en el desierto. Él sale en medio de los hijos de [[Yisraʾel|YisřāʾÉl]] y se pelea en el campamento con un hombre de [[Yisraʾel|YisřāʾÉl]] (*Levítico* 24:10). No se sabe sobre qué es la disputa.
+El pueblo está en el desierto. Él sale en medio de los hijos de [[Yisraʾel|YisřāʾÉl]] y se pelea en el campamento con [[Le-Yisreʾeli-qui-se-bat-au-camp|un hombre]] de [[Yisraʾel|YisřāʾÉl]] (*Levítico* 24:10). No se sabe sobre qué es la disputa.
 
 ## El **Shém**
 

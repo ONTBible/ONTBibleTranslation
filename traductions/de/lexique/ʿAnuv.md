@@ -22,7 +22,7 @@ Sein Vater heißt [[Qots|Qōts]], „Dorn“. Er, sein Sohn, hat einen Namen, de
 
 Das Haus: [[Qots|Qōts]], der Vater.
 
-Die Brüder: [[Tsovevah|Tsovévāh]], [[Harum|Hāřūm]] und [[Yaʿbets|Yaʿbéts]].
+Der Bruder oder die Schwester: [[Tsovevah|Tsovévāh]]. Vielleicht auch Brüder: [[Harum|Hāřūm]] und [[Yaʿbets|Yaʿbéts]].
 
 ## Woher wir das wissen
 

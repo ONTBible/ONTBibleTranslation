@@ -25,7 +25,7 @@ The lyre, *kinnōř* (*kinnōř* / כִּנּוֹר), is a stringed instrument. 
 
 Look at who is around him. Before him, [[Yāvāl]], the tent and the flock. After him, [[Tūval-Qayin]], bronze and iron. ==Music is placed between the two==, like something people need in order to live.
 
-And the chapter that gives music to the world ends with a song. It is the song of their father, [[Lamekh-fils-de-Metoushael|Lèmèkh]], and it speaks of a man killed.
+And the chapter that gives music to the world ends with a song. It is the song of their father, [[Lamekh-fils-de-Metoushael|Lèmèkh]], and it speaks of [[L-homme-tue-par-Lamekh|a man killed]].
 
 ## See also
 

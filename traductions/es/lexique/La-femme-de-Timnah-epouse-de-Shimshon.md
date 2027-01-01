@@ -14,9 +14,9 @@ Ella llora sobre [[Shimshon|Shimshōn]]: «*No haces más que odiarme, no me ama
 
 ## Dada a otro
 
-El padre de ella cree que el matrimonio ha terminado. La da a uno de los compañeros de boda (*Jueces* 14:20).
+[[Le-pere-de-la-femme-de-Timnah|El padre de ella]] cree que el matrimonio ha terminado. La da a [[Le-compagnon-de-noces-de-Shimshon|uno de los compañeros de boda]] (*Jueces* 14:20).
 
-En la siega del trigo, [[Shimshon|Shimshōn]] vuelve con un cabrito: «*Quiero entrar donde mi **ʾishshāh**, en la habitación*» (*Jueces* 15:1). El padre le cierra el paso. «*De verdad pensé que la odiabas*» (*Jueces* 15:2). Propone en su lugar a la hermana menor. A ella nadie le pregunta nada.
+En la siega del trigo, [[Shimshon|Shimshōn]] vuelve con un cabrito: «*Quiero entrar donde mi **ʾishshāh**, en la habitación*» (*Jueces* 15:1). El padre le cierra el paso. «*De verdad pensé que la odiabas*» (*Jueces* 15:2). Propone en su lugar a [[La-soeur-cadette-de-la-femme-de-Timnah|la hermana menor]]. A ella nadie le pregunta nada.
 
 ## El fuego
 

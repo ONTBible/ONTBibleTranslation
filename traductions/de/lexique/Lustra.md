@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] und [[Barnabas|Barnabas]] kommen nach Lustra, einer Stadt in [[Lukaonia|Lukaonia]]. Dort sitzt ein Mann, der noch nie gegangen ist. [[Shaʾul-de-Tarsos|Shāʾūl]] sagt ihm, er soll aufstehen. Der Mann springt auf.
 
-Die Menge ruft in der Sprache des Landes: „*Die **ʾĕlohīm** sind Menschen ähnlich geworden und zu uns herabgestiegen!*“ (*Apostelgeschichte* 14:11). Sie hält [[Barnabas|Barnabas]] für [[Zeus]], den ersten der griechischen Götter, und [[Shaʾul-de-Tarsos|Shāʾūl]], den, der spricht, für [[Hermes-dieu-des-Grecs|Hermēs]], ihren Boten. Der, der im Tempel von Zeus dient, bringt Stiere und Kränze. Die beiden Männer zerreißen ihre Kleider: „*Auch wir sind Menschen, wie ihr*“ (14:15).
+Die Menge ruft in der Sprache des Landes: „*Die **ʾĕlohīm** sind Menschen ähnlich geworden und zu uns herabgestiegen!*“ (*Apostelgeschichte* 14:11). Sie hält [[Barnabas|Barnabas]] für [[Zeus]], den ersten der griechischen Götter, und [[Shaʾul-de-Tarsos|Shāʾūl]], den, der spricht, für [[Hermes-dieu-des-Grecs|Hermēs]], ihren Boten. [[Le-kohen-de-Zeus-de-Lustra|Der, der im Tempel von Zeus dient]], bringt Stiere und Kränze. Die beiden Männer zerreißen ihre Kleider: „*Auch wir sind Menschen, wie ihr*“ (14:15).
 
 ## Erst die Kränze, dann die Steine
 

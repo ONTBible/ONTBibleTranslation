@@ -19,11 +19,11 @@
 
 ## 另见
 
-父母：父亲 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔），母亲 [[Ḥelʾah|Ḥèlʾāh]]（鹤勒阿¯°）。
+父母，也许：父亲 [[ʾAshḥur|ʾAshḥūř]]（阿什户¯尔），母亲 [[Ḥelʾah|Ḥèlʾāh]]（鹤勒阿¯°）。
 
-兄弟：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）和 [[ʾEtnan|ʾÈthnan]]（艾思纳恩）。
+兄弟，也许：[[ʾAḥuzzam|ʾĂḥuzzām]]（阿˘户兹扎¯姆）、[[Ḥefer-fils-de-ʾAshḥur|Ḥéfèř]]（黑斐尔）、[[Temeni|Témənī]]（泰默尼¯）、[[ʾAḥashtari|ʾĂḥashtāřī]]（阿˘海什塔¯哩¯）、[[Tseret|Tsèřèth]]（蔡咧思）、[[Yitsḥar|Yitsḥař]]（易茨海尔）和 [[ʾEtnan|ʾÈthnan]]（艾思纳恩）。
 
-儿女：[[ʿAnuv|ʿĀnūv]]（亚¯努¯弗）、[[Tsovevah|Tsovévāh]]（措韦瓦¯°）、[[Harum|Hāřūm]]（哈¯噜¯姆）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
+儿女：[[ʿAnuv|ʿĀnūv]]（亚¯努¯弗）和 [[Tsovevah|Tsovévāh]]（措韦瓦¯°）；也许还有 [[Harum|Hāřūm]]（哈¯噜¯姆）和 [[Yaʿbets|Yaʿbéts]]（雅鄂贝茨）。
 
 ## 我们从哪里知道
 

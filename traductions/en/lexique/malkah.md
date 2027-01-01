@@ -54,6 +54,10 @@ The *gəvīřāh* holds a real rank. King [[ʾAsaʾ|ʾĀsāʾ]] takes it away fr
 
 **mèlèkh**, the masculine of this word. **gəvèřèth**, the one who commands in a house. **malkhūth**, kingship. **shifḥāh**, the one who belongs to a mistress.
 
+## The plural
+
+In the plural: **məlākhōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 35 times: eight for Shəvāʾ, twenty-five in Esther, two in the Song of Songs, none in the *Tōřāh*. The name of ʿĂthalYāhū was followed through 2 Kings and 2 Chronicles.

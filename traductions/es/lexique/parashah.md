@@ -52,6 +52,10 @@ La ONT cuenta sus unidades a la manera del escriba. Una **pāřāshāh** se cier
 
 La referencia de siempre sigue al lado, para que encuentres «Génesis 9» cuando lo busques.
 
+## El plural
+
+En plural: **pāřāshiyyōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Sus blancos están anotados uno por uno: 1 181 abiertos y 1 981 cerrados.

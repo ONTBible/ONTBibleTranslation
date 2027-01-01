@@ -16,9 +16,9 @@
 
 ## TōviYYāh（トーヴィッヤー）のしゅうと
 
-[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の有力者たちと[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の間を、手紙が行き来しています。[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は、城壁ができるのを望まない男です。なぜ彼に手紙を書くのでしょうか。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）がわけを語ります。[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は「[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（アーラʿㇵ）*の子Shəkhanyāh（シェ˘ッハンヤー）の婿*」なのです（*ネヘミヤ記* 6:18）。
+[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の有力者たちと[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の間を、手紙が行き来しています。[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は、城壁ができるのを望まない男です。なぜ彼に手紙を書くのでしょうか。[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）がわけを語ります。[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）は「[[ʾAraḥ-pere-de-Shekhanyah|ʾĀřaḥ]]（アーラʿㇵ）*の子ShəkhanYāh（シェ˘ッハンヤー）の婿*」なのです（*ネヘミヤ記* 6:18）。
 
-つまりShəkhanyāh（シェ˘ッハンヤー）は、自分の娘をこの男に嫁がせたのです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）には、誓いによって[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）と結ばれている人が大勢います。その人々は[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の前で[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の良いところをほめ、それから[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の答えを[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）に伝えます（*ネヘミヤ記* 6:19）。
+つまりShəkhanYāh（シェ˘ッハンヤー）は、自分の娘をこの男に嫁がせたのです。[[Yehudah|Yəhūdāh]]（イェ˘フーダー）には、誓いによって[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）と結ばれている人が大勢います。その人々は[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の前で[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）の良いところをほめ、それから[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の答えを[[Toviyyah-l-ʿAmmoni|TōviYYāh]]（トーヴィッヤー）に伝えます（*ネヘミヤ記* 6:19）。
 
 ## あわせて読む
 

@@ -15,7 +15,7 @@
 
 ## A name stained with blood, then with wheat
 
-[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At [[Yizreʿeʾl|YizřəʿÈʾl]], the army commander [[Yehuʾ|Yéhūʾ]] had killed the whole house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
+[[Hosheaʿ|Hōshéaʿ]] has a first son, and **YHWH** chooses his name. At [[Yizreʿeʾl|YizřəʿÈʾl]], the army commander [[Yehuʾ|Yéhūʾ]] had killed all those who were left there of the house of the **mèlèkh** [[ʾAḥʾav|ʾAḥʾāv]] (*2 Kings* 10:11). That blood will be demanded from his descendants, who are still reigning (*Hosea* 1:4). The child bears the name of the place.
 
 Further on, the same name recovers its meaning of sowing. The earth will answer the wheat, the wine and the oil, “*and they shall answer YizřəʿÈʾl*”. Then **YHWH** promises: “*I will sow her for myself in the land*” (*Hosea* 2:24-25, that is, 2:22-23 in English Bibles).
 

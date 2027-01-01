@@ -23,7 +23,7 @@ Das Kind wird zu einem Volk, das östlich vom Salzmeer wohnt. Mit [[Yisraʾel|Yi
 
 - **YHWH** verbietet, es anzugreifen, denn er hat dieses Land „*den Söhnen von [[Lōt]]*“ gegeben (*Deuteronomium* 2:9);
 - ein König von Mōʾāv beherrscht [[Yisraʾel|YisřāʾÉl]] achtzehn Jahre lang (*Richter* 3:14);
-- [[Dawid|Dāwid]] vertraut auf der Flucht seinen Vater und seine Mutter dem König von Mōʾāv an (*1. Samuel* 22:3).
+- [[Dawid|Dāwid]] vertraut auf der Flucht seinen Vater und [[La-mere-de-Dawid|seine Mutter]] dem [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|König von Mōʾāv]] an (*1. Samuel* 22:3).
 
 Mōʾāv hat auch selbst gesprochen, mit seiner eigenen Stimme. ==Ein großer Stein, beschriftet von seinem König [[Meshaʿ-roi-de-Moʾav|Méshaʿ]]==, erzählt, wie er seine Städte von [[Yisraʾel|YisřāʾÉl]] zurückgenommen hat, im neunten Jahrhundert vor unserer Zeitrechnung. Er steht im Louvre. Seine Sprache ist eine nahe Verwandte des Hebräischen.
 

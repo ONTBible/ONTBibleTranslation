@@ -14,7 +14,7 @@
 
 ## “Only one man”
 
-[[Gidʿon|Gidʿōn]] has seventy sons, born of several wives. ʾĂvīmèlèkh was born of a concubine who lives in [[Shekhem|Shəkhèm]] (*Judges* 8:31). When the father dies, he goes to find his mother's family and has a question put to the whole town: is it better for seventy men to rule you, or only one? “*Remember that I am your bones and your flesh*” (*Judges* 9:2).
+[[Gidʿon|Gidʿōn]] has seventy sons, born of several wives. ʾĂvīmèlèkh was born of [[La-concubine-de-Gidʿon|a concubine]] who lives in [[Shekhem|Shəkhèm]] (*Judges* 8:31). When the father dies, he goes to find his mother's family and has a question put to the whole town: is it better for seventy men to rule you, or only one? “*Remember that I am your bone and your flesh*” (*Judges* 9:2).
 
 ## A single stone
 

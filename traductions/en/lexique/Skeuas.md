@@ -14,7 +14,7 @@
 
 Skeuas is a Yəhūdī, a man of the people of [[Yisraʾel|YisřāʾÉl]]. The text gives him the title of *arkhiereus*, that of the highest **kohănīm**, those who serve in the sanctuary. No other book of the Bible speaks of him.
 
-His seven sons drive out evil **řūaḥ**, breaths that torment people. In [[Efesos]], they try with the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The **řūaḥ** answers: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, I know him, and [[Shaʾul-de-Tarsos|Shāʾūl]], I know who he is. But you, who are you?*” (*Acts of the Apostles* 19:15). The man it holds leaps on them. They come out of the house naked and wounded.
+His seven sons drive out evil **řūaḥ**, breaths that torment people. In [[Efesos]], they try with the name of [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. The **řūaḥ** answers: “[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]*, I know him, and [[Shaʾul-de-Tarsos|Shāʾūl]], I know who he is. But you, who are you?*” (*Acts of the Apostles* 19:15). [[L-homme-qui-bat-les-fils-de-Skeuas|The man it holds]] leaps on them. They come out of the house naked and wounded.
 
 ## How we know this
 

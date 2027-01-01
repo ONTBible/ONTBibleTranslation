@@ -69,6 +69,10 @@ Los primeros traductores griegos también eligieron, y cada vez de otro modo. En
 
 El hebreo mantiene junto lo que el español separa. Por eso la ONT traduce el macho cabrío, que es un animal, y deja **sāʿīř** en hebreo ==allí donde la palabra designa a esos seres, y no al animal==.
 
+## El plural
+
+En plural: **səʿīřīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 59 veces: 2 para el hombre velludo, 53 para el macho cabrío, 4 para esos seres (*Levítico* 17:7, *2 Crónicas* 11:15, *Isaías* 13:21 y 34:14).

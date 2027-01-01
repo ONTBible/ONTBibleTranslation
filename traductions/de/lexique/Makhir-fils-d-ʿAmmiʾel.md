@@ -13,7 +13,7 @@
 
 ## Er beherbergt einen Erben
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh**, ist im Kampf gefallen. Sein Enkel [[Mefivoshet|Məfīvoshèth]] war damals ein Kind von fünf Jahren. Seine Amme hat ihn auf der Flucht fallen lassen, und er kann nicht mehr gehen.
+[[Shaʾul-fils-de-Qish|Shāʾūl]], der erste **mèlèkh**, ist im Kampf gefallen. Sein Enkel [[Mefivoshet|Məfīvoshèth]] war damals ein Kind von fünf Jahren. [[La-nourrice-de-Mefivoshet|Seine Amme]] ist mit ihm geflohen, er ist gefallen, und er ist lahm geblieben.
 
 Als [[Dawid|Dāwid]] fragt, wo er ist, antwortet [[Tsivaʾ|Tsīvāʾ]]: „*Er ist im Haus von Mākhīř, Sohn von [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], in [[Lo-Devar|Lō Dəvāř]]*“ (*2. Samuel* 9:4). Mākhīř gab also in seinem Haus einem Nachkommen des gestürzten **mèlèkh** Zuflucht. [[Dawid|Dāwid]] lässt ihn holen, nicht um ihn zu töten, sondern um ihn an seinen Tisch zu setzen.
 

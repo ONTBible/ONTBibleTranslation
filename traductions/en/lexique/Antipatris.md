@@ -13,7 +13,7 @@
 
 ## A night march
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] is a prisoner at [[Yerushalayim|Yəřūshālayim]]. More than forty men have sworn not to eat or drink anything until they have killed him (*Acts of the Apostles* 23:12-13). His sister's son hears of it and lets the commander know (23:16-22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] is a prisoner at [[Yerushalayim|Yəřūshālayim]]. More than forty men have sworn not to eat or drink anything until they have killed him (*Acts of the Apostles* 23:12-13). The son of [[La-soeur-de-Shaʾul-de-Tarsos|his sister]] hears of it and lets the commander know (23:16-22).
 
 The commander does not wait for morning. He has two hundred soldiers, seventy horsemen and two hundred other armed men made ready, to leave at the third hour of the night (23:23). The soldiers take [[Shaʾul-de-Tarsos|Shāʾūl]] “*by night, to Antipatris*” (23:31).
 

@@ -13,7 +13,7 @@
 
 ## Aloja a un heredero
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, murió en combate. Su nieto [[Mefivoshet|Məfīvoshèth]] era entonces un niño de cinco años. Su nodriza lo dejó caer al huir, y ya no puede caminar.
+[[Shaʾul-fils-de-Qish|Shāʾūl]], el primer **mèlèkh**, murió en combate. Su nieto [[Mefivoshet|Məfīvoshèth]] era entonces un niño de cinco años. [[La-nourrice-de-Mefivoshet|Su nodriza]] huyó con él, él cayó, y quedó cojo.
 
 Cuando [[Dawid|Dāwid]] pregunta dónde está, [[Tsivaʾ|Tsīvāʾ]] responde: «*Está en casa de Mākhīř, hijo de [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], en [[Lo-Devar|Lō Dəvāř]]*» (*2 Samuel* 9:4). Mākhīř daba, pues, refugio en su casa a un descendiente del **mèlèkh** caído. [[Dawid|Dāwid]] lo hace venir, no para matarlo, sino para sentarlo a su mesa.
 

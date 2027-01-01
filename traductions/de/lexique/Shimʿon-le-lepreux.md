@@ -17,7 +17,7 @@
 
 Einige Tage vor seinem Tod isst [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] in [[Beit-Anyah|Béth-ʿAnyāh]], „*im Haus von Shimʿōn dem Aussätzigen*“ (*Markus* 14:3). Shimʿōn war wohl geheilt worden: Ein Aussätziger lebte abseits und empfing niemanden. Die Erzählung erklärt es nicht.
 
-Eine Frau kommt herein, zerbricht ein Fläschchen mit sehr teurem Duftöl und gießt es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] über den Kopf. Einige empören sich über diese Verschwendung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verteidigt sie. Von Shimʿōn hört man kein Wort.
+[[La-femme-au-nard-de-Beit-ʿAnyah|Eine Frau]] kommt herein, zerbricht ein Fläschchen mit sehr teurem Duftöl und gießt es [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] über den Kopf. Einige empören sich über diese Verschwendung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] verteidigt sie. Von Shimʿōn hört man kein Wort.
 
 ## Das andere Mahl
 

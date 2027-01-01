@@ -21,7 +21,7 @@
 
 Der Name lebt nur ==einen Satz lang==.
 
-[[Řāḥél]] hatte ihren ersten Sohn [[Yosef-fils-de-Yaʿaqov|Yōséf]] genannt, *er füge hinzu*: „***YHWH** füge mir noch einen anderen Sohn hinzu*“ (*Genesis* 30:24). Jahre später, auf dem Weg nach Efrat, kommt der andere Sohn, und die Geburt ist schwer. Die Hebamme sagt zu ihr: „*Fürchte dich nicht, denn auch dieser ist ein Sohn für dich*“ — ==der, um den sie gebeten hatte==.
+[[Řāḥél]] hatte ihren ersten Sohn [[Yosef-fils-de-Yaʿaqov|Yōséf]] genannt, *er füge hinzu*: „***YHWH** füge mir noch einen anderen Sohn hinzu*“ (*Genesis* 30:24). Jahre später, auf dem Weg nach Efrat, kommt der andere Sohn, und die Geburt ist schwer. [[L-accoucheuse-de-Raḥel|Die Hebamme]] sagt zu ihr: „*Fürchte dich nicht, denn auch dieser ist ein Sohn für dich*“ — ==der, um den sie gebeten hatte==.
 
 Und der Text fährt fort: „*Als ihre **nèfèsh** hinausging — denn sie starb —, nannte sie seinen **shém** Bèn-ʾŌnī; und sein Vater nannte ihn [[Binyamin-fils-de-Yaʿaqov|Binyāmin]]*“ (*Genesis* 35:18). Das ist ==die letzte Tat von [[Řāḥél]]==: einen Namen geben. Sie gibt dem Sohn einen Namen, der ihre eigene Kraft hält oder ihren eigenen Schmerz, in dem Augenblick, in dem beide sie verlassen.
 

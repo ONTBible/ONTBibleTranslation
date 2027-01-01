@@ -23,13 +23,13 @@ Ein Dorf in den Hügeln des unteren [[Gālīl]], nördlich von [[Natsrat|Nātsə
 
 Man feiert dort eine Hochzeit. Die Mutter von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] ist da, und er auch, mit den Seinen. ==Der Wein geht aus== — eine Verlegenheit für das Haus, das einlädt.
 
-Dort stehen sechs Krüge aus Stein, ==„für die Reinigung der [[Ioudaioi|Yəhūdīm]]“==. Aus Stein, weil Stein ==die Unreinheit nicht annimmt==, anders als Ton: Das Wasser, das er enthält, kann zur Reinigung dienen. Die Ausgrabungen im Land haben viele solcher Steingefäße ans Licht gebracht, gehauen in eben der Zeit der Erzählung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt: „Füllt die Krüge mit Wasser“. Man füllt sie bis zum Rand. „Schöpft jetzt und bringt es dem, der das Mahl leitet.“
+Dort stehen sechs Krüge aus Stein, ==„für die Reinigung der [[Ioudaioi|Yəhūdīm]]“==. Aus Stein, weil Stein ==die Unreinheit nicht annimmt==, anders als Ton: Das Wasser, das er enthält, kann zur Reinigung dienen. Die Ausgrabungen im Land haben viele solcher Steingefäße ans Licht gebracht, gehauen in eben der Zeit der Erzählung. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt: „Füllt die Krüge mit Wasser“. Man füllt sie bis zum Rand. „Schöpft jetzt und bringt es [[Le-maitre-du-repas-de-Kana|dem, der das Mahl leitet]].“
 
-Der kostet, weiß nicht, woher es kommt, und ruft den Bräutigam: ==„Jeder schenkt zuerst den guten Wein aus; du hast den guten bis jetzt aufgehoben.“== *Johannes* schließt: ==„Das war der Anfang der Zeichen“==, und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] machte dort seine **kāvōd** offenbar (*Johannes* 2:1-11).
+Der kostet, weiß nicht, woher es kommt, und ruft [[Le-marie-de-Kana|den Bräutigam]]: ==„Jeder schenkt zuerst den guten Wein aus; du hast den guten bis jetzt aufgehoben.“== *Johannes* schließt: ==„Das war der Anfang der Zeichen“==, und [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] machte dort seine **kāvōd** offenbar (*Johannes* 2:1-11).
 
 ### Das zweite Zeichen, aus der Ferne
 
-Er kommt wieder nach Qānāh. Ein Beamter des Königs kommt aus [[Kefar-Naḥum|Kəfař-Naḥūm]], wo sein Sohn im Sterben liegt, und fleht ihn an, ==hinabzukommen== — Qānāh liegt in den Hügeln, der See ist unten. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht nicht hinab. Er sagt: „Geh, dein Sohn lebt“. Der Mann glaubt ihm und geht wieder hinab; seine Knechte kommen ihm entgegen: Der Sohn ist geheilt, ==genau zu der Stunde, in der das Wort gesprochen wurde== (*Johannes* 4:46-54).
+Er kommt wieder nach Qānāh. Ein Beamter des Königs kommt aus [[Kefar-Naḥum|Kəfař-Naḥūm]], wo [[Le-fils-de-l-officier-du-roi|sein Sohn]] im Sterben liegt, und fleht ihn an, ==hinabzukommen== — Qānāh liegt in den Hügeln, der See ist unten. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] geht nicht hinab. Er sagt: „Geh, dein Sohn lebt“. Der Mann glaubt ihm und geht wieder hinab; seine Knechte kommen ihm entgegen: Der Sohn ist geheilt, ==genau zu der Stunde, in der das Wort gesprochen wurde== (*Johannes* 4:46-54).
 
 ## Siehe auch
 

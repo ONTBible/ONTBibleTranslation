@@ -2,6 +2,8 @@
 
 ## Pronunciación
 
+El manuscrito más antiguo escribe ==гуръ== (*gurŭ*).
+
 *GUŘ* — una sola sílaba.
 
 - *u*: como en «luna».
@@ -9,9 +11,9 @@
 
 ## El río donde se arroja lo que no vuelve a subir
 
-Tres dioses se rompieron al caer de un asno. Los mercaderes pagaron los pedazos al mismo precio que los enteros. Al niño le queda deshacerse de ellos.
+Tres dioses se rompieron al caer de un asno. Los mercaderes solo tomaron los dos enteros, y los pagaron lo bastante caros para cubrir los otros tres. Al niño le queda deshacerse de los pedazos.
 
-Los arroja a las aguas del ==Gūř==, que corre por ese lugar. El relato insiste: «*se hundieron en la profundidad, y no hubo ya nada de ellos*».
+Los arroja a las aguas del ==Gūř==, que corre por ese lugar. El relato insiste: «*se hundieron en la profundidad, y no fueron más*».
 
 ## Por qué esta insistencia
 
@@ -35,6 +37,7 @@ El libro solo nos ha llegado en eslavo antiguo. No se conoce el nombre que el r�
 
 ## Cómo lo sabemos
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tomo 1, 1863, página 34. Es la edición del texto eslavo, a partir de dos manuscritos: la recopilación de Silvestre, del siglo XIV, y una copia de Volokolamsk, del siglo XV. La ONT la transcribió.
 - [G. H. Box, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, capítulos II y III, páginas 37 y 38. La nota da allí la lectura del manuscrito K, la del mar Muerto.
 - [*Mishnah*, *ʿAvodah Zarah* 3:3](https://www.sefaria.org/Mishnah_Avodah_Zarah.3.3), para los objetos que hay que llevar al mar de la Sal.
 

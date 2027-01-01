@@ -11,7 +11,7 @@
 
 ## Der **Shém**
 
-(*ʿUzzāʾ* / עֻזָּא). Der Name kommt von *ʿoz*, „die Kraft“. Der Text schreibt ihn auch [[ʿUzzah|ʿUzzāh]], mit einem anderen Buchstaben am Ende.
+(*ʿUzzāʾ* / עֻזָּא). Der Name kommt von *ʿoz*, „die Kraft“. Der Text schreibt ihn auch *ʿUzzāh*, mit einem anderen Buchstaben am Ende.
 
 ## Die ausgestreckte Hand
 
@@ -27,7 +27,7 @@ Später erkennt [[Dawid|Dāwid]] einen Fehler gleich zu Beginn. Die Lade musste 
 
 ## Der Name eines Ortes
 
-Im ersten Augenblick wird [[Dawid|Dāwid]] zornig, dann bekommt er Angst. Die Lade wird an diesem Tag nicht weiterkommen. Der Ort erhält einen Namen, Pèřèts [[ʿUzzah|ʿUzzāh]], „die Bresche von [[ʿUzzah|ʿUzzāh]]“, weil **YHWH** dort eine Bresche geschlagen hat (*2. Samuel* 6:8).
+Im ersten Augenblick wird [[Dawid|Dāwid]] zornig, dann bekommt er Angst. Die Lade wird an diesem Tag nicht weiterkommen. Der Ort erhält einen Namen, Pèřèts ʿUzzāh, „die Bresche von ʿUzzāh“, weil **YHWH** dort eine Bresche geschlagen hat (*2. Samuel* 6:8).
 
 ## Siehe auch
 

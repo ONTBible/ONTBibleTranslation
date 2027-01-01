@@ -4,13 +4,13 @@
 
 Sie ist aus [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|Ein Mann aus dem Stamm Léwī]] hat sie zur **ʾishshāh** zweiten Ranges genommen, einer Ehefrau mit weniger Rechten. Der Text gibt ihren Namen nicht an.
 
-Sie verlässt ihn und kehrt zu ihrem Vater zurück. Der hebräische Vers sagt, dass sie sich prostituiert hat oder dass sie ihm untreu war. Eine alte griechische Übersetzung sagt, dass sie zornig auf ihn wurde. Beide Lesarten gibt es.
+Sie verlässt ihn und kehrt zu [[Le-pere-de-la-femme-du-Lewi|ihrem Vater]] zurück. Der hebräische Vers sagt, dass sie sich prostituiert hat oder dass sie ihm untreu war. Eine alte griechische Übersetzung sagt, dass sie zornig auf ihn wurde. Beide Lesarten gibt es.
 
 Sie bleibt vier Monate. Als er kommt, um sie zu holen, ist sie es, die ihn in das Haus hineinführt (*Richter* 19:3). Danach essen und trinken die beiden Männer tagelang. Von ihr wird kein Wort wiedergegeben, weder hier noch später.
 
 ## Die Tür in Givʿāh
 
-Auf dem Rückweg übernachten sie in [[Givʿah-de-Binyamin|Givʿāh]], bei [[Le-vieil-homme-de-Givʿah|einem alten Mann]]. Männer aus der Stadt umzingeln das Haus. Sie wollen ihren Mann. Der alte Mann bietet ihnen seine eigene Tochter an und sie. Sie hören nicht auf ihn.
+Auf dem Rückweg übernachten sie in [[Givʿah-de-Binyamin|Givʿāh]], bei [[Le-vieil-homme-de-Givʿah|einem alten Mann]]. Männer aus der Stadt umzingeln das Haus. Sie wollen ihren Mann. Der alte Mann bietet ihnen [[La-fille-du-vieil-homme-de-Givʿah|seine eigene Tochter]] an und sie. Sie hören nicht auf ihn.
 
 Da packt ihr Mann sie und stößt sie hinaus. „*Sie erkannten sie und misshandelten sie die ganze Nacht, bis zum Morgen*“ (*Richter* 19:25). „Erkennen“ bedeutet hier, dass sie sie vergewaltigen. Sie lassen sie gehen, als der Tag anbricht.
 

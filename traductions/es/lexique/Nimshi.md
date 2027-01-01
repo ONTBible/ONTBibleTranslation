@@ -19,7 +19,7 @@ La mayoría de las veces, sin embargo, se salta al padre y se dice «[[Yehuʾ|Y�
 
 ## Reconocido de lejos
 
-Un vigía está en la torre de [[Yizreʿeʾl|YizřəʿÈʾl]]. Ve llegar una tropa y un carro lanzado a toda velocidad. Dos jinetes enviados a su encuentro no vuelven. Grita: «*Conduce como [[Yehuʾ|Yéhūʾ]], hijo de Nimshī, porque conduce como un loco*» (*2 Reyes* 9:20).
+[[Le-guetteur-de-Yizreʿeʾl|Un vigía]] está en la torre de [[Yizreʿeʾl|YizřəʿÈʾl]]. Ve llegar una tropa y un carro lanzado a toda velocidad. Dos jinetes enviados a su encuentro no vuelven. Anuncia: «*La manera de conducir es como la de [[Yehuʾ|Yéhūʾ]], hijo de Nimshī, porque conduce como un loco*» (*2 Reyes* 9:20).
 
 La familia era, pues, lo bastante conocida para que un simple soldado la nombrara. Del propio Nimshī no se cuenta nada.
 

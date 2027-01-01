@@ -12,7 +12,7 @@
 
 (*Shəlomoh* / שְׁלֹמֹה) — construido sobre la raíz ש־ל־ם, la de **shālōm**: lo que está entero, aquello a lo que nada le falta. El propio corpus lee así el nombre. Antes del nacimiento, **YHWH** dice a [[Dāwid]]: su hijo será un **ʾīsh** de reposo, ==porque Shəlomoh será su nombre, y daré **shālōm** y tranquilidad a [[Yisraʾel|YisřāʾÉl]] en sus días== (*1 Crónicas* 22:9).
 
-Se ha propuesto otra lectura, a partir del verbo de la misma raíz, *shillém* — ==restituir, compensar==. El niño nace después de la muerte del primer hijo de [[Bat-Shevaʿ|Bath-Shèvaʿ]], y su nombre diría ==lo que compensa== esa pérdida. El relato del nacimiento no lo dice.
+Se ha propuesto otra lectura, a partir del verbo de la misma raíz, *shillém* — ==restituir, compensar==. El niño nace después de la muerte del [[Le-premier-fils-de-Bat-Shevaʿ|primer hijo]] de [[Bat-Shevaʿ|Bath-Shèvaʿ]], y su nombre diría ==lo que compensa== esa pérdida. El relato del nacimiento no lo dice.
 
 ## Dos nombres, y quién los da
 
@@ -26,7 +26,7 @@ Luego, la frase más corta: ==y **YHWH** lo amó==. **YHWH** envía a [[Natan-le
 
 Es joven, y es rey. En [[Givʿōn]], de noche, **YHWH** le habla en sueños: «*Pide lo que debo darte*» (*1 Reyes* 3:5). No pide ni años, ni riquezas, ni la muerte de sus enemigos. Pide ==un **lév** que escuche== — *lév shoméaʿ* —, para juzgar al pueblo y ==distinguir entre **tōv** y **řaʿ**== (3:9). El verbo es *lə-hāvīn*, el de **bīnāh**: separar entre.
 
-Dos mujeres llegan ante él con un niño vivo y un niño muerto. Cada una dice: el vivo es el mío. Él pide una espada y ordena cortar al niño en dos. Una de ellas grita, porque ==sus entrañas arden por su hijo==: dénselo a ella, pero no lo maten (3:26).
+Dos mujeres llegan ante él con [[L-enfant-vivant-que-deux-femmes-reclament|un niño vivo]] y [[L-enfant-mort-dans-la-nuit|un niño muerto]]. Cada una dice: el vivo es el mío. Él pide una espada y ordena cortar al niño en dos. Una de ellas grita, porque ==sus entrañas arden por su hijo==: dénselo a ella, pero no lo maten (3:26).
 
 Todo [[Yisraʾel|YisřāʾÉl]] se entera, y ve ==que la **ḥokhmāh** de **ʾĔlohīm** está en él para hacer el **mishpāt**== (3:28). Aquí la **ḥokhmāh** no es un saber: es ==lo que lleva un juicio a buen término==.
 

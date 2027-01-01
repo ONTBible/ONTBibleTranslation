@@ -50,6 +50,10 @@ Die ONT teilt ein wie der Schreiber. Eine **pāřāshāh** ist zu Ende, wenn ein
 
 Die gewohnte Stellenangabe steht daneben. So findest du „Genesis 9“, wenn du danach suchst.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **pāřāshiyyōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Seine Lücken sind darin einzeln erfasst: 1.181 offene und 1.981 geschlossene.

@@ -16,7 +16,7 @@
 
 Médād and [[ʾEldad|ʾÈldād]] were on the list, but they did not come. ==The **řūaḥ** settles on them all the same, in the middle of the camp==, and they begin to speak like **nəvīʾīm** (*Numbers* 11:26).
 
-A boy runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] would like them to be stopped. [[Mosheh|Moshèh]] answers that he would love to see the whole people of **YHWH** become **nəvīʾīm** (*Numbers* 11:29).
+[[Le-garcon-qui-court-avertir-Mosheh|A boy]] runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] would like them to be stopped. [[Mosheh|Moshèh]] answers that he would love to see the whole people of **YHWH** become **nəvīʾīm** (*Numbers* 11:29).
 
 ## How we know this
 

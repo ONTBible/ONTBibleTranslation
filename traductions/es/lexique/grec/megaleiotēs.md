@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], platero en [[Efesos]], subleva a la gente de su oficio. Si [[Shaʾul-de-Tarsos|Shāʾūl]] sigue, dice, la gran diosa [[Artemis|Artémis]] corre el riesgo de quedar despojada «*de su* megaleiotētos, *ella a quien toda* [[Asia]] *y el mundo habitado veneran*» (*Hechos de los Apóstoles* 19:27). La (*megaleiotēs* / μεγαλειότης) es la grandeza que impone, la majestad. Se hizo de ella un título, y los griegos llamaron así la majestad del pueblo romano.
+[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], platero en [[Efesos]], subleva a la gente de su oficio. Si [[Shaʾul-de-Tarsos|Shāʾūl]] sigue, dice, la gran diosa [[Artemis|Artemis]] corre el riesgo de quedar despojada «*de su* megaleiotētos, *ella a quien toda* [[Asia]] *y el mundo habitado veneran*» (*Hechos de los Apóstoles* 19:27). La (*megaleiotēs* / μεγαλειότης) es la grandeza que impone, la majestad. Se hizo de ella un título, y los griegos llamaron así la majestad del pueblo romano.
 
 Estos textos solo la usan tres veces, para tres portadores distintos. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] acaba de curar a un niño, «*y todos quedaban impresionados por la* megaleiotēti *de* **ʾĔlohīm**» (*Lucas* 9:43).
 

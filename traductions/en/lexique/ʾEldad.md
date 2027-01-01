@@ -30,7 +30,7 @@ Then the verse ends on two words that the Hebrew leaves open: *wə-loʾ yāsāf�
 
 “*Two men had stayed in the camp; the* **shém** *of the one was ʾÈldād, and the* **shém** *of the second [[Medad|Médād]]*” (*Numbers* 11:26). They were ==on the list== — *ba-kəthuvīm*, among those written down —, but they had not gone out to the tent. ==And the **řūaḥ** rests on them all the same==, there where they are, and they speak as **nəvīʾīm** in the middle of the camp.
 
-A young man runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nūn]], who has served [[Mosheh|Moshèh]] since his youth, takes alarm: “*my lord [[Mosheh|Moshèh]], hold them back!*” (11:28).
+[[Le-garcon-qui-court-avertir-Mosheh|A young man]] runs to tell [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], son of [[Nūn]], who has served [[Mosheh|Moshèh]] since his youth, takes alarm: “*my lord [[Mosheh|Moshèh]], hold them back!*” (11:28).
 
 ## Moshèh's answer
 

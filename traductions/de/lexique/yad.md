@@ -53,6 +53,10 @@ Sie schlägt: „*Die Hand von **YHWH** lag schwer auf den Leuten von [[ʾAshdod
 
 **Nèfèsh**: Für sie wird von einer Hand Rechenschaft gefordert. **mishpāt**: Jemand hört zu und entscheidet. *Nāthān*: das Verb für geben und einsetzen.
 
+## Die Mehrzahl
+
+Das Hebräische nimmt hier den Dual, die Form für das, was paarweise vorkommt: **yādayim**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 1.617-mal.

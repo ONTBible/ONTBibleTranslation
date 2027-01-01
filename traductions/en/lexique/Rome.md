@@ -28,7 +28,7 @@ One day, [[Klaudios]], the master of the empire, “*orders all the Jews to leav
 
 He is arrested in [[Yerushalayim|Yəřūshālayim]]. One night, the Lord stands near him and says to him: “*You must bear witness in Rōmē too*” (*Acts of the Apostles* 23:11). So he makes the journey as a prisoner, through a storm.
 
-A soldier guards him (28:16). He lives there at his own expense, and welcomes all who come, for two years (28:30). The book stops there. It does not tell what happened next.
+[[Le-soldat-qui-garde-Shaʾul-a-Rome|A soldier]] guards him (28:16). He lives there at his own expense, and welcomes all who come, for two years (28:30). The book stops there. It does not tell what happened next.
 
 A friend, [[Onesiforos|Onēsiforos]], searched for him in the great city until he found him (*2 Timothy* 1:17).
 

@@ -33,6 +33,10 @@ Entonces **YHWH** «*respiró el olor que apacigua*» (*Génesis* 8:21). Escucha
 
 «*Toma a tu hijo, tu único, el que amas, [[Yitsḥaq|Yitsḥāq]]… y hazlo subir allí como ==**ʿolāh**==*» (*Génesis* 22:2). En hebreo, el verbo y el nombre son la misma palabra: *wə-haʿăléhū… lə-ʿolāh*. Ese día sube un carnero en lugar del hijo (*Génesis* 22:13).
 
+## El plural
+
+En plural: **ʿolōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 287 veces, contadas una por una.

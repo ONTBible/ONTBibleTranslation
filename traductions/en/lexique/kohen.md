@@ -45,6 +45,10 @@ The English “priest” took another road. It goes back to a Greek word, *presb
 
 The plural is **kohănīm**. The *kohén gādōl*, word for word “great kohén”, is the one who has the chief charge; English Bibles call him the “high priest”.
 
+## The plural
+
+In the plural: **kohănīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 750 times.

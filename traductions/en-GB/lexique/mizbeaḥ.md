@@ -47,6 +47,10 @@ The law of the altar tells us what comes the other way: “*I will come to you, 
 
 **ʿolāh**, the offering that goes up. **kohén**, the one who serves at the altar. **kālīl**, what burns entirely. **bəřīth**, which follows the first altar.
 
+## The plural
+
+In the plural: **mizbəḥōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 401 times.

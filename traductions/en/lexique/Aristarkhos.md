@@ -14,7 +14,7 @@
 
 ## Dragged to the theater
 
-Aristarkhos is from [[Thessalonike|Thessalonikē]], in [[Makedonia]]. He travels with [[Shaʾul-de-Tarsos|Shāʾūl]]. At [[Efesos]], the goldsmiths stir up the city against their group. The crowd seizes Aristarkhos and [[Gaios-de-Makedonia|Gaios]], and drags them to the theater (*Acts of the Apostles* 19:29). The town clerk finally calms everyone and acknowledges that these men have neither robbed nor insulted the goddess (*Acts of the Apostles* 19:37).
+Aristarkhos is from [[Thessalonike|Thessalonikē]], in [[Makedonia]]. He travels with [[Shaʾul-de-Tarsos|Shāʾūl]]. At [[Efesos]], the goldsmiths stir up the city against their group. The crowd seizes Aristarkhos and [[Gaios-de-Makedonia|Gaios]], and drags them to the theater (*Acts of the Apostles* 19:29). [[Le-secretaire-d-Efesos|The town clerk]] finally calms everyone and acknowledges that these men have neither robbed nor insulted the goddess (*Acts of the Apostles* 19:37).
 
 ## On the prisoner's ship
 

@@ -14,9 +14,9 @@
 
 Dōř es un puerto del gran mar, el de occidente, al mediodía de la montaña del [[Karmel|Kařmèl]]. Unas islas pequeñas protegen allí una playa. Para los barcos es un buen sitio donde detenerse.
 
-[[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el rey de [[Ḥatsor|Ḥātsōř]], llama a los reyes del país contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hasta la costa de Dōř (*Josué* 11:2). Pierden. El rey de Dōř está en la lista de los vencidos (*Josué* 12:23).
+[[Yavin-adversaire-de-Yehoshuaʿ|Yāvīn]], el rey de [[Ḥatsor|Ḥātsōř]], llama a los reyes del país contra [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]], hasta la costa de Dōř (*Josué* 11:2). Pierden. El [[Le-roi-de-Dor|rey de Dōř]] está en la lista de los vencidos (*Josué* 12:23).
 
-==Pero la ciudad, en cambio, no es tomada.== Le toca a la tribu de [[Menashsheh|Mənashshèh]], con las aldeas de alrededor, y [[Menashsheh|Mənashshèh]] no logra expulsar a sus habitantes (*Jueces* 1:27).
+[[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] toma las ciudades de esos reyes (*Josué* 11:12). ==Pero Dōř conserva a sus habitantes.== Le toca a la tribu de [[Menashsheh|Mənashshèh]], con las aldeas de alrededor, y [[Menashsheh|Mənashshèh]] no logra expulsar a sus habitantes (*Jueces* 1:27).
 
 ## El yerno del rey
 

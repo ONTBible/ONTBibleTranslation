@@ -26,7 +26,7 @@ Luego el corpus pone en fila sus actos, uno tras otro: el aceite de la viuda, el
 
 A él no se lo llevan: cae enfermo ==de la enfermedad de la que morirá==. El rey [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|YisřāʾÉl]] baja a llorar sobre su rostro, y grita ==las mismas palabras== que ʾĔlīshāʿ había gritado cuando [[ʾEliyyahu|ʾÉliYYāhū]] se fue: *padre mío, padre mío, carro de [[Yisraʾel|YisřāʾÉl]] y sus jinetes*. El discípulo recibe al morir la palabra que había dado (13:14).
 
-Y el relato añade una cosa, sin comentarla: un muerto arrojado a toda prisa en su tumba toca sus huesos, ==y se levanta sobre sus pies== (13:21).
+Y el relato añade una cosa, sin comentarla: [[Le-mort-qui-revit-au-contact-d-ʾElishaʿ|un muerto]] arrojado a toda prisa en su tumba toca sus huesos, ==y se levanta sobre sus pies== (13:21).
 
 En las *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lo cita en [[Natsrat|Nātsəřath]]: había muchos hombres con *tsāřaʿath* en [[Yisraʾel|YisřāʾÉl]] en tiempos del **nāvīʾ** ʾĔlīshāʿ, ==y ninguno fue vuelto **tāhōř**, sino [[Naʿaman|Naʿămān]] el arameo== (*Lucas* 4:27).
 

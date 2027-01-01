@@ -20,7 +20,7 @@
 
 Su casa: [[Qots|Qōts]], su padre.
 
-Sus hermanos: [[ʿAnuv|ʿĀnūv]], [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
+Su hermano: [[ʿAnuv|ʿĀnūv]]. Quizá sus hermanos: [[Harum|Hāřūm]] y [[Yaʿbets|Yaʿbéts]].
 
 ## Cómo lo sabemos
 

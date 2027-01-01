@@ -23,7 +23,7 @@ Mānōaḥ quiere retener al enviado y prepararle un cabrito; el enviado se nieg
 
 Entonces hace la pregunta que su **ʾishshāh** no había hecho: «*¿cuál es tu **shém**, para que te demos **kāvōd** cuando llegue tu palabra?*» La respuesta es breve: «*¿por qué preguntas por mi **shém**? Es* pilʾī» (*pilʾī* / פִּלְאִי) — ==fuera de alcance==. La palabra es de la familia de *pèlèʾ*, lo que supera lo que se puede captar.
 
-¿Es una evasiva? [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había hecho la misma pregunta al que luchaba con él, y recibió la misma respuesta, palabra por palabra: *lā-māh zèh tishʾal li-shmī* (*Génesis* 32:30 (32:29)). Rashi lo explica allí: «*no tenemos* **shém** *fijo; nuestros nombres cambian, según la misión que se nos encarga*». El *Bereshit Rabbah*, un midrash antiguo, entiende del mismo modo nuestro versículo. ==El nombre sigue a la misión==: este enviado no tiene otro que dar. El versículo siguiente retoma la misma raíz: Mānōaḥ ofrece a **YHWH**, *maflīʾ la-ʿăsōth* — ==el que actúa fuera de alcance== —, mientras su **ʾishshāh** y él miran.
+¿Es una evasiva? [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] había hecho la misma pregunta al [[L-homme-qui-lutte-avec-Yaʿaqov|que luchaba con él]], y recibió la misma respuesta, palabra por palabra: *lā-māh zèh tishʾal li-shmī* (*Génesis* 32:30 (32:29)). Rashi lo explica allí: «*no tenemos* **shém** *fijo; nuestros nombres cambian, según la misión que se nos encarga*». El *Bereshit Rabbah*, un midrash antiguo, entiende del mismo modo nuestro versículo. ==El nombre sigue a la misión==: este enviado no tiene otro que dar. El versículo siguiente retoma la misma raíz: Mānōaḥ ofrece a **YHWH**, *maflīʾ la-ʿăsōth* — ==el que actúa fuera de alcance== —, mientras su **ʾishshāh** y él miran.
 
 ### La llama
 

@@ -21,7 +21,7 @@ The son of [[Tsadoq-le-kohen-de-Dawid|Tsādōq]] is called [[ʾAḥimaʿats-fils
 
 The two sons wait at the spring, at [[ʿEn-Rogel|ʿÉn-Řogél]], because they must not be seen entering the city. [[La-servante-de-ʿEn-Rogel|A servant girl]] brings them the message: [[Dawid|Dāwid]] must cross the [[Yarden|Yařdén]] this very night.
 
-A boy has seen them. They run to [[Baḥurim|Baḥūřīm]] and climb down into the well of a courtyard. [[La-femme-de-Baḥurim|The woman of the house]] covers it and spreads grain on top. Those who are looking for them go away again. ==The two climb back up and go to warn the king== (*2 Samuel* 17:17-21). By morning, everyone has crossed.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|A boy]] has seen them. They run to [[Baḥurim|Baḥūřīm]] and climb down into the well of a courtyard. [[La-femme-de-Baḥurim|The woman of the house]] covers it and spreads grain on top. Those who are looking for them go away again. ==The two climb back up and go to warn the king== (*2 Samuel* 17:17-21). By morning, everyone has crossed.
 
 ## The news that empties the table
 

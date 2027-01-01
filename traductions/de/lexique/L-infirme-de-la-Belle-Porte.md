@@ -18,7 +18,7 @@ Das Volk erkennt ihn: Es ist der Mann, der am Schönen Tor bettelte. Man läuft 
 
 ## Vor den Richtern stehend
 
-[[Kefaʾ|Kéfāʾ]] spricht zur Menge über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Die Wachen des Tempels nehmen ihn zusammen mit [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] fest, und sie verbringen die Nacht eingesperrt. Am nächsten Tag fragen die Oberen sie, in wessen Namen sie das getan haben.
+[[Kefaʾ|Kéfāʾ]] spricht zur Menge über [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-commandant-du-Temple|Der Befehlshaber des Tempels]] kommt mit **kohanim|kohănīm**. Man nimmt [[Kefaʾ|Kéfāʾ]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] fest, und sie verbringen die Nacht eingesperrt. Am nächsten Tag fragen die Oberen sie, in wessen Namen sie das getan haben.
 
 Der Mann ist auch da. ==„*Da sie den geheilten Mann bei ihnen stehen sahen, hatten sie nichts zu erwidern*“== (*Apostelgeschichte* 4:14). Er sagt kein Wort, und man verlangt auch keines von ihm. Die Oberen lassen die beiden Jünger schließlich frei. Von ihm spricht das Buch nicht mehr.
 

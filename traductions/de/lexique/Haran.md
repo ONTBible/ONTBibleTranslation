@@ -40,7 +40,7 @@ Woran ist er gestorben? Die Frage hat die Leser beschäftigt.
 
 Das Buch der *Jubiläen* (12:12-14) erzählt von einem Brand: [[ʾAvřām]] verbrennt das Haus der Götzen, Hāřān stürzt sich hinein, um sie zu retten, und das Feuer erfasst ihn. Im ersten Jahrhundert schreibt Flavius Josephus, dass man sein Grab noch zeigte, in Ur.
 
-Im *Ḥăzōn ʾAvřāhām*, einem Buch, das nur auf Altslawisch erhalten ist, begegnet man ihm lebend. Er heißt dort *Oron*. Sein eigener **ʾĕlohīm** ist [[Zucheus]], eine Statue aus Gold. Mehrere Handschriften dieses Buches fügen auch den Brand hinzu; ==die älteste hat ihn nicht==.
+Im *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], einem Buch, das nur auf Altslawisch erhalten ist, taucht sein Name mit seinen Göttern auf. Er wird dort *Ora*, dann *Aron* geschrieben. Sein eigener **ʾĕlohīm** ist [[Zucheus]], eine Statue aus Gold. Mehrere Handschriften dieses Buches fügen auch den Brand hinzu; ==die älteste hat ihn nicht==.
 
 Die *Genesis* selbst schweigt.
 

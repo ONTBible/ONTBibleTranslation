@@ -13,7 +13,7 @@
 
 ## The one who hid
 
-[[Gidʿon|Gidʿōn]], who is also called [[Gidʿon|Yəřubbaʿal]], leaves seventy sons. He has another, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], born of a woman of [[Shekhem|Shəkhèm]]. This one wants to reign alone. He pays men without scruples, goes to [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] and kills his brothers on a single stone. ==Yōthām, the youngest, escapes because he hid== (*Judges* 9:5).
+[[Gidʿon|Gidʿōn]], who is also called [[Gidʿon|Yəřubbaʿal]], leaves seventy sons. He has another, [[ʾAvimelekh-fils-de-Gidʿon|ʾĂvīmèlèkh]], born of [[La-concubine-de-Gidʿon|a woman]] of [[Shekhem|Shəkhèm]]. This one wants to reign alone. He pays men without scruples, goes to [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]] and kills his brothers on a single stone. ==Yōthām, the youngest, escapes because he hid== (*Judges* 9:5).
 
 ## The trees look for a king
 

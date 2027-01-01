@@ -12,9 +12,9 @@ Dort findet sie ihn wieder. Diesmal wendet sie sich nicht mehr an ihn, sie spric
 
 ## Die an der Tür
 
-*Johannes* erzählt die Szene ein wenig anders. Die Dienerin bewacht die Tür. Ein Jünger, den man in dem Haus kennt, hat mit ihr gesprochen, damit sie [[Kefaʾ|Kéfāʾ]] hereinlässt. Während sie ihm öffnet, fragt sie: „*Bist nicht auch du einer von den Jüngern dieses Mannes?*“ Er antwortet: „*Ich bin keiner*“ (*Johannes* 18:17).
+*Johannes* erzählt die Szene ein wenig anders. Die Dienerin bewacht die Tür. [[Le-disciple-connu-du-kohen-gadol|Ein Jünger, den man in dem Haus kennt]], hat mit ihr gesprochen, damit sie [[Kefaʾ|Kéfāʾ]] hereinlässt. Während sie ihm öffnet, fragt sie: „*Bist nicht auch du einer von den Jüngern dieses Mannes?*“ Er antwortet: „*Ich bin keiner*“ (*Johannes* 18:17).
 
-Ist es dieselbe Frau? In *Matthäus* 26:71 sind es zwei, die ihn erkennen, eine nach der anderen. Keine Erzählung gibt einen Namen an.
+Ist es dieselbe Frau? In *Matthäus* 26:71 sind es zwei, die ihn erkennen, eine nach [[L-autre-servante-de-la-cour|der anderen]]. Keine Erzählung gibt einen Namen an.
 
 ## Woher wir das wissen
 

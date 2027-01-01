@@ -52,6 +52,10 @@ This is not about the highest or purest part of you. ==It is everything in you t
 
 **nəshāmāh**, the breath received in the nostrils. **řūaḥ**, the wind and the breath. *tsèlèm*, what sets the **ʾādām** apart. **bāsāř**, flesh.
 
+## The plural
+
+In the plural: **nəfāshōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008: 754 uses, including 144 in *Psalms*.

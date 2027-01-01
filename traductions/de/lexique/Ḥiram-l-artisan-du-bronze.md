@@ -14,7 +14,7 @@
 
 ## Der Sohn einer Witwe
 
-[[Shelomoh|Shəlomoh]] baut das Haus von **YHWH**. Er lässt Ḥīřām aus [[Tsor|Tsoř]] kommen, einer fremden Stadt am Meer. Sein Vater, ein Mann aus [[Tsor|Tsoř]], bearbeitete schon Bronze. Seine Mutter ist eine Witwe aus dem Stamm [[Naftali|Naftālī]] (*1. Könige* 7:14). *2. Chronik* 2:13 (2:14) rechnet sie zum Stamm [[Dan|Dān]]; die beiden Bücher stimmen nicht überein.
+[[Shelomoh|Shəlomoh]] baut das Haus von **YHWH**. Er lässt Ḥīřām aus [[Tsor|Tsoř]] kommen, einer fremden Stadt am Meer. [[Le-pere-de-Ḥiram-l-artisan|Sein Vater]], ein Mann aus [[Tsor|Tsoř]], bearbeitete schon Bronze. [[La-mere-de-Ḥiram-l-artisan|Seine Mutter]] ist eine Witwe aus dem Stamm [[Naftali|Naftālī]] (*1. Könige* 7:14). *2. Chronik* 2:13 (2:14) rechnet sie zum Stamm [[Dan|Dān]]; die beiden Bücher stimmen nicht überein.
 
 Er ist „*erfüllt mit Weisheit, Einsicht und Kenntnis*“, und all dieses Wissen steckt in seinen Händen: Er kann jede Arbeit aus Bronze machen.
 

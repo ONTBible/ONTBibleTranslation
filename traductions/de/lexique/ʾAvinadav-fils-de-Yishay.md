@@ -17,7 +17,7 @@
 
 ## Soldat von Shāʾūl
 
-Die drei ältesten Söhne von [[Yishai|Yishay]] ziehen mit [[Shaʾul-fils-de-Qish|Shāʾūl]] in den Krieg. ʾĂvīnādāv ist einer von ihnen (*1. Samuel* 17:13). Er lagert also in dem Tal, in das der Riese der [[Pelishtim|Pəlishtīm]] jeden Tag kommt, um das Heer herauszufordern. Der junge [[Dawid|Dāwid]] kommt dorthin, um seinen Brüdern und ihrem Anführer geröstetes Korn, Brote und Käse zu bringen.
+Die drei ältesten Söhne von [[Yishai|Yishay]] ziehen mit [[Shaʾul-fils-de-Qish|Shāʾūl]] in den Krieg. ʾĂvīnādāv ist einer von ihnen (*1. Samuel* 17:13). Er lagert also in dem Tal, in das der Riese der [[Pelishtim|Pəlishtīm]] jeden Tag kommt, um das Heer herauszufordern. Der junge [[Dawid|Dāwid]] kommt dorthin, um seinen Brüdern und [[Le-chef-de-mille-des-freres-de-Dawid|ihrem Anführer]] geröstetes Korn, Brote und Käse zu bringen.
 
 ʾĂvīnādāv sagt in dieser Szene nichts. Die Liste der Familie setzt ihn an denselben Platz, „*der Zweite*“ (*1. Chronik* 2:13).
 

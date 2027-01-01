@@ -25,7 +25,7 @@ Bařzillay ist achtzig Jahre alt. Er schmeckt nicht mehr, was er isst, und hört
 
 Noch im Sterben bittet [[Dawid|Dāwid]] seinen Sohn, an den Söhnen von Bařzillay mit **ḥèsèd** zu handeln, mit Treue: Sie sollen an seinem Tisch essen (*1. Könige* 2:7).
 
-Jahrhunderte später trägt eine Familie von **kohănīm** seinen Namen. [[Barzillay-le-kohen|Ihr Vorfahr]] hatte eine seiner Töchter geheiratet und den Namen dieses Hauses angenommen (*Esra* 2:61).
+Jahrhunderte später trägt eine Familie von **kohănīm** seinen Namen. [[Barzillay-le-kohen|Ihr Vorfahr]] hatte [[La-fille-de-Barzillay-epouse-d-un-kohen|eine seiner Töchter]] geheiratet und den Namen dieses Hauses angenommen (*Esra* 2:61).
 
 ## Derselbe Name
 

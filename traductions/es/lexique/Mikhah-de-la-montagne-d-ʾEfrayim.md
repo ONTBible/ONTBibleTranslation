@@ -15,17 +15,17 @@
 
 Mīkhāh le robó mil cien piezas de plata a su madre. Ella maldijo al ladrón delante de él. Él confiesa: «*La plata está en mi casa, fui yo quien la tomó*» (*Jueces* 17:2). Enseguida, ella lo bendice.
 
-Él lo devuelve todo. Su madre había prometido esa plata a **YHWH**, para hacer con ella una imagen. Le da doscientas piezas al fundidor. ==El hombre cuyo nombre pregunta «¿quién es como **YHWH**?» tiene ahora una estatua en su casa.==
+Él lo devuelve todo. Su madre había prometido esa plata a **YHWH**, para hacer con ella una imagen. Le da doscientas piezas al [[L-orfevre-de-la-mere-de-Mikhah|fundidor]]. ==El hombre cuyo nombre pregunta «¿quién es como **YHWH**?» tiene ahora una estatua en su casa.==
 
 ## Un santuario en casa
 
-Mīkhāh tiene una casa de **ʾĕlohīm**, un lugar de culto propio. Fabrica un *ʾéfōd*, un objeto que sirve para consultar a Dios, y unos *tərāfīm*, figuras que se guardan en casa. Toma a uno de sus hijos como **kohén** (*Jueces* 17:5). El relato comenta: «*En aquellos días no había **mèlèkh** en [[Yisraʾel|YisřāʾÉl]]; cada uno hacía lo que era recto a sus ojos*» (*Jueces* 17:6).
+Mīkhāh tiene una casa de **ʾĕlohīm**, un lugar de culto propio. Fabrica un *ʾéfōd*, un objeto que sirve para consultar a Dios, y unos *təřāfīm*, figuras que se guardan en casa. Toma a [[Le-fils-de-Mikhah-fait-kohen|uno de sus hijos]] como **kohén** (*Jueces* 17:5). El relato comenta: «*En aquellos días no había **mèlèkh** en [[Yisraʾel|YisřāʾÉl]]; cada uno hacía lo que era recto a sus ojos*» (*Jueces* 17:6).
 
 Un joven de [[Lewi|Léwī]], de [[Beit-Leḥem|Béth Lèḥèm]], pasa por allí. Busca dónde instalarse. Mīkhāh le ofrece diez piezas de plata al año, ropa y comida. Está encantado: «*Ahora sé que **YHWH** me hará bien, ya que tengo al hombre de [[Lewi|Léwī]] por **kohén***» (*Jueces* 17:13).
 
 ## Seiscientos hombres armados
 
-La tribu de [[Dan|Dān]] busca tierras. Cinco de sus hombres duermen en casa de Mīkhāh y se fijan en lo que posee. Cuando vuelven a pasar, los acompañan seiscientos hombres armados. Se llevan la estatua, el *ʾéfōd*, los *tərāfīm*.
+La tribu de [[Dan|Dān]] busca tierras. Cinco de sus hombres duermen en casa de Mīkhāh y se fijan en lo que posee. Cuando vuelven a pasar, los acompañan seiscientos hombres armados. Se llevan la estatua, el *ʾéfōd*, los *təřāfīm*.
 
 El joven protesta. Le dicen que se calle: ¿qué vale más, ser **kohén** para un solo hombre, o para toda una tribu? Su **lév** se alegra, y parte con ellos (*Jueces* 18:20).
 

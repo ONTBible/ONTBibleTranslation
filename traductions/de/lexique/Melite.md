@@ -20,7 +20,7 @@ Es regnet, es ist kalt. Die Leute der Insel zünden ein großes Feuer an und neh
 
 „*Dieser Mann ist sicher ein Mörder*“, sagen die Leute der Insel zueinander (*Apostelgeschichte* 28:4). Er schüttelt das Tier ins Feuer. Man wartet darauf, dass er anschwillt oder umfällt. Nichts geschieht. ==Da ändern sie ihre Meinung und sagen, er sei ein Gott== (*Apostelgeschichte* 28:6).
 
-[[Poplios|Poplios]], der Erste der Insel, beherbergt die Schiffbrüchigen drei Tage lang. Sein Vater hat Fieber; [[Shaʾul-de-Tarsos|Shāʾūl]] betet, legt ihm die Hände auf, und er wird gesund. Andere Kranke kommen. Nach drei Monaten fahren die Reisenden mit einem anderen Schiff weiter, das dort überwintert hatte (*Apostelgeschichte* 28:7-11).
+[[Poplios|Poplios]], der Erste der Insel, beherbergt die Schiffbrüchigen drei Tage lang. [[Le-pere-de-Poplios|Sein Vater]] hat Fieber; [[Shaʾul-de-Tarsos|Shāʾūl]] betet, legt ihm die Hände auf, und er wird gesund. Andere Kranke kommen. Nach drei Monaten fahren die Reisenden mit einem anderen Schiff weiter, das dort überwintert hatte (*Apostelgeschichte* 28:7-11).
 
 ## Wo es liegt
 

@@ -14,7 +14,7 @@
 
 ## A man with the name of a city
 
-When [[Yisraʾel|YisřāʾÉl]] was arriving from the desert, the king of the city of ʿĂřād attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
+When [[Yisraʾel|YisřāʾÉl]] was arriving from the desert, [[Le-roi-de-ʿArad|the king of the city of ʿĂřād]] attacked it and took prisoners (*Numbers* 21:1). Centuries later, a son of [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] has this name. He is the fifth of nine brothers, in the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:15). Nothing says that his family had a connection with that city. He is the only man in the Bible with this name.
 
 ## See also
 

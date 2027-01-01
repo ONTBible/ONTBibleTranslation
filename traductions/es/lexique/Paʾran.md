@@ -18,7 +18,7 @@
 
 Aparece primero en un nombre de lugar, [[ʾÉl Pāʾřān]], donde se detiene el ejército de los reyes (*Génesis* 14:6). Luego hay gente que viene a vivir allí.
 
-A [[Hāgāř]] la echan con su hijo. Falta el agua, el niño va a morir, y una fuente se muestra. Entonces [[YishmāʿÉʾl]] crece allí, tirador de arco. «*Habitó en el desierto de Pāʾřān, y su madre tomó para él una **ʾishshāh** del país de [[Mitsřayim]]*» (*Génesis* 21:21).
+A [[Hāgāř]] la echan con su hijo. Falta el agua, el niño va a morir, y una fuente se muestra. Entonces [[YishmāʿÉʾl]] crece allí, tirador de arco. «*Habitó en el desierto de Pāʾřān, y su madre tomó para él* [[La-femme-de-Yishmaʿeʾl|una]] **ʾishshāh** *del país de [[Mitsřayim]]*» (*Génesis* 21:21).
 
 Otros pasan por allí después de él:
 

@@ -12,7 +12,7 @@
 
 ## Von seinen Brüdern verjagt
 
-Yiftāḥ ist aus [[Gilʿad|Gilʿād]], im Osten des Flusses [[Yarden|Yařdén]]. Er ist ein **gibbōř**, ein mächtiger Kämpfer, und der Sohn einer Prostituierten. Sein Vater heißt ebenfalls [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], wie das Land. Dessen andere Söhne werfen Yiftāḥ hinaus, damit er nichts erbt (*Richter* 11:2).
+Yiftāḥ ist aus [[Gilʿad|Gilʿād]], im Osten des Flusses [[Yarden|Yařdén]]. Er ist ein **gibbōř**, ein mächtiger Kämpfer, und der Sohn [[La-mere-de-Yiftaḥ|einer Prostituierten]]. Sein Vater heißt ebenfalls [[Gilʿad-pere-de-Yiftaḥ|Gilʿād]], wie das Land. Dessen andere Söhne werfen Yiftāḥ hinaus, damit er nichts erbt (*Richter* 11:2).
 
 Er flieht in das Land Tōv. Männer ohne Bindungen sammeln sich um ihn und ziehen mit ihm auf Streifzüge.
 
@@ -24,7 +24,7 @@ Er verhandelt. Wenn er siegt, wird er ihr Oberhaupt sein. Die Ältesten schwöre
 
 ## Boten vor dem Schwert
 
-Zuerst schickt Yiftāḥ Boten zum **mèlèkh** der Söhne von [[ʿAmmon|ʿAmmōn]]: „*Was ist zwischen dir und mir, dass du zu mir kommst, um in meinem Land zu kämpfen?*“ (*Richter* 11:12). Der andere fordert Land. [[Yisraʾel|YisřāʾÉl]] habe es genommen, als es aus [[Mitsrayim|Mitsřayim]] heraufzog.
+Zuerst schickt Yiftāḥ Boten zum **mèlèkh** der Söhne von [[ʿAmmon|ʿAmmōn]]: „*Was ist zwischen dir und mir, dass du zu mir kommst, um in meinem Land zu kämpfen?*“ (*Richter* 11:12). [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|Der andere]] fordert Land. [[Yisraʾel|YisřāʾÉl]] habe es genommen, als es aus [[Mitsrayim|Mitsřayim]] heraufzog.
 
 Yiftāḥ erzählt ihm die Geschichte des Landes, Punkt für Punkt. [[Yisraʾel|YisřāʾÉl]] wohnt dort seit dreihundert Jahren, fügt er hinzu; warum habt ihr in dieser ganzen Zeit nichts zurückgeholt? Er schließt: **YHWH**, der Richter, soll heute zwischen uns richten (*Richter* 11:27). Der **mèlèkh** hört nicht darauf.
 

@@ -37,7 +37,7 @@ Ella lo cubre. Él pide un poco de agua, ella le da leche. Él le dice que se qu
 
 ## Una madre en la ventana
 
-El canto termina lejos de allí, en otra casa. La madre de Sīsəřāʾ mira por la ventana, detrás de la celosía: «*¿Por qué tarda en venir su carro?*» (*Jueces* 5:28).
+El canto termina lejos de allí, en otra casa. [[La-mere-de-Siseraʾ|La madre de Sīsəřāʾ]] mira por la ventana, detrás de la celosía: «*¿Por qué tarda en venir su carro?*» (*Jueces* 5:28).
 
 Las damas que la rodean la tranquilizan, y ella se lo repite. Están repartiendo el botín, una muchacha o dos por hombre, y hermosas telas de colores para Sīsəřāʾ. Quien escucha el canto ya sabe que está muerto.
 

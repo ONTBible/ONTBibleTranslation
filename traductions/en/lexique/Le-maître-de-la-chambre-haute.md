@@ -4,7 +4,7 @@
 
 It is the day when people prepare Pèsaḥ, the meal that recalls the going out from [[Mitsrayim|Mitsřayim]]. The disciples ask where they will eat. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sends two of them to [[Yerushalayim|Yəřūshālayim]]. *Luke* names them: [[Kefaʾ|Kéfāʾ]] and [[Yoḥanan-fils-de-Zavdai|Yōḥānān]] (*Luke* 22:8).
 
-He does not give them the name of their host. He gives them a sign: they will meet a man carrying a jar of water, and they are to follow him. Usually, it is the women who go to fetch water (*Genesis* 24:11). A man with a jar stands out.
+He does not give them the name of their host. He gives them a sign: they will meet [[L-homme-a-la-cruche|a man carrying a jar of water]], and they are to follow him. In *Genesis* 24:11, it is the women who go out to draw water. A man with a jar must have stood out.
 
 In *Matthew* 26:18, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] says: “*Go into the city, to so-and-so*”. The story has replaced the name. ==We will not know who it was.==
 

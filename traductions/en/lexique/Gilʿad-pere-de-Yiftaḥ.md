@@ -14,7 +14,7 @@
 
 ## Two women, sons who are enemies
 
-Gilʿād had [[Yiftaḥ|Yiftāḥ]] by a prostitute. His **ʾishshāh** gives him other sons. When they are grown, they drive out their half brother: “*You will have no share in our father's house, for you are the son of another woman*” (*Judges* 11:2). The text does not say what Gilʿād thinks of it, nor whether he is still alive.
+Gilʿād had [[Yiftaḥ|Yiftāḥ]] by [[La-mere-de-Yiftaḥ|a prostitute]]. His **ʾishshāh** gives him other sons. When they are grown, they drive out their half brother: “*You will have no share in our father's house, for you are the son of another woman*” (*Judges* 11:2). The text does not say what Gilʿād thinks of it, nor whether he is still alive.
 
 He bears the name of the country where he lives. So some wonder whether “Gilʿād” is a man here, or a way of saying that [[Yiftaḥ|Yiftāḥ]]'s father was someone from Gilʿād. But the verse gives him a house and an **ʾishshāh**.
 

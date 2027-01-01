@@ -31,7 +31,7 @@ Nāthān does not begin with the accusation. He tells ==a story about animals==:
 
 [[Dāwid]] flares up: this man deserves death. Nāthān says two words: *ʾattāh hā-ʾīsh* — ==“you are the **ʾīsh**”== (*2 Samuel* 12:7). The king pronounced the **mishpāt** on himself before he knew that it was him.
 
-[[Dāwid]] answers: ==“*I have* **ḥātāʾ** *against* **YHWH**”==. Nāthān answers that **YHWH** has made his **ḥattāʾth** pass away, that he will not die — but that the child will die (*2 Samuel* 12:13-14).
+[[Dāwid]] answers: ==“*I have* **ḥātāʾ** *against* **YHWH**”==. Nāthān answers that **YHWH** has made his **ḥattāʾth** pass away, that he will not die — but that [[Le-premier-fils-de-Bat-Shevaʿ|the child]] will die (*2 Samuel* 12:13-14).
 
 ### The one who names, and the one who makes a king
 

@@ -40,7 +40,7 @@ What did he die of? The question has troubled readers.
 
 The book of *Jubilees* (12:12-14) tells of a fire: [[ʾAvřām]] burns down the house of the idols, Hāřān throws himself in to save them, and the fire takes him. In the first century, Flavius Josephus writes that his tomb was still being shown, in Ur.
 
-In the *Ḥăzōn ʾAvřāhām*, a book kept only in Old Slavonic, we meet him alive. There he is called *Oron*. His own **ʾĕlohīm** is [[Zucheus]], a statue of gold. Several manuscripts of this book also add the fire; ==the oldest does not have it==.
+In the *Ḥăzōn* [[ʾAvraham|ʾAvřāhām]], a book kept only in Old Slavonic, his name comes up along with his gods. It is written there *Ora*, then *Aron*. His own **ʾĕlohīm** is [[Zucheus]], a statue of gold. Several manuscripts of this book also add the fire; ==the oldest does not have it==.
 
 *Genesis* says nothing.
 

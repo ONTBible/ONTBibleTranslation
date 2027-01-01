@@ -21,7 +21,7 @@ La voz es un caso aparte, de tanto que vuelve: una *fōnē megalē* es una voz f
 
 ### ¿Quién es el más grande?
 
-La palabra dice por último el rango. En [[Efesos]], la multitud grita durante unas dos horas: «¡Megalē *es la* [[Artemis|Artémis]] *de los efesios!*» (*Hechos de los Apóstoles* 19:34). Era un título corriente para los dioses.
+La palabra dice por último el rango. En [[Efesos]], la multitud grita durante unas dos horas: «¡Megalē *es la* [[Artemis|Artemis]] *de los efesios!*» (*Hechos de los Apóstoles* 19:34). Era un título corriente para los dioses.
 
 Los discípulos, por su parte, se comparan. «¿*Quién es, pues,* meizōn *en el reinado de los* **shāmayim**?» (*Mateo* 18:1). *Meizōn*, «mayor», es la forma de comparación de *megas*. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] responde en otro lugar: «*el que es el más pequeño entre todos ustedes, ese es* megas» (*Lucas* 9:48).
 

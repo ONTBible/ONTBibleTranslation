@@ -21,7 +21,7 @@ Zèvaḥ ist **mèlèkh** von [[Midyan|Midyān]], zusammen mit [[Tsalmunnaʿ|Tsa
 
 [[Gidʿon|Gidʿōn]] hat eine Frage an sie: „*Wo sind die Männer, die ihr in [[Tavor|Tāvōř]] getötet habt?*“ Zèvaḥ und [[Tsalmunnaʿ|Tsalmunnāʿ]] antworten geradeheraus: „*Wie du, so waren sie: Jeder sah aus wie die Söhne des **mèlèkh***“ (*Richter* 8:18).
 
-==„*Es waren meine Brüder, die Söhne meiner Mutter*“, sagt [[Gidʿon|Gidʿōn]].== Hätten sie sie am Leben gelassen, würde er sie nicht töten (*Richter* 8:19).
+==„*Es waren meine Brüder, die Söhne [[La-mere-de-Gidʿon|meiner Mutter]]*“, sagt [[Gidʿon|Gidʿōn]].== Hätten sie sie am Leben gelassen, würde er sie nicht töten (*Richter* 8:19).
 
 ## Durch die Hand eines Mannes sterben
 

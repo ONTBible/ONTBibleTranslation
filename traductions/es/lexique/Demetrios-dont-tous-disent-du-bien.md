@@ -13,7 +13,7 @@
 
 ## Tres testimonios
 
-Un anciano escribe a [[Gaios-à-qui-ecrit-l-ancien|Gaios]] y le aconseja seguir el ejemplo de lo que es **tōv**. Nombra enseguida a Dēmētrios: «*Todos dan testimonio de él, y la verdad misma; y nosotros también*» (*3 Juan* 1:12).
+[[L-ancien-qui-ecrit-a-Gaios|Un anciano]] escribe a [[Gaios-à-qui-ecrit-l-ancien|Gaios]] y le aconseja seguir el ejemplo de lo que es **tōv**. Nombra enseguida a Dēmētrios: «*Todos dan testimonio de él, y la verdad misma; y nosotros también*» (*3 Juan* 1:12).
 
 Es quizá el portador de la carta. Estas palabras servirían entonces para recomendarlo, para que le abran la puerta. No está escrito. Otro [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], fabricante de objetos de plata en [[Efesos]], levanta la ciudad contra [[Shaʾul-de-Tarsos|Shāʾūl]] (*Hechos de los Apóstoles* 19:24). Nada dice que se trate del mismo hombre.
 

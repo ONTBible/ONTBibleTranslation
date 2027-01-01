@@ -20,7 +20,7 @@
 
 ## 一つの印、そして城壁の上の行進
 
-この名は、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に二度また現れます。**kohén**（コヘーン）のʿĂzařyāh（ʿア˘ザㇽヤー）が、民の書いた誓約に印を押します。名は[[Serayah-revenu-avec-Zerubbavel|SəřāYāh]]（セ˘ラーヤー）と[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（イィㇽメ˘ヤー）の間にあります（*ネヘミヤ記* 10:3 (10:2)）。
+この名は、[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に二度また現れます。**kohén**（コヘーン）のʿĂzařYāh（ʿア˘ザㇽヤー）が、民の書いた誓約に印を押します。名は[[Serayah-revenu-avec-Zerubbavel|SəřāYāh]]（セ˘ラーヤー）と[[Yirmeyah-kohen-chef-de-famille|YiřməYāh]]（イィㇽメ˘ヤー）の間にあります（*ネヘミヤ記* 10:3 (10:2)）。
 
 完成した城壁の祝いでも、ʿĂzařYāh（ʿア˘ザㇽヤー）という人が歩いています。二つの大きな歌の隊が、城壁の上を歩いて、町のまわりを半分ずつ巡ります。彼は[[ʿEzraʾ-revenu-avec-Zerubbavel|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）や[[Meshullam-kohen-qui-scelle-l-engagement|Məshullām]]（メ˘シュッラ゚ーㇺ）とともに、一つ目の隊にいます（*ネヘミヤ記* 12:33）。
 

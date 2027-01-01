@@ -21,7 +21,7 @@ NəthanʾÉl ist einer der fünf **sāřīm**, der Verantwortlichen, die der **m
 
 Zehn weitere Personen tragen ihn.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl von Qānāh in Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl aus der zweiten Familie von YədaʿYāh]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, Sohn von Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, Sohn von Yishay]]

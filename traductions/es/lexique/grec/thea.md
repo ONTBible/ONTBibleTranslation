@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-En [[Efesos]], un orfebre se inquieta. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de plata, y [[Shaʾul-de-Tarsos|Shāʾūl]] dice que los **ʾĕlohīm** hechos a mano no lo son. El orfebre avisa a sus compañeros: el oficio está en peligro, y con él «*el templo de la gran* theas [[Artemis|Artémis]]» (*Hechos de los Apóstoles* 19:27).
+En [[Efesos]], un orfebre se inquieta. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de plata, y [[Shaʾul-de-Tarsos|Shāʾūl]] dice que los **ʾĕlohīm** hechos a mano no lo son. El orfebre avisa a sus compañeros: el oficio está en peligro, y con él «*el templo de la gran* theas [[Artemis|Artemis]]» (*Hechos de los Apóstoles* 19:27).
 
 (*thea* / θεά) es la diosa, el femenino de *theos*. Es el único uso aquí.
 

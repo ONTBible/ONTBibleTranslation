@@ -2,9 +2,9 @@
 
 ## A night, in a house without witnesses
 
-She is a prostitute, like [[La-mere-de-l-enfant-vivant|the woman]] with whom she shares the house. They gave birth three days apart, the two of them alone. The text does not give her name.
+She is a prostitute, like [[La-mere-de-l-enfant-vivant|the woman]] with whom she shares the house. They gave birth, one on the third day after the other, the two of them alone. The text does not give her name.
 
-Her son dies one night. According to the accusation, “*she had lain down on him*” (*1 Kings* 3:19). An accident, in her sleep. She is said to have got up in the middle of the night, taken the other woman's child and left her own, dead, in its place.
+[[L-enfant-mort-dans-la-nuit|Her son]] dies one night. According to the accusation, “*she had lain down on him*” (*1 Kings* 3:19). An accident, in her sleep. She is said to have got up in the middle of the night, taken [[L-enfant-vivant-que-deux-femmes-reclament|the other woman's child]] and left her own, dead, in its place.
 
 Before the king, the two women repeat the same sentence, each turning it around: “*My son is the living one, and your son is the dead one*” (*1 Kings* 3:22).
 

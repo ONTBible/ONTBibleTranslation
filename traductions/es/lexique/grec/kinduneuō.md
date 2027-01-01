@@ -16,7 +16,7 @@ En griego tiene dos caras. Uno puede exponerse por su cuenta, probar suerte, sal
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escribe: «*¿Por qué también nosotros* kinduneuomen *a toda hora?*» (*1 Corintios* 15:30). Ahí se oye más bien el riesgo aceptado: si los muertos no se levantan, ¿para qué exponerse?
 
-En [[Efesos]], la palabra se usa dos veces en público. El orfebre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] teme por su oficio y por el templo de [[Artemis|Artémis]] (*Hechos de los Apóstoles* 19:27). Luego el secretario de la ciudad calma a la multitud: «kinduneuomen *de que nos acusen de sublevación*» (*Hechos de los Apóstoles* 19:40).
+En [[Efesos]], la palabra se usa dos veces en público. El orfebre [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] teme por su oficio y por el templo de [[Artemis|Artemis]] (*Hechos de los Apóstoles* 19:27). Luego el secretario de la ciudad calma a la multitud: «kinduneuomen *de que nos acusen de sublevación*» (*Hechos de los Apóstoles* 19:40).
 
 ## Cómo lo sabemos
 

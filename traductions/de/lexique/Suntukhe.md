@@ -14,7 +14,7 @@
 
 ## Sie hat mit Shāʾūl gekämpft
 
-Suntukhē versteht sich nicht mehr mit [[Euodia]] (*Philipper* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet jemanden, den er „*wahrer Gefährte*“ nennt, ohne seinen Namen zu sagen, den beiden zu helfen.
+Suntukhē versteht sich nicht mehr mit [[Euodia]] (*Philipper* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] bittet [[Le-compagnon-de-joug-de-Filippoi|jemanden]], den er „*wahrer Gefährte*“ nennt, ohne seinen Namen zu sagen, den beiden zu helfen.
 
 Er sagt auch, warum sie wichtig sind: „*Sie haben mit mir für die Botschaft gekämpft*“ (*Philipper* 4:3). Das griechische Verb ist das der Athleten, die Seite an Seite kämpfen. Er fügt hinzu, dass die Namen derer, die mit ihm arbeiten, „*im Buch des Lebens stehen*“.
 

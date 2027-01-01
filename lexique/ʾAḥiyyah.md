@@ -56,7 +56,7 @@ Huit autres personnes le portent.
 
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît vingt-quatre fois, pour une dizaine d'hommes.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée אֲחִיָּה : « frère de **YHWH** », et la liste des porteurs.
-- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/1KI11.htm), *1 Rois* 11:29 : c'est ʾĂḥiYYāh qui est couvert du manteau neuf. Josèphe raconte la scène de la même façon ([Flavius Josèphe, *Antiquités judaïques*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre VIII, 7, 7).
+- [La Septante, texte grec de l'édition Brenton](https://ebible.org/grcbrent/1KI11.htm), *1 Rois* 11:29 : c'est ʾĂḥiYYāh qui est couvert du manteau neuf. Josèphe raconte la scène de la même façon ([Flavius Josèphe, *Antiquités juives*](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston, livre VIII, 7, 7).
 
 ## Formes
 

@@ -20,7 +20,7 @@ Er hat noch nicht zu Ende gesprochen, da kommt [[Rivqah|Řivqāh]], den Krug auf
 
 Er holt einen goldenen Ring und zwei Armreife hervor. Er erfährt, dass sie aus der Familie von [[ʾAvraham|ʾAvřāhām]] ist. Da verneigt er sich und segnet **YHWH** (*Genesis* 24:26-27).
 
-Bei ihr zu Hause stellt man ihm zu essen hin. Er lehnt ab: „*Ich werde nicht essen, bevor ich meine Worte gesagt habe*“ (*Genesis* 24:33). Er erzählt alles, vom Schwur bis zum Brunnen. Die Familie sagt Ja. Er verneigt sich wieder bis zur Erde, dann holt er Silber, Gold und Kleider für [[Rivqah|Řivqāh]] hervor und Geschenke für ihren Bruder und ihre Mutter.
+Bei ihr zu Hause stellt man ihm zu essen hin. Er lehnt ab: „*Ich werde nicht essen, bevor ich meine Worte gesagt habe*“ (*Genesis* 24:33). Er erzählt alles, vom Schwur bis zum Brunnen. Die Familie sagt Ja. Er verneigt sich wieder bis zur Erde, dann holt er Silber, Gold und Kleider für [[Rivqah|Řivqāh]] hervor und Geschenke für ihren Bruder und [[La-mere-de-Rivqah|ihre Mutter]].
 
 ## Haltet mich nicht auf
 

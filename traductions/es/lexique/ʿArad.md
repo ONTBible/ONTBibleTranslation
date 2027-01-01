@@ -14,7 +14,7 @@
 
 ## Un hombre que lleva un nombre de ciudad
 
-Cuando [[Yisraʾel|YisřāʾÉl]] llegaba del desierto, el rey de la ciudad de ʿĂřād lo atacó e hizo prisioneros (*Números* 21:1). Siglos más tarde, un hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] lleva ese nombre. Es el quinto de nueve hermanos, en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:15). Nada dice que su familia tuviera un vínculo con esa ciudad. Es el único hombre de la Biblia que se llama así.
+Cuando [[Yisraʾel|YisřāʾÉl]] llegaba del desierto, [[Le-roi-de-ʿArad|el rey de la ciudad de ʿĂřād]] lo atacó e hizo prisioneros (*Números* 21:1). Siglos más tarde, un hijo de [[Beriʿah-chef-à-ʾAyyalon|Bəřiʿāh]] lleva ese nombre. Es el quinto de nueve hermanos, en la tribu de [[Binyamin|Binyāmin]] (*1 Crónicas* 8:15). Nada dice que su familia tuviera un vínculo con esa ciudad. Es el único hombre de la Biblia que se llama así.
 
 ## Ver también
 

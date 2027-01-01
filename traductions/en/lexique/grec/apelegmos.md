@@ -11,7 +11,7 @@
 
 A claim is taken apart, and it loses its credit. (*apelegmos* / ἀπελεγμός) comes from a verb that means to refute, to prove someone wrong. It is the refutation, then the discredit that comes out of it.
 
-In [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes temples of [[Artemis|Artémis]] out of silver. [[Shaʾul-de-Tarsos|Shāʾūl]] says that gods made by human hands are not gods. The silversmith warns the craftsmen: “*it is not only our trade that is in danger of falling into* apelegmos” (*Acts of the Apostles* 19:27). Then he names the temple of the goddess.
+In [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] makes temples of [[Artemis|Artemis]] out of silver. [[Shaʾul-de-Tarsos|Shāʾūl]] says that gods made by human hands are not gods. The silversmith warns the craftsmen: “*it is not only our trade that is in danger of falling into* apelegmos” (*Acts of the Apostles* 19:27). Then he names the temple of the goddess.
 
 ## How we know this
 

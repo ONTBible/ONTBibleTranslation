@@ -16,7 +16,7 @@
 
 Wayzāthāʾ beschließt die Liste der Söhne von [[Haman|Hāmān]] (*Ester* 9:9). Nach ihm kommt die Summe: „*die zehn Söhne von [[Haman|Hāmān]], Sohn von [[Hammedataʾ|Hammədāthāʾ]]*“ (*Ester* 9:10).
 
-Am nächsten Tag wird auf Bitte der Königin [[ʾEster|ʾÈstéř]] sein Leichnam zusammen mit denen seiner Brüder aufgehängt (*Ester* 9:14). Aus diesem Kampf entsteht ein Fest, Fūřīm. Es hat seinen Namen vom *pūř*, dem Los, das [[Haman|Hāmān]] geworfen hatte (*Ester* 9:26).
+Am nächsten Tag wird auf Bitte der Königin [[ʾEster|ʾÈstéř]] sein Leichnam zusammen mit denen seiner Brüder aufgehängt (*Ester* 9:14). Aus diesem Kampf entsteht ein Fest, Pūřīm. Es hat seinen Namen vom *pūř*, dem Los, das [[Haman|Hāmān]] geworfen hatte (*Ester* 9:26).
 
 ## Siehe auch
 

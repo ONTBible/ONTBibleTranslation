@@ -2,7 +2,7 @@
 
 ## Zerrissene Kleider
 
-Am dritten Tag nach seiner Rückkehr nach [[Tsiqlag|Tsīqəlag]] sieht [[Dawid|Dāwid]] einen Mann kommen. Seine Kleider sind zerrissen, er hat Erde auf dem Kopf: die Zeichen der Trauer. Er wirft sich vor ihm zu Boden. Der Text nennt ihn „*den jungen Mann, der erzählte*“ und gibt seinen Namen nicht an.
+Am dritten Tag nach seiner Rückkehr nach [[Tsiqlag]] sieht [[Dawid|Dāwid]] einen Mann kommen. Seine Kleider sind zerrissen, er hat Erde auf dem Kopf: die Zeichen der Trauer. Er wirft sich vor ihm zu Boden. Der Text nennt ihn „*den jungen Mann, der erzählte*“ und gibt seinen Namen nicht an.
 
 Er ist aus dem Lager von [[Yisraʾel|YisřāʾÉl]] entkommen. Das Heer ist geflohen, viele sind tot, „*und auch [[Shaʾul-fils-de-Qish|Shāʾūl]] und [[Yehonatan|Yəhōnāthān]], sein Sohn*“ (*2. Samuel* 1:4).
 
@@ -20,9 +20,9 @@ Hat er gelogen, um belohnt zu werden, nachdem er den Leichnam gefunden hatte? Od
 
 ## Die Antwort von Dāwid
 
-[[Dawid|Dāwid]] und seine Männer zerreißen ihre Kleider und weinen bis zum Abend. Dann ruft er den jungen Mann zurück und fragt ihn noch einmal, woher er ist. „*Ich bin der Sohn eines Fremden, der sich hier niedergelassen hat, ein [[ʿAmaleq|ʿĂmāléqī]]*“ (*2. Samuel* 1:13). Er lebt also im Land.
+[[Dawid|Dāwid]] und seine Männer zerreißen ihre Kleider und weinen bis zum Abend. Dann ruft er den jungen Mann zurück und fragt ihn noch einmal, woher er ist. „*Ich bin der Sohn eines* [[Le-pere-du-jeune-ʿAmaleqi|Fremden, der sich hier niedergelassen hat]], *ein [[ʿAmaleq|ʿĂmāléqī]]*“ (*2. Samuel* 1:13). Er lebt also im Land.
 
-„*Wie kommt es, dass du keine Angst hattest, die Hand auszustrecken, um den zu vernichten, den **YHWH** mit Öl geweiht hat?*“ (*2. Samuel* 1:14). [[Dawid|Dāwid]] ruft einen seiner Männer, und der schlägt ihn nieder. Er stirbt. „*Dein eigener Mund hat gegen dich ausgesagt*“ (*2. Samuel* 1:16).
+„*Wie kommt es, dass du keine Angst hattest, die Hand auszustrecken, um den zu vernichten, den **YHWH** mit Öl geweiht hat?*“ (*2. Samuel* 1:14). [[Dawid|Dāwid]] ruft [[Le-garcon-qui-frappe-l-ʿAmaleqi|einen seiner Männer]], und der schlägt ihn nieder. Er stirbt. „*Dein eigener Mund hat gegen dich ausgesagt*“ (*2. Samuel* 1:16).
 
 [[Dawid|Dāwid]] wird später noch einmal davon sprechen: Dieser Mann glaubte, eine gute Nachricht zu bringen (*2. Samuel* 4:10).
 

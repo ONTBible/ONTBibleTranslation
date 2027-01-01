@@ -44,6 +44,10 @@ Erst später, im Hebräisch der Rabbinen, bezeichnet **gōy** einen einzelnen Me
 
 Im *Sefar Gibbaraya* steht [[Gilgamesh]] unter den **gibbarayaʾ**, über die ein Urteil ergeht. ==Wen manche **gōyim** als Helden besungen haben, den zählt das Buch zu den Maßlosen.== Es richtet nicht die Völker. Es richtet, was sie groß machen.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **gōyim**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 561-mal.

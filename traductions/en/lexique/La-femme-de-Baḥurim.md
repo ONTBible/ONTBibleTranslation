@@ -2,7 +2,7 @@
 
 ## Two men in the well
 
-A boy has given away [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. They are carrying a message for [[Dawid|Dāwid]], who is fleeing from his son [[ʾAvshalom|ʾAvshālōm]]. They run as far as [[Baḥurim|Baḥūřīm]] and go into the house of a man who has a well in his courtyard. They climb down into it.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|A boy]] has given away [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]] and [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]]. They are carrying a message for [[Dawid|Dāwid]], who is fleeing from his son [[ʾAvshalom|ʾAvshālōm]]. They run as far as [[Baḥurim|Baḥūřīm]] and go into the house of [[L-homme-au-puits-de-Baḥurim|a man]] who has a well in his courtyard. They climb down into it.
 
 What comes next is done by the woman of the house. The text says only “the woman” and does not give her name.
 

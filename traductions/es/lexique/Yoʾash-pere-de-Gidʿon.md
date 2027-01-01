@@ -25,7 +25,7 @@ El altar era suyo, y sin embargo toma partido por su hijo. ¿Les toca a ustedes 
 
 ## La tumba del padre
 
-A Yōʾāsh ya no se lo vuelve a ver, pero se sigue llamando a [[Gidʿon|Gidʿōn]] por el nombre de su padre. Hasta un soldado enemigo, que explica un sueño a su compañero, habla de «*la espada de [[Gidʿon|Gidʿōn]], hijo de Yōʾāsh*» (*Jueces* 7:14). Al final de su vida, a [[Gidʿon|Gidʿōn]] lo entierran en [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], en la tumba de su padre (*Jueces* 8:32).
+A Yōʾāsh ya no se lo vuelve a ver, pero se sigue llamando a [[Gidʿon|Gidʿōn]] por el nombre de su padre. Hasta [[Le-compagnon-qui-explique-le-songe|un soldado enemigo]], que explica un sueño a [[Le-soldat-au-songe-du-pain|su compañero]], habla de «*la espada de [[Gidʿon|Gidʿōn]], hijo de Yōʾāsh*» (*Jueces* 7:14). Al final de su vida, a [[Gidʿon|Gidʿōn]] lo entierran en [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], en la tumba de su padre (*Jueces* 8:32).
 
 ## Ver también
 

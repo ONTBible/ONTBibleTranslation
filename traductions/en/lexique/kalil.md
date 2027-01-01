@@ -25,7 +25,7 @@ It is used for cloth too. The robe of the high **kohén** is **kālīl** of viol
 Three texts speak of a beauty that is **kālīl**, and all three end badly.
 
 - [[Yerushalayim|Yəřūshālayim]] had a **shém** among the **gōyim** for her beauty, “*for it was* **kālīl**” (Ezekiel 16:14). The rest of the chapter tells of her fall.
-- [[Tsor|Tsoř]], the great port, boasts of a beauty without flaw (Ezekiel 27:3), and a lament is sung over its king with the same word (Ezekiel 28:12).
+- [[Tsor|Tsoř]], the great port, boasts of a beauty without flaw (Ezekiel 27:3), and a lament is sung over [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|its king]] with the same word (Ezekiel 28:12).
 - Then [[Yerushalayim|Yəřūshālayim]] lies in ruins. People passing by whistle and ask: “*is this the city that was called* **kālīl** *in beauty?*” (Lamentations 2:15).
 
 ## A whole city on fire

@@ -22,7 +22,7 @@ But we read in *1 Chronicles* 8:33 that “*Néř fathered [[Qish|Qīsh]], and [
 
 Néř himself does nothing and says nothing. We know him because his son is famous: [[ʾAvner|ʾAvnéř]], the commander of [[Shaʾul-fils-de-Qish|Shāʾūl]]'s army. In Hebrew, a man is introduced by his father. So the name of Néř comes back at the grave moments of his son's life.
 
-[[Dawid|Dāwid]] shouts it in the night, when he wakes the sleeping camp: he calls “[[ʾAvner|ʾAvnéř]]*, son of Néř*” (*1 Samuel* 26:14). [[Yoʾav|Yōʾāv]] hears it when he is told that his enemy has come to see [[Dawid|Dāwid]] and has left again in **shālōm** (*2 Samuel* 3:23).
+We read it on the night when [[Dawid|Dāwid]] wakes the sleeping camp: he calls “[[ʾAvner|ʾAvnéř]]*, son of Néř*” (*1 Samuel* 26:14). [[Yoʾav|Yōʾāv]] hears it when he is told that his enemy has come to see [[Dawid|Dāwid]] and has left again in **shālōm** (*2 Samuel* 3:23).
 
 ## After the murder
 

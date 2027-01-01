@@ -10,7 +10,7 @@
 
 (*Shālèf* / שָׁלֶף). Man hört darin *shālaf* (שָׁלַף), ==herausziehen==. Meist ist es die Bewegung mit dem Schwert. In *Richter* 8:20 heißt es von einem ganz jungen Mann: „*er zog sein Schwert nicht, denn er hatte Angst*“.
 
-Dasselbe Verb hat eine sehr friedliche Verwendung. In *Rut* 4:8 tritt ein Mann sein Rückkaufsrecht ab, und um es zu zeigen, „*zog er seine Sandale aus*“.
+Dasselbe Verb hat eine sehr friedliche Verwendung. In *Rut* 4:8 tritt [[Le-goʾel-qui-renonce|ein Mann]] sein Rückkaufsrecht ab, und um es zu zeigen, „*zog er seine Sandale aus*“.
 
 ==Der Text erklärt den Namen nicht.== In Shālèf das Schwert oder die Sandale zu hören heißt, auf die Ähnlichkeit zu hören, nicht mehr.
 

@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza». El texto lo escribe también [[ʿUzzah|ʿUzzāh]], con otra letra al final.
+(*ʿUzzāʾ* / עֻזָּא). El nombre viene de *ʿoz*, «la fuerza». El texto lo escribe también *ʿUzzāh*, con otra letra al final.
 
 ## La mano tendida
 
@@ -27,7 +27,7 @@ Más tarde, [[Dawid|Dāwid]] reconoce un error desde la partida. El arca debía 
 
 ## El nombre de un lugar
 
-En el momento, [[Dawid|Dāwid]] se enoja, y luego tiene miedo. El arca no irá más lejos ese día. El lugar recibe un nombre, Pèřèts [[ʿUzzah|ʿUzzāh]], «la brecha de [[ʿUzzah|ʿUzzāh]]», porque **YHWH** abrió allí una brecha (*2 Samuel* 6:8).
+En el momento, [[Dawid|Dāwid]] se enoja, y luego tiene miedo. El arca no irá más lejos ese día. El lugar recibe un nombre, Pèřèts ʿUzzāh, «la brecha de ʿUzzāh», porque **YHWH** abrió allí una brecha (*2 Samuel* 6:8).
 
 ## Ver también
 

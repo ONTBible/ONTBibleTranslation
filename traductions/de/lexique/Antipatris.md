@@ -13,7 +13,7 @@
 
 ## Ein Marsch in der Nacht
 
-[[Shaʾul-de-Tarsos|Shāʾūl]] ist in [[Yerushalayim|Yəřūshālayim]] gefangen. Mehr als vierzig Männer haben geschworen, nichts zu essen und nichts zu trinken, bis sie ihn getötet haben (*Apostelgeschichte* 23:12-13). Der Sohn seiner Schwester erfährt davon und lässt es den Kommandanten wissen (23:16-22).
+[[Shaʾul-de-Tarsos|Shāʾūl]] ist in [[Yerushalayim|Yəřūshālayim]] gefangen. Mehr als vierzig Männer haben geschworen, nichts zu essen und nichts zu trinken, bis sie ihn getötet haben (*Apostelgeschichte* 23:12-13). Der Sohn [[La-soeur-de-Shaʾul-de-Tarsos|seiner Schwester]] erfährt davon und lässt es den Kommandanten wissen (23:16-22).
 
 Der Kommandant wartet nicht bis zum Morgen. Er lässt zweihundert Soldaten, siebzig Reiter und zweihundert weitere Bewaffnete bereitstellen, die zur dritten Stunde der Nacht aufbrechen sollen (23:23). Die Soldaten bringen [[Shaʾul-de-Tarsos|Shāʾūl]] „*bei Nacht nach Antipatris*“ (23:31).
 

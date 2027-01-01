@@ -81,7 +81,7 @@ Aquí ==ayuda el oído==. En hebreo, una vocal que queda lejos del acento, en un
 
 ### Un indicio minúsculo
 
-El verbo del que parece salir el Nombre es *hăwāh*, ser, llegar a ser. ==Solo quedan seis ejemplos== en todo el corpus hebreo, porque lo corriente es decir *hāyāh*. Y de esos seis, ==uno solo== tiene la forma que tendría el Nombre:
+El verbo del que parece salir el Nombre es *hăwāh*, ser, llegar a ser. ==Solo quedan cinco ejemplos== en todo el corpus hebreo, porque lo corriente es decir *hāyāh*. Y de esos cinco, ==uno solo== tiene la forma que tendría el Nombre:
 
 > *yəhūʾ* (יְהוּא), «*allí estará*» (Eclesiastés 11:3).
 

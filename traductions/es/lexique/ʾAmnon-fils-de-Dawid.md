@@ -26,7 +26,7 @@ Su medio hermano [[ʾAvshalom|ʾAvshālōm]] tiene una hermana muy hermosa, [[Ta
 
 Él la agarra. Ella le suplica: «*No, hermano mío, no me hagas violencia. Eso no se hace en [[Yisraʾel|YisřāʾÉl]]*» (*2 Samuel* 13:12). Le dice que hable más bien con el **mèlèkh**. ==Él no quiere escucharla, y la viola.==
 
-Inmediatamente después empieza a odiarla, con más fuerza de la que la había amado. «*Levántate, vete*», le dice (*2 Samuel* 13:15). Ella responde que echarla es todavía peor. Él llama a su sirviente, la hace arrojar fuera y manda cerrar la puerta tras ella.
+Inmediatamente después empieza a odiarla, con más fuerza de la que la había amado. «*Levántate, vete*», le dice (*2 Samuel* 13:15). Ella responde que echarla es todavía peor. Él llama a [[Le-serviteur-d-ʾAmnon|su sirviente]], la hace arrojar fuera y manda cerrar la puerta tras ella.
 
 [[Tamar-fille-de-Dawid|Tāmāř]] rasga su vestido y se va gritando. [[ʾAvshalom|ʾAvshālōm]] la acoge en su casa. [[Dawid|Dāwid]] se entera de todo y se enoja mucho. El relato no dice que haya castigado a ʾAmnōn.
 

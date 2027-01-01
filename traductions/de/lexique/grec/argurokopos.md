@@ -13,7 +13,7 @@
 
 Er bearbeitet Silber mit dem Hammer. Sein Beruf, (*argurokopos* / ἀργυροκόπος), verbindet *arguros*, „Silber“, und *koptō*, „schlagen“. Das Wort bezeichnet den Silberschmied und auch den, der Münzen prägt.
 
-Nur einer wird hier genannt, in [[Efesos]]: „*Ein gewisser* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *der silberne Tempel der* [[Artemis|Artémis]] *machte, verschaffte den Handwerkern einen Gewinn, der nicht gering war*“ (*Apostelgeschichte* 19:24). Er ruft sie zusammen, um mit ihnen über [[Shaʾul-de-Tarsos|Shāʾūl]] zu reden, und erinnert sie zuerst daran, dass ihr Wohlstand von dieser Arbeit kommt.
+Nur einer wird hier genannt, in [[Efesos]]: „*Ein gewisser* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *der silberne Tempel der* [[Artemis|Artemis]] *machte, verschaffte den Handwerkern einen Gewinn, der nicht gering war*“ (*Apostelgeschichte* 19:24). Er ruft sie zusammen, um mit ihnen über [[Shaʾul-de-Tarsos|Shāʾūl]] zu reden, und erinnert sie zuerst daran, dass ihr Wohlstand von dieser Arbeit kommt.
 
 ## Woher wir das wissen
 

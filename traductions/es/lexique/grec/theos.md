@@ -13,7 +13,7 @@
 
 En [[Lustra]], un lisiado acaba de levantarse y camina. La multitud grita en licaonio: «*Los* theoi *se han hecho semejantes a hombres y han bajado hasta nosotros*» (*Hechos de los Apóstoles* 14:11). Llama [[Zeus]] a [[Barnabas]], y [[Hermes-dieu-des-Grecs|Hermēs]] a [[Shaʾul-de-Tarsos|Shāʾūl]].
 
-(*theos* / θεός) es el nombre que los griegos daban a sus dioses. Se dice en singular, en plural, y hasta en femenino: a [[Artemis|Artémis]] la llaman «*nuestra* theon» (*Hechos de los Apóstoles* 19:37). También se dio a reyes y a emperadores. ¿De dónde viene la palabra? No se sabe.
+(*theos* / θεός) es el nombre que los griegos daban a sus dioses. Se dice en singular, en plural, y hasta en femenino: a [[Artemis|Artemis]] la llaman «*nuestra* theon» (*Hechos de los Apóstoles* 19:37). También se dio a reyes y a emperadores. ¿De dónde viene la palabra? No se sabe.
 
 ### Debajo del griego, ʾĔlohīm
 

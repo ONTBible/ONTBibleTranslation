@@ -43,6 +43,10 @@ Un día, doscientos cincuenta hombres presentan incienso sin tener derecho, y mu
 
 *qādōsh*, la palabra que califica. *qādash*, el verbo. **tāhōř**, el estado que permite acercarse. **Řūaḥ ha-Qodèsh**, que lleva esta palabra en su nombre.
 
+## El plural
+
+En plural: **qodāshīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, copiado hacia el año 1008. La palabra aparece allí 466 veces. La primera está en *Éxodo* 3:5; ninguna está en el *Génesis*.

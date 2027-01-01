@@ -9,7 +9,7 @@
 
 ## Lo que dice la palabra
 
-[[Yirmeyahu|YiřməYāhū]] baja a la casa del alfarero. El hombre trabaja en el torno. La vasija se le estropea en la mano. No tira el barro: «*hizo con él otra vasija, como a él le parecía bien*» (Jeremías 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] baja a la casa del [[Le-potier-chez-qui-descend-Yirmeyahu|alfarero]]. El hombre trabaja en el torno. La vasija se le estropea en la mano. No tira el barro: «*hizo con él otra vasija, como era recto a los ojos del alfarero hacerla*» (Jeremías 18:3-4).
 
 En hebreo, ese alfarero se llama *yōtsér*, y su nombre viene de nuestro verbo: *yātsař* (יָצַר), ==modelar==, dar una forma con las manos.
 

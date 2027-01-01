@@ -15,7 +15,7 @@
 
 אחרי שבעת בני [[Yishai|ישי]] מזכיר ספר *דברי הימים א׳* את "*וְאַחְיֹתֵיהֶם*": [[Tseruyah|צרויה]] ואביגיל (*דברי הימים א׳* 2:16). היא אפוא אחותו של [[Dawid|דוד]].
 
-הפסוק *שמואל ב׳* 17:25 מציג אותה אחרת: "*בַּת* [[Naḥash-mere-ou-pere-d-ʾAvigayil|נָחָשׁ]] *אֲחוֹת [[Tseruyah|צְרוּיָה]]*". האם [[Naḥash-mere-ou-pere-d-ʾAvigayil|נחש]] הוא בעלה הראשון של אימה, או שמה של האם הזאת? הכתוב לא אומר.
+הפסוק *שמואל ב׳* 17:25 מציג אותה אחרת: "*בַּת* [[Naḥash-mere-ou-pere-d-ʾAvigayil|נָחָשׁ]] *אֲחוֹת [[Tseruyah|צְרוּיָה]]*". האם [[Naḥash-mere-ou-pere-d-ʾAvigayil|נחש]] הוא בעלה הראשון של [[La-mere-de-Dawid|אימה]], או שמה של האם הזאת? הכתוב לא אומר.
 
 ## שני בני דודים זה מול זה
 
@@ -25,7 +25,7 @@
 
 ## ראו גם
 
-ההורים: האב [[Yishai|ישי]] והאם [[Naḥash-mere-ou-pere-d-ʾAvigayil|נחש]].
+ההורים: [[Yishai|ישי]]; [[Naḥash-mere-ou-pere-d-ʾAvigayil|נחש]], האב או האם.
 
 האחים והאחיות: [[Dawid|דוד]], [[ʾEliʾav-fils-de-Yishay|אליאב]], [[ʾAvinadav-fils-de-Yishay|אבינדב]], [[Shimʿah-fils-de-Yishay|שמעה]], [[Netanʾel-fils-de-Yishay|נתנאל]], [[Radday|רדי]], [[ʾOtsem-fils-de-Yishay|אצם]] ו־[[Tseruyah|צרויה]].
 

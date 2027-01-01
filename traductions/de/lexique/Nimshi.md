@@ -19,7 +19,7 @@ Meistens überspringt man aber den Vater und sagt „[[Yehuʾ|Yéhūʾ]]*, Sohn 
 
 ## Von weitem erkannt
 
-Ein Wächter steht auf dem Turm von [[Yizreʿeʾl|YizřəʿÈʾl]]. Er sieht eine Truppe kommen und einen Wagen in voller Fahrt. Zwei Reiter, die man ihm entgegenschickt, kommen nicht zurück. Er ruft: „*Er fährt wie [[Yehuʾ|Yéhūʾ]], Sohn von Nimshī, denn er fährt wie ein Verrückter*“ (*2. Könige* 9:20).
+[[Le-guetteur-de-Yizreʿeʾl|Ein Wächter]] steht auf dem Turm von [[Yizreʿeʾl|YizřəʿÈʾl]]. Er sieht eine Truppe kommen und einen Wagen in voller Fahrt. Zwei Reiter, die man ihm entgegenschickt, kommen nicht zurück. Er meldet: „*Die Fahrweise ist wie die von [[Yehuʾ|Yéhūʾ]], Sohn von Nimshī, denn er fährt wie ein Verrückter*“ (*2. Könige* 9:20).
 
 Die Familie war also so bekannt, dass ein einfacher Soldat sie nennen konnte. Von Nimshī selbst wird nichts erzählt.
 

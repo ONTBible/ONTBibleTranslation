@@ -13,7 +13,7 @@
 
 ## Der Großvater des Verurteilten
 
-In der Wüste schlagen sich zwei Männer im Lager. Einer von ihnen, dessen Vater aus [[Mitsrayim|Mitsřayim]] ist, spricht den **shém** von **YHWH** aus, seinen Namen, und verflucht. Man bringt ihn zu [[Mosheh|Moshèh]].
+In der Wüste schlagen sich zwei Männer im Lager. Einer von ihnen, dessen [[Le-pere-Mitsri-du-fils-de-Shelomit|Vater]] aus [[Mitsrayim|Mitsřayim]] ist, spricht den **shém** von **YHWH** aus, seinen Namen, und verflucht. Man bringt ihn zu [[Mosheh|Moshèh]].
 
 Der Text sagt nicht, wie er heißt. Er nennt seine Mutter, [[Shelomit-fille-de-Divri|Shəlomīth]], „*Tochter von Divřī, aus dem Stamm [[Dan|Dān]]*“ (*Levitikus* 24:11). Divřī kennt man nur aus diesem Vers. Er dient dazu, die Familie einzuordnen, denn der Vater des Schuldigen hat keinen Stamm in [[Yisraʾel|YisřāʾÉl]].
 

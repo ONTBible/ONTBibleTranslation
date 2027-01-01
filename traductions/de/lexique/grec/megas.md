@@ -21,7 +21,7 @@ Die Stimme ist ein Fall für sich, so oft kehrt sie wieder: Eine *fōnē megalē
 
 ### Wer ist der Größte?
 
-Schließlich nennt das Wort den Rang. In [[Efesos]] schreit die Menge etwa zwei Stunden lang: „Megalē *ist die* [[Artemis|Artémis]] *der Epheser!*“ (*Apostelgeschichte* 19:34). Das war ein üblicher Titel für Götter.
+Schließlich nennt das Wort den Rang. In [[Efesos]] schreit die Menge etwa zwei Stunden lang: „Megalē *ist die* [[Artemis|Artemis]] *der Epheser!*“ (*Apostelgeschichte* 19:34). Das war ein üblicher Titel für Götter.
 
 Die Jünger dagegen vergleichen sich miteinander. „*Wer ist denn* meizōn *in der Königsherrschaft der* **shāmayim**?“ (*Matthäus* 18:1). *Meizōn*, „größer“, ist die Vergleichsform von *megas*. An anderer Stelle antwortet [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]: „*Wer unter euch allen der Kleinste ist, der ist* megas“ (*Lukas* 9:48).
 

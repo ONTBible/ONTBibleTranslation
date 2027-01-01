@@ -36,7 +36,7 @@ Leurs compagnons de guerre : [[Put|Pūt]].
 - ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le nom y paraît deux fois : *Genèse* 10:13 et *1 Chroniques* 1:11.
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée לְהָבִים : probablement les *Lūvīm*. À l'entrée לַהַב, les deux sens, flamme et lame.
 - [*International Standard Bible Encyclopedia*](https://www.internationalstandardbible.com/L/lehabim.html), éd. James Orr, 1939, à l'article « Lehabim » : la même identification.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Labim, qui habita la Libye.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : Labim, qui habita la Libye.
 
 ## Source
 

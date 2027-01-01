@@ -39,6 +39,10 @@ Twice, the text gives the word another ending: *ḥattāʾāh* (חַטָּאָה
 
 For [[Sedom|Sədom]] and [[ʿAmorah|ʿĂmořāh]], the word is the usual one: “*their* **ḥattāʾth** *is very heavy*” (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Genesis 18:20. Hebrew weighs it, the way you weigh a load.
 
+## The plural
+
+In the plural: **ḥattāʾōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 294 uses in it are counted one by one, 292 of them as *ḥattāʾth* and 2 as *ḥattāʾāh*.

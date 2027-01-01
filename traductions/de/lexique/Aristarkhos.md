@@ -14,7 +14,7 @@
 
 ## Ins Theater geschleppt
 
-Aristarkhos kommt aus [[Thessalonike|Thessalonikē]] in [[Makedonia]]. Er reist mit [[Shaʾul-de-Tarsos|Shāʾūl]]. In [[Efesos]] hetzen die Silberschmiede die Stadt gegen ihre Gruppe auf. Die Menge packt Aristarkhos und [[Gaios-de-Makedonia|Gaios]] und schleppt sie ins Theater (*Apostelgeschichte* 19:29). Der Stadtschreiber beruhigt schließlich alle und erkennt an, dass diese Männer nichts gestohlen und die Göttin nicht beleidigt haben (*Apostelgeschichte* 19:37).
+Aristarkhos kommt aus [[Thessalonike|Thessalonikē]] in [[Makedonia]]. Er reist mit [[Shaʾul-de-Tarsos|Shāʾūl]]. In [[Efesos]] hetzen die Silberschmiede die Stadt gegen ihre Gruppe auf. Die Menge packt Aristarkhos und [[Gaios-de-Makedonia|Gaios]] und schleppt sie ins Theater (*Apostelgeschichte* 19:29). [[Le-secretaire-d-Efesos|Der Stadtschreiber]] beruhigt schließlich alle und erkennt an, dass diese Männer nichts gestohlen und die Göttin nicht beleidigt haben (*Apostelgeschichte* 19:37).
 
 ## Auf dem Schiff des Gefangenen
 

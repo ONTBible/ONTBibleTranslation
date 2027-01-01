@@ -34,7 +34,7 @@ Pero [[ʾAvshalom|ʾAvshālōm]] quiere oír también a [[Ḥushay|Ḥūshay]]. 
 
 ## La vuelta a Giloh
 
-ʾĂḥīthofèl ve que no lo han seguido. Ensilla su asno y vuelve a su casa, a su ciudad. Pone en orden los asuntos de su casa. Luego se ahorca. Lo entierran en la tumba de su padre (*2 Samuel* 17:23).
+ʾĂḥīthofèl ve que no lo han seguido. Ensilla su asno y vuelve a su casa, a su ciudad. Da sus órdenes a su casa. Luego se ahorca. Lo entierran en la tumba de [[Le-pere-d-ʾAḥitofel|su padre]] (*2 Samuel* 17:23).
 
 El texto no explica su gesto. Quizá había comprendido que la revuelta estaba perdida y que [[Dawid|Dāwid]] volvería. Su hijo [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] se cuenta entre los combatientes de élite de [[Dawid|Dāwid]] (*2 Samuel* 23:34).
 

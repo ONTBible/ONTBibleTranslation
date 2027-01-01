@@ -12,14 +12,14 @@ Der Name schreibt sich (*Lèmèkh* / לֶמֶךְ), und seine Herkunft entzieht 
 
 ## Der Erste, der das Maß bricht
 
-Er ist der Erste, von dem der Text sagt, dass er ==zwei **ʾishshāh**== nimmt (*Genesis* 4:19) — [[ʿĀdāh]] und [[Tsillāh]] —, während die ganze Erzählung das Band zu zweit hielt, *ʾīsh* und *ʾishshāh*, Knochen von meinen Knochen. Der Text berichtet es ohne ein Wort des Urteils. Das ist seine Art, wenn er etwas Schweres in der Hand hat: Er legt es hin, und er wartet, dass das Folgende spricht.
+Er ist der Erste, von dem der Text sagt, dass er ==zwei **nāshīm**== nimmt (*Genesis* 4:19) — [[ʿĀdāh]] und [[Tsillāh]] —, während die ganze Erzählung das Band zu zweit hielt, *ʾīsh* und *ʾishshāh*, Knochen von meinen Knochen. Der Text berichtet es ohne ein Wort des Urteils. Das ist seine Art, wenn er etwas Schweres in der Hand hat: Er legt es hin, und er wartet, dass das Folgende spricht.
 
 ## Ein Lied aus Blut
 
-Und das Folgende spricht. Das erste Lied des Korpus hatte der **ʾĀdām** vor seiner **ʾishshāh** gesagt: Knochen von meinen Knochen (*Genesis* 2:23). Auch dieser hier wendet sich an **ʾishshāh**, und das ist es, was er singt (*Genesis* 4:23-24):
+Und das Folgende spricht. Das erste Lied des Korpus hatte der **ʾĀdām** vor seiner **ʾishshāh** gesagt: Knochen von meinen Knochen (*Genesis* 2:23). Auch dieser hier wendet sich an **nāshīm**, und das ist es, was er singt (*Genesis* 4:23-24):
 
-> „*Ich habe einen **ʾīsh** getötet für meine Wunde, ein Kind für meine Strieme.*“
-> „*Wenn [[Qayin]] siebenmal gerächt wird, dann ==Lèmèkh== siebenundsiebzigmal.*“
+> „*Denn ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde, und einen jungen Mann für meine Strieme.*“
+> „*Denn [[Qayin]] wird siebenmal gerächt werden, und ==Lèmèkh== siebenundsiebzigmal.*“
 
 Man muss ermessen, was er da tut. **YHWH** hatte ein Zeichen auf seinen Vorfahren gesetzt — einen ==Schutz==, damit der, der ihn finden würde, ihn nicht erschlägt, und die siebenfache Rache war die Garantie dafür (*Genesis* 4:15). Das war eine Tat von **YHWH**, empfangen von einem Verbannten, der um nichts gebeten hatte.
 
@@ -39,7 +39,7 @@ Das Korpus sagt nicht, dass das eine das andere verursacht. Es stellt sie nebene
 
 Derselbe **shém**, getragen von einem anderen: der [[Lamekh-fils-de-Metoushelaḥ|Lèmèkh]] aus der Linie von [[Shet|Shéth]], Vater von [[Noaḥ]] — der, der seinem Sohn den Namen gibt und dabei sagt, dass er sie **nāḥam**en wird. Der hebräische Text sagt nichts über das Zusammentreffen der beiden Namen. Aber die Zahlen antworten einander: Der eine will „*siebenundsiebzigmal*“ gerächt sein, der andere lebt siebenhundertsiebenundsiebzig Jahre (*Genesis* 5:31). Und ein alter Lehrer hat die beiden Häuser zusammengeführt. Rabbi Abba bar Kahana sagt, dass [[Naʿamah|Naʿămāh]], die Tochter von diesem hier, die **ʾishshāh** von [[Noaḥ]] wurde, dem Sohn des anderen. Andere Lehrer waren nicht einverstanden. ==Für Rabbi Abba enden die beiden Linien in derselben Arche.==
 
-Das Haus: [[Metoushaʾel|MəthūshāʾÉl]], sein Vater, [[ʿĀdāh]] und [[Tsillāh]], seine **ʾishshāh**, und ihre vier Kinder.
+Das Haus: [[Metoushaʾel|MəthūshāʾÉl]], sein Vater, [[ʿĀdāh]] und [[Tsillāh]], seine **nāshīm**, und ihre vier Kinder.
 
 Was sein Lied berührt: das Zeichen, das auf [[Qayin]] gesetzt ist, und der *ḥāmās*, der die Erde vor dem **mabbūl** füllen wird.
 

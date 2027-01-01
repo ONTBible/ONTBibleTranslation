@@ -48,6 +48,10 @@ Lo que se pone encima se llama **ʿolāh**, «la que sube». Y la ley del altar 
 
 **ʿolāh**, la ofrenda que sube. **kohén**, el que sirve en el altar. **kālīl**, lo que se quema por entero. **bəřīth**, que sigue al primer altar.
 
+## El plural
+
+En plural: **mizbəḥōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 401 veces.

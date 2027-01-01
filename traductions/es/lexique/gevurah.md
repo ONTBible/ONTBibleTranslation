@@ -57,6 +57,10 @@ De ahí viene el nombre que la ONT da al libro de los Hechos: *Gəvūřōth ha-N
 
 **gibbōř**, el hombre que prevalece. **gāvař**, el verbo. **ʿétsāh**, lo decidido, que va con ella. **ḥokhmāh**, la que el sabio prefiere.
 
+## El plural
+
+En plural: **gəvūřōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 61 veces, 17 de ellas en los *Salmos*.

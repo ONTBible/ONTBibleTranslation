@@ -36,7 +36,7 @@ Sein Heer wird von zweiunddreißigtausend Mann auf dreihundert verkleinert, dami
 
 Als man ihm die Herrschaft anbietet, ihm und seinen Söhnen nach ihm, lehnt er in drei Schritten ab: „Ich werde nicht über euch herrschen, und mein Sohn wird nicht über euch herrschen: **YHWH** wird über euch herrschen“ (*Richter* 8:23). Dann macht er sich aus dem Gold der Beute ein Efod, und ==das wird zu einer Falle für sein Haus==. Das Korpus hält beides zusammen, ohne es in Einklang zu bringen.
 
-Und dem Sohn, den er von einer Nebenfrau aus [[Shekhem|Shəkhèm]] hat, ==gibt er als **shém** [[ʾĂvīmèlèkh]]== — mein Vater ist **mèlèkh**. Der Mann, der nicht herrschen wollte, nennt seinen Sohn so, und dieser Sohn wird herrschen wollen. Der Text stellt beides hin, mit acht Versen Abstand, und sagt nichts dazu.
+Und dem Sohn, den er von [[La-concubine-de-Gidʿon|einer Nebenfrau]] aus [[Shekhem|Shəkhèm]] hat, ==gibt er als **shém** [[ʾĂvīmèlèkh]]== — mein Vater ist **mèlèkh**. Der Mann, der nicht herrschen wollte, nennt seinen Sohn so, und dieser Sohn wird herrschen wollen. Der Text stellt beides hin, mit acht Versen Abstand, und sagt nichts dazu.
 
 ## Auf Griechisch
 

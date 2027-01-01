@@ -40,7 +40,7 @@ The place most often proposed is Tell en-Nasbeh, twelve kilometres from [[Yerush
 - [[Mitspah-de-Gilʿad|The Mitspāh of Gilʿād]], that of [[Yiftaḥ|Yiftāḥ]].
 - A valley at the foot of [[Ḥermon|Ḥèřmōn]] (*Joshua* 11:3, 8).
 - A town in the low hills of [[Yehudah|Yəhūdāh]] (*Joshua* 15:38).
-- A town of [[Moʾav|Mōʾāv]], where [[Dawid|Dāwid]] goes to entrust his father and mother to the king (*1 Samuel* 22:3).
+- A town of [[Moʾav|Mōʾāv]], where [[Dawid|Dāwid]] goes to entrust his father and [[La-mere-de-Dawid|his mother]] [[Le-roi-de-Moʾav-qui-abrite-les-parents-de-Dawid|to the king]] (*1 Samuel* 22:3).
 
 ## See also
 

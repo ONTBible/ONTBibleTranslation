@@ -48,6 +48,10 @@ El ala, el borde, la esquina: cada vez, ==lo que se extiende hasta la orilla==.
 
 *ʿōf*, lo que vuela. **kəřūv**, el guardián de las alas extendidas. **bəřīth**, el compromiso que el gesto del manto acompaña en [[Yeḥezqeʾl|YəḥèzqÉʾl]].
 
+## El plural
+
+El hebreo lo dice en dual, la forma de lo que va de dos en dos: **kənāfayim**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 109 veces.

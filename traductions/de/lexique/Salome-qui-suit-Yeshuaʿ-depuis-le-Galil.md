@@ -22,11 +22,11 @@ Der Stein ist schon weggerollt. Ein junger Mann in einem weißen Gewand sagt ihn
 
 ## Die Mutter der Söhne von Zavday?
 
-An derselben Stelle nennt *Matthäus* eine dritte Frau, ohne ihren Namen zu sagen: die Mutter der Söhne von [[Zavday]] (*Matthäus* 27:56). Sie war es, die für ihre beiden Söhne um die Plätze rechts und links von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gebeten hatte (*Matthäus* 20:20-21). Viele meinen, dass es Salōmē ist. Kein Vers sagt es.
+An derselben Stelle nennt *Matthäus* eine dritte Frau, ohne ihren Namen zu sagen: [[La-mere-des-fils-de-Zavday|die Mutter der Söhne]] von [[Zavday]] (*Matthäus* 27:56). Sie war es, die für ihre beiden Söhne um die Plätze rechts und links von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gebeten hatte (*Matthäus* 20:20-21). Viele meinen, dass es Salōmē ist. Kein Vers sagt es.
 
 ## Siehe auch
 
-Der **ʾīsh**: [[Zavday]].
+Der **ʾīsh**, vielleicht: [[Zavday]].
 
 ## Derselbe Name
 

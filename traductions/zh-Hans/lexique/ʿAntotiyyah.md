@@ -12,7 +12,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʿAnthothiyyāh* / עַנְתֹתִיָּה）（亚恩梭锡伊雅¯°）。我们不清楚这个名字到底是什么意思。它很像一座城的名字，[[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）。
+（*ʿAnthothiyyāh* / עַנְתֹתִיָּה）（亚恩梭锡伊雅¯°）。这个名字的意思也许是“[[ʿAnatot|ʿĂnāthōth]]（亚˘纳¯梭¯思）那里的人”，那是一座城。这一点不能确定。
 
 ## Binyāmin（比恩雅¯米恩）一座城的名字？
 
@@ -29,6 +29,7 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 עַנְתֹתִיָּה 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 6070。
+- [Orr（主编），*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)，1915 年，见“Anthothijah”条：“属于 ʿĂnāthōth（亚˘纳¯梭¯思）的”，后面打了一个问号。
 
 ## Source
 

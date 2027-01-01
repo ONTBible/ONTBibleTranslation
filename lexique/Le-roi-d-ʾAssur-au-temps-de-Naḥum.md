@@ -12,7 +12,7 @@ Sa blessure ne guérira pas. Ceux qui l'apprennent applaudissent, « *car sur q
 
 [[Naḥum-le-naviʾ|Naḥūm]] ne donne pas de nom. Une chronique de [[Bavel|Bāvèl]] en donne un pour l'année où [[Ninweh|Nīnəwéh]] tombe, 612 avant notre ère : le roi d'[[ʾAssur|ʾAshshūř]] s'appelait Sîn-shar-ishkun. Mais le livre n'est pas daté, et il parle peut-être à un roi d'avant lui.
 
-Le premier chapitre vise aussi quelqu'un : « *celui qui médite le* **řaʿ** *contre* **YHWH** » (*Nahoum* 1:11). Plus loin, **YHWH** parle à un homme : il prépare sa tombe, et son **shém** n'aura plus de descendance (*Nahoum* 1:14). C'est peut-être le même roi. Aucun de ces deux versets ne le dit.
+Le premier chapitre vise aussi quelqu'un : « *celui qui médite le* **řaʿ** *contre* **YHWH** » (*Nahoum* 1:11). Plus loin, **YHWH** parle à un homme. Il va lui préparer une tombe, et le **shém** de cet homme n'aura plus de descendance (*Nahoum* 1:14). C'est peut-être le même roi. Aucun de ces deux versets ne le dit.
 
 ## D'où nous le savons
 

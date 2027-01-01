@@ -23,7 +23,7 @@
 
 [[ʿAtalyah|ʿĂthalYāh]] sieht, dass ihr Sohn, der König, tot ist. Sie steht auf und ==lässt die ganze Nachkommenschaft der **mamlākhāh** umbringen== (*2. Könige* 11:1).
 
-Eine Frau, [[Yehoshevaʿ|Yəhōshèvaʿ]], Tochter des Königs [[Yoram-fils-de-Yehoshafat|Yōřām]] und Schwester des Toten, ==stiehlt== ein Kind mitten aus den Söhnen des Königs, die man abschlachtet. Sie versteckt es mit seiner Amme in der Bettenkammer (11:2). Sechs Jahre bleibt es ==versteckt im Haus von **YHWH**==, während [[ʿAtalyah|ʿĂthalYāh]] über das Land herrscht (11:3). Das Verb in *2. Chronik* 22:11 ist das von **séthèř**: Sie hat es in Deckung gebracht.
+Eine Frau, [[Yehoshevaʿ|Yəhōshèvaʿ]], Tochter des Königs [[Yoram-fils-de-Yehoshafat|Yōřām]] und Schwester des Toten, ==stiehlt== ein Kind mitten aus den Söhnen des Königs, die man abschlachtet. Sie versteckt es mit [[La-nourrice-de-Yoʾash|seiner Amme]] in der Bettenkammer (11:2). Sechs Jahre bleibt es ==versteckt im Haus von **YHWH**==, während [[ʿAtalyah|ʿĂthalYāh]] über das Land herrscht (11:3). Das Verb in *2. Chronik* 22:11 ist das von **séthèř**: Sie hat es in Deckung gebracht.
 
 Im siebten Jahr versammelt der **kohén** [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]] die Befehlshaber der Wache im Haus von **YHWH**, lässt sie schwören und ==zeigt ihnen den Sohn des Königs== (*2. Könige* 11:4). Er führt das Kind heraus, setzt ihm das Diadem auf und gibt ihm das Zeugnis; man macht es zum König, man salbt es, man klatscht in die Hände: ==Es lebe der König!== (11:12). [[ʿAtalyah|ʿĂthalYāh]] hört den Lärm, kommt herein, sieht das Kind nach dem Brauch bei der Säule stehen, zerreißt ihre Kleider und ruft: ==Verschwörung, Verschwörung!== (11:14).
 

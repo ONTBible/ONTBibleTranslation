@@ -40,6 +40,10 @@ La **gəvūřāh** viene de la misma raíz. El **gibbōř** es ==el hombre== que
 
 El hebreo escribe la palabra con la letra *waw* o sin ella, גבור o גבר. Es siempre la misma.
 
+## El plural
+
+En plural: **gibbōřīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 159 usos están contados allí.

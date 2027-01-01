@@ -12,7 +12,7 @@
 
 Threads twisted into a single strand, a swarm in a ball, a whirling rainstorm: the (*sustrofē* / συστροφή) is what has wound itself up tight. People too can cluster together. The word then means a crowd that has gathered, and soon a crowd that causes alarm.
 
-In [[Efesos]], the crowd has been shouting for two hours in the theater. The secretary of the city sends it home: we could be accused of rioting, he says, without being able to “*account for this* sustrofēs” (*Acts of the Apostles* 19:40).
+In [[Efesos]], the crowd has been shouting for two hours in the theater. The town clerk sends it home: we could be accused of rioting, he says, without being able to “*account for this* sustrofēs” (*Acts of the Apostles* 19:40).
 
 In [[Yerushalayim|Yəřūshālayim]], the word is darker. At daybreak, some [[Ioudaioi|Yəhūdīm]] form a *sustrofē*: they swear to eat and drink nothing until they have killed [[Shaʾul-de-Tarsos|Shāʾūl]] (*Acts of the Apostles* 23:12). It is ==a plot==. The Septuagint, the Greek translation of the Hebrew Bible, already had this expression, when [[ʿAmos-naviʾ-venu-de-Teqoaʿ|ʿĀmōs]] is accused of plotting against the king (*Amos* 7:10).
 

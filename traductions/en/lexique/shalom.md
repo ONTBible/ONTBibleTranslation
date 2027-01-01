@@ -9,7 +9,7 @@
 
 ## “Is everything all right?”
 
-A child has just died. His mother has laid him on the bed of the **nāvīʾ**, closed the door and had a donkey saddled. The man sees her coming from far off, and he sends his servant to meet her with three questions:
+A child has just died. His mother has laid him on the bed of the **nāvīʾ**, closed the door and saddled a donkey. The man sees her coming from far off, and he sends his servant to meet her with three questions:
 
 “*Is it **shālōm** for you? Is it **shālōm** for your **ʾīsh**? Is it **shālōm** for the child?*” She answers with one word: “***shālōm***” (*2 Kings* 4:26).
 

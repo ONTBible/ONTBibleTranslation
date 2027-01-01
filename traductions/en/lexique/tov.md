@@ -35,6 +35,10 @@ Put “good” next to “evil”, and at once it becomes a moral word. **tōv**
 
 Its opposite is **řaʿ**, and it takes the same road. Milk goes bad, and so do figs. Hebrew says **řaʿ** for the fig no one can eat, and it says **řaʿ** for a crime.
 
+## The plural
+
+In the plural: **tōvīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The adjective and the noun appear in it about 500 times.

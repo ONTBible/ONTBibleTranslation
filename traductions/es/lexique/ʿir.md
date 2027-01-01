@@ -53,6 +53,10 @@ Frente a la ciudad está ==la tienda==.
 
 Dos maneras de estar en un sitio. Una se recoge y sigue; la otra se queda.
 
+## El plural
+
+En plural: **ʿāřīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 1 093 veces. La ley de las casas está en *Levítico* 25:29-31, las ciudades abiertas en *Deuteronomio* 3:5.

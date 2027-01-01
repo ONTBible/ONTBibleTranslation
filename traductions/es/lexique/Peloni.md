@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*Pəlōnī* / פְּלוֹנִי), escrito también *Pəlonī* (פְּלֹנִי). ==En hebreo, esta palabra significa «fulano»==. [[Boʿaz]] la emplea así, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], para un hombre al que el libro se niega a nombrar: «*Ven a sentarte aquí, fulano*» (*Rut* 4:1).
+(*Pəlōnī* / פְּלוֹנִי), escrito también *Pəlonī* (פְּלֹנִי). ==En hebreo, esta palabra significa «fulano»==. [[Boʿaz]] la emplea así, a la puerta de [[Beit-Leḥem|Béth Lèḥèm]], para [[Le-goʾel-qui-renonce|un hombre]] al que el libro se niega a nombrar: «*Ven a sentarte aquí, fulano*» (*Rut* 4:1).
 
 ## Dos combatientes, un apodo
 

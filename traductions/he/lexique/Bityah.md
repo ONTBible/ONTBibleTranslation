@@ -25,7 +25,7 @@
 
 ה־**ʾīsh**: [[Mered|מרד]].
 
-הילדים: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]] ו־[[Yishbaḥ]].
+הילדים: [[Miryam-enfant-de-la-famille-de-Mered|מרים]], [[Shammay-fils-de-Mered|שמי]] ו־[[Yishbaḥ|ישבח]].
 
 ## מניין אנחנו יודעים
 

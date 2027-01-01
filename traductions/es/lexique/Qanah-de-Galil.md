@@ -23,13 +23,13 @@ Una aldea de las colinas del bajo [[Gālīl]], al septentrión de [[Natsrat|Nāt
 
 Se celebran allí unas bodas. La madre de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] está allí, y él también, con los suyos. ==El vino llega a faltar== — un apuro para la casa que recibe.
 
-Hay allí seis tinajas de piedra, ==«para la purificación de los [[Ioudaioi|Yəhūdīm]]»==. De piedra, porque la piedra ==no recibe la impureza==, a diferencia de la arcilla: el agua que guarda puede servir para purificarse. Las excavaciones del país han devuelto muchas de esas vasijas de piedra, talladas en el tiempo mismo del relato. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «llenen de agua las tinajas». Las llenan hasta el borde. «Saquen ahora, y llévenle al encargado del banquete.»
+Hay allí seis tinajas de piedra, ==«para la purificación de los [[Ioudaioi|Yəhūdīm]]»==. De piedra, porque la piedra ==no recibe la impureza==, a diferencia de la arcilla: el agua que guarda puede servir para purificarse. Las excavaciones del país han devuelto muchas de esas vasijas de piedra, talladas en el tiempo mismo del relato. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dice: «llenen de agua las tinajas». Las llenan hasta el borde. «Saquen ahora, y llévenle al [[Le-maitre-du-repas-de-Kana|encargado del banquete]].»
 
-Este prueba, ignora de dónde viene aquello, y llama al esposo: ==«todo el mundo sirve primero el vino bueno; tú has guardado el bueno hasta ahora.»== *Juan* concluye: ==«este fue el comienzo de las señales»==, y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] manifestó allí su **kāvōd** (*Juan* 2:1-11).
+Este prueba, ignora de dónde viene aquello, y llama al [[Le-marie-de-Kana|esposo]]: ==«todo el mundo sirve primero el vino bueno; tú has guardado el bueno hasta ahora.»== *Juan* concluye: ==«este fue el comienzo de las señales»==, y [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] manifestó allí su **kāvōd** (*Juan* 2:1-11).
 
 ### La segunda señal, a distancia
 
-Vuelve a Qānāh. Un oficial del rey llega de [[Kefar-Naḥum|Kəfař-Naḥūm]], donde su hijo se está muriendo, y le suplica que ==baje== — Qānāh está en las colinas, el lago está abajo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no baja. Dice: «ve, tu hijo vive». El hombre le cree, y vuelve a bajar; sus servidores vienen a su encuentro: el hijo está curado, ==a la hora misma en que se dijo la palabra== (*Juan* 4:46-54).
+Vuelve a Qānāh. Un oficial del rey llega de [[Kefar-Naḥum|Kəfař-Naḥūm]], donde [[Le-fils-de-l-officier-du-roi|su hijo]] se está muriendo, y le suplica que ==baje== — Qānāh está en las colinas, el lago está abajo. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] no baja. Dice: «ve, tu hijo vive». El hombre le cree, y vuelve a bajar; sus servidores vienen a su encuentro: el hijo está curado, ==a la hora misma en que se dijo la palabra== (*Juan* 4:46-54).
 
 ## Ver también
 

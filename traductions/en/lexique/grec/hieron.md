@@ -22,7 +22,7 @@ The Greek of the New Testament has a second word, *naos*, for the building of th
 
 ### Rare in the Septuagint
 
-The *hieron* could be the dwelling of any god: in [[Efesos]], it is that of [[Artemis|Artémis]] (*Acts of the Apostles* 19:27). The Septuagint, the Greek translation of the Hebrew Bible, hardly uses it in the books translated from Hebrew: only two cases could be compared. It becomes very frequent in the books of the Maccabees.
+The *hieron* could be the dwelling of any god: in [[Efesos]], it is that of [[Artemis|Artemis]] (*Acts of the Apostles* 19:27). The Septuagint, the Greek translation of the Hebrew Bible, hardly uses it in the books translated from Hebrew: only two cases could be compared. It becomes very frequent in the books of the Maccabees.
 
 ## How we know this
 

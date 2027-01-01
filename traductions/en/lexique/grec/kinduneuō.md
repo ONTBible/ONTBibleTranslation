@@ -16,7 +16,7 @@ In Greek it has two faces. You can expose yourself, take your chances, go off to
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] writes: “*Why do we too* kinduneuomen *at every hour?*” (*1 Corinthians* 15:30). Here you hear, rather, the risk that is accepted: if the dead do not rise again, what is the good of running it?
 
-In [[Efesos]], the word is used twice in public. The silversmith [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fears for his trade and for the temple of [[Artemis|Artémis]] (*Acts of the Apostles* 19:27). Then the secretary of the city calms the crowd: “kinduneuomen *of being accused of a riot*” (*Acts of the Apostles* 19:40).
+In [[Efesos]], the word is used twice in public. The silversmith [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fears for his trade and for the temple of [[Artemis|Artemis]] (*Acts of the Apostles* 19:27). Then the town clerk calms the crowd: “kinduneuomen *of being accused of a riot*” (*Acts of the Apostles* 19:40).
 
 ## How we know this
 

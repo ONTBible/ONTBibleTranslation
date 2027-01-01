@@ -33,6 +33,10 @@ A number can also carry surprise. [[ʾAvraham|ʾAvřāhām]] laughs, and thinks:
 
 And it can carry a harvest that nobody dared to hope for. [[Yitsḥaq|Yitsḥāq]] sows in a year of famine, and he finds “méʾāh shəʿāřīm”, a hundred measures for one (Genesis 26:12). English still has a word for that: a hundredfold.
 
+## The plural
+
+In the plural: **méʾōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The number appears in it 578 times.

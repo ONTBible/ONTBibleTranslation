@@ -14,7 +14,7 @@
 
 ## Die Stadt der Könige
 
-Zuerst schlägt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] den König dieser Stadt (*Josua* 12:24). Viel später trennt sich das Königreich [[Yisraʾel|YisřāʾÉl]] von [[Yehudah|Yəhūdāh]]. Sein erster **mèlèkh**, sein König, ist [[Yarovʿam|Yāřovʿām]]. Einer seiner Söhne ist krank. Die **ʾishshāh** von [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|seine Frau]], geht den **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] fragen, ob das Kind leben wird. Sie kehrt nach Tiřtsāh zurück. In dem Augenblick, als sie über die Schwelle des Hauses tritt, stirbt das Kind (*1. Könige* 14:17).
+Zuerst schlägt [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] [[Le-roi-de-Tirtsah|den König dieser Stadt]] (*Josua* 12:24). Viel später trennt sich das Königreich [[Yisraʾel|YisřāʾÉl]] von [[Yehudah|Yəhūdāh]]. Sein erster **mèlèkh**, sein König, ist [[Yarovʿam|Yāřovʿām]]. Einer seiner Söhne ist krank. Die **ʾishshāh** von [[Yarovʿam|Yāřovʿām]], [[La-femme-de-Yarovʿam|seine Frau]], geht den **nāvīʾ** [[ʾAḥiyyah|ʾĂḥiYYāh]] fragen, ob das Kind leben wird. Sie kehrt nach Tiřtsāh zurück. In dem Augenblick, als sie über die Schwelle des Hauses tritt, stirbt das Kind (*1. Könige* 14:17).
 
 [[Baʿshaʾ|Baʿshāʾ]] regiert dort vierundzwanzig Jahre und wird dort begraben (*1. Könige* 15:33; 16:6). Sein Sohn [[ʾElah-fils-de-Baʿshaʾ|ʾÉlāh]] betrinkt sich dort bei [[ʾArtsaʾ|ʾAřtsāʾ]], dem Verwalter des Palastes. [[Zimri-melekh-pendant-sept-jours|Zimřī]], der die Hälfte der Wagen befehligt, tritt ein und tötet ihn (*1. Könige* 16:9-10).
 

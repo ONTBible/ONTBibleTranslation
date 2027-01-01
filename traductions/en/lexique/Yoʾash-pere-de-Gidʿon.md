@@ -25,7 +25,7 @@ The altar was his, and yet he takes his son's side. Is it for you to defend [[Ba
 
 ## The father's tomb
 
-We do not see Yōʾāsh again, but people go on calling [[Gidʿon|Gidʿōn]] by his name. Even an enemy soldier, explaining a dream to his companion, speaks of “*the sword of [[Gidʿon|Gidʿōn]], son of Yōʾāsh*” (*Judges* 7:14). At the end of his life, [[Gidʿon|Gidʿōn]] is buried in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], in his father's tomb (*Judges* 8:32).
+We do not see Yōʾāsh again, but people go on calling [[Gidʿon|Gidʿōn]] by his name. Even [[Le-compagnon-qui-explique-le-songe|an enemy soldier]], explaining a dream to [[Le-soldat-au-songe-du-pain|his companion]], speaks of “*the sword of [[Gidʿon|Gidʿōn]], son of Yōʾāsh*” (*Judges* 7:14). At the end of his life, [[Gidʿon|Gidʿōn]] is buried in [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], in his father's tomb (*Judges* 8:32).
 
 ## See also
 

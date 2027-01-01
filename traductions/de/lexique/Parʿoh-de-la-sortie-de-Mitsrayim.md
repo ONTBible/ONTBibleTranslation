@@ -36,7 +36,7 @@ Pařʿoh gibt Stück für Stück nach. Bringt eurem **ʾĔlohīm** Tiere dar, ab
 
 ## Die Nacht der Erstgeborenen
 
-Mitten in der Nacht sterben alle Erstgeborenen von [[Mitsrayim|Mitsřayim]], „*vom Erstgeborenen von Pařʿoh, der auf seinem Thron sitzt, bis zum Erstgeborenen des Gefangenen*“ (*Exodus* 12:29). Kein Haus, in dem es keinen Toten gibt.
+Mitten in der Nacht sterben alle Erstgeborenen von [[Mitsrayim|Mitsřayim]], „*vom* [[Le-premier-ne-de-Parʿoh|Erstgeborenen von Pařʿoh]], *der auf seinem Thron sitzt, bis zum Erstgeborenen des Gefangenen*“ (*Exodus* 12:29). Kein Haus, in dem es keinen Toten gibt.
 
 Pařʿoh steht auf und lässt [[Mosheh|Moshèh]] und [[ʾAharon|ʾAhăřon]] im Dunkeln rufen. Geht weg, alle, mit den Tieren. ==Und der Mann, der **YHWH** nicht kannte, fügt hinzu: „*Segnet auch mich*“== (*Exodus* 12:32).
 

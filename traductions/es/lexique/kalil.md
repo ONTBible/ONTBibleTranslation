@@ -25,7 +25,7 @@ Sirve también para las telas. El manto del gran **kohén** es **kālīl** de az
 Tres textos hablan de una belleza **kālīl**, y los tres acaban mal.
 
 - [[Yerushalayim|Yəřūshālayim]] tuvo un **shém** entre los **gōyim** por su belleza, «*porque era* **kālīl**» (Ezequiel 16:14). El resto del capítulo cuenta su caída.
-- [[Tsor|Tsoř]], el gran puerto, presume de una belleza sin defecto (Ezequiel 27:3), y se canta una lamentación sobre su rey con la misma palabra (Ezequiel 28:12).
+- [[Tsor|Tsoř]], el gran puerto, presume de una belleza sin defecto (Ezequiel 27:3), y se canta una lamentación sobre [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|su rey]] con la misma palabra (Ezequiel 28:12).
 - Luego [[Yerushalayim|Yəřūshālayim]] está en ruinas. Los que pasan silban y preguntan: «*¿es esta la ciudad que llamaban* **kālīl** *de belleza?*» (Lamentaciones 2:15).
 
 ## La ciudad que sube en humo

@@ -8,7 +8,7 @@
 
 ## El **Shém**
 
-(*Yōvāv* / יוֹבָב). El texto no lo explica. Se ha oído en él un verbo muy raro, *yāvav*, ==lanzar un grito agudo==. Solo aparece una vez, en *Jueces* 5:28, donde la madre de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] mira por la ventana, su hijo no vuelve de la guerra, y ella grita.
+(*Yōvāv* / יוֹבָב). El texto no lo explica. Se ha oído en él un verbo muy raro, *yāvav*, ==lanzar un grito agudo==. Solo aparece una vez, en *Jueces* 5:28, donde [[La-mere-de-Siseraʾ|la madre]] de [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] mira por la ventana, su hijo no vuelve de la guerra, y ella grita.
 
 La relación es solo un parecido. También se ha comparado Yōvāv con un nombre de Arabia, leído en una inscripción de Saba.
 

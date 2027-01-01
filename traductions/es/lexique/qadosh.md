@@ -9,7 +9,7 @@
 
 ## Un cuarto en la azotea
 
-Una mujer de [[Shunem|Shūném]] se ha fijado en un hombre que pasa a menudo por delante de su casa. Es [[ʾElishaʿ|ʾĔlīshāʿ]]. Le dice a su marido: «*Sé que es un hombre de **ʾĔlohīm**,* qādōsh» (*2 Reyes* 4:9).
+Una mujer de [[Shunem|Shūném]] se ha fijado en un hombre que pasa a menudo por delante de su casa. Es [[ʾElishaʿ|ʾĔlīshāʿ]]. Le dice a [[Le-mari-de-la-femme-de-Shunem|su marido]]: «*Sé que es un hombre de **ʾĔlohīm**,* qādōsh» (*2 Reyes* 4:9).
 
 ¿Y qué hace al darse cuenta? No le hace cumplidos. Manda construir un cuartito en la azotea, con una cama, una mesa, una silla y una lámpara (4:10). ==Para un hombre que no es como los demás, hace falta un lugar aparte.==
 
@@ -42,6 +42,10 @@ Un capítulo más adelante, el texto se explica solo: «*Los he separado de los 
 ## Ver también
 
 **qodèsh**, lo que está reservado. *qādash*, el verbo: poner aparte. **tāhōř**, el estado que permite acercarse. **Řūaḥ ha-Qodèsh**.
+
+## El plural
+
+En plural: **qədoshīm**.
 
 ## Cómo lo sabemos
 

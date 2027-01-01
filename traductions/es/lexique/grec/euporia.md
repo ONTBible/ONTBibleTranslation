@@ -8,7 +8,7 @@
 
 ## Lo que dice la palabra
 
-«**ʾĂnāshīm**, *ustedes saben que de este trabajo nos viene la* euporia» (*Hechos de los Apóstoles* 19:25). El que habla es [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], un platero de [[Efesos]]. Fabrica templos de [[Artemis|Artémis]] en plata, y ha reunido a la gente del oficio. Teme que la palabra de [[Shaʾul-de-Tarsos|Shāʾūl]] contra los dioses hechos por mano de hombre arruine el negocio.
+«**ʾĂnāshīm**, *ustedes saben que de este trabajo nos viene la* euporia» (*Hechos de los Apóstoles* 19:25). El que habla es [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], un platero de [[Efesos]]. Fabrica templos de [[Artemis|Artemis]] en plata, y ha reunido a la gente del oficio. Teme que la palabra de [[Shaʾul-de-Tarsos|Shāʾūl]] contra los dioses hechos por mano de hombre arruine el negocio.
 
 La (*euporia* / εὐπορία) es la holgura. La palabra dice primero la facilidad, el tener siempre un medio, y luego la abundancia. Su contrario, *aporia*, es ==el apuro del que ya no ve salida==.
 

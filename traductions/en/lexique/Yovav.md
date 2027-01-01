@@ -8,7 +8,7 @@
 
 ## The **Shém**
 
-(*Yōvāv* / יוֹבָב). The text does not explain it. Some have heard in it a very rare verb, *yāvav*, ==to let out a shrill cry==. It comes only once, in *Judges* 5:28 — the mother of [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is looking out of the window, her son is not coming back from the war, and she cries out.
+(*Yōvāv* / יוֹבָב). The text does not explain it. Some have heard in it a very rare verb, *yāvav*, ==to let out a shrill cry==. It comes only once, in *Judges* 5:28 — [[La-mere-de-Siseraʾ|the mother]] of [[Siseraʾ-chef-de-l-armee-de-Yavin|Sīsəřāʾ]] is looking out of the window, her son is not coming back from the war, and she cries out.
 
 The comparison is only a resemblance. Yōvāv has also been compared with a name from Arabia, read in an inscription from Saba.
 

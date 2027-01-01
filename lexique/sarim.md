@@ -23,7 +23,7 @@ En Pāřas, ils sont sept « *qui voient la face du* **mèlèkh** » (*Esther*
 
 ## D'où nous le savons
 
-- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le pluriel y paraît 310 fois, le singulier 111. *Jérémie* a 54 de ces pluriels, *2 Chroniques* 46.
+- ==Le texte hébreu== du codex de Leningrad, l'an 1008 environ. Le pluriel y paraît 310 fois, le singulier 111. Il y en a 54 dans *Jérémie* et 46 dans le second livre des *Chroniques*.
 
 ## Formes
 

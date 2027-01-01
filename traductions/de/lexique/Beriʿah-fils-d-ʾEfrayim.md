@@ -17,7 +17,7 @@
 
 [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]] hat gerade Söhne verloren, getötet von den Männern von [[Gat|Gath]]. Er weint lange um sie. Seine Brüder kommen, um ihn zu trösten.
 
-Dann geht er zu seiner **ʾishshāh**. Sie wird schwanger und bringt einen Sohn zur Welt. Sein Vater nennt ihn Bəřīʿāh, „*weil das Unglück in seinem Haus war*“ (*1. Chronik* 7:23). ==Das Kind, das geboren wird, trägt in seinem Namen den Kummer seines Vaters.==
+Dann geht er zu [[La-femme-d-ʾEfrayim|seiner]] **ʾishshāh**. Sie wird schwanger und bringt einen Sohn zur Welt. Sein Vater nennt ihn Bəřīʿāh, „*weil das Unglück in seinem Haus war*“ (*1. Chronik* 7:23). ==Das Kind, das geboren wird, trägt in seinem Namen den Kummer seines Vaters.==
 
 In anderen Familien heißen drei Männer ebenfalls Bəřīʿāh. Keine Erzählung erklärt ihren Namen.
 
@@ -27,7 +27,7 @@ Das Haus: [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]], der Vater.
 
 Die Brüder: [[Shutelaḥ-fils-d-ʾEfrayim|Shūthèlaḥ]], [[Bekher-fils-d-ʾEfrayim|Bèkhèř]], [[Taḥan-fils-d-ʾEfrayim|Taḥan]], [[ʿEzer-fils-d-ʾEfrayim|ʿÉzèř]] und [[ʾElʿad|ʾÈlʿād]].
 
-Die Kinder: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] und [[Reshef|Řèshèf]].
+Die Kinder, vielleicht: [[Sheʾerah|Shèʾĕřāh]], [[Refaḥ|Řèfaḥ]] und [[Reshef|Řèshèf]].
 
 ## Derselbe Name
 

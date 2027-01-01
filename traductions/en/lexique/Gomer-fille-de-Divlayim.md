@@ -14,7 +14,7 @@
 
 **YHWH** asks [[Hosheaʿ|Hōshéaʿ]] to marry an unfaithful woman, because the land is unfaithful to him (*Hosea* 1:2). [[Hosheaʿ|Hōshéaʿ]] marries Gomèř, and she gives him a son (*Hosea* 1:3).
 
-A daughter is born next, then another boy. At each birth, it is **YHWH** who dictates the child's name, and this name is a message for the whole people. Gomèř carried these three children, gave birth to them and nursed them. The book does not report a single word of hers.
+A daughter is born next, then another boy. At each birth, it is **YHWH** who dictates the child's name, and this name is a message for the whole people. Gomèř carried these three children and gave birth to them. The text also says that she weaned the daughter (*Hosea* 1:8). The book does not report a single word of hers.
 
 ## See also
 

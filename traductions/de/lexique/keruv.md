@@ -53,6 +53,10 @@ Mit Sicherheit weiß man es nicht. Am häufigsten verbindet man es mit dem assyr
 
 Das Wort kommt nur ein einziges Mal vor, in der Mehrzahl: (*Kheroubin* / Χερουβίν), in *Hebräer* 9:5. Das Griechische übersetzt nicht, es schreibt ab (*kəřuvīm* / כְּרֻבִים). Das *k* wird zu einem *kh*, das *v* zu einem *b*. Es behält sogar die hebräische Endung der Mehrzahl, mit einem *n* statt des *m*. In der Einzahl ergibt das *Kheroub*.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **kəřūvīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 91-mal, davon 31-mal bei YəḥèzqÉʾl.

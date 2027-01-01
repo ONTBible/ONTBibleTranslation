@@ -11,7 +11,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה)（ア˘サㇽエーラ゚ー）。この名の意味は分かっていません。
+(*ʾĂsařʾélāh* / אֲשַׂרְאֵלָה)（ア˘サㇽエーラ゚ー）。この名の意味は分かっていません。**ʾÉl**（エーㇽ゚）、神、が入っているのかもしれませんが、初めの部分ははっきりしないままです。
 
 ## 途中で変わる名
 
@@ -28,6 +28,7 @@
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、אֲשַׂרְאֵלָהの項。
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)、1890年、ヘブライ語辞典、841番。
+- [Orr編、*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)、1915年、「Asharelah」の項、この読み方について。
 
 ## Source
 

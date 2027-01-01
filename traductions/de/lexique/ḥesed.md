@@ -20,7 +20,7 @@ Das ist ==ḥèsèd== (*ḥèsèd* / חֶסֶד): ==zu jemandem halten, ihm Gute
 
 Im Hebräischen geht es nicht zuerst darum, dass jemand ḥèsèd fühlt. Man ==tut== ihn. Und man tut ihn nicht *für* jemanden, sondern ==*mit*== ihm, auch wenn das auf Deutsch ungewohnt klingt. Denn zwischen den beiden besteht schon etwas: Familie, Freundschaft, Gastfreundschaft, ein Schwur, eine **bəřīth**.
 
-Wer ḥèsèd bekommen hat, soll ihn auch zurückgeben. [[Raḥav|Řāḥāv]] hat die beiden Gesandten auf ihrem Dach versteckt, und sofort lässt sie die Männer schwören: „*Ich habe mit euch ḥèsèd getan; tut auch ihr ihn mit dem Haus meines Vaters*“ (Josua 2:12).
+Wer ḥèsèd bekommen hat, soll ihn auch zurückgeben. [[Raḥav|Řāḥāv]] hat die beiden Gesandten auf ihrem Dach versteckt, und sofort lässt sie die Männer schwören: „*Ich habe mit euch ḥèsèd getan; tut auch ihr ihn mit dem Haus* [[Le-pere-de-Raḥav|meines Vaters]]“ (Josua 2:12).
 
 ## Vier Bibeln, vier Wörter
 
@@ -43,6 +43,10 @@ Und [[Naʿomi|Noʿŏmī]], eine Witwe, die auch ihre Söhne verloren hat, sagt z
 ## Das erste Mal
 
 Zum ersten Mal spricht das Wort ein Mann auf der Flucht. [[Lot|Lōt]] verlässt [[Sedom|Sədom]] und sagt: „*Du hast den ḥèsèd groß gemacht, den du mit mir getan hast, indem du meine **nèfèsh** am Leben erhalten hast*“ (Genesis 19:19). Jemand hat ihn an der Hand genommen, und er lebt.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **ḥăsādīm**.
 
 ## Woher wir das wissen
 

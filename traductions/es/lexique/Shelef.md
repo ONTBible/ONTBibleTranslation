@@ -10,7 +10,7 @@
 
 (*Shālèf* / שָׁלֶף). Se oye en él *shālaf* (שָׁלַף), ==sacar fuera==. Es casi siempre el gesto de la espada. En *Jueces* 8:20, un muchacho muy joven «*no sacó su espada, porque tenía miedo*».
 
-El mismo verbo tiene un uso muy pacífico. En *Rut* 4:8, un hombre cede su derecho de rescate, y para mostrarlo «*se quitó la sandalia*».
+El mismo verbo tiene un uso muy pacífico. En *Rut* 4:8, [[Le-goʾel-qui-renonce|un hombre]] cede su derecho de rescate, y para mostrarlo «*se quitó la sandalia*».
 
 ==El texto no explica el nombre.== Oír la espada o la sandalia en Shālèf es escuchar el parecido, nada más.
 

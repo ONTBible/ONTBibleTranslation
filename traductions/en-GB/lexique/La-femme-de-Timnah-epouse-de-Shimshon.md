@@ -14,9 +14,9 @@ She weeps at [[Shimshon|Shimshōn]]: “*You only hate me, you do not love me*�
 
 ## Given to another
 
-Her father believes the marriage is over. He gives her to one of the wedding companions (*Judges* 14:20).
+[[Le-pere-de-la-femme-de-Timnah|Her father]] believes the marriage is over. He gives her to [[Le-compagnon-de-noces-de-Shimshon|one of the wedding companions]] (*Judges* 14:20).
 
-At the wheat harvest, [[Shimshon|Shimshōn]] comes back with a young goat: “*I want to go in to my **ʾishshāh**, in her room*” (*Judges* 15:1). The father bars the door. “*I really thought that you hated her*” (*Judges* 15:2). He offers the younger sister in her place. As for her, no one asks her anything.
+At the wheat harvest, [[Shimshon|Shimshōn]] comes back with a young goat: “*I want to go in to my **ʾishshāh**, in her room*” (*Judges* 15:1). The father bars the door. “*I really thought that you hated her*” (*Judges* 15:2). He offers [[La-soeur-cadette-de-la-femme-de-Timnah|the younger sister]] in her place. As for her, no one asks her anything.
 
 ## The fire
 

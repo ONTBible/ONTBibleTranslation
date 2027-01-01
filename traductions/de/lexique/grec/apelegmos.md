@@ -11,7 +11,7 @@
 
 Eine Behauptung wird zerlegt, und niemand traut ihr mehr. (*apelegmos* / ἀπελεγμός) kommt von einem Verb, das widerlegen bedeutet, jemandem einen Irrtum nachweisen. Gemeint ist die Widerlegung und dann der schlechte Ruf, der daraus entsteht.
 
-In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] silberne Tempel der [[Artemis|Artémis]] her. [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, Götter, die von Menschenhand gemacht sind, seien keine Götter. Der Silberschmied warnt die Handwerker: „*Nicht nur unser Gewerbe droht in* apelegmos *zu geraten*“ (*Apostelgeschichte* 19:27). Danach nennt er den Tempel der Göttin.
+In [[Efesos]] stellt [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] silberne Tempel der [[Artemis|Artemis]] her. [[Shaʾul-de-Tarsos|Shāʾūl]] sagt, Götter, die von Menschenhand gemacht sind, seien keine Götter. Der Silberschmied warnt die Handwerker: „*Nicht nur unser Gewerbe droht in* apelegmos *zu geraten*“ (*Apostelgeschichte* 19:27). Danach nennt er den Tempel der Göttin.
 
 ## Woher wir das wissen
 

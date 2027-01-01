@@ -37,7 +37,7 @@ And the envoys come to him with their names. [[GavřīʾÉl]] explains the visio
 
 ## Another Danʾel, perhaps
 
-[[Yeḥezqeʾl|YəḥèzqÉʾl]] names three righteous men: [[Noaḥ]], *Danʾel* and [[ʾIyyōv]] (*Ezekiel* 14:14). And he tells the king of [[Tsoř]] that he is ==wiser than Danʾel== (*Ezekiel* 28:3). The Hebrew text writes it without the yod: דנאל.
+[[Yeḥezqeʾl|YəḥèzqÉʾl]] names three righteous men: [[Noaḥ]], *Danʾel* and [[ʾIyyōv]] (*Ezekiel* 14:14). And he tells the [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|king]] of [[Tsoř]] that he is ==wiser than Danʾel== (*Ezekiel* 28:3). The Hebrew text writes it without the yod: דנאל.
 
 Two readings. ==It is our DāniyyÉʾl==, a contemporary of [[Yeḥezqeʾl|YəḥèzqÉʾl]], already known in exile. Or ==it is an older righteous man==, placed with two men from before [[YisřāʾÉl]]: the tablets of Ugarit tell of a *Dnil* who gives justice to the widow and the orphan; and the *Yōvəlīm* makes a Danʾel the father-in-law of [[Ḥanokh-qui-marche-avec-ʾElohim|Ḥănōkh]] (*Jubilees* 4:20). ==The ONT does not decide.== Neither does the text.
 

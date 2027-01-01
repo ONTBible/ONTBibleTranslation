@@ -8,7 +8,7 @@
 
 ## Dos mujeres y un solo niño
 
-Dos mujeres están ante el rey. Viven en la misma casa. Dieron a luz con tres días de diferencia, y uno de los niños murió durante la noche. Cada una dice: el vivo es el mío. «*Ningún extraño estaba con nosotras en la casa*» (*1 Reyes* 3:18). No hay testigos. Es la palabra de una contra la de la otra.
+Dos mujeres están ante el rey. Viven en la misma casa. Dieron a luz con tres días de diferencia, y [[L-enfant-mort-dans-la-nuit|uno de los niños]] murió durante la noche. Cada una dice: [[L-enfant-vivant-que-deux-femmes-reclament|el vivo]] es el mío. «*Ningún extraño estaba con nosotras en la casa*» (*1 Reyes* 3:18). No hay testigos. Es la palabra de una contra la de la otra.
 
 Poco antes, en sueños, [[Shelomoh|Shəlomoh]] había podido pedir lo que quisiera. No quiso una vida larga, ni riqueza, ni la muerte de sus enemigos. Pidió «*un **lév** que escuche […] para discernir entre el **tōv** y el **řaʿ***» (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1 Reyes* 3:9.
 

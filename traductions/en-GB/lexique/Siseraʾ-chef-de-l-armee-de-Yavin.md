@@ -37,7 +37,7 @@ She covers him. He asks for a little water, she gives him milk. He tells her to 
 
 ## A mother at the window
 
-The song ends far from there, in another house. The mother of Sīsəřāʾ is looking out of the window, behind the lattice: “*Why is his chariot so long in coming?*” (*Judges* 5:28).
+The song ends far from there, in another house. [[La-mere-de-Siseraʾ|The mother of Sīsəřāʾ]] is looking out of the window, behind the lattice: “*Why is his chariot so long in coming?*” (*Judges* 5:28).
 
 The ladies around her reassure her, and she repeats it to herself. They are dividing the plunder, a girl or two for each man, and fine coloured cloth for Sīsəřāʾ. Whoever listens to the song already knows that he is dead.
 

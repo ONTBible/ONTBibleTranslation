@@ -54,6 +54,10 @@ Su origen no es seguro. Los diccionarios relacionan la palabra con un verbo *sh�
 
 *bén* y *bath*, el hijo y la hija. *yōm*, el día. *shənayim*, el doble. *tōlədoth*, la fórmula que organiza las listas. **ʿōlām**, la duración cuyo final no se ve.
 
+## El plural
+
+En plural: **shānīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra aparece allí 877 veces, 161 de ellas en el *Génesis*. Los dos *shəné* se han contado por separado.

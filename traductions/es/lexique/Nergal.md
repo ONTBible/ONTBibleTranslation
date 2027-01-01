@@ -17,7 +17,7 @@ Néřəgal es el dios de una ciudad, [[Kutah|Kūthāh]], cerca de [[Bavel|Bāvè
 
 ## Llevado en el equipaje
 
-El rey de [[ʾAssur|ʾAshshūř]] ha vaciado el país de [[Shomron|Shoməřōn]] e instala allí a extranjeros. Unos leones matan a varios. Le dicen al rey: esa gente no sabe servir al dios del país. Él les envía un **kohén** para enseñárselo (*2 Reyes* 17:25-28).
+El rey de [[ʾAssur|ʾAshshūř]] ha vaciado el país de [[Shomron|Shoməřōn]] e instala allí a extranjeros. Unos leones matan a varios. Le dicen al rey: esa gente no sabe servir al dios del país. Él les envía [[Le-kohen-renvoye-a-Bet-ʾEl|un]] **kohén** para enseñárselo (*2 Reyes* 17:25-28).
 
 Aprenden. Pero cada grupo rehace también el dios de su tierra: «*los hombres de [[Kutah|Kūth]] hicieron a Néřəgal*» (17:30), una imagen de él. «*Temían a **YHWH**, y servían a sus dioses*» (17:33).
 

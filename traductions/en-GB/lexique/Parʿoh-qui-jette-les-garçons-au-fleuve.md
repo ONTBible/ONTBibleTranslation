@@ -30,7 +30,7 @@ His own daughter goes down to wash in the river. She sees a box in the reeds, op
 
 ==So the child whom Pařʿoh's order condemned grows up as his daughter's son.==
 
-When he has become a man, [[Mosheh|Moshèh]] kills a [[Mitsri|Mitsřī]] who was beating one of his brothers. Pařʿoh learns of it and wants to have him put to death. [[Mosheh|Moshèh]] runs away to the land of [[Midyan|Midyān]] (*Exodus* 2:15).
+When he has become a man, [[Mosheh|Moshèh]] kills [[Le-Mitsri-tue-par-Mosheh|a]] [[Mitsri|Mitsřī]] who was beating [[L-ʿIvri-frappe-par-le-Mitsri|one of his brothers]]. Pařʿoh learns of it and wants to have him put to death. [[Mosheh|Moshèh]] runs away to the land of [[Midyan|Midyān]] (*Exodus* 2:15).
 
 The **mèlèkh** dies long afterwards. The sons of [[Yisraʾel|YisřāʾÉl]] are still slaves, and they cry out (*Exodus* 2:23).
 

@@ -10,9 +10,9 @@ He answers: “*Even if **YHWH** made windows in the sky, could that happen?*”
 
 ## At the gate
 
-During the night, the army of [[ʾAram|ʾĂřām]] flees, leaving everything. Four men with a skin disease discover the empty camp and raise the alarm. The starving crowd goes out and plunders the tents.
+At dusk, the army of [[ʾAram|ʾĂřām]] flees, leaving everything. Four men with a skin disease discover the empty camp and raise the alarm. The starving crowd goes out and plunders the tents.
 
-The king has placed this officer to watch over the gate. The rush passes through there. “*The people trampled him at the gate, and he died*” (*2 Kings* 7:17). The flour sells at the price announced. He saw it, and he did not eat of it.
+[[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|The king]] has placed this officer to watch over the gate. The rush passes through there. “*The people trampled him at the gate, and he died*” (*2 Kings* 7:17). The flour sells at the price announced. He saw it, and he did not eat of it.
 
 The narrator tells of his death twice and repeats word for word the conversation of the day before (*2 Kings* 7:18-20). He does not say that the crowd bore him a grudge.
 

@@ -9,7 +9,7 @@
 
 ## What the word says
 
-[[Yirmeyahu|YiřməYāhū]] goes down to the potter's house. The man is working at his wheel, and the pot he is making goes wrong in his hand. He does not throw the clay away: “*he made it again into another vessel, as seemed good to him*” (Jeremiah 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] goes down to the [[Le-potier-chez-qui-descend-Yirmeyahu|potter]]'s house. The man is working at his wheel, and the pot he is making goes wrong in his hand. He does not throw the clay away: “*he made another vessel out of it, as it was right in the eyes of the potter to make it*” (Jeremiah 18:3-4).
 
 The craftsman in this scene is called *yōtsér*, the potter, and his name comes from our verb: *yātsař* (יָצַר), ==to shape==, to give something a form with your hands.
 

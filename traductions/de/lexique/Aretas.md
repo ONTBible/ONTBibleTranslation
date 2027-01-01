@@ -13,7 +13,7 @@
 
 ## Der Korb und die Mauer
 
-Aretas ist **mèlèkh**: Er herrscht über die Nabatäer, ein Volk Arabiens. In [[Dammeseq|Dammèsèq]] lässt sein Statthalter die Stadt bewachen, um [[Shaʾul-de-Tarsos|Shāʾūl]] zu fassen (*2. Korinther* 11:32).
+Aretas ist **mèlèkh**: Er herrscht über die Nabatäer, ein Volk Arabiens. In [[Dammeseq|Dammèsèq]] lässt [[Le-gouverneur-d-Aretas-a-Dammeseq|sein Statthalter]] die Stadt bewachen, um [[Shaʾul-de-Tarsos|Shāʾūl]] zu fassen (*2. Korinther* 11:32).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] entkommt auf eine seltsame Weise: „*Durch ein Fenster, in einem Korb, hat man mich an der Mauer hinuntergelassen*“ (*2. Korinther* 11:33). Er erzählt das, um seine Schwäche zu zeigen, nicht seinen Mut. *Apostelgeschichte* 9:23-25 erzählt dieselbe Flucht, ohne Aretas zu nennen.
 

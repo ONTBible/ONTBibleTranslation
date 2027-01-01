@@ -2,7 +2,7 @@
 
 ## Ein Sohn, der nicht spricht
 
-Ein Mann tritt aus der Menge. Er hat seinen Sohn gebracht. Eine **řūaḥ**, ein böser Hauch, macht ihn stumm. Wenn sie ihn packt, wirft sie ihn zu Boden. Er hat Schaum vor dem Mund, knirscht mit den Zähnen und wird steif (*Markus* 9:18). *Lukas* 9:38 sagt, dass er sein einziges Kind ist. Der Vater hat im Text keinen Namen, der Sohn auch nicht.
+Ein Mann tritt aus der Menge. Er hat [[L-enfant-qui-tombe|seinen Sohn]] gebracht. Eine **řūaḥ**, ein böser Hauch, macht ihn stumm. Wenn sie ihn packt, wirft sie ihn zu Boden. Er hat Schaum vor dem Mund, knirscht mit den Zähnen und wird steif (*Markus* 9:18). *Lukas* 9:38 sagt, dass er sein einziges Kind ist. Der Vater hat im Text keinen Namen, der Sohn auch nicht.
 
 Er hat die Jünger um Hilfe gebeten. Sie konnten nichts tun. Schriftgelehrte sind da, und man streitet (*Markus* 9:14).
 

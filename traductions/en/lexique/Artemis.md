@@ -25,7 +25,7 @@ They begin to shout: “*Great is the Artemis of the [[Efesos|Efesioi]]!*” The
 
 ## The man who calms the crowd
 
-The city clerk speaks up. Everyone knows, he says, that [[Efesos]] guards the temple of the great Artemis “*and what fell from the sky*” (*Acts of the Apostles* 19:35). This was probably her image, believed to have come from above.
+[[Le-secretaire-d-Efesos|The town clerk]] speaks up. Everyone knows, he says, that [[Efesos]] guards the temple of the great Artemis “*and what fell from the sky*” (*Acts of the Apostles* 19:35). This was probably her image, believed to have come from above.
 
 Then he defends the companions of [[Shaʾul-de-Tarsos|Shāʾūl]]: they have not robbed a temple, “*nor insulted our goddess*” (*Acts of the Apostles* 19:37). And he sends the crowd home.
 

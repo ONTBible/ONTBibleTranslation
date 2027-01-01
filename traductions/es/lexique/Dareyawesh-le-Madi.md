@@ -46,7 +46,7 @@ Tampoco lo da por el rey de [[Paras|Pāřas]] bajo el cual se reconstruye la cas
 
 ## Ver también
 
-El mismo **shém**, llevado por otro: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — el rey bajo el cual hablan [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|ZəkhařYāh]], y bajo el cual se termina la casa. Los dos reyes de este nombre ponen cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shénāʾ*, cambiar (*Daniel* 6:9 (6:8); *Esdras* 6:11-12). Uno queda atrapado en él; el otro protege con él una casa.
+El mismo **shém**, llevado por otro: [[Dareyawesh-melekh-de-Paras|Dāřəyāwèsh]] — el rey bajo el cual hablan [[Ḥaggai|Ḥaggay]] y [[Zekharyah-le-naviʾ|ZəkhařYāh]], y bajo el cual se termina la casa. Los dos reyes de este nombre ponen cada uno un escrito que nadie debe cambiar, y el texto emplea ==el mismo verbo arameo==, *shənāʾ*, cambiar (*Daniel* 6:9 (6:8); *Esdras* 6:11-12). Uno queda atrapado en él; el otro protege con él una casa.
 
 El que no puede salvar, y que es salvado: [[DāniyyÉʾl]]. Su pueblo: [[Madai|Māday]], asociado a [[Pāřas]]. El reino que recibe: el de los [[Kasdīm]], después de [[Bāvèl]]. El que el último versículo nombra con él: [[Kōřèsh]]. La misma ley, en otra corte: [[ʾÈstéř]].
 

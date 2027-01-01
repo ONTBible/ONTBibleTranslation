@@ -26,7 +26,7 @@ Sein Halbbruder [[ʾAvshalom|ʾAvshālōm]] hat eine sehr schöne Schwester, [[T
 
 Er packt sie. Sie fleht ihn an: „*Nein, mein Bruder, tu mir keine Gewalt an. So etwas tut man nicht in [[Yisraʾel|YisřāʾÉl]]*“ (*2. Samuel* 13:12). Sie sagt ihm, er soll lieber mit dem **mèlèkh** reden. ==Er will nicht auf sie hören, und er vergewaltigt sie.==
 
-Gleich danach beginnt er, sie zu hassen, stärker, als er sie geliebt hatte. „*Steh auf, geh weg*“, sagt er zu ihr (*2. Samuel* 13:15). Sie antwortet, dass es noch schlimmer ist, sie fortzujagen. Er ruft seinen Diener, lässt sie hinauswerfen und die Tür hinter ihr verschließen.
+Gleich danach beginnt er, sie zu hassen, stärker, als er sie geliebt hatte. „*Steh auf, geh weg*“, sagt er zu ihr (*2. Samuel* 13:15). Sie antwortet, dass es noch schlimmer ist, sie fortzujagen. Er ruft [[Le-serviteur-d-ʾAmnon|seinen Diener]], lässt sie hinauswerfen und die Tür hinter ihr verschließen.
 
 [[Tamar-fille-de-Dawid|Tāmāř]] zerreißt ihr Kleid und geht schreiend davon. [[ʾAvshalom|ʾAvshālōm]] nimmt sie bei sich auf. [[Dawid|Dāwid]] erfährt alles und wird sehr zornig. Die Erzählung sagt nicht, dass er ʾAmnōn bestraft hat.
 

@@ -47,6 +47,10 @@ Der Zugvogel ist pünktlich. Das Volk hat seine Stunde vergessen.
 
 *məʾořoth*, die Leuchten, die die Zeiten anzeigen. **qodèsh**, der Zustand dessen, was beiseitegestellt ist. *shāvath*, aufhören, wie am siebten Tag. **kohén**, der im Zelt dient.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **mōʿădīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 223-mal, davon 146-mal im Namen des Zeltes.

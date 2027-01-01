@@ -27,7 +27,7 @@ Neben dem Palast liegt der Weinberg von [[Navot|Nāvōth]]. Der König will ihn 
 
 ## Der Wächter auf dem Turm
 
-Jahre vergehen. Der Sohn von [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], im Krieg verwundet, lässt sich in YizřəʿÈʾl pflegen. Der Wächter sieht eine Truppe kommen. An ihrer Spitze fährt [[Yehuʾ|Yéhūʾ]], ein Befehlshaber des Heeres, der den Thron an sich reißen will. Der Wächter erkennt ihn an der Art, wie er seinen Wagen lenkt: „*Er fährt wie ein Verrückter*“ (*2. Könige* 9:20).
+Jahre vergehen. Der Sohn von [[ʾAḥʾav|ʾAḥʾāv]], [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]], im Krieg verwundet, lässt sich in YizřəʿÈʾl pflegen. [[Le-guetteur-de-Yizreʿeʾl|Der Wächter]] sieht eine Truppe kommen. An ihrer Spitze fährt [[Yehuʾ|Yéhūʾ]], ein Befehlshaber des Heeres, der den Thron an sich reißen will. Der Wächter erkennt ihn an der Art, wie er seinen Wagen lenkt: „*Er fährt wie ein Verrückter*“ (*2. Könige* 9:20).
 
 ==Sie treffen sich auf dem Feld von [[Navot|Nāvōth]].== Dort tötet [[Yehuʾ|Yéhūʾ]] [[Yoram-fils-de-ʾAḥʾav|Yəhōřām]] mit einem Pfeil. Dann fährt er in die Stadt. [[ʾIzevel|ʾĪzèvèl]] wird aus einem Fenster gestürzt (*2. Könige* 9:21-33). Die Köpfe von siebzig Söhnen aus dem Haus von [[ʾAḥʾav|ʾAḥʾāv]] werden in zwei Haufen ans Tor gelegt (*2. Könige* 10:7-8).
 

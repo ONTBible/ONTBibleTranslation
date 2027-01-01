@@ -40,6 +40,10 @@ Die **gəvūřāh** kommt von derselben Wurzel. Der **gibbōř** ist ==der Mann=
 
 Das Hebräische schreibt das Wort mit oder ohne den Buchstaben *waw*, גבור oder גבר. Es ist immer dasselbe Wort.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **gibbōřīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die 159 Stellen wurden dort gezählt.

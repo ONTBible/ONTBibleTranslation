@@ -18,7 +18,7 @@ Se oye en él **shém**, el nombre, al principio, y *ʾévèř*, el ala, al fina
 
 ## El cuarto, y el último nombrado
 
-En la lista de los cinco rebeldes, es el cuarto, y ==el último cuyo nombre se da== (*Génesis* 14:2). El quinto es solo «*el rey de [[Bèlaʿ]]*». Combate en el valle de [[Siddīm]], es vencido, y el relato no vuelve a él.
+En la lista de los cinco rebeldes, es el cuarto, y ==el último cuyo nombre se da== (*Génesis* 14:2). [[Le-roi-de-Belaʿ|El quinto]] es solo «*el rey de [[Bèlaʿ]]*». Combate en el valle de [[Siddīm]], es vencido, y el relato no vuelve a él.
 
 Su ciudad caerá más tarde. *Deuteronomio* 29:22 (29:23) la pone con [[Sedom|Sədom]], [[ʿĂmořāh]] y [[ʾAdmāh]] entre las ciudades que **YHWH** derribó. No hay que mezclar las dos historias. En el capítulo 14, es una guerra entre reyes, por un tributo. ==El capítulo 19 cuenta otra cosa.==
 

@@ -11,7 +11,7 @@
 
 Se desmonta una afirmación, y pierde su crédito. (*apelegmos* / ἀπελεγμός) viene de un verbo que significa refutar, demostrarle a alguien que se equivoca. Es la refutación, y luego el descrédito que sale de ella.
 
-En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de [[Artemis|Artémis]] en plata. [[Shaʾul-de-Tarsos|Shāʾūl]] dice que los dioses hechos por mano de hombre no son dioses. El platero avisa a los artesanos: «*no solo nuestro oficio corre peligro de caer en* apelegmos» (*Hechos de los Apóstoles* 19:27). Después nombra el templo de la diosa.
+En [[Efesos]], [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrica templos de [[Artemis|Artemis]] en plata. [[Shaʾul-de-Tarsos|Shāʾūl]] dice que los dioses hechos por mano de hombre no son dioses. El platero avisa a los artesanos: «*no solo nuestro oficio corre peligro de caer en* apelegmos» (*Hechos de los Apóstoles* 19:27). Después nombra el templo de la diosa.
 
 ## Cómo lo sabemos
 

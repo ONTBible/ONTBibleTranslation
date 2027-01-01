@@ -17,7 +17,7 @@ Entonces despierta delante de alguien, y habla: «*Esta será llamada* **ʾishsh
 
 *ʾĪsh*, *ʾishshāh*: al oído, una parece el femenino de la otra. El versículo juega con ese parecido, y hubo quien quiso salvarlo en español. La Reina-Valera de 1909 escribe: «*ésta será llamada Varona, porque del varón fue tomada*». La ONT deja las dos palabras en hebreo, para que se oigan.
 
-Solo que *varona* sale de verdad de *varón*, y en hebreo no es así. Los especialistas dicen que ==*ʾīsh* y *ʾishshāh* no son de la misma familia==. *ʾIshshāh* tiene primas por todas partes: *aššatu* en acadio, *ʾittətā* en arameo, *ʾunthā* en árabe. *ʾĪsh*, en cambio, es de origen incierto; el fenicio y el moabita también la tenían.
+Solo que *varona* sale de verdad de *varón*, y en hebreo no es así. Los especialistas dicen que ==*ʾīsh* y *ʾishshāh* no son de la misma familia==. *ʾIshshāh* tiene primas por todas partes: *aššatu* en acadio, *ʾittəthāʾ* en arameo, *ʾunthā* en árabe. *ʾĪsh*, en cambio, es de origen incierto; el fenicio y el moabita también la tenían.
 
 El lazo, entonces, no viene del diccionario. ==Lo crea el versículo.==
 
@@ -36,6 +36,10 @@ El **ʾādām** es el ser humano, sacado del suelo. El **ʾīsh** es ==alguien, 
 ## Hombres: ʾănāshīm
 
 En plural, la palabra cambia de cara: *ʾănāshīm*. La toma prestada de otra raíz. Así ve venir [[ʾAvřāhām]] a «*tres* ʾănāshīm» (Génesis 18:2), y el texto no tiene prisa por decir quiénes son.
+
+## El plural
+
+En plural: **ʾănāshīm**.
 
 ## Cómo lo sabemos
 

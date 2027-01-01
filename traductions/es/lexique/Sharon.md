@@ -30,7 +30,7 @@ Mucho más tarde, [[Kefaʾ|Kéfāʾ]] levanta a [[Aineas]], un hombre postrado d
 
 ## Otros Shāřōn
 
-El libro de las *Crónicas* nombra un Shāřōn donde vive la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] vive al oriente del [[Yarden|Yařdén]]: sería, pues, otro lugar. Y uno de los reyes vencidos por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] es «*el rey del Shāřōn*», o el rey de una ciudad llamada Lashāřōn (*Josué* 12:18). El texto se lee de las dos maneras.
+El libro de las *Crónicas* nombra un Shāřōn donde vive la tribu de [[Gad-fils-de-Yaʿaqov|Gād]] (*1 Crónicas* 5:16). [[Gad-fils-de-Yaʿaqov|Gād]] vive al oriente del [[Yarden|Yařdén]]: sería, pues, otro lugar. Y [[Le-roi-du-Sharon|uno de los reyes]] vencidos por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] es «*el rey del Shāřōn*», o el rey de una ciudad llamada Lashāřōn (*Josué* 12:18). El texto se lee de las dos maneras.
 
 ## En griego
 

@@ -15,7 +15,7 @@
 
 Ioulios, ein Zenturio, soll [[Shaʾul-de-Tarsos|Shāʾūl]] und andere Gefangene mit dem Schiff nach Italien bringen (*Apostelgeschichte* 27:1). Schon beim ersten Halt, in [[Tsidon|Tsīdon]], lässt er ihn zu seinen Freunden gehen, damit man für ihn sorgt (*Apostelgeschichte* 27:3).
 
-Später glaubt er dem Steuermann mehr als [[Shaʾul-de-Tarsos|Shāʾūl]], und sie geraten in den Sturm. Das Schiff zerbricht vor einer Insel. Die Soldaten wollen die Gefangenen töten, damit keiner entkommt. ==Ioulios hindert sie daran, weil er [[Shaʾul-de-Tarsos|Shāʾūl]] retten will== (*Apostelgeschichte* 27:43). Alle kommen lebend an Land.
+Später glaubt er [[Le-pilote-du-bateau-de-Shaʾul|dem Steuermann]] mehr als [[Shaʾul-de-Tarsos|Shāʾūl]], und sie geraten in den Sturm. Das Schiff zerbricht vor einer Insel. Die Soldaten wollen die Gefangenen töten, damit keiner entkommt. ==Ioulios hindert sie daran, weil er [[Shaʾul-de-Tarsos|Shāʾūl]] retten will== (*Apostelgeschichte* 27:43). Alle kommen lebend an Land.
 
 ## Woher wir das wissen
 

@@ -15,13 +15,13 @@
 
 Shāfāt es el padre de [[ʾElishaʿ|ʾĔlīshāʿ]]. La familia vive en [[ʾAvel-Meḥolah|ʾĀvél Məḥōlāh]]. Tiene tierra y animales: cuando llega [[ʾEliyyahu|ʾÉliYYāhū]], doce yuntas de bueyes están arando, y el hijo lleva la última (*1 Reyes* 19:19).
 
-[[ʾEliyyahu|ʾÉliYYāhū]] echa su manto sobre el joven. Es una llamada a seguirlo. [[ʾElishaʿ|ʾĔlīshāʿ]] pide una sola cosa: «*Déjame besar a mi padre y a mi madre, e iré detrás de ti*» (*1 Reyes* 19:20). Luego mata su yunta de bueyes, hace una comida para la gente, y parte.
+[[ʾEliyyahu|ʾÉliYYāhū]] echa su manto sobre el joven. Es una llamada a seguirlo. [[ʾElishaʿ|ʾĔlīshāʿ]] pide una sola cosa: «*Déjame besar a mi padre y a* [[La-mere-d-ʾElishaʿ|mi madre]], *e iré detrás de ti*» (*1 Reyes* 19:20). Luego mata su yunta de bueyes, hace una comida para la gente, y parte.
 
 ## «Hijo de Shāfāt»
 
-El nombre del padre sigue después al hijo hasta la presencia de los **məlākhīm**. En plena guerra, buscan a un **nāvīʾ**. Un sirviente responde: «*Aquí está [[ʾElishaʿ|ʾĔlīshāʿ]], hijo de Shāfāt*» (*2 Reyes* 3:11).
+El nombre del padre sigue después al hijo hasta la presencia de los **məlākhīm**. En plena guerra, buscan a un **nāvīʾ**. [[Le-serviteur-qui-indique-ʾElishaʿ|Un sirviente]] responde: «*Aquí está [[ʾElishaʿ|ʾĔlīshāʿ]], hijo de Shāfāt*» (*2 Reyes* 3:11).
 
-Más tarde, [[Shomron|Shoməřōn]] está sitiada y se muere de hambre. El **mèlèkh**, fuera de sí, jura hacer caer «*la cabeza de [[ʾElishaʿ|ʾĔlīshāʿ]], hijo de Shāfāt*» ese mismo día (*2 Reyes* 6:31). No lo conseguirá.
+Más tarde, [[Shomron|Shoməřōn]] está sitiada y se muere de hambre. [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|El]] **mèlèkh**, fuera de sí, jura hacer caer «*la cabeza de [[ʾElishaʿ|ʾĔlīshāʿ]], hijo de Shāfāt*» ese mismo día (*2 Reyes* 6:31). No lo conseguirá.
 
 ## Ver también
 

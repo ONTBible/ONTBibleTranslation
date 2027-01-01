@@ -16,7 +16,7 @@
 
 ## Von der Belagerung zurückgerufen
 
-Das Heer von [[Dawid|Dāwid]] belagert [[Rabbah|Řabbāh]], die Stadt der Söhne von [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh ist im Kampf. [[Dawid|Dāwid]] dagegen ist in [[Yerushalayim|Yəřūshālayim]] geblieben. Er hat mit [[Bat-Shevaʿ|Bath-Shèvaʿ]] geschlafen, der **ʾishshāh** von ʾŪřiYYāh, und sie erwartet ein Kind.
+Das Heer von [[Dawid|Dāwid]] belagert [[Rabbah|Řabbāh]], die Stadt der Söhne von [[ʿAmmon|ʿAmmōn]]. ʾŪřiYYāh ist im Kampf. [[Dawid|Dāwid]] dagegen ist in [[Yerushalayim|Yəřūshālayim]] geblieben. Er hat mit [[Bat-Shevaʿ|Bath-Shèvaʿ]] geschlafen, der **ʾishshāh** von ʾŪřiYYāh, und sie erwartet [[Le-premier-fils-de-Bat-Shevaʿ|ein Kind]].
 
 [[Dawid|Dāwid]] lässt ʾŪřiYYāh zurückkommen. Er fragt ihn nach Neuigkeiten vom Krieg, dann sagt er ihm, er soll nach Hause gehen und sich die Füße waschen. Wenn er in seinem Haus schläft, wird man glauben, das Kind sei von ihm.
 
@@ -34,7 +34,7 @@ Am Morgen schreibt [[Dawid|Dāwid]] an [[Yoʾav|Yōʾāv]], den Befehlshaber des
 
 [[Yoʾav|Yōʾāv]] schickt ihn dorthin, wo die Verteidiger am besten sind. Die Männer der Stadt machen einen Ausfall. Soldaten von [[Dawid|Dāwid]] fallen, „*und auch ʾŪřiYYāh, der [[Ḥitti|Ḥittī]], starb*“ (*2. Samuel* 11:17).
 
-Ein Bote bringt die Nachricht. [[Dawid|Dāwid]] lässt [[Yoʾav|Yōʾāv]] ausrichten, er soll sich keine Sorgen machen, denn das Schwert frisst bald den einen, bald den anderen. [[Bat-Shevaʿ|Bath-Shèvaʿ]] weint um ihren Mann. Als die Trauer vorbei ist, holt [[Dawid|Dāwid]] sie zu sich.
+[[Le-messager-de-Yoʾav-vers-Dawid|Ein Bote]] bringt die Nachricht. [[Dawid|Dāwid]] lässt [[Yoʾav|Yōʾāv]] ausrichten, er soll sich keine Sorgen machen, denn das Schwert frisst bald den einen, bald den anderen. [[Bat-Shevaʿ|Bath-Shèvaʿ]] weint um ihren Mann. Als die Trauer vorbei ist, holt [[Dawid|Dāwid]] sie zu sich.
 
 ## Sein Name bleibt
 

@@ -10,7 +10,7 @@ Sie macht ihm keinen Vorwurf. Sie antwortet: „*Gesegnet sei mein Sohn von **YH
 
 Er gibt ihr alles zurück. Da erklärt sie, dass sie dieses Silber für **YHWH** beiseitelegt, zugunsten ihres Sohnes, „*um ein geschnitztes Bild und ein Bild aus gegossenem Metall zu machen*“ (*Richter* 17:3). Nun verbieten aber die zehn Worte, die [[Mosheh|Moshèh]] gegeben wurden, sich ein geschnitztes Bild zu machen (*Exodus* 20:4). Sie scheint darin keine Schwierigkeit zu sehen.
 
-Sie nimmt zweihundert Stücke und bringt sie zum Gießer. Von den neunhundert anderen weiß man nichts. Die Statue wird im Haus von [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] aufgestellt (*Richter* 17:4). Er stellt noch andere Gegenstände dazu und setzt dort einen seiner Söhne als **kohén** ein. Die Mutter wird nicht mehr erwähnt.
+Sie nimmt zweihundert Stücke und bringt sie zum [[L-orfevre-de-la-mere-de-Mikhah|Gießer]]. Von den neunhundert anderen weiß man nichts. Die Statue wird im Haus von [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] aufgestellt (*Richter* 17:4). Er stellt noch andere Gegenstände dazu und setzt dort [[Le-fils-de-Mikhah-fait-kohen|einen seiner Söhne]] als **kohén** ein. Die Mutter wird nicht mehr erwähnt.
 
 ## Woher wir das wissen
 

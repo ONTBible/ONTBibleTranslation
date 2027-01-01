@@ -11,7 +11,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yəshōḥāyāh* / יְשׁוֹחָיָה）（耶硕¯海¯雅¯°）。我们不知道这个名字是什么意思。圣经里没有别人叫这个名字。
+（*Yəshōḥāyāh* / יְשׁוֹחָיָה）（耶硕¯海¯雅¯°）。我们不知道这个名字是什么意思，它也许是抄错了的。圣经里没有别人叫这个名字。
 
 ## 十三位首领里的一位
 
@@ -23,6 +23,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יְשׁוֹחָיָה 条。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899 至 1903 年，见“Jeshohaiah”条，关于抄写的错误。
 
 ## Source
 

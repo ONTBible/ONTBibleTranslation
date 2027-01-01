@@ -22,7 +22,7 @@ El versículo siguiente empieza con [[Qots|Qōts]], sin decir de quién es hijo.
 
 Su **ʾīsh**: [[ʾAshḥur|ʾAshḥūř]].
 
-Sus hijos: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]], [[ʾEtnan|ʾÈthnan]] y [[Qots|Qōts]].
+Sus hijos: [[Tseret|Tsèřèth]], [[Yitsḥar|Yitsḥař]] y [[ʾEtnan|ʾÈthnan]]; quizá también [[Qots|Qōts]].
 
 ## Cómo lo sabemos
 

@@ -23,7 +23,7 @@ Mit seinem Bruder [[Lewi-fils-de-Yaʿaqov|Léwī]] rächt er ihre Schwester Dina
 
 ## Der, den man fesselt
 
-Jahre später, in [[Mitsřayim]], stehen die Brüder vor einem Mann, den sie nicht erkennen, und reden untereinander: „*Wir sind schuldig gegenüber unserem Bruder: Wir haben seine Not gesehen, als er uns anflehte, und wir haben nicht gehört*“ (*Genesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] antwortet: „*Hatte ich es euch nicht gesagt? … und ihr habt nicht gehört*“ (42:22). Und der Text fügt hinzu, dass sie nicht wussten, dass [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==hörte==, denn zwischen ihnen stand ein Dolmetscher (42:23).
+Jahre später, in [[Mitsřayim]], stehen die Brüder vor einem Mann, den sie nicht erkennen, und reden untereinander: „*Wir sind schuldig gegenüber unserem Bruder: Wir haben seine Not gesehen, als er uns anflehte, und wir haben nicht gehört*“ (*Genesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] antwortet: „*Hatte ich es euch nicht gesagt? … und ihr habt nicht gehört*“ (42:22). Und der Text fügt hinzu, dass sie nicht wussten, dass [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==hörte==, denn zwischen ihnen stand [[L-interprete-de-Yosef|ein Dolmetscher]] (42:23).
 
 Da nimmt [[Yosef-fils-de-Yaʿaqov|Yōséf]] Shimʿōn und lässt ihn vor ihren Augen fesseln (42:24).
 

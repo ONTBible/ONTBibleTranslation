@@ -18,7 +18,7 @@ Schlag den Vers in deutschen Bibeln nach, und du findest zwei Lösungen. In der 
 
 Der Augenblick ist sicher, die Herkunft des Wortes nicht. Die Gelehrten schwanken seit langem. Diesen Spuren folgen sie am häufigsten:
 
-- *Shādad*, ein Verb für Gewalt, die verwüstet. Die **nəvīʾīm** spielen mit dem Gleichklang: Der Tag von **YHWH** kommt „*wie eine Verwüstung von Shadday*“, *shod mi-Shadday* (*Joel* 1:15, und ebenso *Jesaja* 13:6). Aber ein Spiel mit Lauten ist noch keine Herkunft.
+- *Shādad*, ein Verb für Gewalt, die verwüstet. Die **nəvīʾīm** spielen mit dem Gleichklang: Der Tag von **YHWH** kommt „*wie eine Verwüstung von* **Shadday**“, *shod mi-Shadday* (*Joel* 1:15, und ebenso *Jesaja* 13:6). Aber ein Spiel mit Lauten ist noch keine Herkunft.
 - Das akkadische *šadû*, der Berg: was alles überragt und sich nicht bewegt.
 - Eine Lesart der Rabbinen, *shè-day*: ==der, der genügt==, oder der, der „genug“ sagt. Der Talmud erzählt, dass die Welt sich bei ihrer Erschaffung endlos ausdehnte, bis er *day* zu ihr sagte: „Genug!“
 
@@ -32,7 +32,7 @@ Er begleitet die Augenblicke, in denen Menschen am Ende sind und es trotzdem wei
 
 Fünfmal sagt die *Genesis* **ʾÉl Shadday**. Viermal geht es um Nachkommen, die sich mehren. Beim fünften Mal lässt ein Vater seinen jüngsten Sohn ziehen. Er hat nur noch diesen Namen, um ihn anzurufen (*Genesis* 43:14). Jedes Mal kommen die Menschen allein nicht mehr weiter, und da fällt der Name.
 
-**YHWH** sagt es auch selbst zu [[Mosheh|Moshèh]]: Unter diesem Namen hat er sich [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sehen lassen (*Exodus* 6:3). ==Es ist der Name aus der Zeit der Väter.== Anderswo steht meist nur *Shadday*, und am häufigsten im Buch *ʾIyyōv*: einunddreißigmal von achtundvierzig Stellen.
+**YHWH** sagt es auch selbst zu [[Mosheh|Moshèh]]: Unter diesem Namen hat er sich [[ʾAvraham|ʾAvřāhām]], [[Yitsḥaq|Yitsḥāq]] und [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] sehen lassen (*Exodus* 6:3). ==Es ist der Name aus der Zeit der Väter.== Anderswo steht meist nur **Shadday**, und am häufigsten im Buch *ʾIyyōv*: einunddreißigmal von achtundvierzig Stellen.
 
 Darum hat die Lesart der Rabbinen Gewicht, auch wenn sie unsicher bleibt: ==der, der genügt==. „Allmächtig“ lässt an einen denken, der einfach alles kann. „Genug“ meint etwas anderes: ==Wenn nichts mehr reicht, was da ist, dann reicht er.==
 
@@ -44,9 +44,9 @@ Das sind keine verschiedenen Götter und auch keine Liste von Eigenschaften. Es 
 
 ## Ein Name, den auch andere kannten
 
-In Deir ʿAlla, östlich des [[Yarden|Yařdén]], wurde ein Text gefunden, der um 800 vor unserer Zeitrechnung auf Putz gemalt worden war. Er erzählt die Vision von [[Bilʿam|Bilʿām]], dem Seher aus dem Buch *Numeri*. Darin halten „Shadday-Götter“ Rat und wollen den Himmel verschließen.
+In Deir ʿAlla, östlich des [[Yarden|Yařdén]], wurde ein Text gefunden, der um 800 vor unserer Zeitrechnung auf Putz gemalt worden war. Er erzählt die Vision von [[Bilʿam|Bilʿām]], dem Seher aus dem Buch *Numeri*. Darin halten „**Shadday**-Götter“ Rat und wollen den Himmel verschließen.
 
-Auch in der *Tōřāh* ist es gerade [[Bilʿam|Bilʿām]], der den Namen *Shadday* allein in den Mund nimmt (*Numeri* 24:4 und 16). ==Das Wort lebte also auch außerhalb der Bibel==, und in der Mehrzahl. Die Bibel gibt es einem Einzigen.
+Auch in der *Tōřāh* ist es gerade [[Bilʿam|Bilʿām]], der den Namen **Shadday** allein in den Mund nimmt (*Numeri* 24:4 und 16). ==Das Wort lebte also auch außerhalb der Bibel==, und in der Mehrzahl. Die Bibel gibt es einem Einzigen.
 
 ## Warum er auf Hebräisch bleibt
 
@@ -54,7 +54,7 @@ Auch in der *Tōřāh* ist es gerade [[Bilʿam|Bilʿām]], der den Namen *Shadda
 
 ## Woher wir das wissen
 
-- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. *Shadday* steht dort 48-mal, davon 31-mal in *Ijob*.
+- ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. **Shadday** steht dort 48-mal, davon 31-mal in *Ijob*.
 - [Brown, Driver und Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, unter dem Stichwort שַׁדַּי. Sie halten die Wortherkunft für zweifelhaft, gehen die Vorschläge durch und halten fest, wie das Griechische und das Lateinische damit umgehen.
 - [*The Assyrian Dictionary of the University of Chicago*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary), Band 17, Š, Teil 1, S. 49 und folgende, für *šadû*, „Berg“.
 - [Babylonischer Talmud, *Ḥagigah* 12a](https://www.sefaria.org/Chagigah.12a). Resh Laqish erklärt dort den Namen mit „genug“.

@@ -8,7 +8,7 @@ He is listening to [[Shaʾul-de-Tarsos|Shāʾūl]] speak. [[Shaʾul-de-Tarsos|Sh
 
 ## The city gets carried away
 
-The crowd shouts, in its own language, Lycaonian: “*The **ʾĕlohīm** have made themselves like men and have come down to us!*” (*Acts of the Apostles* 14:11). People take [[Barnabas]] for Zeus and [[Shaʾul-de-Tarsos|Shāʾūl]] for Hermes, two gods of the Greeks. Bulls are already being brought to be offered to them. The two men tear their clothes and have great trouble stopping them (*Acts of the Apostles* 14:12-18).
+The crowd shouts, in its own language, Lycaonian: “*The **ʾĕlohīm** have made themselves like men and have come down to us!*” (*Acts of the Apostles* 14:11). People take [[Barnabas]] for [[Zeus]] and [[Shaʾul-de-Tarsos|Shāʾūl]] for [[Hermes-dieu-des-Grecs|Hermēs]], two gods of the Greeks. Bulls are already being brought to be offered to them. The two men tear their clothes and have great trouble stopping them (*Acts of the Apostles* 14:12-18).
 
 In all this noise, we lose sight of the man who has just taken his first steps. The story does not come back to him.
 

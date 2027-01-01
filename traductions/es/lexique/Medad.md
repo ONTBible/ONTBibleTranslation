@@ -16,7 +16,7 @@
 
 Médād y [[ʾEldad|ʾÈldād]] estaban inscritos, pero no fueron. ==La **řūaḥ** se posa sobre ellos de todos modos, en medio del campamento==, y se ponen a hablar como **nəvīʾīm** (*Números* 11:26).
 
-Un muchacho corre a decírselo a [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] querría que los detuvieran. [[Mosheh|Moshèh]] responde que le gustaría ver a todo el pueblo de **YHWH** convertirse en **nəvīʾīm** (*Números* 11:29).
+[[Le-garcon-qui-court-avertir-Mosheh|Un muchacho]] corre a decírselo a [[Mosheh|Moshèh]]. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] querría que los detuvieran. [[Mosheh|Moshèh]] responde que le gustaría ver a todo el pueblo de **YHWH** convertirse en **nəvīʾīm** (*Números* 11:29).
 
 ## Cómo lo sabemos
 

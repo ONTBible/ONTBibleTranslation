@@ -24,7 +24,7 @@ Of Tsippōř himself, we know nothing. The text does not say whether he had reig
 
 [[Bilʿam|Bilʿām]] comes, but he can only bless. He begins one of his poems this way: “*Get up, [[Balaq|Bālāq]], and listen; lend me your ear, son of Tsippōř*” (*Numbers* 23:18).
 
-The name comes back twice more, long afterward. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] reminds the people of what [[Balaq|Bālāq]] wanted to do to them (*Joshua* 24:9). [[Yiftaḥ|Yiftāḥ]] asks an enemy **mèlèkh** if he is better than [[Balaq|Bālāq]], son of Tsippōř (*Judges* 11:25).
+The name comes back twice more, long afterward. [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] reminds the people of what [[Balaq|Bālāq]] wanted to do to them (*Joshua* 24:9). [[Yiftaḥ|Yiftāḥ]] asks an [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|enemy]] **mèlèkh** if he is better than [[Balaq|Bālāq]], son of Tsippōř (*Judges* 11:25).
 
 ## See also
 

@@ -21,7 +21,7 @@ Die beiden jungen Männer warten außerhalb der Mauern, an der Quelle von [[ʿEn
 
 ## Unten im Brunnen
 
-Ein Junge bemerkt sie und meldet es [[ʾAvshalom|ʾAvshālōm]]. Sie fliehen schnell bis nach [[Baḥurim|Baḥūřīm]], zu einem Mann, der in seinem Hof einen Brunnen hat. Dort steigen sie hinein.
+[[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Ein Junge]] bemerkt sie und meldet es [[ʾAvshalom|ʾAvshālōm]]. Sie fliehen schnell bis nach [[Baḥurim|Baḥūřīm]], zu [[L-homme-au-puits-de-Baḥurim|einem Mann]], der in seinem Hof einen Brunnen hat. Dort steigen sie hinein.
 
 Die Frau des Hauses breitet eine Decke über den Brunnen und streut Körner darauf. Man sieht nichts mehr. Die Knechte von [[ʾAvshalom|ʾAvshālōm]] kommen: „*Wo sind ʾĂḥīmaʿats und [[Yonatan-fils-de-ʾEvyatar|Yəhōnāthān]]?*“ Sie sind über das Wasser gegangen, antwortet sie. Die Männer suchen, finden nichts und kehren nach [[Yerushalayim|Yəřūshālayim]] zurück (*2. Samuel* 17:20).
 
@@ -33,7 +33,7 @@ Die Schlacht ist gewonnen, aber [[ʾAvshalom|ʾAvshālōm]] ist tot. ʾĂḥīma
 
 ʾĂḥīmaʿats lässt nicht locker, zweimal: „*Was auch geschieht, ich will laufen*“ (*2. Samuel* 18:23). [[Yoʾav|Yōʾāv]] gibt nach. Der junge Mann nimmt den Weg durch die Ebene und überholt den [[Le-Kushi-qui-court-vers-Dawid|Kūshī]].
 
-[[Dawid|Dāwid]] sitzt am Tor der Stadt. Oben auf der Mauer erkennt der Wächter den ersten Läufer an seiner Art zu laufen: Es ist die von ʾĂḥīmaʿats. „*Das ist ein Mann, der **tōv** ist*“, sagt [[Dawid|Dāwid]]. Sicher bringt er eine gute Nachricht (*2. Samuel* 18:27).
+[[Dawid|Dāwid]] sitzt am Tor der Stadt. Oben auf der Mauer erkennt [[Le-guetteur-de-Maḥanayim|der Wächter]] den ersten Läufer an seiner Art zu laufen: Es ist die von ʾĂḥīmaʿats. „*Das ist ein Mann, der **tōv** ist*“, sagt [[Dawid|Dāwid]]. Sicher bringt er eine gute Nachricht (*2. Samuel* 18:27).
 
 ## Was er nicht gesagt hat
 

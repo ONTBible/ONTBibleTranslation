@@ -14,7 +14,7 @@
 
 ## Zwei Frauen, verfeindete Söhne
 
-Gilʿād hat [[Yiftaḥ|Yiftāḥ]] von einer Prostituierten bekommen. Seine **ʾishshāh** schenkt ihm weitere Söhne. Als sie groß sind, vertreiben sie ihren Halbbruder: „*Du wirst keinen Anteil am Haus unseres Vaters haben, denn du bist der Sohn einer anderen Frau*“ (*Richter* 11:2). Der Text sagt nicht, was Gilʿād davon hält und ob er noch lebt.
+Gilʿād hat [[Yiftaḥ|Yiftāḥ]] von [[La-mere-de-Yiftaḥ|einer Prostituierten]] bekommen. Seine **ʾishshāh** schenkt ihm weitere Söhne. Als sie groß sind, vertreiben sie ihren Halbbruder: „*Du wirst keinen Anteil am Haus unseres Vaters haben, denn du bist der Sohn einer anderen Frau*“ (*Richter* 11:2). Der Text sagt nicht, was Gilʿād davon hält und ob er noch lebt.
 
 Er trägt den Namen des Landes, in dem er wohnt. Manche fragen sich deshalb, ob „Gilʿād“ hier ein Mann ist oder nur heißen soll, dass der Vater von [[Yiftaḥ|Yiftāḥ]] jemand aus Gilʿād war. Aber der Vers gibt ihm ein Haus und eine **ʾishshāh**.
 

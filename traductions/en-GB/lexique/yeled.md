@@ -48,9 +48,9 @@ One more thing, which you can check by turning the pages. *Numbers* and *1 Chron
 
 The Bible says this word for the first time in the mouth of a man who is boasting.
 
-[[Lamekh-fils-de-Metoushael|Lèmèkh]] calls his two **ʾishshāh**, [[ʿĀdāh]] and [[Tsillāh]], and tells them to listen (*Genesis* 4:23). His song is built the way Hebrew poems are: the same sentence twice, and the second time ==it goes up a step==.
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] calls his two **nāshīm**, [[ʿĀdāh]] and [[Tsillāh]], and tells them to listen (*Genesis* 4:23). His song is built the way Hebrew poems are: the same sentence twice, and the second time ==it goes up a step==.
 
-> “*I have killed an* **ʾīsh** *for my wound,*
+> “*I have killed* [[L-homme-tue-par-Lamekh|an]] **ʾīsh** *for my wound,*
 > *and a* yèlèd *for my bruise.*”
 
 The second line has to go further, and it does so with this word. The injury seems ==smaller==, a bruise and not a wound, and the one he killed for it is ==younger==. ==The disproportion is in the words before it is in the story==, and he is the one who puts it there.
@@ -68,6 +68,10 @@ In this sentence he does not call them his sons. He calls them ==the ones who we
 ## See also
 
 *Yālad*, the verb this word comes from. The *tōlədoth*, which come from the same root.
+
+## The plural
+
+In the plural: **yəlādīm**.
 
 ## How we know this
 

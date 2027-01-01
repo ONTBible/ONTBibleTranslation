@@ -17,7 +17,7 @@ Das sind zwei verschiedene Gesten, und das Hebräische benennt die zweite.
 
 **Mōřèh** (מוֹרֶה) kommt von *yāřāh* (*yāřāh* / יָרָה) — und der erste Sinn dieses Verbs ist nicht lehren. Er ist ==werfen, schleudern, abschießen==. Das Lied am Meer verwendet es für das, was man mit einem Heer macht: *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — er hat es ins Meer ==geworfen== (*Exodus* 15:4). Nichts von einem Lehrer.
 
-Und das Wort **mōřèh** selbst, genau in dieser Form, bezeichnet ==den Bogenschützen beim Schießen==. [[Yehonatan|Yəhōnāthān]] schickt seinen Jungen die Pfeile suchen, *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — die ich abschieße —, und das Ende des Verses sagt noch einmal das bloße Verb: er schoss den Pfeil (*1. Samuel* 20:36). Das Partizip und das Verb antworten einander im selben Atemzug, und sie sprechen nur von einer Flugbahn.
+Und das Wort **mōřèh** selbst, genau in dieser Form, bezeichnet ==den Bogenschützen beim Schießen==. [[Yehonatan|Yəhōnāthān]] schickt [[Le-garcon-aux-fleches-de-Yehonatan|seinen Jungen]] die Pfeile suchen, *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — die ich abschieße —, und das Ende des Verses sagt noch einmal das bloße Verb: er schoss den Pfeil (*1. Samuel* 20:36). Das Partizip und das Verb antworten einander im selben Atemzug, und sie sprechen nur von einer Flugbahn.
 
 Dieselbe Form dient an anderer Stelle für einen verächtlichen Menschen, der ==mit den Fingern Zeichen gibt==: *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), im Buch der *Sprüche* (6:13). ==Er zeigt==, und das genügt, um etwas zu bezeichnen.
 
@@ -65,7 +65,7 @@ Nicht „das hier ist verboten“, sondern ==„hierhin musst du schauen, hier g
 
 ## Der lehrt
 
-Das Wort bezeichnet auch eine Person. Als fremde Siedler Samaria bevölkern, schickt man ihnen einen verschleppten **kohén**, und er ist bei ihnen ==*mōřèh*==: Er zeigt ihnen, wie man vor **YHWH** steht (*2. Könige* 17:28).
+Das Wort bezeichnet auch eine Person. Als fremde Siedler Samaria bevölkern, schickt man ihnen [[Le-kohen-renvoye-a-Bet-ʾEl|einen]] verschleppten **kohén**, und er ist bei ihnen ==*mōřèh*==: Er zeigt ihnen, wie man vor **YHWH** steht (*2. Könige* 17:28).
 
 Die schönste Stelle ist bei *YəshaʿYāhū*. „*Deine Augen werden deinen **mōřèh** sehen, und deine Ohren werden ein Wort hinter dir hören: Das ist der Weg, geht ihn*“ (*Jesaja* 30:20-21). Der, der lehrt, steht zuerst vorn, dort, wo man ihn sieht. Dann tritt er nach hinten, und es bleibt nur seine Stimme, die sagt, ==wo es entlanggeht==. Das Lehren ist noch immer ein Weg, den man zeigt.
 

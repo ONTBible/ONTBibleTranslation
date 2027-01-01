@@ -54,6 +54,10 @@ Und der König, den man erwartet? *Sacharja* 9:9 zeigt ihn, wie er in die Stadt 
 
 **ʿānāw**, der, der gebeugt dasteht. **ʿānāh**, das Verb. **ʿŏnī**, das Elend selbst. **mishpāt**, das Recht, das man ihm schuldet.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʿăniyyīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, abgeschrieben um das Jahr 1008. Das Wort steht dort 76-mal. Das geschriebene und das gelesene Wort weichen dort voneinander ab in *Psalmen* 9:13 (9:12), 10:12, *Sprichwörter* 3:34, 14:21 und 16:19, dann, in umgekehrter Richtung, in *Jesaja* 32:7, *Amos* 8:4 und *Psalmen* 9:19 (9:18).

@@ -4,13 +4,13 @@
 
 Es de [[Beit-Leḥem|Béth Lèḥèm]]. [[Le-Lewi-de-Givʿah|Un hombre de la tribu de Léwī]] la tomó por **ʾishshāh** de segundo rango, una esposa que tiene menos derechos. El texto no da su nombre.
 
-Ella lo deja y vuelve a casa de su padre. El versículo hebreo dice que se prostituyó, o que le fue infiel. Una antigua traducción griega dice que se enojó con él. Existen las dos lecturas.
+Ella lo deja y vuelve a casa de [[Le-pere-de-la-femme-du-Lewi|su padre]]. El versículo hebreo dice que se prostituyó, o que le fue infiel. Una antigua traducción griega dice que se enojó con él. Existen las dos lecturas.
 
 Se queda cuatro meses. Cuando él viene a buscarla, es ella quien lo hace entrar en la casa (*Jueces* 19:3). Después, los dos hombres comen y beben durante días. De ella no se recoge ni una palabra, ni aquí ni más adelante.
 
 ## La puerta de Givʿāh
 
-En el camino de vuelta, duermen en [[Givʿah-de-Binyamin|Givʿāh]], en casa de [[Le-vieil-homme-de-Givʿah|un anciano]]. Unos hombres de la ciudad rodean la casa. Quieren a su marido. El anciano les ofrece a su propia hija y a ella. Ellos no escuchan.
+En el camino de vuelta, duermen en [[Givʿah-de-Binyamin|Givʿāh]], en casa de [[Le-vieil-homme-de-Givʿah|un anciano]]. Unos hombres de la ciudad rodean la casa. Quieren a su marido. El anciano les ofrece a [[La-fille-du-vieil-homme-de-Givʿah|su propia hija]] y a ella. Ellos no escuchan.
 
 Entonces su marido la agarra y la empuja fuera. «*La conocieron y la maltrataron toda la noche, hasta la mañana*» (*Jueces* 19:25). «Conocer» quiere decir aquí que la violan. La dejan ir cuando despunta el día.
 

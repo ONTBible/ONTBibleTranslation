@@ -15,7 +15,7 @@
 
 ## Unos kohănīm sin registro
 
-Tres familias que volvieron de [[Bavel|Bāvèl]] se dicen familias de **kohănīm**, los que sirven en el santuario. La de ḤŏvaYYāh es la primera, antes que la de [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Esdras* 2:61; *Nehemías* 7:63). Buscan sus nombres en los registros y no los encuentran. El gobernador les prohíbe comer la parte reservada a los **kohănīm**. Habrá que esperar a que un **kohén** pueda preguntar a Dios (*Esdras* 2:62-63).
+Tres familias que volvieron de [[Bavel|Bāvèl]] se dicen familias de **kohănīm**, los que sirven en el santuario. La de ḤŏvaYYāh es la primera, antes que la de [[ha-Qots-dont-la-famille-est-ecartee|ha-Qōts]] (*Esdras* 2:61; *Nehemías* 7:63). Buscan sus nombres en los registros y no los encuentran. [[Le-tirshataʾ-du-premier-retour|El gobernador]] les prohíbe comer la parte reservada a los **kohănīm**. Habrá que esperar a que un **kohén** pueda preguntar a Dios (*Esdras* 2:62-63).
 
 ## Cómo lo sabemos
 

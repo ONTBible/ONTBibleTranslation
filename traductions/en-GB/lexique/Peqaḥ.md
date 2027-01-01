@@ -17,7 +17,7 @@ Pèqaḥ, son of [[Remalyahu|ŘəmalYāhū]], is an officer of [[Peqaḥyah|Pəq
 
 ## Two smoking bits of wood
 
-He makes an alliance with [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]]. Together, they march against [[Yerushalayim|Yəřūshālayim]], where [[ʾAḥaz|ʾĀḥāz]] reigns. They want to put a man of their own in his place, the son of [[Taveʾal|Tāvəʾal]] (*Isaiah* 7:6).
+He makes an alliance with [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** of [[ʾAram|ʾĂřām]]. Together, they march against [[Yerushalayim|Yəřūshālayim]], where [[ʾAḥaz|ʾĀḥāz]] reigns. They want to put [[Le-fils-de-Taveʾal|a man of their own]] in his place, the son of [[Taveʾal|Tāvəʾal]] (*Isaiah* 7:6).
 
 In the city, people tremble like the trees of the forest in the wind. The **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] tells [[ʾAḥaz|ʾĀḥāz]] to stay calm. ==He calls the two kings “*two tail ends of smoking firebrands*”==, bits of wood that have almost gone out (*Isaiah* 7:4). They besiege the city and do not take it (*2 Kings* 16:5).
 

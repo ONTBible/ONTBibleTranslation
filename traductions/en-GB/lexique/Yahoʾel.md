@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+In the song of [[ʾAvraham|ʾAvřāhām]], the oldest manuscript writes ==і҃аоилъ== (*iaoilŭ*).
+
 *yah-hoh-ʾAYL* — the stress is on *ʾAYL*.
 
 - *h*: a real breath, as in “house”.
@@ -11,7 +13,7 @@
 
 (*YahōʾÉl* / יַהוֹאֵל). Two divine names set one against the other: ==Yaho==, a short form of **YHWH**, and ==**ʾÉl**==.
 
-The book that tells of him now exists only in Slavonic, the old church language of the Slavs. In it we read *Iaoil*, and it is scholars who put the name back into Hebrew.
+The book that tells of him now exists only in Slavonic, the old church language of the Slavs, and the copyists no longer understood this name. The oldest manuscript writes it in three ways: наоилъ (*naoilŭ*), илоилъ (*iloilŭ*), and in the song і҃аоилъ (*iaoilŭ*). It is from the third that scholars put the name back into Hebrew.
 
 ## A hand that raises up
 
@@ -43,6 +45,7 @@ What he is: a **malʾākh**, an envoy. And the **shém**, for what bearing a nam
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, pages 38, 39 and 43. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [*Apocalypse of Abraham*, translated by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), chapters 10 to 12 and 17. It is he who restores *Yahoel* behind the Slavonic *Iaoil*.
 - [G. H. Box and J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, page XXV of the introduction and notes on chapter 10. They connect this envoy with *Exodus* 23:21, and point out that chapter 17 gives the same name to God.
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008, read for *Exodus* 23:21.

@@ -32,7 +32,7 @@ Twenty-one days: this is the exact length of the mourning [[Daniyyeʾl|DāniyyÉ
 
 And what follows widens the scene: “*I am going back to fight the **sař** of Pāřas; and when I go out, look, the **sař** of [[Yāwān]] will come*” (*Daniel* 10:20). The succession of empires, Pāřas then [[Yawan|Yāwān]], is told ==from that side== too.
 
-What this **sař** is, the text does not say. It does not call him a **malʾākh**, and says neither where he comes from nor how the fight is carried on. An older verse touches the question without settling it: *Deuteronomy* 32:8 says that ʿÈlyōn fixed the borders of the peoples “*according to the number of the sons of [[Yisraʾel|YisřāʾÉl]]*”. A manuscript from Qumran reads there “*of the sons of* **ʾĔlohīm**”, and the Septuagint “of the **malʾākhīm** of God”. The manuscripts do not agree, and *Daniel* does not decide.
+What this **sař** is, the text does not say. It does not call him a **malʾākh**, and says neither where he comes from nor how the fight is carried on. An older verse touches the question without settling it: *Deuteronomy* 32:8 says that **ʿÈlyōn** fixed the borders of the peoples “*according to the number of the sons of [[Yisraʾel|YisřāʾÉl]]*”. A manuscript from Qumran reads there “*of the sons of* **ʾĔlohīm**”, and the Septuagint “of the **malʾākhīm** of God”. The manuscripts do not agree, and *Daniel* does not decide.
 
 ## See also
 

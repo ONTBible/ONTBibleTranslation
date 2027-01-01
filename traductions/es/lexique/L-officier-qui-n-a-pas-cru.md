@@ -10,9 +10,9 @@ El oficial «*en cuya mano se apoyaba el rey*» está allí (*2 Reyes* 7:2). Es 
 
 ## En la puerta
 
-Durante la noche, el ejército de [[ʾAram|ʾĂřām]] huye dejándolo todo. Cuatro enfermos de la piel descubren el campamento vacío y dan el aviso. La multitud hambrienta sale y saquea las tiendas.
+Al crepúsculo, el ejército de [[ʾAram|ʾĂřām]] huye dejándolo todo. Cuatro enfermos de la piel descubren el campamento vacío y dan el aviso. La multitud hambrienta sale y saquea las tiendas.
 
-El rey ha puesto a ese oficial a vigilar la puerta. La avalancha pasa por allí. «*El pueblo lo pisoteó en la puerta, y murió*» (*2 Reyes* 7:17). La harina se vende al precio anunciado. Él lo vio, y no comió de ello.
+[[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|El rey]] ha puesto a ese oficial a vigilar la puerta. La avalancha pasa por allí. «*El pueblo lo pisoteó en la puerta, y murió*» (*2 Reyes* 7:17). La harina se vende al precio anunciado. Él lo vio, y no comió de ello.
 
 El narrador cuenta su muerte dos veces y repite palabra por palabra la conversación de la víspera (*2 Reyes* 7:18-20). No dice que la multitud le guardara rencor.
 

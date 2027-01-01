@@ -23,7 +23,7 @@ With his brother [[Lewi-fils-de-Yaʿaqov|Léwī]], he avenges their sister Dinah
 
 ## The one who is bound
 
-Years later, in [[Mitsřayim]], the brothers stand before a man they do not recognize, and speak among themselves: “*we are guilty towards our brother: we saw his distress when he was begging us, and we did not hear*” (*Genesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] answers: “*did I not tell you so? … and you did not hear*” (42:22). And the text adds that they did not know that [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==was hearing==, for there was an interpreter between them (42:23).
+Years later, in [[Mitsřayim]], the brothers stand before a man they do not recognize, and speak among themselves: “*we are guilty towards our brother: we saw his distress when he was begging us, and we did not hear*” (*Genesis* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] answers: “*did I not tell you so? … and you did not hear*” (42:22). And the text adds that they did not know that [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==was hearing==, for there was [[L-interprete-de-Yosef|an interpreter]] between them (42:23).
 
 Then [[Yosef-fils-de-Yaʿaqov|Yōséf]] takes Shimʿōn, and has him bound before their eyes (42:24).
 

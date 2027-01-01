@@ -1,4 +1,4 @@
-# NəthanʾÉl of Kana in Gālīl
+# NəthanʾÉl of Qānāh in Gālīl
 
 ## Pronunciation
 
@@ -17,7 +17,7 @@
 
 [[Filippos-l-un-des-Douze|Filippos]] has just met [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. He runs to tell NəthanʾÉl: the one [[Mosheh|Moshèh]] and the **nəvīʾīm** speak of, those who carried the word of **YHWH**, we have found him. He comes from [[Natsrat|Nātsəřath]].
 
-NəthanʾÉl is not convinced: “*From [[Natsrat|Nātsəřath]], can anything good come?*” (*John* 1:46). He himself is from Kana, a village in the same [[Galil|Gālīl]] (*John* 21:2). [[Filippos-l-un-des-Douze|Filippos]] does not argue: “*Come and see*”.
+NəthanʾÉl is not convinced: “*From [[Natsrat|Nātsəřath]], can anything good come?*” (*John* 1:46). He himself is from [[Qanah-de-Galil|Qānāh]], a village in the same [[Galil|Gālīl]] (*John* 21:2). [[Filippos-l-un-des-Douze|Filippos]] does not argue: “*Come and see*”.
 
 ## Under the fig tree
 

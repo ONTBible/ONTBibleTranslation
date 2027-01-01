@@ -48,6 +48,10 @@ El Deuteronomio ya había puesto el límite. El *mèlèkh* será ==un hermano en
 
 **tsèdèq**, el orden justo. **kohén**, el otro oficio, que [[Malkī-Tsèdèq]] tiene junto con este. *māshal* y *řādāh*, los dos verbos que dicen «gobernar».
 
+## El plural
+
+En plural: **məlākhīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008: 2 522 usos, incluido el arameo de Daniel y de Esdras.

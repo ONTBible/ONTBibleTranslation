@@ -21,7 +21,7 @@
 
 האח: [[Naḥam-fils-de-Hodiyyah|נחם]].
 
-ה־**ʾīsh**: [[Yishbaḥ]].
+ה־**ʾīsh**: [[Yishbaḥ|ישבח]].
 
 בנה: ה[[Garmi|גרמי]].
 

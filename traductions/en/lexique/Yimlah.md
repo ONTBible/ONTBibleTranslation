@@ -19,7 +19,7 @@ Yimlāh is known only through his son, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]].
 
 ## “Quick, Mīkhāyhū son of Yimlāh”
 
-[[ʾAḥʾav|ʾAḥʾāv]] sends a servant of the palace to fetch him all the same, and quickly (*1 Kings* 22:9). *2 Chronicles* 18:7-8 tells the same scene. Each time, the father's name serves to say which [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] is meant. The Bible gives neither the town of Yimlāh nor his trade.
+[[ʾAḥʾav|ʾAḥʾāv]] sends [[Le-saris-envoye-chercher-Mikhayehu|a servant of the palace]] to fetch him all the same, and quickly (*1 Kings* 22:9). *2 Chronicles* 18:7-8 tells the same scene. Each time, the father's name serves to say which [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] is meant. The Bible gives neither the town of Yimlāh nor his trade.
 
 ## See also
 

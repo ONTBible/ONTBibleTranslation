@@ -38,7 +38,7 @@ Outside these books, 1 Enoch counts him among the holy watchers. There he has ch
 
 When you read [[ʾAvraham|ʾAvřāhām]], there is a man behind the name: he was afraid, he laughed, he grew old. Of GavřīʾÉl, none of these texts tells anything of the kind. He is there when he is sent, he speaks, and the story does not follow him afterwards.
 
-The ancient Jewish readers said it of the **malʾākhīm**: “*we have no fixed name; our names change, everything follows the service for which we are sent*”. It is Rashi who has the one whom [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] questions speak this way (Genesis 32:30 (32:29)). So their **shém** would be ==the name of a charge==. A **nāvīʾ** also carries a **dāvāř**, but he has a life between two words, and his **bāsāř** grows old. Of the **malʾākh**, the text shows only the mission.
+The ancient Jewish readers said it of the **malʾākhīm**: “*we have no fixed name; our names change, everything follows the service for which we are sent*”. It is Rashi who has [[L-homme-qui-lutte-avec-Yaʿaqov|the one]] whom [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] questions speak this way (Genesis 32:30 (32:29)). So their **shém** would be ==the name of a charge==. A **nāvīʾ** also carries a **dāvāř**, but he has a life between two words, and his **bāsāř** grows old. Of the **malʾākh**, the text shows only the mission.
 
 Another story points the same way. [[Manoaḥ|Mānōaḥ]] asks the **malʾākh** of **YHWH** for his name, and hears this answer: “*Why do you ask for my* **shém**? *It is* pèlīʾ”, beyond what can be grasped (Judges 13:17-18). That one keeps his name to himself. GavřīʾÉl, for his part, bears the same name in Daniel and in Luke; he tells his own, and ==this name speaks of **ʾÉl**==.
 

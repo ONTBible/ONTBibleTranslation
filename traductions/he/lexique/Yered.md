@@ -41,7 +41,7 @@
 
 ## ראו גם
 
-השושלת: האב [[MahălalʾÉl]], הבן [[Ḥanokh-qui-marche-avec-ʾElohim|חנוך]].
+השושלת: האב [[MahălalʾÉl|מהללאל]], הבן [[Ḥanokh-qui-marche-avec-ʾElohim|חנוך]].
 
 המקום שיורדים אליו: ה־**Shəʾōl**.
 

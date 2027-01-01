@@ -41,6 +41,10 @@ Aber zähl mit. In sechzehn Versen, von der Geburt bis zur Vertreibung, schreibt
 
 Nach der Flut wird diese Antwort zu einer Regel für alle: Das Leben des **ʾĀdām** wird gefordert „*aus der Hand des Menschen, seines* ʾāḥ“ (9:5). Die Wendung bedeutet „voneinander“. Aber das Wort bleibt stehen, und du hörst: ==Jeder Mord trifft einen Bruder==.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **ʾaḥīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 630-mal, davon 178-mal in der *Genesis*, einzeln gezählt.

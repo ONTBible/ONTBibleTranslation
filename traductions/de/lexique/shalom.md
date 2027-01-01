@@ -9,7 +9,7 @@
 
 ## „Alles in Ordnung?“
 
-Ein Kind ist gerade gestorben. Seine Mutter hat es auf das Bett des **nāvīʾ** gelegt, die Tür geschlossen und eine Eselin satteln lassen. Der Mann sieht sie von Weitem kommen. Er schickt ihr seinen Diener entgegen, mit drei Fragen:
+Ein Kind ist gerade gestorben. Seine Mutter hat es auf das Bett des **nāvīʾ** gelegt, die Tür geschlossen und eine Eselin gesattelt. Der Mann sieht sie von Weitem kommen. Er schickt ihr seinen Diener entgegen, mit drei Fragen:
 
 „*Ist **shālōm** bei dir? Ist **shālōm** bei deinem **ʾīsh**? Ist **shālōm** bei dem Kind?*“ Sie antwortet mit einem einzigen Wort: „***shālōm***“ (*2. Könige* 4:26).
 

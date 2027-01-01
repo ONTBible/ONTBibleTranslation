@@ -2,9 +2,9 @@
 
 ## “Strike me”
 
-He is one of the “*sons of the **nəvīʾīm***”, a group of men who carry the word of **YHWH**. On the order of **YHWH**, he asks a companion: “*Strike me, please*”. The other man refuses. So he tells him that a lion is going to strike him, because he did not listen. The man goes away. A lion finds him and strikes him (*1 Kings* 20:36).
+He is one of the “*sons of the **nəvīʾīm***”, a group of men who carry the word of **YHWH**. On the order of **YHWH**, he asks [[Le-compagnon-tue-par-le-lion|a companion]]: “*Strike me, please*”. The other man refuses. So he tells him that a lion is going to strike him, because he did not listen. The man goes away. A lion finds him and strikes him (*1 Kings* 20:36).
 
-He asks a second man for the same thing. This one strikes, and wounds him. That is what he needed: he has to pass for a soldier.
+He asks [[L-homme-qui-frappe-le-naviʾ|a second man]] for the same thing. This one strikes, and wounds him. That is what he needed: he has to pass for a soldier.
 
 ## An invented story
 

@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）把 Tāmāř（塔¯玛¯尔）给了长子 [[ʿEr-fils-de-Yehudah|ʿÉř]]（蔼尔）。他死了。老二 [[ʾOnan|ʾŌnān]]（奥¯纳¯恩）应当替哥哥给她留一个孩子。他想办法不这样做，也死了。
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）打发她回娘家，叫她等着，等老三 [[Shelah|Shélāh]]（谢拉¯°）长大（*创世记* 38:11）。Tāmāř（塔¯玛¯尔）等着。[[Shelah|Shélāh]]（谢拉¯°）长大了，却没有人来接她。
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）打发她回[[Le-pere-de-Tamar|她父亲]]家，叫她等着，等老三 [[Shelah|Shélāh]]（谢拉¯°）长大（*创世记* 38:11）。Tāmāř（塔¯玛¯尔）等着。[[Shelah|Shélāh]]（谢拉¯°）长大了，却没有人来接她。
 
 ## 面纱、印和杖
 
@@ -44,7 +44,9 @@
 
 ## 另见
 
-丈夫：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）和 [[ʿEr-fils-de-Yehudah|ʿÉř]]（蔼尔）。
+丈夫：[[ʿEr-fils-de-Yehudah|ʿÉř]]（蔼尔），后来是他的兄弟 [[ʾOnan|ʾŌnān]]（奥¯纳¯恩）。
+
+孩子的父亲：[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]（耶胡¯达¯°）。
 
 儿女：[[Perets-fils-de-Yehudah|Pèřèts]]（派咧茨）和 [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]]（择喇合）。
 

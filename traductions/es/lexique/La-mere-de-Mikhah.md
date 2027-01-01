@@ -10,7 +10,7 @@ Ella no le hace ningún reproche. Responde: «*¡Que mi hijo sea bendecido por *
 
 Él se lo devuelve todo. Ella declara entonces que pone aparte esa plata para **YHWH**, en favor de su hijo, «*para hacer una imagen tallada y una imagen de metal fundido*» (*Jueces* 17:3). Ahora bien, las diez palabras dadas a [[Mosheh|Moshèh]] prohíben hacerse una imagen tallada (*Éxodo* 20:4). Ella no parece ver ninguna dificultad.
 
-Toma doscientas monedas y se las lleva al fundidor. De las otras novecientas no se sabe nada. La estatua queda colocada en la casa de [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Jueces* 17:4). Él añade otros objetos e instala a uno de sus hijos como **kohén**. A la madre no se la vuelve a mencionar.
+Toma doscientas monedas y se las lleva al [[L-orfevre-de-la-mere-de-Mikhah|fundidor]]. De las otras novecientas no se sabe nada. La estatua queda colocada en la casa de [[Mikhah-de-la-montagne-d-ʾEfrayim|Mīkhāh]] (*Jueces* 17:4). Él añade otros objetos e instala a [[Le-fils-de-Mikhah-fait-kohen|uno de sus hijos]] como **kohén**. A la madre no se la vuelve a mencionar.
 
 ## Cómo lo sabemos
 

@@ -18,7 +18,7 @@ BənāYāhū, son of [[Yehoyadaʿ-pere-de-Benayahu|Yəhōyādāʿ]], comes from 
 
 He struck the two ʾĂřiʾÉl of [[Moʾav|Mōʾāv]]; we do not really know what this word means. On a day of snow, he went down into a cistern and killed a lion there (*2 Samuel* 23:20).
 
-He also faced a man of [[Mitsrayim|Mitsřayim]], a giant five cubits tall, more than two metres, armed with an enormous spear (*1 Chronicles* 11:23). BənāYāhū had only a staff. ==He tore the spear from his hands and killed him with it.==
+He also faced [[Le-Mitsri-tue-par-Benayahu|a man]] of [[Mitsrayim|Mitsřayim]], a giant five cubits tall, more than two metres, armed with an enormous spear (*1 Chronicles* 11:23). BənāYāhū had only a staff. ==He tore the spear from his hands and killed him with it.==
 
 ## The commander of the guard
 

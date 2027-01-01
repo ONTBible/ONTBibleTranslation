@@ -19,7 +19,7 @@ One day, at about three o'clock in the afternoon, he clearly sees a **malʾākh*
 
 ## Three men on the road
 
-Kornēlios calls two servants and a devout soldier. He tells them everything and sends them to [[Yafo|Yāfō]] (*Acts of the Apostles* 10:7-8).
+Kornēlios calls two servants and [[Le-soldat-de-Kornelios|a devout soldier]]. He tells them everything and sends them to [[Yafo|Yāfō]] (*Acts of the Apostles* 10:7-8).
 
 [[Kefaʾ|Kéfāʾ]] is lodging there, with [[Shimʿon-le-tanneur|Shimʿōn]] the tanner. The men describe their master to him as a **tsaddīq**, an upright man, of whom the whole people of the [[Ioudaioi|Yəhūdīm]] speaks well (*Acts of the Apostles* 10:22).
 

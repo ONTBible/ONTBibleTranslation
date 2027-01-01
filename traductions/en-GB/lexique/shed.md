@@ -57,6 +57,10 @@ There, the *šēdu* is a power attached to someone or to a place. People ask it 
 
 ==A guardian, then, with its image at the gate.== The song turns the word around: these did not guard this people, and they did not make it.
 
+## The plural
+
+In the plural: **shédīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it twice, *Deuteronomy* 32:17 and *Psalms* 106:37, always in the plural.

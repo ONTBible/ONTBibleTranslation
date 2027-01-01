@@ -2,7 +2,7 @@
 
 ## Ropa desgarrada
 
-El tercer día después de su regreso a [[Tsiqlag|Tsīqəlag]], [[Dawid|Dāwid]] ve llegar a un hombre. Tiene la ropa desgarrada y tierra sobre la cabeza: las señales del duelo. Se arroja al suelo ante él. El texto lo llama «*el joven que contaba*» y no da su nombre.
+El tercer día después de su regreso a [[Tsiqlag]], [[Dawid|Dāwid]] ve llegar a un hombre. Tiene la ropa desgarrada y tierra sobre la cabeza: las señales del duelo. Se arroja al suelo ante él. El texto lo llama «*el joven que contaba*» y no da su nombre.
 
 Ha escapado del campamento de [[Yisraʾel|YisřāʾÉl]]. El ejército ha huido, muchos han muerto, «*y también [[Shaʾul-fils-de-Qish|Shāʾūl]] y [[Yehonatan|Yəhōnāthān]], su hijo*» (*2 Samuel* 1:4).
 
@@ -20,9 +20,9 @@ Un capítulo antes, se leyó otra cosa. [[Shaʾul-fils-de-Qish|Shāʾūl]], heri
 
 ## La respuesta de Dāwid
 
-[[Dawid|Dāwid]] y sus hombres se desgarran la ropa y lloran hasta el anochecer. Luego vuelve a llamar al joven y le pregunta otra vez de dónde es. «*Soy el hijo de un extranjero instalado aquí, un [[ʿAmaleq|ʿĂmāléqī]]*» (*2 Samuel* 1:13). Vive, pues, en el país.
+[[Dawid|Dāwid]] y sus hombres se desgarran la ropa y lloran hasta el anochecer. Luego vuelve a llamar al joven y le pregunta otra vez de dónde es. «*Soy el hijo de un* [[Le-pere-du-jeune-ʿAmaleqi|extranjero instalado aquí]], *un [[ʿAmaleq|ʿĂmāléqī]]*» (*2 Samuel* 1:13). Vive, pues, en el país.
 
-«*¿Cómo no tuviste miedo de extender la mano para destruir a aquel a quien **YHWH** consagró con el aceite?*» (*2 Samuel* 1:14). [[Dawid|Dāwid]] llama a uno de sus hombres, que lo golpea. Muere. «*Es tu boca la que ha dado testimonio contra ti*» (*2 Samuel* 1:16).
+«*¿Cómo no tuviste miedo de extender la mano para destruir a aquel a quien **YHWH** consagró con el aceite?*» (*2 Samuel* 1:14). [[Dawid|Dāwid]] llama a [[Le-garcon-qui-frappe-l-ʿAmaleqi|uno de sus hombres]], que lo golpea. Muere. «*Es tu boca la que ha dado testimonio contra ti*» (*2 Samuel* 1:16).
 
 [[Dawid|Dāwid]] volverá a hablar de ello más tarde: ese hombre creía traer una buena noticia (*2 Samuel* 4:10).
 

@@ -25,7 +25,7 @@ That same day, his father has made the people swear to eat nothing. Yəhōnāth�
 
 When [[Dāwid]] comes back from the valley, “*the **nèfèsh** of Yəhōnāthān bound itself to the **nèfèsh** of [[Dawid|Dāwid]]*”. They make a **bəřīth**. Yəhōnāthān takes off his cloak and gives it to him, with his clothes, his sword, ==his bow== and his belt (*1 Samuel* 18:1-4). The son of the **mèlèkh** hands over to the shepherd what makes a son of a **mèlèkh**.
 
-When [[Shaʾul-fils-de-Qish|Shāʾūl]] wants [[Dawid|Dāwid]] dead, Yəhōnāthān asks him for one thing only: “*do not cut off your **ḥèsèd** from my house, **ʿad-ʿōlām***” (*1 Samuel* 20:15). The signal agreed between them is given with the bow: arrows shot beyond the boy who picks them up, and [[Dawid|Dāwid]] knows that he must flee (*1 Samuel* 20:35-42).
+When [[Shaʾul-fils-de-Qish|Shāʾūl]] wants [[Dawid|Dāwid]] dead, Yəhōnāthān asks him for one thing only: “*do not cut off your **ḥèsèd** from my house, **ʿad-ʿōlām***” (*1 Samuel* 20:15). The signal agreed between them is given with the bow: arrows shot beyond [[Le-garcon-aux-fleches-de-Yehonatan|the boy who picks them up]], and [[Dawid|Dāwid]] knows that he must flee (*1 Samuel* 20:35-42).
 
 One last time, he joins him in the desert. “*He strengthened his hand in **ʾĔlohīm***”, and he says to him: “*You will reign over [[YisřāʾÉl]], and I will be your second*” (*1 Samuel* 23:16-17). He will not be. He dies with his father and two of his brothers, on [[Gilboaʿ]] (*1 Samuel* 31:2).
 

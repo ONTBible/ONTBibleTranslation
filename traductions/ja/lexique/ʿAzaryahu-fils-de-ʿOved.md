@@ -15,7 +15,7 @@
 
 ## Dāwid（ダーウィㇳ゙）の槍
 
-[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）を助ける五人の長のうち、二人がʿĂzařyāhū（ʿア˘ザㇽヤーフー）という名です。見分けは父の名でつけます。[[ʿAzaryahu-fils-de-Yeroḥam|一人目]]は[[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子、この人は[[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]]（ʿオーヴェーㇳ゙）の息子です（*歴代誌下* 23:1）。
+[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）を助ける五人の長のうち、二人がʿĂzařYāhū（ʿア˘ザㇽヤーフー）という名です。見分けは父の名でつけます。[[ʿAzaryahu-fils-de-Yeroḥam|一人目]]は[[Yeroḥam-pere-de-ʿAzaryahu|Yəřoḥām]]（イェ˘ロʿハーㇺ）の息子、この人は[[ʿOved-pere-de-ʿAzaryahu|ʿŌvéd]]（ʿオーヴェーㇳ゙）の息子です（*歴代誌下* 23:1）。
 
 その日が来ると、**kohén**（コヘーン）の[[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]]（イェ˘ホーヤーダーʿァ）は、神殿にしまってあった武器をこの長たちに渡します。「***mèlèkh**（メレ゚ッㇸ）の[[Dawid|Dāwid]]（ダーウィㇳ゙）の*」槍と盾です（*歴代誌下* 23:9）。七歳の男の子[[Yoʾash|Yōʾāsh]]（ヨーアーㇱ）が**mèlèkh**（メレ゚ッㇸ）にされる間、その子を守るのは、この武器です。
 

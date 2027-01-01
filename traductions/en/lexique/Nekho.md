@@ -13,7 +13,7 @@
 
 ## On the way to the river
 
-Nəkhō leaves his country with an army. He goes up toward the [[Prat|Pəřāth]], the great river of the north, as far as the city of [[Karkemish|Kařkəmīsh]] (*2 Chronicles* 35:20). *2 Kings* 23:29 says that he is going “*against*” the king of [[ʾAssur|ʾAshshūř]], or else “*to*” him: the little Hebrew word *ʿal* allows both. The documents of [[Bavel|Bāvèl]] show that [[Mitsrayim|Mitsřayim]] was supporting [[ʾAssur|ʾAshshūř]] at the time.
+Nəkhō leaves his country with an army. He goes up toward the [[Prat|Pəřāth]], the great river of the north, as far as the city of [[Karkemish|Kařkəmīsh]] (*2 Chronicles* 35:20). *2 Kings* 23:29 says that he is going “*against*” [[Le-roi-d-ʾAssur-au-temps-de-Nekho|the king]] of [[ʾAssur|ʾAshshūř]], or else “*to*” him: the little Hebrew word *ʿal* allows both. The documents of [[Bavel|Bāvèl]] show that [[Mitsrayim|Mitsřayim]] was supporting [[ʾAssur|ʾAshshūř]] at the time.
 
 To get there, he has to cross the land. [[Yoʾshiyyahu|YoʾshiYYāhū]], the **mèlèkh** of [[Yehudah|Yəhūdāh]], comes out to block his way.
 

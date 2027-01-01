@@ -11,7 +11,7 @@
 
 ## Un hombre corre
 
-[[Dawid|Dāwid]] está sentado entre las dos puertas de la ciudad. La batalla se libra lejos, en un bosque, y su hijo está del otro lado. En el techo de la puerta, el vigía levanta los ojos: «*allí hay un hombre que corre, solo*» (*2 Samuel* 18:24).
+[[Dawid|Dāwid]] está sentado entre las dos puertas de la ciudad. La batalla se libra lejos, en un bosque, y su hijo está del otro lado. En el techo de la puerta, [[Le-guetteur-de-Maḥanayim|el vigía]] levanta los ojos: «*allí hay un hombre que corre, solo*» (*2 Samuel* 18:24).
 
 Un hombre solo. Si fuera una desbandada, vendrían muchos. El rey dice: «*trae una noticia en la boca*».
 

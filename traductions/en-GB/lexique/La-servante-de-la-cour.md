@@ -12,9 +12,9 @@ She finds him there again. This time she no longer speaks to him, she speaks to 
 
 ## The one at the door
 
-*John* tells the scene a little differently. The servant woman guards the door. A disciple known in the house has spoken to her so that [[Kefaʾ|Kéfāʾ]] can come in. It is as she opens to him that she asks: “*Are you not, you too, one of this man's disciples?*” He answers: “*I am not*” (*John* 18:17).
+*John* tells the scene a little differently. The servant woman guards the door. [[Le-disciple-connu-du-kohen-gadol|A disciple known in the house]] has spoken to her so that [[Kefaʾ|Kéfāʾ]] can come in. It is as she opens to him that she asks: “*Are you not, you too, one of this man's disciples?*” He answers: “*I am not*” (*John* 18:17).
 
-Is it the same woman? In *Matthew* 26:71, there are two of them who recognize him, one after the other. No story gives a name.
+Is it the same woman? In *Matthew* 26:71, there are two of them who recognize him, one after [[L-autre-servante-de-la-cour|the other]]. No story gives a name.
 
 ## How we know this
 

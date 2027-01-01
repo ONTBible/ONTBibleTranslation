@@ -2,6 +2,8 @@
 
 ## Aussprache
 
+Die älteste Handschrift schreibt ==гуръ== (*gurŭ*).
+
 *GUŘ* — eine einzige Silbe.
 
 - *u*: wie in „gut“.
@@ -9,9 +11,9 @@
 
 ## Der Fluss, in den man wirft, was nicht wieder auftaucht
 
-Drei Götter sind zerbrochen, als sie von einem Esel fielen. Die Händler haben die Stücke zum selben Preis bezahlt wie die ganzen. Nun muss der Junge sie nur noch loswerden.
+Drei Götter sind zerbrochen, als sie von einem Esel fielen. Die Händler haben nur die beiden ganzen genommen und so viel dafür bezahlt, dass es die drei anderen mit abdeckt. Nun muss der Junge nur noch die Stücke loswerden.
 
-Er wirft sie in die Wasser des ==Gūř==, der an dieser Stelle fließt. Die Erzählung betont es: „*sie versanken in der Tiefe, und es blieb nichts mehr von ihnen*“.
+Er wirft sie in die Wasser des ==Gūř==, der an dieser Stelle fließt. Die Erzählung betont es: „*sie versanken in der Tiefe, und sie waren nicht mehr*“.
 
 ## Warum diese Betonung
 
@@ -35,6 +37,7 @@ Das Buch ist uns nur auf Slawisch überliefert. Man kennt den Namen nicht, den d
 
 ## Woher wir das wissen
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), Band 1, 1863, S. 34. Das ist die Ausgabe des kirchenslawischen Textes, nach zwei Handschriften: der Sammlung des Sylvester, aus dem 14. Jahrhundert, und einer Abschrift aus Volokolamsk, aus dem 15. Jahrhundert. Die ONT hat sie transkribiert.
 - [G. H. Box, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, Kapitel II und III, S. 37 und 38. Die Anmerkung gibt dort die Lesart der Handschrift K an, die mit dem Toten Meer.
 - [*Mishnah*, *ʿAvodah Zarah* 3:3](https://www.sefaria.org/Mishnah_Avodah_Zarah.3.3), für die Gegenstände, die man ins Salzmeer bringen soll.
 

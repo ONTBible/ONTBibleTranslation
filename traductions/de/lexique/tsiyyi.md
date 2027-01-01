@@ -57,6 +57,10 @@ Ein anderes Wort sieht fast genauso aus: *tsī* (צִי), ==das Schiff==. Es kom
 
 In *Daniel* 11:30 schreibt man seine Mehrzahl ==genau wie die unseres Wortes==, mit denselben Buchstaben und denselben Vokalen: „*Schiffe der [[Kittīm]] werden gegen ihn kommen*“ (*ū-vāʾū vō tsiyyīm Kittīm* / וּבָאוּ בוֹ צִיִּים כִּתִּים). An der Schrift erkennt man den Unterschied nicht, nur am Sinn.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **tsiyyīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort sechsmal: *Jesaja* 13:21, 23:13 und 34:14, *Jeremia* 50:39, *Psalmen* 72:9 und 74:14. Das trockene Land, *tsiyyāh*, steht dort sechzehnmal.

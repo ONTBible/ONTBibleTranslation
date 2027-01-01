@@ -15,7 +15,7 @@
 
 Hōhām reigns in [[Ḥevron|Ḥèvřōn]]. He is the first to whom [[ʾAdoni-Tsedeq|ʾĂdonī-Tsèdèq]] sends a message: they must strike [[Givʿon|Givʿōn]], which has made peace with [[Yisraʾel|YisřāʾÉl]] (*Joshua* 10:3).
 
-He ends like the four others, brought out of a cave and killed at [[Maqqedah|Maqqédāh]]. A few days later, [[Ḥevron|Ḥèvřōn]] is taken, and there again “*its mèlèkh*” is killed (*Joshua* 10:37). It is perhaps a successor. The text does not explain it.
+He ends like the four others, brought out of a cave and killed at [[Maqqedah|Maqqédāh]]. Next, [[Ḥevron|Ḥèvřōn]] is taken, and there again “*its mèlèkh*” is killed (*Joshua* 10:37). It is perhaps [[Le-roi-de-Ḥevron-pris-avec-sa-ville|a successor]]. The text does not explain it.
 
 ## How we know this
 

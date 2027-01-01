@@ -38,6 +38,10 @@ Después de las aguas, vuelven a aparecer. La **Bəřīth** no se levanta solo c
 
 Junto a un río extranjero, [[Yeḥezqeʾl|YəḥèzqÉʾl]] ve cuatro figuras de cuatro rostros. No sabe cómo llamarlas, y escribe solo eso: cuatro *ḥayyōth*, cuatro ==vivientes== (Ezequiel 1:5). La Reina-Valera pone «cuatro animales». El nombre llegará más tarde, ante el Templo: «*y supe que eran **kəřūvīm***» (Ezequiel 10:20). Primero vio que vivían. Después entendió lo que eran.
 
+## El plural
+
+En plural: **ḥayyōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008, para todos los versículos citados.

@@ -20,7 +20,7 @@ Es la temporada en que se esquila a los animales, un día de fiesta y de buenas 
 
 Nāvāl responde: «*¿Quién es [[Dawid|Dāwid]]? ¿Quién es el hijo de [[Yishai|Yishay]]? Son muchos hoy los siervos que se escapan de su amo*» (*1 Samuel* 25:10). Se niega a dar su pan, su agua y su carne a gente venida de no se sabe dónde.
 
-[[Dawid|Dāwid]] hace tomar las espadas a cuatrocientos hombres. En casa de Nāvāl, los siervos tienen miedo. Uno de ellos dice que los hombres de [[Dawid|Dāwid]] eran para ellos un muro, de noche y de día. Va a ver a [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], porque con un amo así no se puede hablar. Ella parte con víveres y detiene a [[Dawid|Dāwid]] en el camino. ==Nāvāl no sabe nada de todo esto.==
+[[Dawid|Dāwid]] hace tomar las espadas a cuatrocientos hombres. En casa de Nāvāl, los siervos tienen miedo. [[Le-serviteur-qui-avertit-ʾAvigayil|Uno de ellos]] dice que los hombres de [[Dawid|Dāwid]] eran para ellos un muro, de noche y de día. Va a ver a [[ʾAvigayil-de-Karmel|ʾĂvīgayil]], porque con un amo así no se puede hablar. Ella parte con víveres y detiene a [[Dawid|Dāwid]] en el camino. ==Nāvāl no sabe nada de todo esto.==
 
 ## La mañana después del banquete
 

@@ -30,7 +30,7 @@ Y si no la devuelve: *mōth tāmūth*, ==morir, morirás==.
 
 ʾĂvīmèlèkh se levanta temprano, devuelve a [[Sāřāh]], y ==pide cuentas== a [[ʾAvřāhām]]: «*¿qué has visto, para hacer esto?*» Es el **gōy** quien reprocha, y el hombre de la promesa quien se explica.
 
-Entonces [[ʾAvřāhām]] reza, y **ʾĔlohīm** ==cura== a ʾĂvīmèlèkh, a su **ʾishshāh** y a sus sirvientas — el verbo es *řāfāʾ*, el que se oye en el **shém** de [[ŘāfāʾÉl]]. Porque **YHWH** había cerrado todo vientre en su casa.
+Entonces [[ʾAvřāhām]] reza, y **ʾĔlohīm** ==cura== a ʾĂvīmèlèkh, a [[La-femme-d-ʾAvimelekh|su]] **ʾishshāh** y a sus sirvientas — el verbo es *řāfāʾ*, el que se oye en el **shém** de [[ŘāfāʾÉl]]. Porque **YHWH** había cerrado todo vientre en su casa.
 
 ## Lo que sigue
 

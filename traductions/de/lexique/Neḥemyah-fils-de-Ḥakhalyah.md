@@ -21,7 +21,7 @@ Der Text gibt ihm zwei Titel aus der Verwaltung von [[Pāřas]]: *ha-tiřshāth�
 
 ## Die Nachricht
 
-Er ist in [[Shushan|Shūshan]], der Burg des Königs von [[Paras|Pāřas]], im Monat Kisləw. Männer kommen aus [[Yehudah|Yəhūdāh]], und unter ihnen [[Ḥănānī]], sein Bruder. Er fragt sie, wie es denen geht, die geblieben sind, und wie es der Stadt geht.
+Er ist in [[Shushan|Shūshan]], der Burg des Königs von [[Paras|Pāřas]], im Monat Kisléw. Männer kommen aus [[Yehudah|Yəhūdāh]], und unter ihnen [[Ḥănānī]], sein Bruder. Er fragt sie, wie es denen geht, die geblieben sind, und wie es der Stadt geht.
 
 ==Die Mauer von [[Yerushalayim|Yəřūshālayim]] ist aufgerissen, und ihre Tore sind im Feuer verbrannt== (1:3).
 

@@ -54,6 +54,10 @@ Die *gəvīřāh* hat einen richtigen Rang. König [[ʾAsaʾ|ʾĀsāʾ]] nimmt i
 
 **mèlèkh**, die männliche Form. **gəvèřèth**, die im Haus das Sagen hat. **malkhūth**, das Königtum. **shifḥāh**, die Dienerin.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **məlākhōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 35-mal: achtmal für Shəvāʾ, fünfundzwanzigmal in Ester, zweimal im Hohelied, keinmal in der *Tōřāh*. Der Name von ʿĂthalYāhū wurde im zweiten Buch der Könige und in der zweiten Chronik verfolgt.

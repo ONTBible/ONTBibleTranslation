@@ -20,7 +20,7 @@ Las letras שאול, sin sus vocales, son también las del **Shəʾōl**. Solo l
 
 ## El hombre de Tarsos
 
-Nace en [[Tarsos|Tarsos]] (Tarso), en [[Kilikia|Kilikia]] (Cilicia), y crece en [[Yerushalayim|Yəřūshālayim]], «*a los pies de* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]» (*Hechos de los Apóstoles* 22:3). Cuando lo detienen en el Templo, dice de dónde viene: «*soy un hombre* yəhūdī, *de* [[Tarsos]] *en* [[Kilikia]], *ciudadano de una ciudad que no carece de renombre*» (*Hechos de los Apóstoles* 21:39).
+Nace en [[Tarsos|Tarsos]] (Tarso), en [[Kilikia|Kilikia]] (Cilicia), y crece en [[Yerushalayim|Yəřūshālayim]], «*a los pies de* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]» (*Hechos de los Apóstoles* 22:3). Cuando lo detienen cerca del Templo, dice de dónde viene: «*soy un hombre* yəhūdī, *de* [[Tarsos]] *en* [[Kilikia]], *ciudadano de una ciudad que no carece de renombre*» (*Hechos de los Apóstoles* 21:39).
 
 El relato lo hace entrar en silencio. Unos hombres lapidan a [[Stefanos|Stefanos]] (Esteban) fuera de la ciudad, y los testigos dejan sus ropas «*a los pies de un joven al que llamaban* Saulos» (*Hechos de los Apóstoles* 7:58). Luego entra en las casas y arrastra fuera a los del **qāhāl**, hombres y mujeres (*Hechos de los Apóstoles* 8:3).
 

@@ -8,7 +8,7 @@
 
 ## What the word says
 
-In [[Efesos]], the secretary of the city is calming the crowd. For complaints, he says, there are court days. Then he adds: “*if you are after anything* peraiterō, *it will be settled in the lawful assembly*” (*Acts of the Apostles* 19:39).
+In [[Efesos]], the town clerk is calming the crowd. For complaints, he says, there are court days. Then he adds: “*if you are after anything* peraiterō, *it will be settled in the lawful assembly*” (*Acts of the Apostles* 19:39).
 
 (*peraiterō* / περαιτέρω) means “further”, “beyond”. It comes from *pera*, “beyond”. The Greeks say it of a road that goes on, of knowledge being pushed further, or of a thing that goes past the proper measure.
 

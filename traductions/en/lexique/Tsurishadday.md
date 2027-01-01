@@ -12,13 +12,13 @@
 
 ## The **Shém**
 
-(*Tsūřīshaddāy* / צוּרִישַׁדָּי). The name means “my rock is Shadday”. Shadday is one of the names of God.
+(*Tsūřīshaddāy* / צוּרִישַׁדָּי). The name means “my rock is **Shadday**”. **Shadday** is one of the names of God.
 
 ## One word or two
 
 The Bible names him five times, always in the same way: “[[Shelumiʾel|ShəlumīʾÉl]]*, son of Tsūřīshaddāy*”. These five sentences are about his son. Of the father, we know neither the age nor the trade, nor even whether he was still alive.
 
-Yet his name has a little history in the Hebrew text. Three times, it is written as a single word (*Numbers* 1:6; 7:36; 7:41). Twice, it is cut in two: *Tsūřī Shaddāy* (*Numbers* 2:12; 10:19). You can then see very well what it is made of: “my rock”, then “Shadday”.
+Yet his name has a little history in the Hebrew text. Three times, it is written as a single word (*Numbers* 1:6; 7:36; 7:41). Twice, it is cut in two: *Tsūřī Shaddāy* (*Numbers* 2:12; 10:19). You can then see very well what it is made of: “my rock”, then “**Shadday**”.
 
 ## The father of a leader
 

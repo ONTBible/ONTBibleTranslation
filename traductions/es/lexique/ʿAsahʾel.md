@@ -25,7 +25,7 @@ Cerca del estanque de [[Givʿōn]], la batalla se vuelve contra [[ʾAvner|ʾAvn�
 
 [[ʾAvner|ʾAvnéř]] lo golpea con la parte de atrás de su lanza, en el vientre, y la lanza le sale por la espalda. Cae allí, y muere en el sitio. «*Y todos los que llegaban al lugar donde ʿĂsāhʾÉl había caído y muerto se detenían*» (*2 Samuel* 2:23). El relato ==detiene a todo el mundo en ese lugar==, y al lector con ellos.
 
-Lo llevan a la tumba de su padre, en [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). Su muerte traza lo que sigue: [[Yoʾav|Yōʾāv]] matará a [[ʾAvner|ʾAvnéř]] «*por la sangre de ʿĂsāhʾÉl su hermano*» (*2 Samuel* 3:27), y el **mèlèkh** tendrá que cargar con ello.
+Lo llevan a la tumba de [[Le-pere-de-Yoʾav|su padre]], en [[Beit-Leḥem|Béth Lèḥèm]] (*2 Samuel* 2:32). Su muerte traza lo que sigue: [[Yoʾav|Yōʾāv]] matará a [[ʾAvner|ʾAvnéř]] «*por la sangre de ʿĂsāhʾÉl su hermano*» (*2 Samuel* 3:27), y el **mèlèkh** tendrá que cargar con ello.
 
 Las listas lo conservan después de su muerte. Se lo nombra a la cabeza de los Treinta, los héroes de [[Dawid|Dāwid]] (*2 Samuel* 23:24). Y *1 Crónicas* 27:7 le confía el ejército del cuarto mes, «*y [[Zevadyah-fils-de-ʿAsahʾel|ZəvadYāh]] su hijo después de él*». Sin embargo, había muerto muy al principio del reinado: se ha pensado que la lista conserva su nombre para honrarlo.
 

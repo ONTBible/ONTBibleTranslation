@@ -30,7 +30,7 @@
 
 ==Pařʿoh（帕尔俄°）的命令要置于死地的孩子，就这样作为他女儿的儿子长大了。==
 
-[[Mosheh|Moshèh]]（摩榭°）长大以后，杀了一个正在打他弟兄的 [[Mitsri|Mitsřī]]（米茨哩¯）。Pařʿoh（帕尔俄°）听说了，就要处死他。[[Mosheh|Moshèh]]（摩榭°）逃到 [[Midyan|Midyān]]（米德雅¯恩）地去了（*出埃及记* 2:15）。
+[[Mosheh|Moshèh]]（摩榭°）长大以后，杀了[[Le-Mitsri-tue-par-Mosheh|一个]]正在打[[L-ʿIvri-frappe-par-le-Mitsri|他弟兄]]的 [[Mitsri|Mitsřī]]（米茨哩¯）。Pařʿoh（帕尔俄°）听说了，就要处死他。[[Mosheh|Moshèh]]（摩榭°）逃到 [[Midyan|Midyān]]（米德雅¯恩）地去了（*出埃及记* 2:15）。
 
 过了很久，**mèlèkh**（麦列赫）死了。[[Yisraʾel|YisřāʾÉl]]（易斯喇¯埃勒）的子孙却仍然是奴隶，他们哀叫（*出埃及记* 2:23）。
 

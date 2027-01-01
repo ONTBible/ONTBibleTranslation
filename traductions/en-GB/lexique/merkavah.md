@@ -34,7 +34,7 @@ The name came later, and we can follow how. At the beginning of the second centu
 
 Three or four centuries later, the teachers of Israel protect it. The Mishnah forbids explaining “*the **mèřkāvāh***” even to a single student, “*unless he is wise and understands by himself*” (*Ḥagigah* 2:1). You do not go near it out of curiosity.
 
-The ONT keeps that meaning in *Tōlədōth ʾĀdām wə-Ḥawwāh*, where the **mèřkāvāh** comes to fetch **ʾĀdām**. It places these texts among the *Nistāřōth*, the veiled things. “Chariot” would be too small. ==“Throne that moves” would be an explanation, not a word.==
+The ONT keeps that meaning in *Tōlədōth ʾĀdām wə-Ḥawwāh*, where the **mèřkāvāh** comes to **ʾĀdām**. “Chariot” would be too small. ==“Throne that moves” would be an explanation, not a word.==
 
 ## How we know this
 

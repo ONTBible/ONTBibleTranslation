@@ -30,7 +30,7 @@ Su propia hija baja a lavarse al río. Ve una cesta entre las cañas, la abre, y
 
 ==El niño a quien la orden de Pařʿoh condenaba crece así como el hijo de su hija.==
 
-Ya hombre, [[Mosheh|Moshèh]] mata a un [[Mitsri|Mitsřī]] que golpeaba a uno de sus hermanos. Pařʿoh se entera y quiere hacerlo morir. [[Mosheh|Moshèh]] huye al país de [[Midyan|Midyān]] (*Éxodo* 2:15).
+Ya hombre, [[Mosheh|Moshèh]] mata a [[Le-Mitsri-tue-par-Mosheh|un]] [[Mitsri|Mitsřī]] que golpeaba a [[L-ʿIvri-frappe-par-le-Mitsri|uno de sus hermanos]]. Pařʿoh se entera y quiere hacerlo morir. [[Mosheh|Moshèh]] huye al país de [[Midyan|Midyān]] (*Éxodo* 2:15).
 
 El **mèlèkh** muere mucho tiempo después. Los hijos de [[Yisraʾel|YisřāʾÉl]], por su parte, siguen siendo esclavos, y claman (*Éxodo* 2:23).
 

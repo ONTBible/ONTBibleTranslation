@@ -15,7 +15,7 @@
 
 写完 [[Yishai|Yishay]]（易沙伊）的七个儿子，*历代志上* 又写“*他们的姐妹*”：[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）和 ʾĂvīgayil（阿˘维¯加易勒；*历代志上* 2:16）。所以她是 [[Dawid|Dāwid]]（达¯威德）的姐妹。
 
-*撒母耳记下* 17:25 的介绍不一样：“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿，[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）的姐妹*”。[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）是她母亲的前夫，还是她母亲的名字？文本没有说。
+*撒母耳记下* 17:25 的介绍不一样：“[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）*的女儿，[[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）的姐妹*”。[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）是[[La-mere-de-Dawid|她母亲]]的前夫，还是她母亲的名字？文本没有说。
 
 ## 两个表兄弟，面对面
 
@@ -25,7 +25,7 @@
 
 ## 另见
 
-父母：父亲 [[Yishai|Yishay]]（易沙伊），母亲 [[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什）。
+父母：[[Yishai|Yishay]]（易沙伊）；[[Naḥash-mere-ou-pere-d-ʾAvigayil|Nāḥāsh]]（纳¯海¯什），是父亲，或者是母亲。
 
 兄弟姐妹：[[Dawid|Dāwid]]（达¯威德）、[[ʾEliʾav-fils-de-Yishay|ʾĔlīʾāv]]（艾˘利¯阿¯弗）、[[ʾAvinadav-fils-de-Yishay|ʾĂvīnādāv]]（阿˘维¯纳¯达¯弗）、[[Shimʿah-fils-de-Yishay|Shimʿāh]]（席姆亚¯°）、[[Netanʾel-fils-de-Yishay|NəthanʾÉl]]（讷撒恩埃勒）、[[Radday|Řadday]]（喇德达伊）、[[ʾOtsem-fils-de-Yishay|ʾOtsèm]]（奥蔡姆）和 [[Tseruyah|Tsəřūyāh]]（策噜¯雅¯°）。
 

@@ -29,7 +29,7 @@ In the Bible, answers often come in the morning.
 
 - The sea comes back to its place “*at the turn of the morning*”, and the army of [[Mitsrayim|Mitsřayim]] does not get across (*Exodus* 14:27).
 - The food of the desert is gathered in the morning, and “*in the morning you will see the **kāvōd** of **YHWH***” (*Exodus* 16:7).
-- A mother looks at a dead child “*in the morning*”, and sees that he is not hers (*1 Kings* 3:21).
+- A mother looks at [[L-enfant-mort-dans-la-nuit|a dead child]] “*in the morning*”, and sees that he is not hers (*1 Kings* 3:21).
 
 So people who are suffering begin to wait for it. “*In the evening, weeping comes to stay the night; and in the morning, a shout of joy*” (*Psalms* 30:6 (30:5)). Weeping is a guest here. It arrives late, and it has a bed for one night.
 

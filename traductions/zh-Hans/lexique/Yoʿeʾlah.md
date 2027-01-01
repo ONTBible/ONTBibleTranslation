@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Yōʿéʾlāh* / יוֹעֵאלָה）（约¯蔼′拉¯°）的意思也许是“愿他有用！”。那就是父母的一个心愿。没有别人叫这个名字。
+（*Yōʿéʾlāh* / יוֹעֵאלָה）（约¯蔼′拉¯°）的意思也许是“愿他有用！”。那就是父母的一个心愿。不过，这个名字也许是抄错了的：有人提议读作 *ʾÉlāh*（埃拉¯°）。没有别人叫这个名字。
 
 ## 两兄弟中的头一个
 
@@ -28,6 +28,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 יוֹעֵאלָה 条。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899 至 1903 年，见“Joelah”条，关于抄写的错误。
 
 ## Source
 

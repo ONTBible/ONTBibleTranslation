@@ -14,7 +14,7 @@ In front of the house, people are weeping and wailing, as in mourning. He says t
 
 ## Talitha koum
 
-He goes into the room with the father, the mother and his three disciples. He takes the child's hand and speaks to her in Aramaic, the language of every day: “*Talitha koum*”, “*Little girl, I tell you, wake up*” (*Mark* 5:41). *Mark* writes in Greek, but he kept these two words just as they were, with their translation.
+He goes into the room with the father, [[La-mere-de-la-fille-de-Yaʾir|the mother]] and his three disciples. He takes the child's hand and speaks to her in Aramaic, the language of every day: “*Talitha koum*”, “*Little girl, I tell you, wake up*” (*Mark* 5:41). *Mark* writes in Greek, but he kept these two words just as they were, with their translation.
 
 The little girl gets up and walks. Those who are there cannot get over it.
 

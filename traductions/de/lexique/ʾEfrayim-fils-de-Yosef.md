@@ -24,9 +24,9 @@ Und er stattet sie aus: „*Mit dir wird [[Yisraʾel|YisřāʾÉl]] ausstatten u
 
 ## Ein Vater in Trauer
 
-Der Text folgt ihm über diese Szene hinaus. [[Yosef-fils-de-Yaʿaqov|Yōséf]] sieht noch ==die Söhne der dritten Generation== von ʾÈfřayim (Genesis 50:23). Und die Chronik bewahrt von ihm eine Trauer. Söhne von ʾÈfřayim ziehen hinab, um das Vieh der Männer von [[Gat|Gath]] zu nehmen, und diese töten sie. „*Und ʾÈfřayim, ihr Vater, trauerte viele Tage, und seine Brüder kamen, um ihn zu* **nāḥam**“ (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1. Chronik 7:22.
+Der Text folgt ihm über diese Szene hinaus. [[Yosef-fils-de-Yaʿaqov|Yōséf]] sieht noch ==die Söhne der dritten Generation== von ʾÈfřayim (Genesis 50:23). Und die Chronik bewahrt von ihm eine Trauer. Männer aus [[Gat|Gath]] töten Söhne von ʾÈfřayim: Die einen waren hinabgezogen, um das Vieh der anderen zu nehmen, und der Satz sagt nicht, welche. „*Und ʾÈfřayim, ihr Vater, trauerte viele Tage, und seine Brüder kamen, um ihn zu* **nāḥam**“ (*wa-yāvoʾū ʾèḥāw lə-naḥămō* / וַיָּבֹאוּ אֶחָיו לְנַחֲמוֹ), 1. Chronik 7:22.
 
-Dann geht er zu seiner Frau, ein Sohn wird geboren, und er nennt ihn [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], „*denn im* **řaʿ** *war sein Haus*“ (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1. Chronik 7:23. ==Er, der nach der Frucht benannt worden war, benennt seinen Sohn nach dem Unglück.== Und seine Tochter, [[Sheʾerah|Shèʾĕřāh]], baut die beiden [[Bet-Ḥoron|Béth-Ḥōřōn]], das untere und das obere (1. Chronik 7:24).
+Dann geht er zu [[La-femme-d-ʾEfrayim|seiner Frau]], ein Sohn wird geboren, und er nennt ihn [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], „*denn im* **řaʿ** *war sein Haus*“ (*kī və-řāʿāh hāyəthāh bə-véthō* / כִּי בְרָעָה הָיְתָה בְּבֵיתוֹ), 1. Chronik 7:23. ==Er, der nach der Frucht benannt worden war, benennt seinen Sohn nach dem Unglück.== Und [[Sheʾerah|Shèʾĕřāh]], seine Tochter oder die von [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], baut die beiden [[Bet-Ḥoron|Béth-Ḥōřōn]], das untere und das obere (1. Chronik 7:24).
 
 ## Siehe auch
 

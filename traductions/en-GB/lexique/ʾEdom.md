@@ -23,7 +23,7 @@ The name is ancient. A papyrus from [[Mitsrayim|Mitsřayim]], at the end of the 
 
 ==A brother who has kings before the other.== *Genesis* 36 gives the list of the kings who reigned in ʾĔdōm “*before any king reigned over the sons of [[YisřāʾÉl]]*” (36:31). The book does not curse them: it counts them.
 
-==The road refused.== In the desert, [[Moshèh]] sends messengers (*malʾākhīm*) from [[Qādésh]] to the king of ʾĔdōm: “*thus speaks your brother [[YisřāʾÉl]]*” (*Numbers* 20:14). He asks only to pass by the king's road, without touching the wells. ʾĔdōm refuses, and comes out to meet him in arms; [[YisřāʾÉl]] goes the long way around.
+==The road refused.== In the desert, [[Moshèh]] sends messengers (*malʾākhīm*) from [[Qādésh]] to the [[Le-roi-d-ʾEdom-au-temps-de-Mosheh|king of ʾĔdōm]]: “*thus speaks your brother [[YisřāʾÉl]]*” (*Numbers* 20:14). He asks only to pass by the king's road, without drinking the water of the wells. ʾĔdōm refuses, and comes out to meet him in arms; [[YisřāʾÉl]] goes the long way around.
 
 ==The law keeps the bond.== “*You shall not loathe the ʾĂdomī, for he is your brother*” (*Deuteronomy* 23:8 (23:7)).
 

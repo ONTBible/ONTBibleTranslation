@@ -39,6 +39,10 @@ Dos veces, el texto escribe la palabra con otro final: *ḥattāʾāh* (חַטָ
 
 La falta de [[Sedom|Sədom]] y de [[ʿAmorah|ʿĂmořāh]], en cambio, sí es una **ḥattāʾth**: «*su* **ḥattāʾth** *es muy pesada*» (*ḥattāʾthām kī khāvədāh məʾod* / חַטָּאתָם כִּי כָבְדָה מְאֹד), Génesis 18:20. El hebreo la pesa, como se pesa un bulto.
 
+## El plural
+
+En plural: **ḥattāʾōth**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. Los 294 usos están contados allí uno por uno, 292 de ellos en *ḥattāʾth* y 2 en *ḥattāʾāh*.

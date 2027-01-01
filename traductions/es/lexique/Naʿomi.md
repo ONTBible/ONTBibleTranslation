@@ -22,9 +22,9 @@ Ella regresa. [[Rut|Řūth]] se aferra a ella y no la deja.
 
 En [[Beit-Leḥem|Béth Lèḥèm]], toda la ciudad se conmueve: *¿es esta Noʿŏmī?* (1:19) Ella responde deshaciendo su propio **shém**:
 
-«*No me llamen Noʿŏmī. Llámenme* Māřāʾ, *porque* Shadday *me ha vuelto muy amarga. Llena me fui, y vacía* **YHWH** *me ha traído de vuelta*» (1:20-21). *Māřāʾ* (מָרָא) es ==la amarga==.
+«*No me llamen Noʿŏmī. Llámenme* Māřāʾ, *porque* **Shadday** *me ha vuelto muy amarga. Llena me fui, y vacía* **YHWH** *me ha traído de vuelta*» (1:20-21). *Māřāʾ* (מָרָא) es ==la amarga==.
 
-No oculta a quién acusa. Nombra a *Shadday* — el **shém** que se conoce en **ʾÉl Shadday** — y a **YHWH**, uno tras otro. ==El texto no se lo reprocha==, no la corrige, y nunca la llama *Māřāʾ*: para el narrador, sigue siendo Noʿŏmī.
+No oculta a quién acusa. Nombra a **Shadday** — el **shém** que se conoce en **ʾÉl Shadday** — y a **YHWH**, uno tras otro. ==El texto no se lo reprocha==, no la corrige, y nunca la llama *Māřāʾ*: para el narrador, sigue siendo Noʿŏmī.
 
 ### El mānōaḥ
 

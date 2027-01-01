@@ -21,7 +21,7 @@ Jeder bringt seine Götter mit. Die Səfařwīm haben zwei, [[ʾAdrammelekh-dieu
 
 ## Eine Drohung
 
-Später belagert [[ʾAssur|ʾAshshūř]] [[Yerushalayim|Yəřūshālayim]]. Sein Gesandter ruft dem Volk zu, unten an der Stadtmauer: „*Wo sind die Götter von* Səfařwayim?“ (*2. Könige* 18:34). Er meint: Kein Gott hat seine Stadt gerettet, eurer wird es auch nicht besser machen. Ein Brief fragt dann, wo der König von Səfařwayim ist (*2. Könige* 19:13). Die Stadt ist also schon gefallen.
+Später belagert [[ʾAssur|ʾAshshūř]] [[Yerushalayim|Yəřūshālayim]]. Sein Gesandter ruft dem Volk zu, unten an der Stadtmauer: „*Wo sind die Götter von* Səfařwayim?“ (*2. Könige* 18:34). Er meint: Kein Gott hat seine Stadt gerettet, eurer wird es auch nicht besser machen. Ein Brief fragt dann, wo [[Le-roi-de-Sefarwayim|der König von Səfařwayim]] ist (*2. Könige* 19:13). Die Stadt ist also schon gefallen.
 
 ## Wo es liegt
 

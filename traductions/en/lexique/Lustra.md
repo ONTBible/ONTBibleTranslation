@@ -16,7 +16,7 @@
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] and [[Barnabas|Barnabas]] arrive in Lustra, a town in [[Lukaonia|Lukaonia]]. A man is sitting there who has never walked. [[Shaʾul-de-Tarsos|Shāʾūl]] tells him to stand up. The man leaps to his feet.
 
-The crowd shouts in the language of the country: “*The **ʾĕlohīm** have made themselves like men and have come down to us!*” (*Acts of the Apostles* 14:11). They take [[Barnabas|Barnabas]] for [[Zeus]], the first of the Greek gods, and [[Shaʾul-de-Tarsos|Shāʾūl]], the one who speaks, for [[Hermes-dieu-des-Grecs|Hermēs]], their messenger. The man who serves at the temple of Zeus brings bulls and wreaths. The two men tear their clothes: “*We too are men, like you*” (14:15).
+The crowd shouts in the language of the country: “*The **ʾĕlohīm** have made themselves like men and have come down to us!*” (*Acts of the Apostles* 14:11). They take [[Barnabas|Barnabas]] for [[Zeus]], the first of the Greek gods, and [[Shaʾul-de-Tarsos|Shāʾūl]], the one who speaks, for [[Hermes-dieu-des-Grecs|Hermēs]], their messenger. [[Le-kohen-de-Zeus-de-Lustra|The man who serves at the temple of Zeus]] brings bulls and wreaths. The two men tear their clothes: “*We too are men, like you*” (14:15).
 
 ## The wreaths, then the stones
 

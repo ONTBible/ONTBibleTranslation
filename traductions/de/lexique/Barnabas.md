@@ -27,7 +27,7 @@ Später schickt der **qāhāl** von [[Yerushalayim|Yəřūshālayim]], die Versa
 
 Die **Řūaḥ ha-Qodèsh** lässt sie beide für eine Aufgabe absondern (*Apostelgeschichte* 13:2). Sie fahren über das Meer nach [[Kupros]] und ziehen dann von Stadt zu Stadt.
 
-In [[Lustra]] lässt [[Shaʾul-de-Tarsos|Shāʾūl]] einen Mann aufstehen, der nie gegangen war. Die Menge ruft, die Götter seien herabgestiegen. Sie nennt Barnabas „*Zeus*“ und [[Shaʾul-de-Tarsos|Shāʾūl]] „*Hermes*“, weil er es ist, der spricht (*Apostelgeschichte* 14:12). Schon führt man Stiere herbei, um sie ihnen darzubringen. Die beiden Männer zerreißen ihre Kleider und stürzen sich in die Menge: „*Auch wir sind Menschen, wie ihr*“ (*Apostelgeschichte* 14:15).
+In [[Lustra]] lässt [[Shaʾul-de-Tarsos|Shāʾūl]] einen Mann aufstehen, der nie gegangen war. Die Menge ruft, die Götter seien herabgestiegen. Sie nennt Barnabas „[[Zeus]]“ und [[Shaʾul-de-Tarsos|Shāʾūl]] „[[Hermes-dieu-des-Grecs|Hermēs]]“, weil er es ist, der spricht (*Apostelgeschichte* 14:12). Schon führt man Stiere herbei, um sie ihnen darzubringen. Die beiden Männer zerreißen ihre Kleider und stürzen sich in die Menge: „*Auch wir sind Menschen, wie ihr*“ (*Apostelgeschichte* 14:15).
 
 ## Der Streit
 

@@ -26,7 +26,7 @@ Hierher kommt auch [[Balaq|Bālāq]] in seiner Unruhe, um [[Bilʿam|Bilʿām]] e
 
 ## Dreihundert Jahre später
 
-Der König von [[ʿAmmon|ʿAmmōn]] fordert dieses Land. [[Yiftaḥ|Yiftāḥ]] antwortet ihm, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren in den Städten am ʾAřnōn wohnt: „*Warum habt ihr sie in dieser Zeit nicht zurückgenommen?*“ (*Richter* 11:26).
+Der [[Le-roi-de-ʿAmmon-face-a-Yiftaḥ|König]] von [[ʿAmmon|ʿAmmōn]] fordert dieses Land. [[Yiftaḥ|Yiftāḥ]] antwortet ihm, dass [[Yisraʾel|YisřāʾÉl]] seit dreihundert Jahren in den Städten am ʾAřnōn wohnt: „*Warum habt ihr sie in dieser Zeit nicht zurückgenommen?*“ (*Richter* 11:26).
 
 Das Land wird noch mehrmals den Besitzer wechseln. König [[Meshaʿ-roi-de-Moʾav|Méshaʿ]] von [[Moʾav|Mōʾāv]] hat in einen Stein einmeißeln lassen: „Ich habe die Straße des ʾAřnōn gebaut“. Dieser Stein steht heute in Paris, im Louvre.
 

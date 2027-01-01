@@ -2,6 +2,8 @@
 
 ## Pronunciation
 
+The oldest manuscript writes ==варисатъ== (*varisatŭ*).
+
 *bah-ree-saht* — the text does not say which syllable takes the stress.
 
 - *s*: as in “sun”, even between two vowels.
@@ -9,21 +11,21 @@
 
 ## Son of fire
 
-[[Tèřaḥ]] carves gods out of wood, and he is hungry. He sends his son to gather the chips from the workshop to cook the meal. Under the shavings, on his left, [[ʾAvřāhām]] finds a small god lying down. His name is written on its forehead.
+[[Tèřaḥ]] carves gods out of wood, and he is hungry. He sends his son to gather the chips from the workshop to cook the meal. In the middle of the shavings, on his left, [[ʾAvřāhām]] finds a small god lying down. His name is written on its forehead.
 
 The name comes from a language the book has lost along the way. We recognize in it the Aramaic *bař ʾèshshāthāʾ* (בר אשתא), ==son of fire==. Keep it in mind, because the story will not remind you of it. This god is going to be set in front of the flames to guard them. And the fire is going to eat him.
 
 ## The order given to the god
 
-[[ʾAvřāhām]] takes the workshop at its word. If it is an **ʾĕlohīm**, one can speak to it and entrust it with a job. So he says to him: “*Barisat, see that the fire does not go out before I return. If it goes out, blow on it so that it catches again.*”
+[[ʾAvřāhām]] takes the workshop at its word. If it is an **ʾĕlohīm**, one can speak to it and entrust it with a job. So he says to him: “*Keep watch, Barisat, that the fire does not go out, until I come; and if it goes out, blow on it, and let it be kindled.*”
 
 The order is not impossible. ==Any apprentice knows how to blow on embers.==
 
-He comes back. Barisat has fallen over backward, his feet in the fire, horribly burned. [[ʾAvřāhām]] laughs: you certainly know how to light a fire and cook a meal! And while he laughs, the god turns to ash.
+He comes back. Barisat has fallen over backward, his feet surrounded by the fire. [[ʾAvřāhām]] laughs: you certainly know how to light a fire and cook a meal! And while he laughs, the god turns to ash.
 
 ## What the father answers
 
-The meal is ready, [[Tèřaḥ]] eats and blesses another of his gods. His son whispers to him that he should rather bless Barisat, who out of love for him threw himself into the fire. And [[Tèřaḥ]], unruffled: “*Great is the power of Barisat! I will make another one today, and tomorrow he will prepare my food.*”
+The meal is ready, [[Tèřaḥ]] eats and acclaims another of his gods. His son whispers to him that he should rather praise Barisat, who out of love for him threw himself into the fire. And [[Tèřaḥ]], unruffled: “*Great is the strength of Barisat! I will make another one today, and tomorrow he will make my food.*”
 
 A god who is replaced within the day, and whose job is to heat a meal. ==The father has just said, to defend him, what the son wanted him to hear.==
 
@@ -37,6 +39,7 @@ A god who is replaced within the day, and whose job is to heat a meal. ==The fat
 
 ## How we know this
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), volume 1, 1863, pages 35 and 36. This is the edition of the Slavonic text, from two manuscripts: the Sylvester collection, from the fourteenth century, and a copy from Volokolamsk, from the fifteenth. The ONT has transcribed it.
 - [*Apocalypse of Abraham*, chapter 5, translation by Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html). The book survives only in Slavonic; the name is written there *Varisat*, and Kulik restores it as *Bar-Eshath(a)*.
 - [Louis Ginzberg, “Abraham, Apocalypse of”, *Jewish Encyclopedia*](https://www.jewishencyclopedia.com/articles/361-abraham-apocalypse-of), 1901. He is the first to have read “son of fire”.
 - [Andrei Orlov, “The Gods of My Father Terah”, *Journal for the Study of the Pseudepigrapha*, 18](https://www.marquette.edu/maqom/terah123.pdf), 2008, pp. 41-42, who traces this reading and accepts it.

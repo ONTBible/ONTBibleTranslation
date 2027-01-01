@@ -2,6 +2,8 @@
 
 ## Pronunciación
 
+La copia de Volokolamsk escribe ==нахона== (*nakhona*).
+
 *na-hon* — el texto no dice en qué sílaba va el acento.
 
 - *h*: un soplo de verdad, como en el inglés *house*. No es muda.
@@ -25,7 +27,7 @@ También aquí el dios de piedra está en el suelo, lo levantan, y ==su cabeza s
 
 Este libro ya solo existe en eslavo, la antigua lengua de iglesia de los eslavos. Los copistas no escriben todos el mismo nombre: *Naviison*, *Nahon* o *Nahin*.
 
-El manuscrito que escribe *Naviison* probablemente se equivocó, y su forma querría decir «nombrado». ==Lo que el nombre quería decir al principio, no se sabe.== Por eso no le damos letras hebreas.
+El manuscrito más antiguo probablemente se equivocó. La edición de 1863 lee en él нарицена (*naritsena*), «nombrado», y corrige en una nota: hace falta ahí un nombre propio, нахона (*nakhona*). ==Lo que el nombre quería decir al principio, no se sabe.== Por eso no le damos letras hebreas.
 
 ## Ver también
 
@@ -33,6 +35,7 @@ El manuscrito que escribe *Naviison* probablemente se equivocó, y su forma quer
 
 ## Cómo lo sabemos
 
+- [N. Tikhonravov, *Pamiatniki otretchennoï rousskoï literatoury*](https://archive.org/details/10224165bsb), tomo 1, 1863, páginas 32, 33 y 54. Es la edición del texto eslavo, a partir de dos manuscritos: la recopilación de Silvestre, del siglo XIV, y una copia de Volokolamsk, del siglo XV. La ONT la transcribió.
 - [*Apocalipsis de Abraham*, traducción de Alexander Kulik](https://www.marquette.edu/maqom/kuliktranslation.html), capítulo 1. Escribe el nombre *Nakhon*.
 - [G. H. Box y J. I. Landsman, *The Apocalypse of Abraham*](https://archive.org/details/apocalypseofabra00boxg), 1918, página 36, nota, para las tres formas del nombre.
 - ==Ryszard Rubinkiewicz==, *Apocalypse of Abraham*, en J. H. Charlesworth, *The Old Testament Pseudepigrapha*, volumen 1, 1983, nota al capítulo 1. Explica la forma del manuscrito más antiguo como un error por la palabra eslava «nombrado».

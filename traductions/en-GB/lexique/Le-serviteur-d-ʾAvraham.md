@@ -20,7 +20,7 @@ He has not finished speaking when [[Rivqah|Řivqāh]] arrives, her jar on her sh
 
 He takes out a gold ring and two bracelets. He learns that she is from [[ʾAvraham|ʾAvřāhām]]'s family. Then he bows down and blesses **YHWH** (*Genesis* 24:26-27).
 
-At her home, food is set before him. He refuses: “*I will not eat before I have said my words*” (*Genesis* 24:33). He tells everything, from the oath to the well. The family says yes. He bows down again to the ground, then takes out the silver, the gold and the clothes for [[Rivqah|Řivqāh]], and gifts for her brother and her mother.
+At her home, food is set before him. He refuses: “*I will not eat before I have said my words*” (*Genesis* 24:33). He tells everything, from the oath to the well. The family says yes. He bows down again to the ground, then takes out the silver, the gold and the clothes for [[Rivqah|Řivqāh]], and gifts for her brother and [[La-mere-de-Rivqah|her mother]].
 
 ## Do not delay me
 

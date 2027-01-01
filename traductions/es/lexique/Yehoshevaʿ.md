@@ -18,7 +18,7 @@
 
 [[ʿAtalyah|ʿĂthalYāhū]] se entera de la muerte de su hijo, el **mèlèkh** de [[Yehudah|Yəhūdāh]]. Hace matar a toda la familia real y toma el poder.
 
-Yəhōshèvaʿ es la hermana del **mèlèkh** muerto. En medio de la matanza, toma a un niño pequeño, [[Yoʾash|Yōʾāsh]], y lo esconde con su nodriza en la habitación de las camas (*2 Reyes* 11:2). ==El niño permanece escondido seis años en la casa de **YHWH**.==
+Yəhōshèvaʿ es la hermana del **mèlèkh** muerto. En medio de la matanza, toma a un niño pequeño, [[Yoʾash|Yōʾāsh]], y lo esconde con [[La-nourrice-de-Yoʾash|su nodriza]] en la habitación de las camas (*2 Reyes* 11:2). ==El niño permanece escondido seis años en la casa de **YHWH**.==
 
 *2 Crónicas* 22:11 añade que es la **ʾishshāh** de [[Yehoyadaʿ-mari-de-Yehoshevaʿ|Yəhōyādāʿ]], el **kohén**. A los siete años, el niño salvado se convierte en **mèlèkh**.
 

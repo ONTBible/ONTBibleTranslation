@@ -10,7 +10,7 @@
 
 ## El **Shém**
 
-(*Wanyāh* / וַנְיָה): no se sabe qué significa este nombre.
+(*Wanyāh* / וַנְיָה): no se sabe qué significa este nombre. Los manuscritos griegos lo escriben cada uno a su manera, y quizá el texto no sea seguro.
 
 ## Una primera letra poco común
 

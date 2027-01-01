@@ -13,7 +13,7 @@
 
 ## He shelters an heir
 
-[[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**, died in battle. His grandson [[Mefivoshet|Məfīvoshèth]] was then a child of five. His nurse dropped him as she fled, and he can no longer walk.
+[[Shaʾul-fils-de-Qish|Shāʾūl]], the first **mèlèkh**, died in battle. His grandson [[Mefivoshet|Məfīvoshèth]] was then a child of five. [[La-nourrice-de-Mefivoshet|His nurse]] fled with him, he fell, and he remained lame.
 
 When [[Dawid|Dāwid]] asks where he is, [[Tsivaʾ|Tsīvāʾ]] answers: “*He is there in the house of Mākhīř, son of [[ʿAmmiʾel-pere-de-Makhir|ʿAmmīʾÉl]], in [[Lo-Devar|Lō Dəvāř]]*” (*2 Samuel* 9:4). So Mākhīř was sheltering in his home a descendant of the fallen **mèlèkh**. [[Dawid|Dāwid]] sends for him, not to kill him, but to seat him at his table.
 

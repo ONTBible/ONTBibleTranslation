@@ -31,7 +31,7 @@ Einige Gelehrte leiten das Substantiv davon ab. **ʿŌlām** wäre dann die verb
 
 Das erste Bild passt gut zu den Versen von eben. Raschi hörte es im 11. Jahrhundert in *Kohelet* (3:11), wo das Wort ohne Waw geschrieben ist: das Verborgene, sagt er, weil der Mensch den Tag seines Todes nicht kennt. Ibn Esra, etwas später, widerspricht. Für ihn meint das Wort immer nur Zeit und Dauer.
 
-Oft zählt man auch *ʿalmāh* (עַלְמָה) zu dieser Familie, die junge Frau aus *Jesaja* 7:14, und *ʿèlèm* (עֶלֶם), den jungen Mann. Die Wörterbücher stellen sie zu einer anderen Wurzel: ==in der Kraft der Jugend stehen==. Das Arabische hat sie in *ghulām*, der Junge. Die Buchstaben sehen gleich aus, die Geschichte der Wörter ist verschieden.
+Oft zählt man auch *ʿalmāh* (עַלְמָה) zu dieser Familie, [[La-ʿalmah-de-Yeshaʿyahu|die junge Frau]] aus *Jesaja* 7:14, und *ʿèlèm* (עֶלֶם), den jungen Mann. Die Wörterbücher stellen sie zu einer anderen Wurzel: ==in der Kraft der Jugend stehen==. Das Arabische hat sie in *ghulām*, der Junge. Die Buchstaben sehen gleich aus, die Geschichte der Wörter ist verschieden.
 
 ## Der Hügel
 
@@ -76,6 +76,10 @@ Eine *bəřīth-ʿōlām* ist also kein „ewiger Vertrag“. Sie ist ==eine Ver
 ## Siehe auch
 
 **malʾākh**, den man nicht immer erkennt. **nāvīʾ**, der weiter sieht als die anderen. **kāvōd**, für die sich die alten Tore heben. **bəřīth**, deren Dauer dieses Wort nennt.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **ʿōlāmīm**.
 
 ## Woher wir das wissen
 

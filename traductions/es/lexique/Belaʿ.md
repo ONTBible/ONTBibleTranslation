@@ -14,7 +14,7 @@ Las mismas letras hacen el verbo *bālaʿ*, ==tragar, engullir==. *Bereshit Rabb
 
 ## La ciudad sin rey nombrado
 
-Cinco reyes se rebelan. Cuatro tienen un nombre. ==El quinto es solo «*el rey de Bèlaʿ*»== (*Génesis* 14:2 y 14:8). El relato ha dado dos nombres a la ciudad, y ninguno a su rey.
+Cinco reyes se rebelan. Cuatro tienen un nombre. ==[[Le-roi-de-Belaʿ|El quinto]] es solo «*el rey de Bèlaʿ*»== (*Génesis* 14:2 y 14:8). El relato ha dado dos nombres a la ciudad, y ninguno a su rey.
 
 ¿Por qué dos nombres? Porque el lector los necesitará. Cinco capítulos más adelante, [[Lōt]] huye de [[Sedom|Sədom]] al alba. No llegará hasta la montaña, lo sabe. Entonces señala una ciudad con el dedo: está muy cerca, es pequeña, *mitsʿāř*. Pide salvarse en ella, y se lo conceden. «*Por eso llamaron a la ciudad [[Tsoʿař]]*» (19:22), la pequeña.
 

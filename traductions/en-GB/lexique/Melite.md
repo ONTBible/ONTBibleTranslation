@@ -20,7 +20,7 @@ It is raining, and it is cold. The people of the island light a big fire and wel
 
 “*This man is surely a murderer*”, the people of the island say to one another (*Acts of the Apostles* 28:4). He shakes the creature off into the fire. They wait for him to swell up or fall down. Nothing happens. ==Then they change their minds, and say that he is a god== (*Acts of the Apostles* 28:6).
 
-[[Poplios|Poplios]], the first man of the island, houses the shipwrecked travellers for three days. His father has a fever; [[Shaʾul-de-Tarsos|Shāʾūl]] prays, lays his hands on him, and he is healed. Other sick people come. After three months, the travellers leave on another ship, which had spent the winter there (*Acts of the Apostles* 28:7-11).
+[[Poplios|Poplios]], the first man of the island, houses the shipwrecked travellers for three days. [[Le-pere-de-Poplios|His father]] has a fever; [[Shaʾul-de-Tarsos|Shāʾūl]] prays, lays his hands on him, and he is healed. Other sick people come. After three months, the travellers leave on another ship, which had spent the winter there (*Acts of the Apostles* 28:7-11).
 
 ## Where it is
 

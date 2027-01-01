@@ -13,7 +13,7 @@
 
 ## Der, der der Erste sein will
 
-„*Ich habe der Versammlung etwas geschrieben; aber Diotrefēs, der unter ihnen gern der Erste ist, nimmt uns nicht auf*“ (*3. Johannes* 1:9). Ein Mann, der sich „der Älteste“ nennt, beklagt sich darüber.
+„*Ich habe der Versammlung etwas geschrieben; aber Diotrefēs, der unter ihnen gern der Erste ist, nimmt uns nicht auf*“ (*3. Johannes* 1:9). [[L-ancien-qui-ecrit-a-Gaios|Ein Mann]], der sich „der Älteste“ nennt, beklagt sich darüber.
 
 Er erzählt weiter. Diotrefēs redet schlecht über ihn. Er weigert sich, durchreisende Brüder zu beherbergen. ==Die sie aufnehmen wollen, hindert er daran und jagt sie aus der Versammlung== (*3. Johannes* 1:10). Der Älteste will kommen und vor allen darüber sprechen. Wie Diotrefēs die Sache sah, wissen wir nicht.
 

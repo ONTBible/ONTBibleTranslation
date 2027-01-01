@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*Wanyāh* / וַנְיָה): Man weiß nicht, was dieser Name bedeutet.
+(*Wanyāh* / וַנְיָה): Man weiß nicht, was dieser Name bedeutet. Die griechischen Handschriften schreiben ihn jede auf ihre Weise, und der Text ist vielleicht nicht sicher.
 
 ## Ein seltener erster Buchstabe
 

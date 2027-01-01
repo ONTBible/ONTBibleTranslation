@@ -13,11 +13,11 @@
 
 ## 他得知他的囚犯是罗马公民
 
-Lusias（吕西娅斯）指挥 [[Rome|Rōmē]]（喽¯梅¯）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的军队。在圣殿附近，一群人要杀 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒），他把 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）抢了出来。然后他下令鞭打他，要他开口。一个百夫长拦住了他：这个人是罗马公民。Lusias（吕西娅斯）害怕了。他自己花了很多钱才买到这个身份，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）却是生来就有（*使徒行传* 22:28-29）。
+Lusias（吕西娅斯）指挥 [[Rome|Rōmē]]（喽¯梅¯）在 [[Yerushalayim|Yəřūshālayim]]（耶噜¯沙¯拉易姆）的军队。在圣殿附近，一群人要杀 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒），他把 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）抢了出来。然后他下令鞭打他，要他开口。[[Le-centurion-qui-arrete-le-fouet|一个百夫长]]拦住了他：这个人是罗马公民。Lusias（吕西娅斯）害怕了。他自己花了很多钱才买到这个身份，[[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）却是生来就有（*使徒行传* 22:28-29）。
 
 ## 把事实稍稍修饰过的一封信
 
-一个年轻人来给他报信：四十多个人起了誓要杀 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）。这是囚犯姐妹的儿子。Lusias（吕西娅斯）拉着他的手，把他带到一边听他说。当天夜里，他就打发 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）往 [[Kaisareia-au-bord-de-la-mer|Kaisareia]]（卡怡萨唻˘怡娅）去，有将近五百名士兵护送（*使徒行传* 23:23）。
+一个年轻人来给他报信：四十多个人起了誓要杀 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）。这是[[La-soeur-de-Shaʾul-de-Tarsos|囚犯的姐妹]]的儿子。Lusias（吕西娅斯）拉着他的手，把他带到一边听他说。当天夜里，他就打发 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒）往 [[Kaisareia-au-bord-de-la-mer|Kaisareia]]（卡怡萨唻˘怡娅）去，有将近五百名士兵护送（*使徒行传* 23:23）。
 
 他写信给总督 [[Felix|Fēlix]]（费¯利克斯）。==信里说，他救了 [[Shaʾul-de-Tarsos|Shāʾūl]]（沙¯乌¯勒），是因为得知他是罗马公民==（*使徒行传* 23:27）。其实他是后来才知道的，在要动鞭子的时候，而这件事他没有提。他又说，没有发现什么该死的罪状。
 

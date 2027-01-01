@@ -20,7 +20,7 @@ MaʿăséYāh（マʿア˘セーヤー）のことは、**kohén**（コヘー�
 
 ## Bāvèl（バーヴェㇽ゚）から来た手紙
 
-その二度のあいだに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から手紙が届きます。「***kohén**（コヘーン）であるMaʿăséyāh（マʿア˘セーヤー）の息子、[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]*（ツェ˘ファンヤー）」にあてたものです（*エレミヤ書* 29:25）。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）に語らせておくことを責める手紙です。[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（ツェ˘ファンヤー）は**nāvīʾ**（ナーヴィーʾ）を罰しません。その手紙を彼に読み聞かせます。
+その二度のあいだに、[[Bavel|Bāvèl]]（バーヴェㇽ゚）から手紙が届きます。「***kohén**（コヘーン）であるMaʿăséYāh（マʿア˘セーヤー）の息子、[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]*（ツェ˘ファンヤー）」にあてたものです（*エレミヤ書* 29:25）。[[Yirmeyahu|YiřməYāhū]]（イィㇽメ˘ヤーフー）に語らせておくことを責める手紙です。[[Tsefanyah-fils-de-Maʿaseyah|TsəfanYāh]]（ツェ˘ファンヤー）は**nāvīʾ**（ナーヴィーʾ）を罰しません。その手紙を彼に読み聞かせます。
 
 父も**kohén**（コヘーン）だったのでしょうか。息子はそうでしたし、この務めは父から子へ受けつがれます。けれども、MaʿăséYāh（マʿア˘セーヤー）その人のことを語る節は、一つもありません。
 
@@ -43,7 +43,7 @@ MaʿăséYāh（マʿア˘セーヤー）のことは、**kohén**（コヘー�
 - [[Maʿaseyah-kohen-de-la-famille-de-Yeshuaʿ|MaʿăséYāh（マʿア˘セーヤー）、Yéshūaʿ（イェーシューァʿ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

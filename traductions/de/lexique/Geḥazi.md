@@ -27,7 +27,7 @@ Dann kommt [[Naʿămān]]. Er ist siebenmal in den [[Yařdén]] getaucht, er ist
 
 Das Urteil nimmt das Leiden des Geheilten: „Die *tsāřaʿath* von [[Naʿaman|Naʿămān]] wird an dir haften und an deinem Samen, **lə-ʿolām**“. Das Verb ist **dāvaq**, das Haften, das man nicht mehr löst. Die *tsāřaʿath* ist nicht die Lepra der Ärzte, deren Zeichen sie nicht hat: Es ist ein weiter Name für Leiden der Haut. Sie macht **loʾ tāhōř** und zwingt einen, allein zu wohnen, ==außerhalb des Lagers== (*Levitikus* 13:46). Und er geht von ihm hinaus, ==weiß wie Schnee== (5:27).
 
-Eine letzte Stelle zeigt ihn am Hof: Der König bittet ihn, von den großen Taten von [[ʾElishaʿ|ʾĔlīshāʿ]] zu erzählen, und während er sagt, wie ein Toter ins Leben zurückgegeben wurde, ==kommt die Mutter dieses Kindes herein==, um ihr Land zurückzufordern. „*Das ist sie, und hier ist ihr Sohn*“ (8:4-5). Die Erzählung kommt nach seiner *tsāřaʿath*, und trotzdem spricht Géḥăzī mit dem König. Der Text erklärt es nicht.
+Eine letzte Stelle zeigt ihn am Hof: [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|Der König]] bittet ihn, von den großen Taten von [[ʾElishaʿ|ʾĔlīshāʿ]] zu erzählen, und während er sagt, wie ein Toter ins Leben zurückgegeben wurde, ==kommt die Mutter dieses Kindes herein==, um ihr Land zurückzufordern. „*Das ist sie, und hier ist ihr Sohn*“ (8:4-5). Die Erzählung kommt nach seiner *tsāřaʿath*, und trotzdem spricht Géḥăzī mit dem König. Der Text erklärt es nicht.
 
 ## Siehe auch
 

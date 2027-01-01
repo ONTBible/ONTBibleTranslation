@@ -21,7 +21,7 @@
 
 ## あわせて読む
 
-家：父[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（ベ˘リーʿアー）。
+父：[[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]（ベ˘リーʿアー）、または[[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]]（エㇷライィㇺ）。
 
 兄弟：[[Refaḥ|Řèfaḥ]]（レファʿㇵ）、[[Reshef|Řèshèf]]（レシェㇷ）。
 

@@ -56,6 +56,10 @@ Sicher ist seine Herkunft nicht. Die Wörterbücher denken an ein Verb *shānāh
 
 *bén* und *bath*, der Sohn und die Tochter. *yōm*, der Tag. *shənayim*, der Doppelgänger. *tōlədoth*, die Formel, die die Listen ordnet. **ʿōlām**, die Dauer, deren Ende man nicht sieht.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **shānīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Das Wort steht dort 877-mal, davon 161-mal in der *Genesis*. Die beiden *shəné* wurden getrennt gezählt.

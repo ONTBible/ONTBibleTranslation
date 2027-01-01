@@ -21,7 +21,7 @@ NəthanʾÉl is one of the five **sāřīm**, the officials whom the **mèlèkh*
 
 Ten other people bear it.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Kana in Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl of Qānāh in Gālīl]]
 - [[Netanʾel-de-la-seconde-famille-de-Yedaʿyah|NəthanʾÉl of the second family of YədaʿYāh]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, son of Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, son of Yishay]]

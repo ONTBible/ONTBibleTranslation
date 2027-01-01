@@ -19,7 +19,7 @@
 
 ## La cólera del hermano mayor
 
-Algún tiempo después, ʾĔlīʾāv está en la guerra con [[Shaʾul-fils-de-Qish|Shāʾūl]], frente al gigante de los [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] llega al campamento con víveres y hace preguntas a los soldados. ʾĔlīʾāv lo oye y se enfada: ¿a quién ha dejado sus pocas ovejas? «*Conozco tu arrogancia y el mal de tu **lév***», le lanza (*1 Samuel* 17:28).
+Algún tiempo después, ʾĔlīʾāv está en la guerra con [[Shaʾul-fils-de-Qish|Shāʾūl]], frente al gigante de los [[Pelishtim|Pəlishtīm]]. [[Dawid|Dāwid]] llega al campamento con víveres y hace preguntas a los soldados. ʾĔlīʾāv lo oye y se enfada: ¿[[Le-gardien-des-brebis-de-Dawid|a quién]] ha dejado sus pocas ovejas? «*Conozco tu arrogancia y el mal de tu **lév***», le lanza (*1 Samuel* 17:28).
 
 «*¿Qué he hecho ahora?*», responde [[Dawid|Dāwid]]. Luego se vuelve hacia otro.
 

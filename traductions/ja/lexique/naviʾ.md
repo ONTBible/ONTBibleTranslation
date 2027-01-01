@@ -55,9 +55,13 @@
 
 ふつう「使徒言行録」と呼ばれる書を、ONTが*Gəvūřōth（ゲ˘ヴゥーローㇲ゚） ha-Nəvīʾīm*（ネ˘ヴィーイーㇺ）と呼ぶのも、このためです。**gəvūřōth**（ゲ˘ヴゥーローㇲ゚）は**YHWH**のもので、遣わされた者たちを==通して==成しとげられるのです。
 
+## 複数形
+
+複数形は**nəvīʾīm**（ネ˘ヴィーイーㇺ）です。
+
 ## どうして分かるのか
 
-- レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は316回現れ、そのうち95回がYiřməyāhū（イィㇽメ˘ヤーフー）にあります。*nəvīʾāh*は6回です。
+- レニングラード写本（1008年頃）の==ヘブライ語本文==。この語は316回現れ、そのうち95回がYiřməYāhū（イィㇽメ˘ヤーフー）にあります。*nəvīʾāh*は6回です。
 - [T. Jonathan Stökl, 「נָבִיא/נְבִיאָה」](https://sahd-online.com/words/nabi2/)、*Semantics of Ancient Hebrew Database*、2010年、2024年改訂。「呼ばわる人」（Fleming）と「呼ばれる人」（Huehnergard）の論争を説明しています。この語は書から書へと同じ一つの意味を保ってはいない、とも言い添えています。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、נָבִיאの項。まず==代わって語る者==と訳しています。
 - [*Chicago Assyrian Dictionary*](https://isac.uchicago.edu/research/publications/chicago-assyrian-dictionary)、N/1巻、31ページと32ページ、*nabû*の各項：呼ぶ、務めに任じる、告げ知らせる。Ḥammurapiの碑文がそこに引かれています。

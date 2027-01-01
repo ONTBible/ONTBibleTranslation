@@ -26,7 +26,7 @@ Er gibt dem anderen Boot ein Zeichen, ihm zu helfen. Die Söhne von Zavday waren
 
 Danach spricht man von Zavday nur noch, um seine Familie zu bezeichnen. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] gibt den beiden Brüdern einen Beinamen, *Boanērges*, „*Söhne des Donners*“ (*Markus* 3:17). Aber man nennt sie weiter die Söhne von Zavday.
 
-Eines Tages kommt „*die Mutter der Söhne von Zavday*“ und wirft sich vor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nieder. Sie möchte, dass ihre beiden Jungen in seinem Reich rechts und links von ihm sitzen (*Matthäus* 20:20-21). Diese Frau ist auch unter denen, die von weitem zusehen, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stirbt (*Matthäus* 27:56).
+Eines Tages kommt „*die Mutter der Söhne von Zavday*“ und wirft sich vor [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nieder. Sie möchte, dass ihre beiden Jungen in seinem Reich rechts und links von ihm sitzen (*Matthäus* 20:20-21). [[La-mere-des-fils-de-Zavday|Diese Frau]] ist auch unter denen, die von weitem zusehen, als [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] stirbt (*Matthäus* 27:56).
 
 An derselben Stelle seiner Erzählung nennt *Markus* eine [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]] (*Markus* 15:40). Vielleicht ist sie es, die **ʾishshāh** von Zavday, aber kein Vers sagt es.
 
@@ -42,7 +42,7 @@ Das Griechische schreibt (*Zebedaios* / Ζεβεδαῖος). Das *v* des Hebrä
 
 ## Siehe auch
 
-Die **ʾishshāh**: [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
+Die **ʾishshāh**: [[La-mere-des-fils-de-Zavday|die Mutter seiner Söhne]], vielleicht [[Salome-qui-suit-Yeshuaʿ-depuis-le-Galil|Salōmē]].
 
 Die Kinder: [[Yaʿaqov-fils-de-Zavdai|Yaʿăqov]] und [[Yoḥanan-fils-de-Zavdai|Yōḥānān]].
 

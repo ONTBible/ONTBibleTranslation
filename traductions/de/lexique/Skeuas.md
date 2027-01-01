@@ -14,7 +14,7 @@
 
 Skeuas ist ein Yəhūdī, ein Mann aus dem Volk [[Yisraʾel|YisřāʾÉl]]. Der Text gibt ihm den Titel *arkhiereus*, den der höchsten **kohănīm**, die im Heiligtum dienen. Kein anderes Buch der Bibel spricht von ihm.
 
-Seine sieben Söhne treiben böse **řūaḥ** aus, Geister, die die Menschen quälen. In [[Efesos]] versuchen sie es mit dem Namen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Die **řūaḥ** antwortet: „[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *kenne ich, und von [[Shaʾul-de-Tarsos|Shāʾūl]] weiß ich, wer er ist. Aber ihr, wer seid ihr?*“ (*Apostelgeschichte* 19:15). Der Mann, den sie in ihrer Gewalt hat, springt auf sie los. Sie kommen nackt und verwundet aus dem Haus.
+Seine sieben Söhne treiben böse **řūaḥ** aus, Geister, die die Menschen quälen. In [[Efesos]] versuchen sie es mit dem Namen von [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Die **řūaḥ** antwortet: „[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] *kenne ich, und von [[Shaʾul-de-Tarsos|Shāʾūl]] weiß ich, wer er ist. Aber ihr, wer seid ihr?*“ (*Apostelgeschichte* 19:15). [[L-homme-qui-bat-les-fils-de-Skeuas|Der Mann, den sie in ihrer Gewalt hat]], springt auf sie los. Sie kommen nackt und verwundet aus dem Haus.
 
 ## Woher wir das wissen
 

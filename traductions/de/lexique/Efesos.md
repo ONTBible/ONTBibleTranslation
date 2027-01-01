@@ -26,7 +26,7 @@ Leute, die Zauberei trieben, bringen ihre Bücher und verbrennen sie vor aller A
 
 [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], der die kleinen Tempel herstellt, ruft die Handwerker zusammen. [[Shaʾul-de-Tarsos|Shāʾūl]], sagt er ihnen, wiederholt überall, dass Götter, die von Hand gemacht sind, keine Götter sind. Wenn man auf ihn hört, ist unser Handwerk verloren, und die Göttin auch (*Apostelgeschichte* 19:24-27).
 
-Die Wut packt die Stadt. Die Menge rennt ins Theater und zerrt [[Gaios-de-Makedonia|Gaios]] und [[Aristarkhos]] mit. ==„*Die meisten wussten nicht, warum sie gekommen waren*“== (*Apostelgeschichte* 19:32). Fast zwei Stunden lang schreien sie: „*Groß ist die Artemis der Efesioi!*“ Der Stadtschreiber beruhigt sie schließlich und schickt sie nach Hause (*Apostelgeschichte* 19:34-40).
+Die Wut packt die Stadt. Die Menge rennt ins Theater und zerrt [[Gaios-de-Makedonia|Gaios]] und [[Aristarkhos]] mit. ==„*Die meisten wussten nicht, warum sie gekommen waren*“== (*Apostelgeschichte* 19:32). Fast zwei Stunden lang schreien sie: „*Groß ist die Artemis der Efesioi!*“ [[Le-secretaire-d-Efesos|Der Stadtschreiber]] beruhigt sie schließlich und schickt sie nach Hause (*Apostelgeschichte* 19:34-40).
 
 Die Ruinen des Theaters sieht man noch. Vom Tempel sind nur die Fundamente übrig, die man 1870 unter der Erde wiedergefunden hat.
 

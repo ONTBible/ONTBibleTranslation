@@ -47,7 +47,7 @@ Sa maison : [[Yafet|Yèfèth]] son père, [[Noaḥ]] son grand-père. Ses fils :
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, à l'entrée יָוָן : les Ioniens, la Grèce, avec l'ancienne forme grecque et les formes perse, assyrienne et égyptienne.
 - [Karen Radner et Alexander Vacek, « The Settlement of Yauna », *Journal of Hellenic Studies*, 142](https://doi.org/10.1017/S007542692200012X), 2022, p. 65-99 : les deux lettres assyriennes du règne de Tiglath-Piléser III (744-727), et le débat sur l'origine du nom.
 - [Jona Lendering, « Yaunâ », *Livius*](https://www.livius.org/articles/people/yauna/) : le nom perse des Grecs, dès l'inscription de Behistun, vers 520 avant notre ère.
-- [Flavius Josèphe, *Antiquités judaïques*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *de Javan viennent l'Ionie et tous les Grecs* ». On le lisait donc déjà ainsi au premier siècle.
+- [Flavius Josèphe, *Antiquités juives*, I, 6](https://www.gutenberg.org/ebooks/2848), traduction anglaise de William Whiston : « *de Javan viennent l'Ionie et tous les Grecs* ». On le lisait donc déjà ainsi au premier siècle.
 - ==Le texte grec== du Nouveau Testament, dans [l'édition de la Society of Biblical Literature](https://www.sblgnt.com/) : ce nom y paraît une fois.
 
 ## Source

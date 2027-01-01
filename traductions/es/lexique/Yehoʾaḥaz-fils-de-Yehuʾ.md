@@ -21,7 +21,7 @@ Durante todo su reinado, [[Ḥazaʾel|ḤăzāʾÉl]], **mèlèkh** de [[ʾAram|
 
 ## Un salvador sin nombre
 
-En medio de esa desgracia, Yəhōʾāḥāz suplica a **YHWH**, y **YHWH** lo escucha, «*porque vio la opresión de [[Yisraʾel|YisřāʾÉl]]*» (*2 Reyes* 13:4). Le da al país un salvador. La gente puede volver a habitar en sus tiendas como antes.
+En medio de esa desgracia, Yəhōʾāḥāz suplica a **YHWH**, y **YHWH** lo escucha, «*porque vio la opresión de [[Yisraʾel|YisřāʾÉl]]*» (*2 Reyes* 13:4). Le da al país [[Le-sauveur-donne-a-Yisraʾel|un salvador]]. La gente puede volver a habitar en sus tiendas como antes.
 
 ¿Quién es ese salvador? El versículo no lo nombra. Añade que no por eso cambia nada en la conducta del pueblo. Un poste sagrado, una [[ʾAsherah|ʾĂshéřāh]], sigue en pie en [[Shomron|Shoməřōn]] (*2 Reyes* 13:6).
 

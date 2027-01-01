@@ -10,7 +10,7 @@
 
 ## **Shém** — השם
 
-השם (*NəmūʾÉl* / נְמוּאֵל): לא ידוע מה פירושו.
+השם (*NəmūʾÉl* / נְמוּאֵל) מסתיים ב־**ʾÉl**, אלוהים. מה פירוש ההתחלה, לא ידוע. גם הבן הבכור של [[Shimʿon-fils-de-Yaʿaqov|שמעון]] נושא את השם הזה, ושתי רשימות אחרות קוראות לו [[Yemuʾel|ימואל]]: מצורה לצורה משתנה רק האות הראשונה.
 
 ## האח שאין רואים
 
@@ -28,6 +28,7 @@
 
 - ==הנוסח העברי== של כתב יד לנינגרד, משנת 1008 לערך. השם של דמות זו מופיע בו פעם אחת.
 - [בראון, דרייבר ובריגס, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, בערך נְמוּאֵל.
+- [צ'יין ובלק (עורכים), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, הערך "Nemuel", להקבלה בין שני השמות.
 
 ## Source
 

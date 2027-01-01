@@ -29,7 +29,7 @@ Leute aus Ḥămāth werden in die Städte von [[Shomron|Shoməřōn]] umgesiede
 
 ## Die Tage von Řivlāh
 
-[[Rivlah|Řivlāh]] liegt „*im Land Ḥămāth*“. Zweimal wird dort über [[Yehudah|Yəhūdāh]] Gericht gehalten. [[Nekho|Pařʿoh Nəkhō]] legt dort den **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] in Ketten (*2. Könige* 23:33). Dann bringt [[Nevuzarʾadan|Nəvūzařʾădān]] die Oberhäupter von [[Yerushalayim|Yəřūshālayim]] dorthin, und man richtet sie hin (*2. Könige* 25:20-21).
+[[Rivlah|Řivlāh]] liegt „*im Land Ḥămāth*“. Dreimal wird dort über [[Yehudah|Yəhūdāh]] Gericht gehalten. [[Nekho|Pařʿoh Nəkhō]] legt dort den **mèlèkh** [[Yehoʾaḥaz-fils-de-Yoʾshiyyahu|Yəhōʾāḥāz]] in Ketten (*2. Könige* 23:33). [[Tsidqiyyahu-fils-de-Yoʾshiyyahu|TsidqiYYāhū]] wird dort vor den **mèlèkh** von [[Bavel|Bāvèl]] gebracht, und man spricht das Urteil über ihn (*2. Könige* 25:6). Dann bringt [[Nevuzarʾadan|Nəvūzařʾădān]] die Oberhäupter von [[Yerushalayim|Yəřūshālayim]] dorthin, und man richtet sie hin (*2. Könige* 25:20-21).
 
 Auch [[Yeshaʿyahu|YəshaʿYāhū]] nennt die Stadt, unter den Orten, aus denen **YHWH** die Seinen zurückbringen wird (*Jesaja* 11:11).
 

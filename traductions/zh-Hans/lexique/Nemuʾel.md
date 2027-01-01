@@ -10,7 +10,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*NəmūʾÉl* / נְמוּאֵל）（讷穆¯埃勒）。我们不知道这个名字是什么意思。
+（*NəmūʾÉl* / נְמוּאֵל）（讷穆¯埃勒）。这个名字的结尾是 **ʾÉl**（埃勒），上帝。开头是什么意思，我们不知道。[[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]]（席姆俄¯恩）的长子也叫这个名字，另外两份名单却称他为 [[Yemuʾel|YəmūʾÉl]]（耶穆¯埃勒）：两种写法之间，只有头一个字母不同。
 
 ## 没有露面的兄弟
 
@@ -28,6 +28,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现一次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 נְמוּאֵל 条。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Nemuel”条：把这两个名字放在一起比较。
 
 ## Source
 

@@ -14,9 +14,9 @@ Sie weint und klagt [[Shimshon|Shimshōn]] an: „*Du hasst mich nur, du liebst 
 
 ## Einem anderen gegeben
 
-Ihr eigener Vater hält die Ehe für beendet. Er gibt sie einem der Gefährten von der Hochzeit (*Richter* 14:20).
+[[Le-pere-de-la-femme-de-Timnah|Ihr eigener Vater]] hält die Ehe für beendet. Er gibt sie [[Le-compagnon-de-noces-de-Shimshon|einem der Gefährten von der Hochzeit]] (*Richter* 14:20).
 
-Zur Weizenernte kommt [[Shimshon|Shimshōn]] mit einem Ziegenböckchen zurück: „*Ich will zu meiner **ʾishshāh** hinein, in das Zimmer*“ (*Richter* 15:1). Der Vater versperrt ihm die Tür. „*Ich habe wirklich gedacht, dass du sie hasst*“ (*Richter* 15:2). Er bietet stattdessen die jüngere Schwester an. Sie selbst fragt niemand.
+Zur Weizenernte kommt [[Shimshon|Shimshōn]] mit einem Ziegenböckchen zurück: „*Ich will zu meiner **ʾishshāh** hinein, in das Zimmer*“ (*Richter* 15:1). Der Vater versperrt ihm die Tür. „*Ich habe wirklich gedacht, dass du sie hasst*“ (*Richter* 15:2). Er bietet stattdessen [[La-soeur-cadette-de-la-femme-de-Timnah|die jüngere Schwester]] an. Sie selbst fragt niemand.
 
 ## Das Feuer
 

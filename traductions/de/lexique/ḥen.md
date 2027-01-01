@@ -19,7 +19,7 @@ Das Wort steht 69-mal in der Bibel, und 43-mal steht „finden“ dabei.
 
 - „*Und* [[Noaḥ]] *fand ḥén in den Augen von **YHWH***“ (Genesis 6:8).
 - „*Dein Knecht hat ḥén in deinen Augen gefunden*“, sagt [[Lot|Lōt]] zu denen, die ihn aus der Stadt geholt haben (Genesis 19:19).
-- Im Gefängnis handelt **YHWH** selbst für [[Yosef-fils-de-Yaʿaqov|Yōséf]]: Er „*legte seinen ḥén in die Augen des Obersten des Gefängnisses*“ (Genesis 39:21).
+- Im Gefängnis handelt **YHWH** selbst für [[Yosef-fils-de-Yaʿaqov|Yōséf]]: Er „*legte seinen ḥén in die Augen* [[Le-chef-de-la-prison-de-Yosef|des Obersten des Gefängnisses]]“ (Genesis 39:21).
 
 Das Verb derselben Wurzel, *ḥānan*, bedeutet ==freundlich aufnehmen, Mitleid haben==. **YHWH** sagt es auch von sich selbst: „*Ich erweise Gunst, wem ich Gunst erweise*“ (Exodus 33:19).
 

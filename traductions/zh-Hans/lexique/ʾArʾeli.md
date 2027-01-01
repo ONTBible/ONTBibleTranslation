@@ -9,7 +9,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*ʾAřʾélī* / אַרְאֵלִי）（阿尔埃利¯）。我们不知道这个名字是什么意思。
+（*ʾAřʾélī* / אַרְאֵלִי）（阿尔埃利¯）。我们不清楚这个名字到底是什么意思。里面也许有 **ʾÉl**（埃勒）：有人提出“**ʾÉl**（埃勒）的母狮”，也有人提出“**ʾÉl**（埃勒）的炉火”。
 
 ## Gād（加¯德）的第七个儿子
 
@@ -28,6 +28,8 @@
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现三次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 אַרְאֵלִי 条。
 - [Strong，*The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro)，1890 年，希伯来文词典，编号 692。
+- [Orr（主编），*The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu)，1915 年，见“Areli”条，这两种读法都在那里。
+- [Cheyne、Black（主编），*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Areli”条，更愿意把它看作 ʾĂřīʾÉl（阿˘哩¯埃勒）或 ʾŪřīʾÉl（乌¯哩¯埃勒）的一种形式。
 
 ## Source
 

@@ -10,7 +10,7 @@
 
 ## Der **Shém**
 
-(*ʿIvřī* / עִבְרִי) bedeutet „Hebräer“. Mit diesem Wort wird [[ʾAvram|ʾAvřām]] bezeichnet, als ein Flüchtling zu ihm kommt (*Genesis* 14:13).
+(*ʿIvřī* / עִבְרִי) bedeutet „Hebräer“. Mit diesem Wort wird [[ʾAvram|ʾAvřām]] bezeichnet, als [[Le-rescape-qui-previent-ʾAvram|ein Flüchtling]] zu ihm kommt (*Genesis* 14:13).
 
 ## Ein Hebräer namens Hebräer
 

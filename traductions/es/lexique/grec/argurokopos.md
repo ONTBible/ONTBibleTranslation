@@ -13,7 +13,7 @@
 
 Trabaja la plata a martillo. El nombre de su oficio, (*argurokopos* / ἀργυροκόπος), junta *arguros*, «plata», y *koptō*, «golpear». La palabra designa al platero, y también al que acuña la moneda.
 
-Aquí solo se nombra a uno, en [[Efesos]]: «*un tal* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *que hacía templos de plata de* [[Artemis|Artémis]], *procuraba a los artesanos una ganancia nada pequeña*» (*Hechos de los Apóstoles* 19:24). Los reúne para hablarles de [[Shaʾul-de-Tarsos|Shāʾūl]], y empieza por recordarles que viven bien gracias a ese trabajo.
+Aquí solo se nombra a uno, en [[Efesos]]: «*un tal* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *que hacía templos de plata de* [[Artemis|Artemis]], *procuraba a los artesanos una ganancia nada pequeña*» (*Hechos de los Apóstoles* 19:24). Los reúne para hablarles de [[Shaʾul-de-Tarsos|Shāʾūl]], y empieza por recordarles que viven bien gracias a ese trabajo.
 
 ## Cómo lo sabemos
 

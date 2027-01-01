@@ -21,7 +21,7 @@ NəthanʾÉl ferme la liste des chefs de **kohănīm** du temps de [[Yoyaqim|Yō
 
 Dix autres personnes le portent.
 
-- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Kana en Gālīl]]
+- [[Netanʾel-de-Kana-en-Galil|NəthanʾÉl de Qānāh en Gālīl]]
 - [[Netanʾel-chef-sous-Yehoshafat|NəthanʾÉl, chef sous Yəhōshāfāt]]
 - [[Netanʾel-fils-de-Tsuʿar|NəthanʾÉl, fils de Tsūʿāř]]
 - [[Netanʾel-fils-de-Yishay|NəthanʾÉl, fils de Yishay]]

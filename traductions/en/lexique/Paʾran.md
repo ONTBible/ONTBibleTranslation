@@ -18,7 +18,7 @@ Where does it begin, where does it end? The text does not draw its edges. It nam
 
 It first appears in a place name, [[ʾÉl Pāʾřān]], where the army of the kings stops (*Genesis* 14:6). Then people come to live there.
 
-[[Hāgāř]] is sent away with her son. The water runs out, the child is about to die, and a spring appears. So [[YishmāʿÉʾl]] grows up there, a shooter of the bow. “*He lived in the desert of Pāʾřān, and his mother took for him an **ʾishshāh** from the land of [[Mitsřayim]]*” (*Genesis* 21:21).
+[[Hāgāř]] is sent away with her son. The water runs out, the child is about to die, and a spring appears. So [[YishmāʿÉʾl]] grows up there, a shooter of the bow. “*He lived in the desert of Pāʾřān, and his mother took for him* [[La-femme-de-Yishmaʿeʾl|an]] **ʾishshāh** *from the land of [[Mitsřayim]]*” (*Genesis* 21:21).
 
 Others pass through after him:
 

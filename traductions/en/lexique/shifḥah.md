@@ -42,6 +42,10 @@ He sends her back to her mistress, and the text does not soften it. But he also 
 
 Black American women who are theologians, Delores Williams among them, have read this chapter closely. They saw in [[Hagar|Hāgāř]] an enslaved woman, handed over to her master, who survives in the desert.
 
+## The plural
+
+In the plural: **shəfāḥōth**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. **shifḥāh** appears in it 63 times, *ʾāmāh* 56 times. The two words refer to the same woman in *Genesis* 30:3-4, and to [[Hagar|Hāgāř]] in *Genesis* 16 and 21:10.

@@ -2,7 +2,7 @@
 
 ## Un père monte à Kana
 
-Il est au service du roi, dit le grec. Ce roi est sans doute [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. [[Le-fils-de-l-officier-du-roi|Son fils]] est en train de mourir à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac. Il apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à Kana, dans les hauteurs. Il laisse l'enfant et va le chercher lui-même (*Jean* 4:47). Son nom n'est pas donné.
+Il est au service du roi, dit le grec. Ce roi est sans doute [[Herodes-le-tetrarque-de-Galil|Hērōdēs]], qui gouverne le [[Galil|Gālīl]]. [[Le-fils-de-l-officier-du-roi|Son fils]] est en train de mourir à [[Kefar-Naḥum|Kəfař-Naḥūm]], au bord du lac. Le père apprend que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] est à [[Qanah-de-Galil|Qānāh]], dans les hauteurs. Il laisse l'enfant et va le chercher lui-même (*Jean* 4:47). Son nom n'est pas donné.
 
 ## Il insiste
 
@@ -16,7 +16,7 @@ Il ne discute pas. Il redit ce qui presse : « *Seigneur, descends avant que mo
 
 En chemin, ses serviteurs viennent à sa rencontre : l'enfant vit. Il demande à quelle heure il est allé mieux. « *Hier, à la septième heure, la fièvre l'a quitté* » (*Jean* 4:52). ==C'est l'heure où [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui avait parlé.==
 
-Alors il s'appuie sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui et toute sa maison (*Jean* 4:53). *Jean* compte cette guérison comme le deuxième signe fait en [[Galil|Gālīl]]. Le premier avait eu lieu à Kana aussi : l'eau changée en vin.
+Alors il s'appuie sur [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]], lui et toute sa maison (*Jean* 4:53). *Jean* compte cette guérison comme le deuxième signe fait en [[Galil|Gālīl]]. Le premier avait eu lieu à [[Qanah-de-Galil|Qānāh]] aussi : l'eau changée en vin.
 
 ## D'où nous le savons
 

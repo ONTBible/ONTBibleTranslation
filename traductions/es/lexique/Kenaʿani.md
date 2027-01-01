@@ -35,7 +35,7 @@ La palabra acabó por significar otra cosa: ==un comerciante==. La mujer de *Pro
 
 En griego, el habitante de [[Kenaʿan|Kənaʿan]] es un (*Khananaios* / Χαναναῖος). La *k* se volvió *kh*, y la *ʿ* desapareció. El final *-aios* es griego: *Galilaios*, el hombre de [[Galil|Gālīl]], tiene el mismo.
 
-*Mateo* 15:22 emplea la forma femenina, *Khananaia* (Χαναναία), para una mujer que viene a pedir ayuda para su hija.
+*Mateo* 15:22 emplea la forma femenina, *Khananaia* (Χαναναία), para una mujer que viene a pedir ayuda para [[La-fille-de-la-femme-syro-phenicienne|su hija]].
 
 ## Ver también
 

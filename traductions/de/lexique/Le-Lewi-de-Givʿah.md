@@ -4,13 +4,13 @@
 
 Er ist ein Mann aus dem Stamm [[Lewi|Léwī]], der sich weit hinten in den Bergen von [[ʾEfrayim|ʾÈfřayim]] niedergelassen hat. Es gibt noch keinen König in [[Yisraʾel|YisřāʾÉl]]. Dieses Kapitel gibt von niemandem den Namen an, nicht einmal seinen.
 
-Er hat [[La-femme-du-Lewi|eine Frau zweiten Ranges]] genommen, aus [[Beit-Leḥem|Béth Lèḥèm]]. Sie hat ihn verlassen und ist zu ihrem Vater zurückgekehrt. Vier Monate später bricht er auf, um sie zu holen, „*um zu ihrem **lév** zu sprechen*“ (*Richter* 19:3). Der **lév**, das Herz, das ist der Ort, an dem man entscheidet. Er will sie überzeugen, zurückzukommen.
+Er hat [[La-femme-du-Lewi|eine Frau zweiten Ranges]] genommen, aus [[Beit-Leḥem|Béth Lèḥèm]]. Sie hat ihn verlassen und ist zu [[Le-pere-de-la-femme-du-Lewi|ihrem Vater]] zurückgekehrt. Vier Monate später bricht er auf, um sie zu holen, „*um zu ihrem **lév** zu sprechen*“ (*Richter* 19:3). Der **lév**, das Herz, das ist der Ort, an dem man entscheidet. Er will sie überzeugen, zurückzukommen.
 
 Der Vater freut sich, ihn zu sehen. Er hält ihn drei Tage fest, dann vier, dann fünf: Iss noch, schlaf noch. Nirgends liest man, dass der Mann mit der Frau gesprochen hat.
 
 ## Die Nacht in Givʿāh
 
-Am fünften Tag bricht er zu spät auf. Sein Knecht schlägt vor, bei den Leuten von [[Yevousi|Yəvūs]] zu übernachten. Er lehnt ab: Das sind Fremde. Er geht lieber nach [[Givʿah-de-Binyamin|Givʿāh]], einer Stadt von [[Binyamin|Binyāmin]], zu Leuten aus seinem Volk (*Richter* 19:12).
+Am fünften Tag bricht er zu spät auf. [[Le-serviteur-du-Lewi|Sein Knecht]] schlägt vor, bei den Leuten von [[Yevousi|Yəvūs]] zu übernachten. Er lehnt ab: Das sind Fremde. Er geht lieber nach [[Givʿah-de-Binyamin|Givʿāh]], einer Stadt von [[Binyamin|Binyāmin]], zu Leuten aus seinem Volk (*Richter* 19:12).
 
 Dort lässt niemand sie herein. [[Le-vieil-homme-de-Givʿah|Ein alter Mann]] nimmt sie schließlich auf. In der Nacht umringen Männer aus der Stadt das Haus und verlangen, dass man ihnen den Besucher ausliefert. Der alte Mann verhandelt. Da „*packte der Mann seine Frau und brachte sie zu ihnen hinaus, nach draußen*“ (*Richter* 19:25). Sie vergewaltigen sie die ganze Nacht.
 

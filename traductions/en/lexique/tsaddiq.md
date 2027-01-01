@@ -40,6 +40,10 @@ The text never calls [[ʾAvřāhām]] **tsaddīq**. It says something else. [[ʾ
 
 Later, he pleads with this very word, in front of [[Sedom|Sədom]]: “*will you sweep away the **tsaddīq** with the **řāshāʿ**?*”, *Genesis* 18:23. It comes back seven times as he bargains. Everything hangs on those people: ==ten who stood straight, and the city would have been left standing==.
 
+## The plural
+
+In the plural: **tsaddīqīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 206 times. The verses quoted here were reread there one by one.

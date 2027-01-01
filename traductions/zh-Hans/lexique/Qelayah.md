@@ -9,7 +9,7 @@
 
 ## **Shém**（谢姆；名字）
 
-（*Qélāyāh* / קֵלָיָה）（楷拉¯雅¯°）。我们不知道这个名字是什么意思。
+（*Qélāyāh* / קֵלָיָה）（楷拉¯雅¯°）。我们不知道这个名字是什么意思。有人把它和 *QōlāYāh*（廓¯拉¯雅¯°）联系起来，就是“Yāh 的声音”，但没有什么能证明。Yāh 是 **YHWH** 的简短形式。
 
 ## 有两个名字的人
 
@@ -21,6 +21,7 @@
 
 - ==希伯来文本==：列宁格勒抄本，约公元 1008 年。这个人的名字在其中出现两次。
 - [Brown、Driver、Briggs，*A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)，1906 年，见 קֵלָיָה 条。
+- [Cheyne、Black 主编，*Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)，1899-1903 年，见“Kelaiah”条：这两个名字的联系。
 
 ## Source
 

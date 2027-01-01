@@ -20,7 +20,7 @@ La Septante, la traduction grecque de la Bible hébraïque, met ce verbe presque
 
 ### Haïr son père et sa mère
 
-[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux foules : « *Si quelqu'un vient à moi et ne* misei *pas son père et sa mère* […] *et même son* **nèfèsh**, *il ne peut pas être mon disciple* » (*Luc* 14:26). Abbott-Smith y entend probablement cette manière hébraïque de comparer : mettre au second rang. Le mot garde toute sa dureté, et la phrase ne l'adoucit pas.
+[[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit aux foules : « *Si quelqu'un vient à moi et ne* misei *pas son père et sa mère* […] *et même sa* **nèfèsh**, *il ne peut pas être mon disciple* » (*Luc* 14:26). Abbott-Smith y entend probablement cette manière hébraïque de comparer : mettre au second rang. Le mot garde toute sa dureté, et la phrase ne l'adoucit pas.
 
 ## D'où nous le savons
 

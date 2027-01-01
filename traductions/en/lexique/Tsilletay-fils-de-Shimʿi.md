@@ -17,7 +17,7 @@
 
 Tsilləthay is a son of [[Shimʿi-pere-de-Yaqim|Shimʿī]], from the tribe of [[Binyamin|Binyāmin]] (*1 Chronicles* 8:20). His family is one of those that live in [[Yerushalayim|Yəřūshālayim]] (*1 Chronicles* 8:28).
 
-[[Tsilletay-chef-de-mille-de-Menashsheh|The other Tsilləthay]] is from the tribe of [[Menashsheh|Mənashshèh]]. He is a commander of a thousand men. He leaves his own people to join [[Dawid|Dāwid]], when [[Dawid|Dāwid]] is going back to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)).
+[[Tsilletay-chef-de-mille-de-Menashsheh|The other Tsilləthay]] is from the tribe of [[Menashsheh|Mənashshèh]]. He is a leader of a thousand men. He leaves his own people to join [[Dawid|Dāwid]], when [[Dawid|Dāwid]] is going back to [[Tsiqlag|Tsīqəlag]] (*1 Chronicles* 12:21 (12:20)).
 
 ## See also
 

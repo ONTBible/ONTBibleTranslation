@@ -18,7 +18,7 @@ When someone offers an animal, their servant arrives with a three-pronged fork. 
 
 ## The same day as his brother
 
-A man of **ʾĔlohīm** warns [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: his two sons will die “*in a single day*”, and it will be the sign that the rest will happen too (*1 Samuel* 2:34).
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|A man]] of **ʾĔlohīm** warns [[ʿEli-kohen-à-Shiloh|ʿÉlī]]: his two sons will die “*in a single day*”, and it will be the sign that the rest will happen too (*1 Samuel* 2:34).
 
 [[Yisraʾel|YisřāʾÉl]] is at war with the [[Pelishtim|Pəlishtīm]], the people of the coast. The people have the ark of **YHWH** brought into the middle of the camp. Ḥofnī and [[Pineḥas-fils-de-ʿEli|Pīnəḥās]] go with it. ==The army is crushed, the ark is taken, and the two brothers die== (*1 Samuel* 4:11).
 

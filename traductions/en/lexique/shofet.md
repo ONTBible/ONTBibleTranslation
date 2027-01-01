@@ -39,6 +39,10 @@ This is what [[ʾAvraham|ʾAvřāhām]] calls him, when he pleads for [[Sedom|S�
 
 Look at how the question is made. He does not ask for a favor. He names the office of the one he is speaking to, and he asks him ==to do his job==.
 
+## The plural
+
+In the plural: **shofətīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb and the title together appear in it 203 times. The uses in the book of *Judges* were read there one by one.

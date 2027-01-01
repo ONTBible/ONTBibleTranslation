@@ -14,7 +14,7 @@
 
 ## 二百十八人の先頭に立って
 
-[[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）の息子ʿOvadyāh（ʿオヴァㇳ゙ヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上るために、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）で集めた家族の長の一人です。[[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]（ヨーアーヴ）の一族、二百十八人の男を率いています（*エズラ記* 8:9）。
+[[Yeḥiʾel-pere-de-ʿOvadyah|YəḥīʾÉl]]（イェ˘ʿヒーエーㇽ゚）の息子ʿOvadYāh（ʿオヴァㇳ゙ヤー）は、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）へ上るために、[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が[[Bavel|Bāvèl]]（バーヴェㇽ゚）で集めた家族の長の一人です。[[Yoʾav-ancêtre-de-ʿOvadyah|Yōʾāv]]（ヨーアーヴ）の一族、二百十八人の男を率いています（*エズラ記* 8:9）。
 
 彼の一行より大きいのは一つだけ、三百人を数える[[Shekhanyah-fils-de-Yaḥaziʾel|ShəkhanYāh]]（シェ˘ッハンヤー）の一行です。この二つを合わせると、一覧の男たちの三分の一を超えます。
 

@@ -12,7 +12,7 @@
 
 ## Zwei Namen in einem einzigen Vers
 
-Die Karawane zieht von [[Bet-ʾEl|Béth-ʾÉl]] hinunter. Bis [[ʾEfratah|ʾÈfřāth]] bleibt noch ein Stück Weg, und [[Řāḥél]] bekommt ihr Kind, und die Geburt ist schwer. Die Hebamme sagt zu ihr: „*fürchte dich nicht, denn auch dieser ist ein Sohn für dich*“. Dann schreibt der Text, ohne etwas dazwischen: „*und als ihre **nèfèsh** hinausging — denn sie starb — nannte sie seinen **shém** [[Bèn-ʾŌnī]]; und sein Vater nannte ihn Binyāmin*“ (*Genesis* 35:18).
+Die Karawane zieht von [[Bet-ʾEl|Béth-ʾÉl]] hinunter. Bis [[ʾEfratah|ʾÈfřāth]] bleibt noch ein Stück Weg, und [[Řāḥél]] bekommt ihr Kind, und die Geburt ist schwer. [[L-accoucheuse-de-Raḥel|Die Hebamme]] sagt zu ihr: „*fürchte dich nicht, denn auch dieser ist ein Sohn für dich*“. Dann schreibt der Text, ohne etwas dazwischen: „*und als ihre **nèfèsh** hinausging — denn sie starb — nannte sie seinen **shém** [[Bèn-ʾŌnī]]; und sein Vater nannte ihn Binyāmin*“ (*Genesis* 35:18).
 
 ==Ein Name, von einer sterbenden Mutter gegeben und im selben Satz ersetzt.== Der Text sagt nicht, warum der Vater den Namen ändert. Er stellt beide nebeneinander, und es ist der zweite, der bleibt.
 

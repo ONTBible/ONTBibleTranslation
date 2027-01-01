@@ -44,9 +44,9 @@ Noch etwas kannst du beim Blättern nachprüfen. *Numeri* und *1. Chronik* sind 
 
 Zum ersten Mal hören wir das Wort von einem Mann, der prahlt.
 
-[[Lamekh-fils-de-Metoushael|Lèmèkh]] ruft seine beiden **ʾishshāh**, [[ʿĀdāh]] und [[Tsillāh]], und sie sollen ihm zuhören (*Genesis* 4:23). Sein Lied ist gebaut wie die hebräischen Gedichte: Der Satz kommt zweimal, und beim zweiten Mal ==geht er eine Stufe höher==.
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] ruft seine beiden **nāshīm**, [[ʿĀdāh]] und [[Tsillāh]], und sie sollen ihm zuhören (*Genesis* 4:23). Sein Lied ist gebaut wie die hebräischen Gedichte: Der Satz kommt zweimal, und beim zweiten Mal ==geht er eine Stufe höher==.
 
-> „*Ich habe einen* **ʾīsh** *getötet für meine Wunde*
+> „*Ich habe* [[L-homme-tue-par-Lamekh|einen]] **ʾīsh** *getötet für meine Wunde*
 > *und einen* yèlèd *für meine Strieme.*“
 
 Die zweite Zeile muss die erste übertreffen, und das tut sie mit diesem Wort. Die Verletzung scheint ==kleiner== zu sein, nur noch eine Strieme. Und der, den er dafür getötet hat, ist ==jünger==. ==Das Missverhältnis steckt schon in den Wörtern==, und [[Lamekh-fils-de-Metoushael|Lèmèkh]] legt es selbst hinein.
@@ -64,6 +64,10 @@ Ein Mann kehrt zu seinem Bruder zurück. Zwanzig Jahre haben sie sich nicht gese
 ## Siehe auch
 
 *Yālad*, das Verb, von dem dieses Wort kommt. Die *tōlədoth*, die dieselbe Wurzel haben.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **yəlādīm**.
 
 ## Woher wir das wissen
 

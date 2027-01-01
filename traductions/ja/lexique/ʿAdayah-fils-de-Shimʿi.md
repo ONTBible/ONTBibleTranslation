@@ -15,7 +15,7 @@
 
 [[Shimʿi-pere-de-Yaqim|Shimʿī]]（シㇺʿイー）には九人の息子がいます。最後の三人は同じ節にいます。ʿĂdāYāh（ʿア˘ダーヤー）、[[Beraʾyah|BəřāʾYāh]]（ベ˘ラーʾヤー）、[[Shimrat|Shimřāth]]（シㇺラーㇲ゚）です（*歴代誌上* 8:21）。この三つの名のうち二つは*Yāh*で終わっています。
 
-[[ʿAdayah-pere-de-Yedidah|別のʿĂdāyāh（ʿア˘ダーヤー）]]は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の祖父です。[[Botsqat|Botsqath]]（ボツʿカㇲ゚）という小さな町に住んでいました（*列王記下* 22:1）。
+[[ʿAdayah-pere-de-Yedidah|別のʿĂdāYāh（ʿア˘ダーヤー）]]は、[[Yehudah|Yəhūdāh]]（イェ˘フーダー）の王[[Yoʾshiyyahu|YoʾshiYYāhū]]（ヨʾシッヤーフー）の祖父です。[[Botsqat|Botsqath]]（ボツʿカㇲ゚）という小さな町に住んでいました（*列王記下* 22:1）。
 
 ## あわせて読む
 

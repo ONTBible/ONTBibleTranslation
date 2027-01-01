@@ -53,6 +53,10 @@ No se sabe con certeza. La relación más seguida es con el asirio *kurību*: un
 
 La palabra solo aparece una vez, en plural: (*Kheroubin* / Χερουβίν), en *Hebreos* 9:5. El griego no traduce, copia (*kəřuvīm* / כְּרֻבִים). La *k* se vuelve *kh*, y la *v*, *b*. Conserva incluso el final hebreo del plural, con una *n* en lugar de la *m*. En singular, eso da *Kheroub*.
 
+## El plural
+
+En plural: **kəřūvīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia 1008. La palabra aparece allí 91 veces, 31 de ellas en YəḥèzqÉʾl.

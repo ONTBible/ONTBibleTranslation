@@ -10,7 +10,7 @@
 
 Hacer bajar, volver a poner en su sitio: un mechón de pelo que se arregla, una prenda que se ajusta, un movimiento que se contiene. Eso es lo que hacen los griegos con (*katastellō* / καταστέλλω). Aplicado a la gente, el verbo significa devolverla a la calma.
 
-En [[Efesos]], la multitud grita desde hace unas dos horas: «*¡Grande es la* [[Artemis|Artémis]] *de los* [[Efesos|Efesioi]]*!*» El secretario de la ciudad interviene, «*habiendo calmado a la multitud*» (*Hechos de los Apóstoles* 19:35). Es nuestro verbo.
+En [[Efesos]], la multitud grita desde hace unas dos horas: «*¡Grande es la* [[Artemis|Artemis]] *de los* [[Efesos|Efesioi]]*!*» El secretario de la ciudad interviene, «*habiendo calmado a la multitud*» (*Hechos de los Apóstoles* 19:35). Es nuestro verbo.
 
 Lo retoma enseguida en su discurso. Puesto que nadie puede negar el honor de la ciudad, dice, «*es necesario que ustedes sigan* katestalmenous *y que no hagan nada precipitado*» (*Hechos de los Apóstoles* 19:36). ==La palabra nombra primero lo que acaba de conseguir, y después lo que pide.== Enfrente pone el acto precipitado, el que se hace de cabeza.
 

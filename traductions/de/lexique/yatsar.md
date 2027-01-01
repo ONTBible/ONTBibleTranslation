@@ -9,7 +9,7 @@
 
 ## Was das Wort sagt
 
-[[Yirmeyahu|YiřməYāhū]] geht hinunter in die Töpferei. Der Mann sitzt an seiner Scheibe. Das Gefäß misslingt ihm unter der Hand. Den Ton wirft er nicht weg: „*Er machte daraus wieder ein anderes Gefäß, wie es ihm gut schien*“ (Jeremia 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] geht hinunter in die Töpferei. [[Le-potier-chez-qui-descend-Yirmeyahu|Der Mann]] sitzt an seiner Scheibe. Das Gefäß misslingt ihm unter der Hand. Den Ton wirft er nicht weg: „*Er machte daraus ein anderes Gefäß, so wie es in den Augen des Töpfers recht war, es zu machen*“ (Jeremia 18:3-4).
 
 Der Mann an der Scheibe heißt *yōtsér*, Töpfer. Das kommt von unserem Verb: *yātsař* (יָצַר), ==formen==, etwas mit den Händen Gestalt geben.
 

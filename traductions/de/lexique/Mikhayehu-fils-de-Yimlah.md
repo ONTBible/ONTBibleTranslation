@@ -24,7 +24,7 @@ Er ist ==der Sohn von [[Yimlah|Yimlāh]]==, **nāvīʾ** im Königreich des Nord
 
 ### Der nāvīʾ, der die anderen nachmacht
 
-Man geht ihn holen, und der Bote rät ihm, zu reden wie alle anderen. Er antwortet: ==was **YHWH** mir sagt, das werde ich sagen==.
+Man geht ihn holen, und [[Le-saris-envoye-chercher-Mikhayehu|der Bote]] rät ihm, zu reden wie alle anderen. Er antwortet: ==was **YHWH** mir sagt, das werde ich sagen==.
 
 Vor den beiden Königen sagt er zuerst … ==genau das, was die vierhundert sagen==: Zieh hinauf, und du wirst Erfolg haben. Der König hört, dass es falsch klingt. „*Wie oft soll ich dich noch beschwören, mir nur die Wahrheit zu sagen?*“
 
@@ -46,7 +46,7 @@ Sein letztes Wort: „*wenn du in* **shālōm** *zurückkehrst, hat* **YHWH** *n
 
 ### Der Pfeil
 
-In der Schlacht verkleidet sich [[ʾAḥʾav|ʾAḥʾāv]]. Aber ==ein Mann schießt mit dem Bogen, aufs Geratewohl== — *lə-thummō*, in seiner Einfalt —, und der Pfeil dringt ==zwischen den *dəvāqīm* und dem Panzer== ein, dort, wo zwei Teile aneinanderstoßen (*1. Könige* 22:34). Der König stirbt am Abend. Der Text sagt nichts mehr über Mīkhāyhū.
+In der Schlacht verkleidet sich [[ʾAḥʾav|ʾAḥʾāv]]. Aber ==[[L-archer-qui-tire-au-hasard|ein Mann]] schießt mit dem Bogen, aufs Geratewohl== — *lə-thummō*, in seiner Einfalt —, und der Pfeil dringt ==zwischen den *dəvāqīm* und dem Panzer== ein, dort, wo zwei Teile aneinanderstoßen (*1. Könige* 22:34). Der König stirbt am Abend. Der Text sagt nichts mehr über Mīkhāyhū.
 
 ## Siehe auch
 

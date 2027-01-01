@@ -19,7 +19,7 @@ Most often, though, the father is skipped and people say “[[Yehuʾ|Yéhūʾ]]*
 
 ## Recognized from afar
 
-A lookout is standing on the tower of [[Yizreʿeʾl|YizřəʿÈʾl]]. He sees a troop coming and a chariot racing at full speed. Two horsemen sent to meet it do not come back. He shouts: “*He drives like [[Yehuʾ|Yéhūʾ]], son of Nimshī, for he drives like a madman*” (*2 Kings* 9:20).
+[[Le-guetteur-de-Yizreʿeʾl|A lookout]] is standing on the tower of [[Yizreʿeʾl|YizřəʿÈʾl]]. He sees a troop coming and a chariot racing at full speed. Two horsemen sent to meet it do not come back. He announces: “*The driving is like that of [[Yehuʾ|Yéhūʾ]], son of Nimshī, for he drives like a madman*” (*2 Kings* 9:20).
 
 So the family was well known enough for a simple soldier to name it. Of Nimshī himself, nothing is told.
 

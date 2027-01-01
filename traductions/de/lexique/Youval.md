@@ -25,7 +25,7 @@ Die Leier, *kinnōř* (*kinnōř* / כִּנּוֹר), ist ein Saiteninstrument.
 
 Schau, wer ihn umgibt. Vor ihm [[Yāvāl]], das Zelt und die Herde. Nach ihm [[Tūval-Qayin]], die Bronze und das Eisen. ==Die Musik steht zwischen beiden==, wie etwas, das man zum Leben braucht.
 
-Und das Kapitel, das der Welt die Musik gibt, endet mit einem Lied. Es ist das ihres Vaters, [[Lamekh-fils-de-Metoushael|Lèmèkh]], und es erzählt von einem getöteten Mann.
+Und das Kapitel, das der Welt die Musik gibt, endet mit einem Lied. Es ist das ihres Vaters, [[Lamekh-fils-de-Metoushael|Lèmèkh]], und es erzählt von [[L-homme-tue-par-Lamekh|einem getöteten Mann]].
 
 ## Siehe auch
 

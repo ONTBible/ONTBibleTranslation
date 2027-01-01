@@ -40,6 +40,10 @@ This is Proverbs 16:32. ==The strongest is the one who can hold himself back.==
 
 Hebrew writes the word with or without the letter *waw*, גבור or גבר. It is still the same word.
 
+## The plural
+
+In the plural: **gibbōřīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The 159 uses are counted in it.

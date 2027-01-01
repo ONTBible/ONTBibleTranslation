@@ -14,7 +14,7 @@
 
 ## 父と子のあいだに
 
-MaʿăséYāh（マʿア˘セーヤー）は一度だけ、家族の真ん中で名を挙げられています。「[[ʿAnanyah|ʿĂnanYāh]]（ʿア˘ナンヤー）*の子Maʿăséyāh（マʿア˘セーヤー）の子、[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]]*（ʿア˘ザㇽヤー）」（*ネヘミヤ記* 3:23）。自分の家の近くの城壁を直すのは、息子の[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]]（ʿア˘ザㇽヤー）です。この時代には、とてもよくある名です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が民にTōřāh（トーラー）を読み聞かせる日、その右に[[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh]]（マʿア˘セーヤー）という人が立っています（*ネヘミヤ記* 8:4）。それがこの人なのかどうかは、誰にも言えません。
+MaʿăséYāh（マʿア˘セーヤー）は一度だけ、家族の真ん中で名を挙げられています。「[[ʿAnanyah|ʿĂnanYāh]]（ʿア˘ナンヤー）*の子MaʿăséYāh（マʿア˘セーヤー）の子、[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]]*（ʿア˘ザㇽヤー）」（*ネヘミヤ記* 3:23）。自分の家の近くの城壁を直すのは、息子の[[ʿAzaryah-qui-bâtit-pres-de-sa-maison|ʿĂzařYāh]]（ʿア˘ザㇽヤー）です。この時代には、とてもよくある名です。[[ʿEzraʾ-fils-de-Serayah|ʿÈzřāʾ]]（ʿエㇲ゙ラーʾ）が民にTōřāh（トーラー）を読み聞かせる日、その右に[[Maʿaseyah-debout-à-droite-de-ʿEzraʾ|MaʿăséYāh]]（マʿア˘セーヤー）という人が立っています（*ネヘミヤ記* 8:4）。それがこの人なのかどうかは、誰にも言えません。
 
 ## あわせて読む
 
@@ -37,7 +37,7 @@ MaʿăséYāh（マʿア˘セーヤー）は一度だけ、家族の真ん中で
 - [[Maʿaseyah-kohen-de-la-famille-de-Ḥarim|MaʿăséYāh（マʿア˘セーヤー）、Ḥāřim（ʿハーリㇺ）の一族のkohén（コヘーン）]]
 - [[Maʿaseyah-present-à-la-fête-du-mur|MaʿăséYāh（マʿア˘セーヤー）、城壁の祝いにいた人]]
 - [[Maʿaseyah-pere-de-Tsefanyah|MaʿăséYāh（マʿア˘セーヤー）、TsəfanYāh（ツェ˘ファンヤー）の父]]
-- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiyyāhū（ツィㇳ゙ʿキッヤーフー）の父]]
+- [[Maʿaseyah-pere-du-Tsidqiyyahu-exile-à-Bavel|MaʿăséYāh（マʿア˘セーヤー）、Bāvèl（バーヴェㇽ゚）に捕囚となったTsidqiYYāhū（ツィㇳ゙ʿキッヤーフー）の父]]
 - [[Maʿaseyah-qui-explique-la-torah|MaʿăséYāh（マʿア˘セーヤー）、tōřāh（トーラー）を説き明かす人]]
 
 ## どうして分かるのか

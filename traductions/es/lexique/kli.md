@@ -8,7 +8,7 @@
 
 ## El alfarero y la pieza que salió mal
 
-Entra en el taller de un alfarero. [[Yirmeyahu|YiřməYāhū]] acaba de bajar, y mira girar las dos piedras.
+Entra en el taller de [[Le-potier-chez-qui-descend-Yirmeyahu|un alfarero]]. [[Yirmeyahu|YiřməYāhū]] acaba de bajar, y mira girar las dos piedras.
 
 > «*Y el* **kəlī** *que hacía con la arcilla se le echó a perder en la mano al alfarero. Y volvió a empezar, e hizo con ella otro* **kəlī**, *como al alfarero le pareció bien hacerlo.*» (Jeremías 18:4)
 
@@ -61,6 +61,10 @@ El relato no dice que acaben de llegar. ==Lo que cambió son los ojos que miran.
 ## Ver también
 
 **kālāh**, con el que se la ha relacionado a menudo. **qodèsh**, el estado de lo que está puesto aparte. **ʿōlām**, lo que se le escapa a la mirada. **ḥokhmāh**, el oficio, la buena mano del artesano.
+
+## El plural
+
+En plural: **kélīm**.
 
 ## Cómo lo sabemos
 

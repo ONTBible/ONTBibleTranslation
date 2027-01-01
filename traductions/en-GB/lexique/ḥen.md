@@ -21,7 +21,7 @@ The word appears 69 times, and 43 times it comes with the verb “to find”.
 
 - “*And* [[Noaḥ]] *found ḥén in the eyes of **YHWH***” (Genesis 6:8).
 - “*Your servant has found ḥén in your eyes*”, says [[Lot|Lōt]] to those who brought him out of the city (Genesis 19:19).
-- In prison, **YHWH** acts for [[Yosef-fils-de-Yaʿaqov|Yōséf]]: he “*put his ḥén in the eyes of the chief of the prison*” (Genesis 39:21).
+- In prison, **YHWH** acts for [[Yosef-fils-de-Yaʿaqov|Yōséf]]: he “*put his ḥén in the eyes of the* [[Le-chef-de-la-prison-de-Yosef|chief of the prison]]” (Genesis 39:21).
 
 The verb of the same root, *ḥānan*, means ==to welcome kindly, to take pity on==. **YHWH** uses it to speak of himself: “*I show my favour to whom I show my favour*” (Exodus 33:19).
 

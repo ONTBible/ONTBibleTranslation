@@ -28,7 +28,7 @@ The [[Pelishtim|Pəlishtīm]] come and camp at Shūném. Facing them, [[Shaʾul-
 
 A rich woman of Shūném has a small room built on her roof for [[ʾElishaʿ|ʾĔlīshāʿ]] (*2 Kings* 4:8-10). A son is born to her. One day, the child dies on her knees.
 
-She has a female donkey saddled and goes to find the man of **ʾĔlohīm** at the [[Karmel|Kařmèl]]. ==It is about twenty-four kilometres, from one edge of the plain to the other.== [[ʾElishaʿ|ʾĔlīshāʿ]] sees her coming from far off: “*Look, it is that Shūnammīth*” (*2 Kings* 4:25). He comes all the way to the child, and the child opens his eyes again (*2 Kings* 4:35).
+She saddles a female donkey and goes to find the man of **ʾĔlohīm** at the [[Karmel|Kařmèl]]. ==It is about twenty-four kilometres, from one edge of the plain to the other.== [[ʾElishaʿ|ʾĔlīshāʿ]] sees her coming from far off: “*Look, it is that Shūnammīth*” (*2 Kings* 4:25). He comes all the way to the child, and the child opens his eyes again (*2 Kings* 4:35).
 
 ## See also
 

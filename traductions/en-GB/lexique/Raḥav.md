@@ -16,7 +16,7 @@
 
 ## What the corpus does with it
 
-The text calls her from the start *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==one who gives herself for payment==. It does not soften this. The Aramaic Targum, later, will write *pundəqītā*, an innkeeper.
+The text calls her from the start *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==one who gives herself for payment==. It does not soften this. The Aramaic Targum, later, will write *pundəqīthā*, an innkeeper.
 
 Her house is ==in the very wall== of [[Yeriḥo|Yəřīḥō]]: she lives in the rampart. Two men sent by [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] go in there. The king learns of it and sends for them. She hides them on the roof, under stalks of flax that are drying, and sends the king's men off on a false trail.
 
@@ -26,7 +26,7 @@ Then she goes up to the roof and speaks.
 
 *I know that **YHWH** has given you the land.* She has heard what happened at the Sea of Reeds, and what befell the two kings of the [[ʾĔmořī]], [[Siḥon|Sīḥōn]] and [[ʿŌg]]. *Our **lév** melted*, she says. And she concludes: “for **YHWH** your **ʾĔlohīm**, he is **ʾĔlohīm** in the **shāmayim** above and on the **ʾèřèts** below”. ==It is the very formula that *Deuteronomy* 4:39 puts in the mouth of [[Moshèh]]==, spoken here by a woman of the land they are coming to take.
 
-And she asks for ==what she has given==: *I have shown you **ḥèsèd**; show, you too, **ḥèsèd** to my father's house*. A *zōnāh* of [[Kenaʿan|Kənaʿan]] speaks to the envoys of [[YisřāʾÉl]] ==in the language of the **bəřīth**==.
+And she asks for ==what she has given==: *I have shown you **ḥèsèd**; show, you too, **ḥèsèd** to the house of* [[Le-pere-de-Raḥav|my father]]. A *zōnāh* of [[Kenaʿan|Kənaʿan]] speaks to the envoys of [[YisřāʾÉl]] ==in the language of the **bəřīth**==.
 
 ### The cord
 

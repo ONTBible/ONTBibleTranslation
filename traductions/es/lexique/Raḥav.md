@@ -16,7 +16,7 @@
 
 ## Lo que el corpus hace con él
 
-El texto la llama desde el principio *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==la que se entrega por dinero==. No lo suaviza. El Targum arameo, más tarde, escribirá *pundəqītā*, una posadera.
+El texto la llama desde el principio *ʾishshāh zōnāh* (*zōnāh* / זוֹנָה) — ==la que se entrega por dinero==. No lo suaviza. El Targum arameo, más tarde, escribirá *pundəqīthā*, una posadera.
 
 Su casa está ==en la muralla misma== de [[Yeriḥo|Yəřīḥō]]: vive en el recinto. Dos hombres enviados por [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] entran en ella. El rey lo sabe y manda buscarlos. Ella los esconde en la azotea, bajo unos tallos de lino que se secan, y manda a la gente del rey tras una pista falsa.
 
@@ -26,7 +26,7 @@ Luego sube a la azotea y habla.
 
 *Sé que **YHWH** les ha dado el país.* Ha oído lo que pasó en el mar de los Juncos, y lo que les ocurrió a los dos reyes del [[ʾĔmořī]], [[Siḥon|Sīḥōn]] y [[ʿŌg]]. *Nuestro **lév** se ha derretido*, dice. Y concluye: «porque **YHWH**, el **ʾĔlohīm** de ustedes, él es **ʾĔlohīm** en los **shāmayim** arriba y sobre la **ʾèřèts** abajo». ==Es la fórmula misma que *Deuteronomio* 4:39 pone en boca de [[Moshèh]]==, pronunciada aquí por una mujer del país que vienen a tomar.
 
-Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actúen, también ustedes, con **ḥèsèd** con la casa de mi padre*. Una *zōnāh* de [[Kenaʿan|Kənaʿan]] habla a los enviados de [[YisřāʾÉl]] ==en la lengua de la **bəřīth**==.
+Y pide ==lo que ella ha dado==: *he actuado con ustedes con **ḥèsèd**; actúen, también ustedes, con **ḥèsèd** con la casa de* [[Le-pere-de-Raḥav|mi padre]]. Una *zōnāh* de [[Kenaʿan|Kənaʿan]] habla a los enviados de [[YisřāʾÉl]] ==en la lengua de la **bəřīth**==.
 
 ### El cordón
 

@@ -12,7 +12,7 @@
 
 Drei Teile und ein Satz: *b-* (בְּ), ==in==; *tsél* (צֵל), ==der Schatten==; und **ʾÉl**. *BətsalʾÉl*: ==im Schatten von **ʾÉl**==.
 
-Man muss in der Wüste stehen, um es zu hören. Mitten am Tag ist der Schatten kein Mangel an Licht: Er ist ==der Ort, an dem man leben kann==. Im Schatten von jemandem stehen heißt, unter seinem Schutz sein. „*Wer im* **séthèř** *von ʿÈlyōn wohnt, verbringt die Nacht im Schatten von Shadday*“ (*Psalmen* 91:1); „**YHWH** *ist dein Schatten, zu deiner rechten Hand*“ (*Psalmen* 121:5).
+Man muss in der Wüste stehen, um es zu hören. Mitten am Tag ist der Schatten kein Mangel an Licht: Er ist ==der Ort, an dem man leben kann==. Im Schatten von jemandem stehen heißt, unter seinem Schutz sein. „*Wer im* **séthèř** von **ʿÈlyōn** *wohnt, verbringt die Nacht im Schatten von* **Shadday**“ (*Psalmen* 91:1); „**YHWH** *ist dein Schatten, zu deiner rechten Hand*“ (*Psalmen* 121:5).
 
 ## Bei seinem Namen gerufen
 

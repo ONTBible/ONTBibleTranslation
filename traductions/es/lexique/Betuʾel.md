@@ -11,7 +11,7 @@
 
 ## El **Shém**
 
-(*BəthūʾÉl* / בְּתוּאֵל). No se sabe qué significa este nombre. Una ciudad de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lo lleva también (*1 Crónicas* 4:30).
+(*BəthūʾÉl* / בְּתוּאֵל). El final del nombre es **ʾÉl**, Dios. El comienzo se discute. Se ha propuesto «hombre de **ʾÉl**», leyendo una *m* en lugar de la *b*, y también «el que mora en **ʾÉl**». Una ciudad de la tribu de [[Shimʿon-fils-de-Yaʿaqov|Shimʿōn]] lo lleva también (*1 Crónicas* 4:30).
 
 ## El octavo hijo
 
@@ -23,7 +23,7 @@ El servidor de [[ʾAvraham|ʾAvřāhām]] busca una **ʾishshāh** para [[Yits�
 
 En la casa, es sobre todo el hermano de ella, [[Lavan|Lāvān]], quien recibe al visitante. ==BəthūʾÉl solo habla una vez, y su hijo es nombrado antes que él==: «*La cosa viene de **YHWH**, no podemos decirte nada, ni **řaʿ** ni **tōv***», ni mal ni bien (*Génesis* 24:50).
 
-Después, no se lo vuelve a ver. Los regalos van al hermano y a la madre (*Génesis* 24:53). Son ellos también quienes quisieran retener a [[Rivqah|Řivqāh]] unos días más. El texto no explica este silencio del padre.
+Después, no se lo vuelve a ver. Los regalos van al hermano y a [[La-mere-de-Rivqah|la madre]] (*Génesis* 24:53). Son ellos también quienes quisieran retener a [[Rivqah|Řivqāh]] unos días más. El texto no explica este silencio del padre.
 
 ## Una casa a la que se vuelve
 
@@ -41,6 +41,8 @@ Sus hijos: [[Rivqah|Řivqāh]] y [[Lavan|Lāvān]].
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. El nombre de esta persona aparece allí nueve veces.
 - [Brown, Driver y Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, en la entrada בְּתוּאֵל.
+- [Cheyne y Black (dir.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, artículo «Bethuel»: «hombre de ʾÉl», con un signo de interrogación.
+- [Orr (dir.), *The International Standard Bible Encyclopaedia*](https://archive.org/details/03126643.1359.emory.edu), 1915, artículo «Bethuel»: «que mora en Dios».
 
 ## Source
 

@@ -20,7 +20,7 @@ The letters שאול, without their vowels, are also those of **Shəʾōl**. Onl
 
 ## The man from Tarsos
 
-He is born at [[Tarsos|Tarsos]] (Tarsus), in [[Kilikia|Kilikia]] (Cilicia), and grows up in [[Yerushalayim|Yəřūshālayim]], “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]” (*Acts of the Apostles* 22:3). Arrested in the Temple, he says where he comes from: “*I am a man who is* yəhūdī, *from* [[Tarsos]] *in* [[Kilikia]], *citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
+He is born at [[Tarsos|Tarsos]] (Tarsus), in [[Kilikia|Kilikia]] (Cilicia), and grows up in [[Yerushalayim|Yəřūshālayim]], “*at the feet of* [[Gamliʾel-maître-de-Shaʾul|GamlīʾÉl]]” (*Acts of the Apostles* 22:3). Arrested near the Temple, he says where he comes from: “*I am a man who is* yəhūdī, *from* [[Tarsos]] *in* [[Kilikia]], *citizen of a city that is not without renown*” (*Acts of the Apostles* 21:39).
 
 The story brings him in silently. Men are stoning [[Stefanos|Stefanos]] (Stephen) outside the city, and the witnesses lay their clothes “*at the feet of a young man called* Saulos” (*Acts of the Apostles* 7:58). Then he goes into the houses and drags out those of the **qāhāl**, men and women (*Acts of the Apostles* 8:3).
 

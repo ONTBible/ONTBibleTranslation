@@ -22,7 +22,7 @@ Ein Fischerdorf ==am Nordufer des Sees von [[Kinneret|Kinnèřèth]]==, etwas we
 
 Dort lässt sich [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] nieder, als er [[Natsrat|Nātsəřath]] verlässt (*Matthäus* 4:13). Die Bəsōřōth nennen es ==„seine Stadt“== (*Matthäus* 9:1), und wenn er dorthin zurückkommt, heißt es, dass er ==„zu Hause“== ist (*Markus* 2:1).
 
-Alles beginnt dort. An einem Shabbat fängt im Versammlungshaus ein Mann an zu schreien, den ein unreiner Geist ergriffen hat; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt ihm, er soll schweigen, und der Geist fährt aus (*Markus* 1:21-28). Von dort geht er zu [[Kéfāʾ]], dessen Schwiegermutter mit Fieber im Bett liegt; er nimmt sie bei der Hand und richtet sie auf (*Markus* 1:29-31). Am Abend ==ist die ganze Stadt vor der Tür versammelt==.
+Alles beginnt dort. An einem Shabbat fängt im Versammlungshaus [[L-homme-possede-de-la-synagogue-de-Kefar-Naḥum|ein Mann]] an zu schreien, den eine **řūaḥ** in der Gewalt hat, die nicht **tāhōř** ist; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] sagt ihm, er soll schweigen, und sie fährt aus (*Markus* 1:21-28). Von dort geht er zu [[Kéfāʾ]], dessen Schwiegermutter mit Fieber im Bett liegt; er nimmt sie bei der Hand und richtet sie auf (*Markus* 1:29-31). Am Abend ==ist die ganze Stadt vor der Tür versammelt==.
 
 Dann ist die Menge so groß, dass man nicht mehr hineinkommt: Vier Männer öffnen das Dach und lassen einen Gelähmten auf seiner Matte hinunter (*Markus* 2:1-12). Ein Zenturio, der das Versammlungshaus des Dorfes gebaut hat (*Lukas* 7:5), bittet nur um ==ein Wort==, aus der Ferne (*Lukas* 7:1-10).
 

@@ -10,7 +10,7 @@
 
 ## The **Shém**
 
-(*Məřāyāh* / מְרָיָה). We do not know what this name means. No one else in the Bible bears it.
+(*Məřāyāh* / מְרָיָה). Its meaning is not certain. Some hear in it the verb “to resist”, others a shortened form of *ʾĂmařYāh*, “Yāh has promised”. One of the Greek versions in fact writes *Amarias*. No one else in the Bible bears it.
 
 ## The first of the new generation
 
@@ -21,6 +21,7 @@ Twenty-two chiefs of the **kohănīm** had come back from [[Bavel|Bāvèl]]. Tim
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under מְרָיָה.
 - [Strong, *The Exhaustive Concordance of the Bible*](https://archive.org/details/exhaustiveconcor1890stro), 1890, Hebrew dictionary, number 4811.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Meraiah”, for the two explanations. The second is by George Buchanan Gray.
 
 ## Source
 

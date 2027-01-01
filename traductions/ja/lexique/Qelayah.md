@@ -9,7 +9,7 @@
 
 ## **Shém**（シェーㇺ；名）
 
-(*Qélāyāh* / קֵלָיָה)（ʿケーラ゚ーヤー）。この名の意味は分かっていません。
+(*Qélāyāh* / קֵלָיָה)（ʿケーラ゚ーヤー）。この名の意味は分かっていません。*QōlāYāh*（ʿコーラ゚ーヤー）、「Yāhの声」と結びつけられていますが、証拠は何もありません。Yāhは**YHWH**の短い形です。
 
 ## 二つの名を持つ人
 
@@ -21,6 +21,7 @@
 
 - レニングラード写本（1008年頃）の==ヘブライ語本文==。この人の名は2回現れます。
 - [Brown, Driver et Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft)、1906年、קֵלָיָהの項。
+- [Cheyne et Black（編）, *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899)、1899-1903年、「Kelaiah」の項。この結びつきについて。
 
 ## Source
 

@@ -13,7 +13,7 @@
 
 ## Er hat den Namen der Familie seiner Frau angenommen
 
-Dieser Mann ist ein **kohén**: Er dient am Heiligtum. Man kennt seinen ersten Namen nicht. Er hat eine Tochter von [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] dem [[Gilʿad|Gilʿādī]] geheiratet, und „*er wurde nach ihrem Namen genannt*“ (*Esra* 2:61; *Nehemia* 7:63). Jener [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] war ein sehr bedeutender Mann. Er hatte [[Dawid|Dāwid]] auf der Flucht versorgt (*2. Samuel* 17:27-29 und 19:33 (19:32)).
+Dieser Mann ist ein **kohén**: Er dient am Heiligtum. Man kennt seinen ersten Namen nicht. Er hat [[La-fille-de-Barzillay-epouse-d-un-kohen|eine Tochter]] von [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] dem [[Gilʿad|Gilʿādī]] geheiratet, und „*er wurde nach ihrem Namen genannt*“ (*Esra* 2:61; *Nehemia* 7:63). Jener [[Barzillay-de-Rogelim-en-Gilʿad|Bařzillay]] war ein sehr bedeutender Mann. Er hatte [[Dawid|Dāwid]] auf der Flucht versorgt (*2. Samuel* 17:27-29 und 19:33 (19:32)).
 
 Bei der Rückkehr aus [[Bavel|Bāvèl]] suchen seine Nachkommen ihre Namen in den Verzeichnissen der **kohănīm**. Sie finden sie nicht, und man schließt sie vom Dienst aus (*Esra* 2:62).
 

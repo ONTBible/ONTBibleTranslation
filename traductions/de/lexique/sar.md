@@ -24,7 +24,7 @@ Auf Deutsch „setzt“ man jemanden in ein Amt „ein“. Das Hebräische greif
 
 - In [[Mitsrayim|Mitsřayim]], einige Jahre später: „*Sie setzten über es **sāřīm** der Zwangsarbeit*“ (*wa-yāsīmū ʿālāw sāřé missīm* / וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים), *Exodus* 1:11. „Es“, das ist das Volk.
 
-- Ein Hebräer fährt [[Mosheh|Moshèh]] an: „*Wer hat dich eingesetzt, **ʾīsh** **sař** und **shofét**, über uns?*“ (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exodus* 2:14.
+- [[L-ʿIvri-qui-repond-a-Mosheh|Ein Hebräer]] fährt [[Mosheh|Moshèh]] an: „*Wer hat dich eingesetzt, **ʾīsh** **sař** und **shofét**, über uns?*“ (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exodus* 2:14.
 
 - [[Yitro|Yithřō]] rät [[Mosheh|Moshèh]]: „*Setze über sie **sāřīm** von tausend, **sāřīm** von hundert, **sāřīm** von fünfzig und **sāřīm** von zehn*“ (*wə-samtā ʿăléhèm sāřé ʾălāfīm* / וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים), *Exodus* 18:21.
 
@@ -40,7 +40,7 @@ Im Akkadischen, der Sprache von Babylon und Assyrien, ist *šarru* ==das gewöhn
 
 Fast immer steht dabei, worüber jemand gesetzt ist. Von den 421 Stellen ==stehen 323 in der verbundenen Form oder tragen ein Suffix==: **sař** von etwas, **sař** von jemandem. Gefragt wird nicht, wer **sař** ist, sondern ==wovon==.
 
-Die Erzählung von [[Yosef-fils-de-Yaʿaqov|Yōséf]] stellt einen ganzen Hof davon auf. Der **sař** der Schlächter, der [[Yosef-fils-de-Yaʿaqov|Yōséf]] kauft (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genesis* 37:36. Der **sař** des Gefängnisses, *Genesis* 39:21. Der **sař** der Mundschenke und der **sař** der Bäcker, *Genesis* 40:2. Und an einem anderen Hof der **sař** des Heeres von [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genesis* 21:22.
+Die Erzählung von [[Yosef-fils-de-Yaʿaqov|Yōséf]] stellt einen ganzen Hof davon auf. Der **sař** der Schlächter, der [[Yosef-fils-de-Yaʿaqov|Yōséf]] kauft (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genesis* 37:36. Der **sař** [[Le-chef-de-la-prison-de-Yosef|des Gefängnisses]], *Genesis* 39:21. Der **sař** der Mundschenke und der **sař** der Bäcker, *Genesis* 40:2. Und an einem anderen Hof der **sař** des Heeres von [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genesis* 21:22.
 
 Wie hoch jemand steht, sagt das Wort also nicht. Es nennt ==einen Bereich und jemanden, der dafür einsteht==. Der Bereich kann ein Backofen sein oder ein Heer, das Wort bleibt gleich.
 
@@ -79,6 +79,10 @@ Derselbe Vers gibt danach Namen, und der letzte ist *sař shālōm* (*sař shāl
 Die Lutherbibel schreibt „Friede-Fürst“, und jede Hälfte verschiebt etwas. „Fürst“ klingt nach Adel, „Friede“ nach dem Ende eines Krieges. Der hebräische Name nennt ==den, der für einen Bereich einsteht==, und dieser Bereich ist der **shālōm**: der Zustand, in dem nichts mehr fehlt.
 
 Der Vers beginnt mit einer Geburt und endet mit einem Amt. Das Kind wird geboren. Die *misřāh* aber legt man ihm auf die Schulter.
+
+## Die Mehrzahl
+
+In der Mehrzahl: **sāřīm**.
 
 ## Woher wir das wissen
 

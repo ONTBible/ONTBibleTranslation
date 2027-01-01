@@ -41,6 +41,10 @@ The fifth book opens with “*these are the **dəvāřīm***”, *Deuteronomy* 1
 
 The English name has another story. The book tells the king to have “*a copy of this tōřāh*” written for himself, *Deuteronomy* 17:18. The Greek Bible translated “copy” as *deuteronomion*, “second law”, and that word became the title. The Hebrew was speaking only of a duplicate.
 
+## The plural
+
+In the plural: **dəvāřīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it more than 1,400 times. The verses quoted here were read again in it one by one.

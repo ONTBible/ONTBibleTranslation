@@ -22,7 +22,7 @@ En [[Lustra|Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] hace levantarse a un hombr
 
 El texto explica la elección de [[Hermes-dieu-des-Grecs|Hermēs]]. No explica la de Zeus.
 
-Zeus tiene su lugar delante de la ciudad. El que lo sirve trae a las puertas toros y coronas. Con la multitud, quiere ofrecer un sacrificio (14:13).
+Zeus tiene su lugar delante de la ciudad. [[Le-kohen-de-Zeus-de-Lustra|El que lo sirve]] trae a las puertas toros y coronas. Con la multitud, quiere ofrecer un sacrificio (14:13).
 
 [[Barnabas|Barnabas]] y [[Shaʾul-de-Tarsos|Shāʾūl]] se rasgan la ropa y corren hacia la gente. Les hablan de un **ʾĔlohīm** vivo, «*que hizo el **shāmayim** y la **ʾèřèts** y el mar*» (14:15). Es él, dicen, quien da la lluvia del cielo (14:17). ==Aun después de estas palabras, les cuesta contener a la multitud== (14:18).
 

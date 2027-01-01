@@ -43,6 +43,10 @@ In sixteen verses, from the birth to the exile, the story writes *brother* seven
 
 After the waters, the answer becomes a rule for all: the life of the **ʾĀdām** will be required “*from the hand of man, his* ʾāḥ” (9:5). The turn of phrase means “from one another”. But it keeps the word, and we hear: ==every murder touches a brother==.
 
+## The plural
+
+In the plural: **ʾaḥīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word appears in it 630 times, 178 of them in *Genesis*, counted one by one.

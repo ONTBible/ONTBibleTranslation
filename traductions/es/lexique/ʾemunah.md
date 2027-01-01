@@ -18,7 +18,7 @@ Es la primera vez que la palabra aparece en la Biblia, y no habla de creer nada.
 
 La pregunta se hace de una escalera, de un puente, de un amigo. El hebreo la hace con una sola raíz, la de ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה), y todo lo que sale de ella carga o sostiene.
 
-La mujer que cuida al hijo pequeño de [[Yehonatan|Yəhōnāthān]], y que huye con él en brazos, es su *ʾomèneth*, su nodriza (*2 Samuel* 4:4). Los montantes de la puerta del Templo son *ʾomənōth* (*2 Reyes* 18:16). Y la estaca clavada en un lugar *nèʾĕmān* no se va a arrancar: se puede colgar de ella todo el peso de una casa (*Isaías* 22:23).
+La mujer que cuida al hijo pequeño de [[Yehonatan|Yəhōnāthān]], y que huye con él en brazos, es su *ʾomèneth*, [[La-nourrice-de-Mefivoshet|su nodriza]] (*2 Samuel* 4:4). Los montantes de la puerta del Templo son *ʾomənōth* (*2 Reyes* 18:16). Y la estaca clavada en un lugar *nèʾĕmān* no se va a arrancar: se puede colgar de ella todo el peso de una casa (*Isaías* 22:23).
 
 De ahí viene también *ʾāmén*, la palabra con la que se responde: ==esto aguanta, aquí me apoyo==.
 

@@ -51,6 +51,10 @@ Der Brief an die Epheser ist auf Griechisch geschrieben und verteilt die Aufgabe
 
 Auch deshalb heißt in der ONT das Buch, das du als „Apostelgeschichte“ findest, *Gəvūřōth ha-Nəvīʾīm*. Die **gəvūřōth** sind die von **YHWH**, vollbracht ==durch== seine Gesandten.
 
+## Die Mehrzahl
+
+In der Mehrzahl: **nəvīʾīm**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um 1008. Das Wort steht dort 316-mal, davon 95-mal bei YiřməYāhū; *nəvīʾāh* 6-mal.

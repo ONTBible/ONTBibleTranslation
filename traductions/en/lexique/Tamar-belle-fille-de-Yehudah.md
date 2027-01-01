@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] gives Tāmāř to his eldest son, [[ʿEr-fils-de-Yehudah|ʿÉř]]. He dies. The second, [[ʾOnan|ʾŌnān]], must give her a child in his brother's name. He arranges not to do it, and dies too.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sends her back to her father's house. Let her wait until the third, [[Shelah|Shélāh]], is grown (*Genesis* 38:11). Tāmāř waits. [[Shelah|Shélāh]] grows up, and no one comes to get her.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] sends her back to the house of [[Le-pere-de-Tamar|her father]]. Let her wait until the third, [[Shelah|Shélāh]], is grown (*Genesis* 38:11). Tāmāř waits. [[Shelah|Shélāh]] grows up, and no one comes to get her.
 
 ## The veil, the seal and the staff
 
@@ -44,7 +44,9 @@ The tree itself can no longer be heard: in Greek, *thamar* does not mean “palm
 
 ## See also
 
-Husbands: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] and [[ʿEr-fils-de-Yehudah|ʿÉř]].
+Husband: [[ʿEr-fils-de-Yehudah|ʿÉř]], then his brother, [[ʾOnan|ʾŌnān]].
+
+Father of her children: [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
 Children: [[Perets-fils-de-Yehudah|Pèřèts]] and [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

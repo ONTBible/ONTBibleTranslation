@@ -14,7 +14,7 @@
 
 Un barco se ha roto en la isla de [[Melite|Melitē]], hoy Malta. Los pasajeros están empapados, llueve y hace frío. Poplios es «*el primero de la isla*», probablemente el que la dirige. Tiene tierras muy cerca. Acoge a los náufragos tres días, con bondad (*Hechos de los Apóstoles* 28:7).
 
-Su padre está en cama, con fiebre y enfermo del vientre. [[Shaʾul-de-Tarsos|Shāʾūl]] entra, ora, pone las manos sobre él y lo cura (*Hechos de los Apóstoles* 28:8). Los demás enfermos de la isla vienen entonces a su vez.
+[[Le-pere-de-Poplios|Su padre]] está en cama, con fiebre y enfermo del vientre. [[Shaʾul-de-Tarsos|Shāʾūl]] entra, ora, pone las manos sobre él y lo cura (*Hechos de los Apóstoles* 28:8). Los demás enfermos de la isla vienen entonces a su vez.
 
 ## Cómo lo sabemos
 

@@ -21,7 +21,7 @@ The book has just spoken of [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]]. It goes 
 
 ## See also
 
-House: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]], the father.
+Father: [[Beriʿah-fils-d-ʾEfrayim|Bəřīʿāh]] or [[ʾEfrayim-fils-de-Yosef|ʾÈfřayim]].
 
 Brothers: [[Refaḥ|Řèfaḥ]] and [[Reshef|Řèshèf]].
 

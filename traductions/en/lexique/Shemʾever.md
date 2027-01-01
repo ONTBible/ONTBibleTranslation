@@ -18,7 +18,7 @@ You can hear **shém**, the name, at the beginning, and *ʾévèř*, the wing, a
 
 ## The fourth, and the last one named
 
-In the list of the five rebels, he is the fourth, and ==the last one whose name is given== (*Genesis* 14:2). The fifth is only “*the king of [[Bèlaʿ]]*”. He fights in the valley of [[Siddīm]], he is beaten, and the story does not come back to him.
+In the list of the five rebels, he is the fourth, and ==the last one whose name is given== (*Genesis* 14:2). [[Le-roi-de-Belaʿ|The fifth]] is only “*the king of [[Bèlaʿ]]*”. He fights in the valley of [[Siddīm]], he is beaten, and the story does not come back to him.
 
 His city will fall later. *Deuteronomy* 29:22 (29:23) puts it with [[Sedom|Sədom]], [[ʿĂmořāh]] and [[ʾAdmāh]] among the cities that **YHWH** overturned. The two stories must not be mixed up. In chapter 14, it is a war between kings, over a tribute. ==Chapter 19 tells something else.==
 

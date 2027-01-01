@@ -33,6 +33,10 @@ In einer Zahl kann auch Staunen liegen. [[ʾAvraham|ʾAvřāhām]] lacht und den
 
 Und in ihr kann eine Ernte liegen, mit der niemand gerechnet hat. [[Yitsḥaq|Yitsḥāq]] sät in einem Hungerjahr, und er findet „méʾāh shəʿāřīm“, das Hundertfache (Genesis 26:12).
 
+## Die Mehrzahl
+
+In der Mehrzahl: **méʾōth**.
+
 ## Woher wir das wissen
 
 - ==Der hebräische Text== des Codex Leningradensis, um das Jahr 1008. Die Zahl steht dort 578-mal.

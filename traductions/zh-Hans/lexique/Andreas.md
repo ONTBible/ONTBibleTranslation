@@ -13,7 +13,7 @@
 
 ## “你们来看”
 
-Andreas（娅恩德唻˘娅斯）起初是 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的门徒，就是那位让人浸入水中的 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。有一天，[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）看见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）走过，就说：“*看，上帝的羔羊*”（*约翰福音* 1:36）。Andreas（娅恩德唻˘娅斯）和另一个门徒就跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）走了。
+Andreas（娅恩德唻˘娅斯）起初是 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）的门徒，就是那位让人浸入水中的 [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）。有一天，[[Yoḥanan-fils-de-Zekharyah|Yōḥānān]]（约¯海¯纳¯恩）看见 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）走过，就说：“*看，**ʾĔlohīm**（艾˘罗熙¯姆）的羔羊*”（*约翰福音* 1:36）。Andreas（娅恩德唻˘娅斯）和[[Le-disciple-venu-avec-ʾAndreas|另一个门徒]]就跟着 [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]（叶舒¯娅鄂）走了。
 
 他转过身来：“*你们找什么？*”他们问他住在哪里。“*你们来，就会看见。*”那一天他们就留在他那里。当时大约是第十个时辰，下午过半的时候。
 

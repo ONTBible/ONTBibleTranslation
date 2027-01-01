@@ -43,6 +43,10 @@ Un maestro del Talmud, Shimʿōn ben Lāqīsh, decía que esos nombres habían s
 
 Por eso pesa tanto la escena más desamparada del corpus. Una criada de [[Mitsrayim|Mitsřayim]], sin derechos, embarazada, huye por un desierto (*Génesis* 16). El ==malʾākh== de **YHWH** la encuentra junto a una fuente. Y es ella, [[Hagar|Hāgāř]], quien le dará a **YHWH** un nombre que nadie más le da en toda la Biblia: **ʾÉl Řŏʾī**, el **ʾÉl** que me ve.
 
+## El plural
+
+En plural: **malʾākhīm**.
+
 ## Cómo lo sabemos
 
 - ==El texto hebreo== del códice de Leningrado, hacia el año 1008. La palabra está contada allí 213 veces.

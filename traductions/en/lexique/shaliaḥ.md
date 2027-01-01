@@ -38,6 +38,10 @@ The **nəvīʾīm** constantly speak as envoys: “*thus speaks* **YHWH**”. So
 
 This is also why it calls the book of Acts *Gəvūřōth ha-Nəvīʾīm*. The **gəvūřōth** in it are those of **YHWH**, accomplished ==through== the people he sends.
 
+## The plural
+
+In the plural: **shəlīḥīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The verb *shālaḥ* is counted in it 847 times, and the noun does not appear in it.

@@ -41,6 +41,10 @@ Most often, the one who is sent has no name. One of them even refuses to tell hi
 
 All this gives its weight to the barest scene in the corpus. A slave from [[Mitsrayim|Mitsřayim]], without rights, pregnant, is running away through a desert (*Genesis* 16). The ==malʾākh== of **YHWH** finds her near a spring. And she, [[Hagar|Hāgāř]], gives **YHWH** a name that no one else gives him in the whole Bible: **ʾÉl Řŏʾī**, the **ʾÉl** who sees me.
 
+## The plural
+
+In the plural: **malʾākhīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. The word is counted there 213 times.

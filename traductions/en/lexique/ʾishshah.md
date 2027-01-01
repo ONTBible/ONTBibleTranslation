@@ -31,7 +31,7 @@ Many English Bibles say “helper”, and the King James Version says “an help
 
 ## ʾĪsh, ʾishshāh
 
-Say the two words aloud, and the second seems to be the first with an ending added. ==Scholars say it is not==: they do not have the same origin. The cousins of *ʾIshshāh* are *aššatu* in Akkadian, *ʾittətā* in Aramaic, *ʾunthā* in Arabic.
+Say the two words aloud, and the second seems to be the first with an ending added. ==Scholars say it is not==: they do not have the same origin. The cousins of *ʾIshshāh* are *aššatu* in Akkadian, *ʾittəthāʾ* in Aramaic, *ʾunthā* in Arabic.
 
 English has an echo very like this one, and it plays the same trick on the ear. “Woman” sounds as if it were made from “man”. In fact it goes back to an old compound, *wīf*, a woman, and *man*, which then meant a person of either kind. That is a fact about English. Hebrew came to its echo by its own road.
 
@@ -42,6 +42,10 @@ So the verse is playing, and it knows it. It brings together two words that are 
 English has two words, “woman” and “wife”, and a translator has to pick. Hebrew has one. **ʾIshshāh** is the woman, and *ʾishtō*, “his **ʾishshāh**”, is his wife. In the plural, the word changes: *nāshīm*.
 
 It can even mean “each one”. In the desert, the hangings of the great tent are fastened “**ʾishshāh** *to her sister*”, one to the other (Exodus 26:6).
+
+## The plural
+
+In the plural: **nāshīm**.
 
 ## How we know this
 

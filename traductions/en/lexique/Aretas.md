@@ -13,7 +13,7 @@
 
 ## The basket and the wall
 
-Aretas is a **mèlèkh**: he reigns over the Nabateans, a people of Arabia. At [[Dammeseq|Dammèsèq]], his governor has the city guarded in order to seize [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthians* 11:32).
+Aretas is a **mèlèkh**: he reigns over the Nabateans, a people of Arabia. At [[Dammeseq|Dammèsèq]], [[Le-gouverneur-d-Aretas-a-Dammeseq|his governor]] has the city guarded in order to seize [[Shaʾul-de-Tarsos|Shāʾūl]] (*2 Corinthians* 11:32).
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] escapes in an odd way: “*Through a window, in a basket, I was let down along the wall*” (*2 Corinthians* 11:33). He tells this to show his weakness, not his courage. *Acts of the Apostles* 9:23-25 tells the same flight, without naming Aretas.
 

@@ -11,7 +11,7 @@
 
 ## The **Shém**
 
-(*Yəshōḥāyāh* / יְשׁוֹחָיָה). We do not know what this name means. No one else bears it in the Bible.
+(*Yəshōḥāyāh* / יְשׁוֹחָיָה). We do not know what this name means, and it may have been copied wrongly. No one else bears it in the Bible.
 
 ## One leader among thirteen
 
@@ -23,6 +23,7 @@ Their territory is in the south, around [[Beʾer-Shevaʿ|Bəʾéř Shèvaʿ]], a
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. This person's name appears in it once.
 - [Brown, Driver and Briggs, *A Hebrew and English Lexicon of the Old Testament*](https://archive.org/details/hebrewenglishlex00browuoft), 1906, under יְשׁוֹחָיָה.
+- [Cheyne and Black (eds.), *Encyclopaedia Biblica*](https://archive.org/details/encyclopaediabiblica1899), 1899-1903, article “Jeshohaiah”, for the copying error.
 
 ## Source
 

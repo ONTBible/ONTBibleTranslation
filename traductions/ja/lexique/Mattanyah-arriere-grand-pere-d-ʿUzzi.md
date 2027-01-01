@@ -16,7 +16,7 @@
 
 MattanYāh（マッタンヤー）は、歌い手[[ʾAsaf-fils-de-Berekhyahu|ʾĀsāf]]（アーサーㇷ）の子孫です。彼は、二つの枝の始まりに出てきます。一方には、[[Yerushalayim|Yəřūshālayim]]（イェ˘ルーシャーラ゚イィㇺ）の[[Lewi|Ləwiyyim]]（レ゚˘ウィッイィㇺ）を率いる[[ʿUzzi-fils-de-Bani|ʿUzzī]]（ʿウッズィー）がいます（*ネヘミヤ記* 11:22）。もう一方には、直した城壁を祝う日にラッパを吹く[[Zekharyah-fils-de-Yonatan|ZəkhařYāh]]（ゼ˘ッハㇽヤー）がいます（*ネヘミヤ記* 12:35）。
 
-[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に、[[Mattanyah-qui-entonne-la-louange|Mīkhāʾ（ミーッハーʾ）の子Mattanyāh（マッタンヤー）]]が、賛美の歌いだしを務めます（*ネヘミヤ記* 11:17）。父の名は同じで、祖先の名も同じです。一人の人なのか、二人なのか。はっきり言える手がかりはありません。
+[[Neḥemyah-fils-de-Ḥakhalyah|NəḥèmYāh]]（ネ˘ʿヘㇺヤー）の時代に、[[Mattanyah-qui-entonne-la-louange|Mīkhāʾ（ミーッハーʾ）の子MattanYāh（マッタンヤー）]]が、賛美の歌いだしを務めます（*ネヘミヤ記* 11:17）。父の名は同じで、祖先の名も同じです。一人の人なのか、二人なのか。はっきり言える手がかりはありません。
 
 ## あわせて読む
 

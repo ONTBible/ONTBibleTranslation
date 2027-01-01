@@ -14,7 +14,7 @@
 
 ## The son of a widow
 
-[[Shelomoh|Shəlomoh]] is building the house of **YHWH**. He brings Ḥīřām from [[Tsor|Tsoř]], a foreign city beside the sea. His father, a man of [[Tsor|Tsoř]], already worked bronze. His mother is a widow of the tribe of [[Naftali|Naftālī]] (*1 Kings* 7:14). *2 Chronicles* 2:13 (2:14) connects her with the tribe of [[Dan|Dān]]; the two books do not agree.
+[[Shelomoh|Shəlomoh]] is building the house of **YHWH**. He brings Ḥīřām from [[Tsor|Tsoř]], a foreign city beside the sea. [[Le-pere-de-Ḥiram-l-artisan|His father]], a man of [[Tsor|Tsoř]], already worked bronze. [[La-mere-de-Ḥiram-l-artisan|His mother]] is a widow of the tribe of [[Naftali|Naftālī]] (*1 Kings* 7:14). *2 Chronicles* 2:13 (2:14) connects her with the tribe of [[Dan|Dān]]; the two books do not agree.
 
 He is “*filled with wisdom, with understanding and with knowledge*”, and all this knowledge is in his hands: he knows how to make any work of bronze.
 

@@ -46,9 +46,9 @@ Un último apoyo, que se comprueba pasando las páginas. *Números* y *1 Crónic
 
 La primera vez que la Biblia pronuncia esta palabra, está en boca de un hombre que se jacta.
 
-[[Lamekh-fils-de-Metoushael|Lèmèkh]] llama a sus dos **ʾishshāh** — [[ʿĀdāh]] y [[Tsillāh]] — y les pide que escuchen (*Génesis* 4:23). Su canto está hecho como los poemas hebreos: dos veces la misma frase, y la segunda ==sube un grado== sobre la primera.
+[[Lamekh-fils-de-Metoushael|Lèmèkh]] llama a sus dos **nāshīm** — [[ʿĀdāh]] y [[Tsillāh]] — y les pide que escuchen (*Génesis* 4:23). Su canto está hecho como los poemas hebreos: dos veces la misma frase, y la segunda ==sube un grado== sobre la primera.
 
-> «*He matado a un* **ʾīsh** *por mi herida,*
+> «*He matado a* [[L-homme-tue-par-Lamekh|un]] **ʾīsh** *por mi herida,*
 > *y a un* yèlèd *por mi moretón.*»
 
 La segunda línea tiene que ir más lejos, y va más lejos con esta palabra. El segundo daño parece ==menor== — un moretón, no una herida —, y el muerto es ==más joven==. ==La desproporción está en las palabras antes de estar en el relato==, y es él quien la pone ahí.
@@ -66,6 +66,10 @@ En esa frase no los llama sus hijos. Los llama ==los dados a luz, todavía tiern
 ## Ver también
 
 *Yālad*, el verbo del que sale esta palabra. Los *tōlədoth*, que vienen de la misma raíz.
+
+## El plural
+
+En plural: **yəlādīm**.
 
 ## Cómo lo sabemos
 

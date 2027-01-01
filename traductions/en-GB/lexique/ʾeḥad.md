@@ -44,6 +44,10 @@ The choice of the word proves nothing on its own, since **ʾèḥād** is the or
 
 **bāsāř ʾèḥād**, the one flesh.
 
+## The plural
+
+In the plural: **ʾăḥādīm**.
+
 ## How we know this
 
 - ==The Hebrew text== of the Leningrad Codex, about the year 1008. **ʾÈḥād** appears in it 970 times and *yāḥīd* 12 times, counted one by one.
