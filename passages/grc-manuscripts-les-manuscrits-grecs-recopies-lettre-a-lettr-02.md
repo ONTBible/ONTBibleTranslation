@@ -1,6 +1,6 @@
 # `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre
 
-*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 2. Empreinte de la section : `7bbb5325a5662e54`. Régénérer : `python3 knowledge/decouper.py`.*
+*Passage engendré — ne pas éditer. Source : `sources/README.md`, section « `grc-manuscripts/` — les manuscrits grecs, recopiés lettre à lettre », partie 2. Empreinte de la section : `5829964397733167`. Régénérer : `python3 knowledge/decouper.py`.*
 
 **Les éditions anciennes, recopiées** (`editions/`). Le Sinopensis (023, VIe siècle) vient de
 l'édition d'Omont, 1900, dans le domaine public. Omont imprime le texte deux fois : ligne
@@ -32,7 +32,3 @@ savoir en le lisant :
   *Philémon* 20, alors que le latin d'à côté continue. Les trois premiers trous sont aussi dans son
   jumeau, le codex Boernerianus (012) : Scrivener en conclut que les deux copient le même modèle ;
 - *1 Corinthiens* 14:34-35 s'y lit après 14:40.
-
-==On ne lit pas soi-même un parchemin abîmé.== Essai du 1er janvier 2027 sur une page de 0261,
-lue à l'aveugle puis comparée à Birmingham : une ligne sur sept à peu près juste, et des
-erreurs qui ressemblaient à du vrai grec. On cherche d'abord une édition.
