@@ -322,8 +322,8 @@
    "date": "du IIe au Xe siècle ; l'outil s'arrête au VIe si on ne demande pas plus",
    "covers": "la Berit Hadashah, 27 livres",
    "search": "https://ntvmr.uni-muenster.de/community/vmr/api/metadata/liste/search/",
-   "transcript": "https://ntvmr.uni-muenster.de/community/vmr/api/transcript/get/",
-   "rights": "Transcriptions : CC BY 4.0, Institut für Neutestamentliche Textforschung. Photos : droits des bibliothèques ; l'INTF écrit « no use outside the NTVMR is permitted without obtaining proper permission from the holding institute ». On donne l'adresse, on ne télécharge pas."
+   "rights": "Transcriptions : CC BY 4.0, Institut für Neutestamentliche Textforschung. Photos : droits des bibliothèques ; l'INTF écrit « no use outside the NTVMR is permitted without obtaining proper permission from the holding institute ». On donne l'adresse, on ne télécharge pas.",
+   "text": "sources/grc-manuscripts/, écrit par scripts/greek_transcriptions.py"
   }
  }
 }
