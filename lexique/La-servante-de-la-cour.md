@@ -12,9 +12,9 @@ Elle le retrouve là. Cette fois elle ne s'adresse plus à lui, elle parle aux g
 
 ## Celle de la porte
 
-*Jean* raconte la scène un peu autrement. La servante garde la porte. Un disciple connu dans la maison lui a parlé pour faire entrer [[Kefaʾ|Kéfāʾ]]. C'est en lui ouvrant qu'elle demande : « *N'es-tu pas, toi aussi, un des disciples de cet homme ?* » Il répond : « *Je n'en suis pas* » (*Jean* 18:17).
+*Jean* raconte la scène un peu autrement. La servante garde la porte. [[Le-disciple-connu-du-kohen-gadol|Un disciple connu dans la maison]] lui a parlé pour faire entrer [[Kefaʾ|Kéfāʾ]]. C'est en lui ouvrant qu'elle demande : « *N'es-tu pas, toi aussi, un des disciples de cet homme ?* » Il répond : « *Je n'en suis pas* » (*Jean* 18:17).
 
-Est-ce la même femme ? Dans *Matthieu* 26:71, elles sont deux à le reconnaître, l'une après l'autre. Aucun récit ne donne de nom.
+Est-ce la même femme ? Dans *Matthieu* 26:71, elles sont deux à le reconnaître, l'une après [[L-autre-servante-de-la-cour|l'autre]]. Aucun récit ne donne de nom.
 
 ## D'où nous le savons
 

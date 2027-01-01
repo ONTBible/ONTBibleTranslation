@@ -15,7 +15,7 @@
 
 Le corpus la connaît d'abord comme ==alliée==. [[Ḥiram-roi-de-Tsor|Ḥīřām]], roi de Tsoř, envoie à [[Dāwid]] du cèdre, des charpentiers et des tailleurs de pierre (*2 Samuel* 5:11). Puis à [[Shelomoh|Shəlomoh]] les bois du [[Levanon|Ləvānōn]] pour la maison de **YHWH**, et les deux rois concluent une **bəřīth** (*1 Rois* 5:26 (5:12)).
 
-Un autre [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'une veuve et d'un père de Tsoř, coule le bronze des colonnes de la maison (*1 Rois* 7:13-14). ==La maison de **YHWH** porte le travail de Tsoř.==
+Un autre [[Ḥiram-l-artisan-du-bronze|Ḥīřām]], fils d'[[La-mere-de-Ḥiram-l-artisan|une veuve]] et d'[[Le-pere-de-Ḥiram-l-artisan|un père de Tsoř]], coule le bronze des colonnes de la maison (*1 Rois* 7:13-14). ==La maison de **YHWH** porte le travail de Tsoř.==
 
 [[Ḥiram-roi-de-Tsor|Ḥīřām]] appelle [[Shelomoh|Shəlomoh]] « *mon frère* » (*1 Rois* 9:13). Bien plus tard, *Amos* 1:9 reprochera à Tsoř de ne pas s'être souvenue de « *la* **bəřīth** *des frères* ».
 
@@ -27,7 +27,7 @@ La ville qui s'appelle « rocher » sera raclée jusqu'à n'être plus ==qu'un
 
 ## Le prince de Tsoř
 
-*Ézéchiel* 28 s'adresse à celui qui la gouverne. Son **lév** s'est élevé, et il a dit : « *je suis* **ʾÉl** *; je siège au siège de* **ʾĔlohīm** *au cœur des mers* ». La réponse tient en une ligne : « *et toi, tu es* **ʾĀdām** *et non* **ʾÉl** » (*Ézéchiel* 28:2).
+*Ézéchiel* 28 s'adresse à [[Le-roi-de-Tsor-au-temps-de-Yeḥezqeʾl|celui qui la gouverne]]. Son **lév** s'est élevé, et il a dit : « *je suis* **ʾÉl** *; je siège au siège de* **ʾĔlohīm** *au cœur des mers* ». La réponse tient en une ligne : « *et toi, tu es* **ʾādām** *et non* **ʾÉl** » (*Ézéchiel* 28:2).
 
 Puis la complainte sur le roi de Tsoř lui dit des choses qu'on ne dit pas d'un homme : qu'il était en [[ʿÉdèn]], le jardin d'**ʾĔlohīm**, et « *tu étais un* **kəřūv** » (*Ézéchiel* 28:13-14). Les consonnes de ce dernier verset peuvent aussi se lire « *avec le* **kəřūv** », et la Septante l'a lu ainsi : « *je t'ai placé avec le keroub* ».
 

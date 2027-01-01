@@ -20,7 +20,7 @@ Il n'a pas fini de parler que [[Rivqah|Řivqāh]] arrive, la cruche sur l'épaul
 
 Il sort un anneau d'or et deux bracelets. Il apprend qu'elle est de la famille d'[[ʾAvraham|ʾAvřāhām]]. Alors il s'incline et bénit **YHWH** (*Genèse* 24:26-27).
 
-Chez elle, on pose à manger devant lui. Il refuse : « *Je ne mangerai pas avant d'avoir dit mes paroles* » (*Genèse* 24:33). Il raconte tout, du serment jusqu'au puits. La famille dit oui. Il s'incline encore jusqu'à terre, puis sort l'argent, l'or et les vêtements pour [[Rivqah|Řivqāh]], et des cadeaux pour son frère et sa mère.
+Chez elle, on pose à manger devant lui. Il refuse : « *Je ne mangerai pas avant d'avoir dit mes paroles* » (*Genèse* 24:33). Il raconte tout, du serment jusqu'au puits. La famille dit oui. Il s'incline encore jusqu'à terre, puis sort l'argent, l'or et les vêtements pour [[Rivqah|Řivqāh]], et des cadeaux pour son frère et [[La-mere-de-Rivqah|sa mère]].
 
 ## Ne me retardez pas
 

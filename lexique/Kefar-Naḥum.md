@@ -22,7 +22,7 @@ Un village de pêcheurs ==sur la rive septentrionale du lac de [[Kinneret|Kinnè
 
 C'est là que [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] s'installe en quittant [[Natsrat|Nātsəřath]] (*Matthieu* 4:13). Les Bəsōřōth l'appellent ==« sa ville »== (*Matthieu* 9:1), et quand il y rentre, on dit qu'il est ==« à la maison »== (*Marc* 2:1).
 
-Tout y commence. Un Shabbat, dans la maison de réunion, un homme pris par un esprit impur se met à crier ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit de se taire, et l'esprit sort (*Marc* 1:21-28). En sortant, il entre chez [[Kéfāʾ]], dont la belle-mère est couchée avec la fièvre ; il la prend par la main et la relève (*Marc* 1:29-31). Le soir, ==toute la ville est rassemblée devant la porte==.
+Tout y commence. Un Shabbat, dans la maison de réunion, [[L-homme-possede-de-la-synagogue-de-Kefar-Naḥum|un homme]] tenu par une **řūaḥ** qui n'est pas **tāhōř** se met à crier ; [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] lui dit de se taire, et elle sort (*Marc* 1:21-28). En sortant, il entre chez [[Kéfāʾ]], dont la belle-mère est couchée avec la fièvre ; il la prend par la main et la relève (*Marc* 1:29-31). Le soir, ==toute la ville est rassemblée devant la porte==.
 
 Puis la foule est telle qu'on ne peut plus entrer : quatre hommes ouvrent le toit et descendent un paralysé sur sa natte (*Marc* 2:1-12). Un centurion, qui a bâti la maison de réunion du village (*Luc* 7:5), demande seulement ==une parole==, de loin (*Luc* 7:1-10).
 

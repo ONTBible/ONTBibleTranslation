@@ -8,7 +8,7 @@
 
 ## Tout ce qu'on sait
 
-Le texte ne donne pas son nom et ne dit pas dans quelle maison elle servait. Il ne rapporte aucune parole d'elle. Un garçon finit par voir les deux jeunes hommes et les dénonce. Elle, il n'est pas dit qu'on l'ait soupçonnée.
+Le texte ne donne pas son nom et ne dit pas dans quelle maison elle servait. Il ne rapporte aucune parole d'elle. [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|Un garçon]] finit par voir les deux jeunes hommes et les dénonce. Elle, il n'est pas dit qu'on l'ait soupçonnée.
 
 ## D'où nous le savons
 

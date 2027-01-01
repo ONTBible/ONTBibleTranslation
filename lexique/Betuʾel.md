@@ -23,7 +23,7 @@ Le serviteur d'[[ʾAvraham|ʾAvřāhām]] cherche une **ʾishshāh** pour [[Yits
 
 À la maison, c'est surtout son frère [[Lavan|Lāvān]] qui reçoit le visiteur. ==BəthūʾÉl ne parle qu'une fois, et son fils est nommé avant lui== : « *La chose vient de **YHWH**, nous ne pouvons rien te dire, ni **řaʿ** ni **tōv*** », ni en mal ni en bien (*Genèse* 24:50).
 
-Ensuite, on ne le voit plus. Les cadeaux vont au frère et à la mère (*Genèse* 24:53). Ce sont eux aussi qui voudraient garder [[Rivqah|Řivqāh]] quelques jours encore. Le texte n'explique pas ce silence du père.
+Ensuite, on ne le voit plus. Les cadeaux vont au frère et à [[La-mere-de-Rivqah|la mère]] (*Genèse* 24:53). Ce sont eux aussi qui voudraient garder [[Rivqah|Řivqāh]] quelques jours encore. Le texte n'explique pas ce silence du père.
 
 ## Une maison où l'on revient
 

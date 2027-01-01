@@ -10,7 +10,7 @@
 
 (*Shālèf* / שָׁלֶף). On y entend *shālaf* (שָׁלַף), ==tirer dehors==. C'est le plus souvent le geste de l'épée. En *Juges* 8:20, un tout jeune homme « *ne tira pas son épée, car il avait peur* ».
 
-Le même verbe a un emploi très paisible. En *Ruth* 4:8, un homme cède son droit de rachat, et pour le montrer « *il retira sa sandale* ».
+Le même verbe a un emploi très paisible. En *Ruth* 4:8, [[Le-goʾel-qui-renonce|un homme]] cède son droit de rachat, et pour le montrer « *il retira sa sandale* ».
 
 ==Le texte n'explique pas le nom.== Entendre l'épée ou la sandale dans Shālèf, c'est écouter la ressemblance, rien de plus.
 

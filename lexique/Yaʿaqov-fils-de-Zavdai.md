@@ -28,7 +28,7 @@ Avec [[Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], il est de ceux q
 
 ## La coupe
 
-Un jour, les deux frères demandent à siéger, l'un à droite et l'autre à gauche, quand viendra le règne. Matthieu fait porter la demande par leur mère (Matthieu 20:20) ; Marc la met dans leur propre bouche (Marc 10:35-37). L'ONT garde les deux.
+Un jour, les deux frères demandent à siéger, l'un à droite et l'autre à gauche, quand viendra le règne. Matthieu fait porter la demande par [[La-mere-des-fils-de-Zavday|leur mère]] (Matthieu 20:20) ; Marc la met dans leur propre bouche (Marc 10:35-37). L'ONT garde les deux.
 
 La réponse est une question : « *pouvez-vous boire la coupe que je bois ?* » Ils disent : nous le pouvons. Et il leur est répondu : ==vous la boirez== (Marc 10:38-39).
 

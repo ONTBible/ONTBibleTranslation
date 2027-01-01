@@ -17,7 +17,7 @@
 
 La source est juste en dehors de [[Yerushalayim|Yəřūshālayim]], au pied de la ville. La frontière entre [[Yehudah|Yəhūdāh]] et [[Binyamin|Binyāmin]] passe là (*Josué* 15:7 et 18:16).
 
-[[ʾAvshalom|ʾAvshālōm]] a pris la ville à son père [[Dawid|Dāwid]]. Deux fils de **kohănīm** sont restés fidèles à [[Dawid|Dāwid]] : Yəhōnāthān, fils d'[[ʾEvyatar|ʾÈvyāthāř]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Ils se tiennent à ʿÉn-Řogél. Ils ne doivent pas être vus en ville. [[La-servante-de-ʿEn-Rogel|Une servante]] vient leur dire la nouvelle, et ils courent la porter à [[Dawid|Dāwid]] (*2 Samuel* 17:17). Une femme qui va à la source n'étonne personne. Mais un garçon aperçoit les deux messagers (*2 Samuel* 17:18).
+[[ʾAvshalom|ʾAvshālōm]] a pris la ville à son père [[Dawid|Dāwid]]. Deux fils de **kohănīm** sont restés fidèles à [[Dawid|Dāwid]] : Yəhōnāthān, fils d'[[ʾEvyatar|ʾÈvyāthāř]], et [[ʾAḥimaʿats-fils-de-Tsadoq|ʾĂḥīmaʿats]], fils de [[Tsadoq-le-kohen-de-Dawid|Tsādōq]]. Ils se tiennent à ʿÉn-Řogél. Ils ne doivent pas être vus en ville. [[La-servante-de-ʿEn-Rogel|Une servante]] vient leur dire la nouvelle, et ils courent la porter à [[Dawid|Dāwid]] (*2 Samuel* 17:17). Une femme qui va à la source n'étonne personne. Mais [[Le-garcon-qui-denonce-Yehonatan-et-ʾAḥimaʿats|un garçon]] aperçoit les deux messagers (*2 Samuel* 17:18).
 
 ## La fête interrompue
 

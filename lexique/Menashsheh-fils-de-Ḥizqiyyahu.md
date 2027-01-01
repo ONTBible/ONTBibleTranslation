@@ -17,7 +17,7 @@
 
 Il monte sur le trône à douze ans, et il règne ==cinquante-cinq ans== à [[Yerushalayim|Yəřūshālayim]] — le plus long règne de tous les rois de [[Yehudah|Yəhūdāh]] (*2 Rois* 21:1). Sa mère s'appelle Ḥèftsī-vāh, *mon plaisir est en elle*.
 
-*2 Rois* 21 ne dit rien de bon de lui. Il rebâtit les hauts lieux que son père avait abattus, dresse un autel à [[Baʿal]] et une [[ʾĂshéřāh]], et place l'image d'*hā-[[ʾAsherah|ʾĂshéřāh]]* dans la maison de **YHWH** (21:7). Il fait passer son fils par le feu (21:6), et ==répand le sang innocent jusqu'à en remplir [[Yerushalayim|Yəřūshālayim]]== — *pèh lā-fèh*, de bouche à bouche (21:16).
+*2 Rois* 21 ne dit rien de bon de lui. Il rebâtit les hauts lieux que son père avait abattus, dresse un autel à [[Baʿal]] et une [[ʾĂshéřāh]], et place l'image d'*hā-[[ʾAsherah|ʾĂshéřāh]]* dans la maison de **YHWH** (21:7). Il fait passer [[Le-fils-de-Menashsheh-passe-par-le-feu|son fils]] par le feu (21:6), et ==répand le sang innocent jusqu'à en remplir [[Yerushalayim|Yəřūshālayim]]== — *pèh lā-fèh*, de bouche à bouche (21:16).
 
 Quand la ville tombera, le livre écrira que c'était « *à cause des* **ḥattāʾth** *de Mənashshèh* » (*2 Rois* 24:3). Et *YiřməYāhū* le redit : « *à cause de Mənashshèh, fils de [[Ḥizqiyyahu|YəḥizqiYYāhū]],* **mèlèkh** *de [[Yehudah|Yəhūdāh]], pour ce qu'il a fait dans [[Yerushalayim|Yəřūshālayim]]* » (*Jérémie* 15:4).
 
@@ -27,7 +27,7 @@ Quand la ville tombera, le livre écrira que c'était « *à cause des* **ḥat
 
 ==Deux livres, deux récits du même règne.== L'un se tait sur la captivité, l'autre en fait le tournant. Rien, dans le texte, ne les accorde.
 
-Qumrân a conservé en hébreu un morceau de prière sous ce titre : « *Prière de Mənashshèh, roi de [[Yehudah|Yəhūdāh]], quand le roi d'[[ʾAssur|ʾAshshūř]] l'emprisonna* ».
+Qumrân a conservé en hébreu un morceau de prière sous ce titre : « *Prière de Mənashshèh, roi de [[Yehudah|Yəhūdāh]], quand* [[Le-roi-d-ʾAssur-qui-prend-Menashsheh|le roi d'ʾAshshūř]] *l'emprisonna* ».
 
 ## Son nom chez les rois d'ʾAshshūř
 

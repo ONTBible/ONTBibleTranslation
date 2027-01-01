@@ -13,7 +13,7 @@
 
 ## La mère de ḤizqiYYāhū
 
-ʾĂvī est la fille de [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Elle épouse [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Le livre raconte que celui-ci a fait passer un de ses fils par le feu (*2 Rois* 16:3).
+ʾĂvī est la fille de [[Zekharyah-pere-d-ʾAvi|ZəkhařYāh]]. Elle épouse [[ʾAḥaz|ʾĀḥāz]], **mèlèkh** de [[Yehudah|Yəhūdāh]]. Le livre raconte que celui-ci a fait passer [[Le-fils-d-ʾAḥaz-passe-par-le-feu|un de ses fils]] par le feu (*2 Rois* 16:3).
 
 Un autre fils, celui d'ʾĂvī, devient **mèlèkh** à vingt-cinq ans. C'est [[Ḥizqiyyahu|ḤizqiYYāhū]], qui fait disparaître les hauteurs où l'on offrait des sacrifices, et règne vingt-neuf ans (*2 Rois* 18:2-4). Sa mère n'est nommée qu'au début de son règne.
 

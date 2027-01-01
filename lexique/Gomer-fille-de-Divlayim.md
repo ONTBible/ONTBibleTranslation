@@ -14,7 +14,7 @@
 
 **YHWH** demande à [[Hosheaʿ|Hōshéaʿ]] d'épouser une femme infidèle, parce que le pays lui est infidèle (*Osée* 1:2). [[Hosheaʿ|Hōshéaʿ]] épouse Gomèř, et elle lui donne un fils (*Osée* 1:3).
 
-Une fille naît ensuite, puis un autre garçon. À chaque naissance, c'est **YHWH** qui dicte le nom de l'enfant, et ce nom est un message pour tout le peuple. Gomèř a porté, mis au monde et allaité ces trois enfants. Le livre ne rapporte pas un mot d'elle.
+Une fille naît ensuite, puis un autre garçon. À chaque naissance, c'est **YHWH** qui dicte le nom de l'enfant, et ce nom est un message pour tout le peuple. Gomèř a porté et mis au monde ces trois enfants. Le texte dit aussi qu'elle a sevré la fille (*Osée* 1:8). Le livre ne rapporte pas un mot d'elle.
 
 ## Voir aussi
 

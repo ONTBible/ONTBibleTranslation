@@ -29,7 +29,7 @@ Elle est donc la mère de deux façons de vivre. Puis on l'appelle une dernière
 
 > « *ʿĀdāh et [[Tsillāh]], écoutez ma voix.* » (*Genèse* 4:23)
 
-Il leur chante qu'il a tué un homme pour une blessure. Le texte ne dit pas ce qu'elles ont répondu.
+Il leur chante qu'il a tué [[L-homme-tue-par-Lamekh|un homme]] pour une blessure. Le texte ne dit pas ce qu'elles ont répondu.
 
 ## Une autre ʿĀdāh
 

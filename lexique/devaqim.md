@@ -11,7 +11,7 @@
 
 ## Ce que le pluriel dit
 
-Une flèche part sans viser personne. Elle entre « *entre les* dəvāqīm *et la cuirasse* » (*1 Rois* 22:34). L'homme touché est un **mèlèkh** déguisé en soldat. Il dit à son cocher : « *Tourne ta main et fais-moi sortir du camp, car je suis blessé.* » On le tient debout dans son char, face à [[ʾAram|ʾĂřām]]. Le soir, il meurt (22:35).
+Une flèche part sans viser personne. Elle entre « *entre les* dəvāqīm *et la cuirasse* » (*1 Rois* 22:34). L'homme touché est un **mèlèkh** déguisé en soldat. Il dit à [[Le-conducteur-du-char-d-ʾAḥʾav|son cocher]] : « *Tourne ta main et fais-moi sortir du camp, car je suis blessé.* » On le tient debout dans son char, face à [[ʾAram|ʾĂřām]]. Le soir, il meurt (22:35).
 
 Les *dəvāqīm* (*dəvāqīm* / דְּבָקִים) sont sans doute les jointures de l'armure, là où les pièces se touchent. ==Une armure en a plus d'une : le mot est au pluriel.==
 

@@ -15,7 +15,7 @@
 
 Shélāh a deux grands frères, et les deux sont morts après avoir pris [[Tamar-belle-fille-de-Yehudah|Tāmāř]] pour **ʾishshāh**. C'est maintenant son tour de donner un enfant à cette maison.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son père, a peur. Il renvoie [[Tamar-belle-fille-de-Yehudah|Tāmāř]] chez son propre père, « *jusqu'à ce que grandisse Shélāh, mon fils* ». En lui-même, il pense : « *De peur qu'il ne meure, lui aussi, comme ses frères* » (*Genèse* 38:11).
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]], son père, a peur. Il renvoie [[Tamar-belle-fille-de-Yehudah|Tāmāř]] chez [[Le-pere-de-Tamar|son propre père]], « *jusqu'à ce que grandisse Shélāh, mon fils* ». En lui-même, il pense : « *De peur qu'il ne meure, lui aussi, comme ses frères* » (*Genèse* 38:11).
 
 Shélāh grandit. Rien ne se passe. [[Tamar-belle-fille-de-Yehudah|Tāmāř]] voit bien qu'on ne la lui donne pas (*Genèse* 38:14), et elle agit seule. Plus tard, [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] reconnaîtra qu'il a eu tort : « *je ne l'ai pas donnée à Shélāh, mon fils* » (*Genèse* 38:26).
 

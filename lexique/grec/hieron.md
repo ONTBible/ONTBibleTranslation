@@ -22,7 +22,7 @@ Le grec du Nouveau Testament a un second mot, *naos*, pour le bâtiment du sanct
 
 ### Rare dans la Septante
 
-L'*hieron* pouvait être la demeure de n'importe quel dieu : à [[Efesos]], c'est celui d'[[Artemis|Artémis]] (*Actes* 19:27). La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie presque pas dans les livres traduits de l'hébreu : deux cas seulement ont pu être comparés. Il devient très fréquent dans les livres des Maccabées.
+L'*hieron* pouvait être la demeure de n'importe quel dieu : à [[Efesos]], c'est celui d'[[Artemis|Artemis]] (*Actes* 19:27). La Septante, la traduction grecque de la Bible hébraïque, ne l'emploie presque pas dans les livres traduits de l'hébreu : deux cas seulement ont pu être comparés. Il devient très fréquent dans les livres des Maccabées.
 
 ## D'où nous le savons
 

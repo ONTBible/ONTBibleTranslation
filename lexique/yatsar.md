@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Yirmeyahu|YiřməYāhū]] descend à la maison du potier. L'homme travaille à son tour. Le vase qu'il fait se gâte dans sa main. Il ne jette pas l'argile : « *il en refit un autre vase, comme il lui semblait bon* » (Jérémie 18:3-4).
+[[Yirmeyahu|YiřməYāhū]] descend à la maison du [[Le-potier-chez-qui-descend-Yirmeyahu|potier]]. L'homme travaille à son tour. Le vase qu'il fait se gâte dans sa main. Il ne jette pas l'argile : « *il en fit un autre vase, comme il était droit aux yeux du potier de le faire* » (Jérémie 18:3-4).
 
 L'artisan de cette scène s'appelle *yōtsér*, le potier, et ce nom vient de notre verbe : *yātsař* (יָצַר), ==façonner==, donner une forme avec ses mains.
 

@@ -9,7 +9,7 @@
 
 ## La question qu'on pose à quelqu'un qui arrive
 
-Un enfant vient de mourir. Sa mère l'a couché sur le lit du **nāvīʾ**, elle a fermé la porte et fait seller une ânesse. L'homme la voit venir de loin, et il envoie son serviteur au-devant d'elle avec trois questions :
+Un enfant vient de mourir. Sa mère l'a couché sur le lit du **nāvīʾ**, elle a fermé la porte et sellé une ânesse. L'homme la voit venir de loin, et il envoie son serviteur au-devant d'elle avec trois questions :
 
 « *Est-ce **shālōm** pour toi ? Est-ce **shālōm** pour ton **ʾīsh** ? Est-ce **shālōm** pour l'enfant ?* » Elle répond un seul mot : « ***shālōm*** » (*2 Rois* 4:26).
 

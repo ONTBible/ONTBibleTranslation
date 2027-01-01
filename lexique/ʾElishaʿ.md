@@ -26,7 +26,7 @@ Puis le corpus aligne ses actes, l'un après l'autre : l'huile de la veuve, le f
 
 Lui n'est pas emporté : il tombe malade ==de la maladie dont il mourra==. Le roi [[Yoʾash-fils-de-Yehoʾaḥaz|Yōʾāsh]] de [[Yisraʾel|YisřāʾÉl]] descend pleurer sur son visage, et il crie ==les mots mêmes== qu'ʾĔlīshāʿ avait criés au départ d'[[ʾEliyyahu|ʾÉliYYāhū]] : *mon père, mon père, char de [[Yisraʾel|YisřāʾÉl]] et ses cavaliers*. Le disciple reçoit à sa mort la parole qu'il avait donnée (13:14).
 
-Et le récit ajoute une chose, sans la commenter : un mort jeté en hâte dans sa tombe touche ses os, ==et se lève sur ses pieds== (13:21).
+Et le récit ajoute une chose, sans la commenter : [[Le-mort-qui-revit-au-contact-d-ʾElishaʿ|un mort]] jeté en hâte dans sa tombe touche ses os, ==et se lève sur ses pieds== (13:21).
 
 Dans les *Bəsōřōth*, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] le cite à [[Natsrat|Nātsəřath]] : il y avait bien des hommes atteints de *tsāřaʿath* en [[Yisraʾel|YisřāʾÉl]] au temps du **nāvīʾ** ʾĔlīshāʿ, ==et aucun ne fut rendu **tāhōř**, sinon [[Naʿaman|Naʿămān]] l'Araméen== (*Luc* 4:27).
 

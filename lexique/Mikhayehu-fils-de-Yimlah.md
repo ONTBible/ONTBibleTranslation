@@ -24,7 +24,7 @@ Il est ==fils de [[Yimlah|Yimlāh]]==, **nāvīʾ** dans le royaume du septentri
 
 ### Le nāvīʾ qui imite les autres
 
-On va le chercher, et le messager lui conseille de parler comme tout le monde. Il répond : ==ce que **YHWH** me dira, je le dirai==.
+On va le chercher, et [[Le-saris-envoye-chercher-Mikhayehu|le messager]] lui conseille de parler comme tout le monde. Il répond : ==ce que **YHWH** me dira, je le dirai==.
 
 Devant les deux rois, il dit d'abord… ==exactement ce que disent les quatre cents== : monte, et réussis. Le roi entend que c'est faux. « *Combien de fois t'adjurerai-je de ne me dire que la vérité ?* »
 
@@ -46,7 +46,7 @@ Sa dernière parole : « *si tu reviens en* **shālōm**, **YHWH** *n'a pas par
 
 ### La flèche
 
-À la bataille, [[ʾAḥʾav|ʾAḥʾāv]] se déguise. Mais ==un homme tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les *dəvāqīm* et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
+À la bataille, [[ʾAḥʾav|ʾAḥʾāv]] se déguise. Mais ==[[L-archer-qui-tire-au-hasard|un homme]] tire à l'arc, au hasard== — *lə-thummō*, dans sa simplicité —, et la flèche entre ==entre les *dəvāqīm* et la cuirasse==, là où deux pièces se joignent (*1 Rois* 22:34). Le roi meurt le soir. Le texte ne dit plus rien de Mīkhāyhū.
 
 ## Voir aussi
 

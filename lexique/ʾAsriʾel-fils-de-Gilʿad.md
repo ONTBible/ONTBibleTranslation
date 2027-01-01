@@ -15,7 +15,7 @@
 
 Quand on compte les tribus au bord du [[Yarden|Yařdén]], ʾAsřīʾÉl est le troisième des six fils de [[Gilʿad-fils-de-Makhir|Gilʿād]] (*Nombres* 26:31). Il garde la même place quand on tire au sort la terre des familles de [[Menashsheh|Mənashshèh]] (*Josué* 17:2).
 
-*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], mais il le dit fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], né de sa concubine, une femme d'[[ʾAram|ʾĂřām]]. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
+*1 Chroniques* 7:14 cite aussi un [[ʾAsriʾel-fils-de-Menashsheh|ʾAsřīʾÉl]], mais il le dit fils de [[Menashsheh-fils-de-Yosef|Mənashshèh]], né de [[ha-ʾArammiyyah-mere-de-Makhir|sa concubine]], une femme d'[[ʾAram|ʾĂřām]]. Est-ce un autre homme, ou le même rattaché autrement ? Le texte ne permet pas de trancher.
 
 ## Voir aussi
 

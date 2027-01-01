@@ -29,7 +29,7 @@ Dans la Bible, le matin est souvent l'heure des réponses.
 
 - La mer revient à sa place « *au tournant du matin* », et l'armée de [[Mitsrayim|Mitsřayim]] ne passe pas (*Exode* 14:27).
 - La nourriture du désert se ramasse au matin, et « *au matin vous verrez la **kāvōd** de **YHWH*** » (*Exode* 16:7).
-- Une mère regarde un enfant mort « *au matin* », et voit que ce n'est pas le sien (*1 Rois* 3:21).
+- Une mère regarde [[L-enfant-mort-dans-la-nuit|un enfant mort]] « *au matin* », et voit que ce n'est pas le sien (*1 Rois* 3:21).
 
 Alors ceux qui souffrent se mettent à l'attendre. « *Le soir, les pleurs viennent loger ; et au matin, un cri de joie* » (*Psaumes* 30:6 (30:5)).
 

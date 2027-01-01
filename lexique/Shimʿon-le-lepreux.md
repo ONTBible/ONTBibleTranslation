@@ -17,7 +17,7 @@
 
 Quelques jours avant sa mort, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] mange à [[Beit-Anyah|Béth-ʿAnyāh]], « *dans la maison de Shimʿōn le lépreux* » (*Marc* 14:3). Shimʿōn avait sans doute été guéri : un lépreux vivait à l'écart et ne recevait personne. Le récit ne l'explique pas.
 
-Une femme entre, brise un flacon de parfum très cher et le verse sur la tête de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Certains s'indignent de ce gaspillage. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la défend. De Shimʿōn, on n'entend pas un mot.
+[[La-femme-au-nard-de-Beit-ʿAnyah|Une femme]] entre, brise un flacon de parfum très cher et le verse sur la tête de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Certains s'indignent de ce gaspillage. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] la défend. De Shimʿōn, on n'entend pas un mot.
 
 ## L'autre repas
 

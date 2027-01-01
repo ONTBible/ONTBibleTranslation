@@ -17,7 +17,7 @@ Ce sont deux gestes différents, et l'hébreu nomme le second.
 
 **Mōřèh** (מוֹרֶה) vient de *yāřāh* (*yāřāh* / יָרָה) — et le premier sens de ce verbe n'est pas d'enseigner. C'est ==jeter, lancer, décocher==. Le chant de la mer l'emploie pour ce qu'on fait d'une armée : *yāřāh va-yām* (*yāřāh va-yām* / יָרָה בַיָּם) — il l'a ==jetée== dans la mer (*Exode* 15:4). Rien d'un professeur.
 
-Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. [[Yehonatan|Yəhōnāthān]] envoie son garçon chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
+Et le mot **mōřèh** lui-même, exactement sous cette forme, désigne ==l'archer en train de tirer==. [[Yehonatan|Yəhōnāthān]] envoie [[Le-garcon-aux-fleches-de-Yehonatan|son garçon]] chercher les flèches *ʾăshèř ʾānokhī mōřèh* (*ʾăshèř ʾānokhī mōřèh* / אֲשֶׁר אָנֹכִי מוֹרֶה) — celles que je décoche —, et la fin du verset redit le verbe nu : il tira la flèche (*1 Samuel* 20:36). Le participe et le verbe se répondent dans le même souffle, et ils ne parlent que de trajectoire.
 
 La même forme sert ailleurs pour un homme méprisable qui ==fait des signes des doigts== : *mōřèh bə-ʾètsbəʿothāw* (*mōřèh bə-ʾètsbəʿothāw* / מֹרֶה בְּאֶצְבְּעֹתָיו), au livre des *Proverbes* (6:13). ==Il pointe==, et cela suffit à désigner.
 
@@ -65,7 +65,7 @@ Non pas « voici ce qui est interdit », mais ==« voici où regarder, voici par
 
 ## Celui qui enseigne
 
-Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie un **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
+Le mot désigne aussi une personne. Quand des colons étrangers peuplent la Samarie, on leur envoie [[Le-kohen-renvoye-a-Bet-ʾEl|un]] **kohén** déporté, et il est chez eux ==*mōřèh*== : il leur montre comment se tenir devant **YHWH** (*2 Rois* 17:28).
 
 Le plus beau passage est chez *YəshaʿYāhū*. « *Tes yeux verront ton **mōřèh**, et tes oreilles entendront une parole derrière toi : voici le chemin, marchez-y* » (*Ésaïe* 30:20-21). Celui qui enseigne se tient d'abord devant, là où on le voit. Puis il passe derrière, et il ne reste que sa voix, qui dit ==par où==. L'enseignement est encore un chemin qu'on montre.
 
@@ -73,7 +73,7 @@ Le plus beau passage est chez *YəshaʿYāhū*. « *Tes yeux verront ton **mō�
 
 Le mot français dit quelqu'un qui ==possède un savoir== et le transmet. On mesure sa compétence à ce qu'il sait, et l'on peut savoir beaucoup sans avoir rien vécu.
 
-L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *YəshaʿYāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de [[Ḥawwah|Ḥawwāh]], son **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
+L'hébreu met le **mōřèh** à côté de la **daʿath**. « *À qui enseignera-t-il* (yōřèh) *la* déʿāh *?* », demande *YəshaʿYāhū* (*Ésaïe* 28:9), avec un mot de la même famille. Et les lèvres du **kohén** « *gardent la **daʿath*** » quand on cherche la *tōřāh* à sa bouche (*Malachie* 2:7). Or ce connaître-là se dit aussi de l'**ʾādām** et de [[Ḥawwah|Ḥawwāh]], sa **ʾishshāh** (*Genèse* 4:1). C'est connaître ==pour s'être approché==, non pour avoir lu.
 
 Autrement dit :
 

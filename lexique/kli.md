@@ -8,7 +8,7 @@
 
 ## Le potier et l'objet manqué
 
-Entre chez un potier. [[Yirmeyahu|YiřməYāhū]] y est descendu, et il regarde les deux pierres tourner.
+Entre chez [[Le-potier-chez-qui-descend-Yirmeyahu|un potier]]. [[Yirmeyahu|YiřməYāhū]] y est descendu, et il regarde les deux pierres tourner.
 
 > « *Et le* **kəlī** *qu'il faisait avec l'argile fut gâté dans la main du potier. Et il recommença, et il en fit un autre* **kəlī**, *comme il était droit aux yeux du potier de le faire.* » (Jérémie 18:4)
 

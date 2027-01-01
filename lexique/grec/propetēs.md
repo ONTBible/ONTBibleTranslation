@@ -11,7 +11,7 @@
 
 Un corps penche en avant, et il va tomber. L'adjectif (*propetēs* / προπετής) vient du verbe *propiptō*, « tomber en avant ». Les Grecs le disaient d'une épaule qui descend, d'un œil trop saillant, d'un homme voûté. De là, il a passé au caractère : celui qui se jette dans l'action la tête la première, sans regarder.
 
-À [[Efesos]], une foule crie pendant environ deux heures pour la déesse [[Artemis|Artémis]]. Le secrétaire de la ville la calme et conclut : « *il faut que vous restiez calmes, et que vous ne fassiez rien de* propetes » (*Actes* 19:36).
+À [[Efesos]], une foule crie pendant environ deux heures pour la déesse [[Artemis|Artemis]]. Le secrétaire de la ville la calme et conclut : « *il faut que vous restiez calmes, et que vous ne fassiez rien de* propetes » (*Actes* 19:36).
 
 Dans *2 Timothée* 3:4, le mot vise des personnes. Il est pris dans une longue liste de ce que seront les hommes aux derniers jours, entre « *traîtres* » et « *aveuglés d'orgueil* ». « Emporté » ou « téméraire » conviennent.
 

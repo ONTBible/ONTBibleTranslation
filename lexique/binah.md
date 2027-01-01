@@ -8,7 +8,7 @@
 
 ## Deux femmes et un seul enfant
 
-Deux femmes sont devant le roi. Elles habitent la même maison. Elles ont accouché à trois jours l'une de l'autre, et un des enfants est mort dans la nuit. Chacune dit : le vivant est le mien. « *Aucun étranger n'était avec nous dans la maison* » (*1 Rois* 3:18). Pas de témoin. Deux paroles, exactement contraires.
+Deux femmes sont devant le roi. Elles habitent la même maison. Elles ont accouché à trois jours l'une de l'autre, et [[L-enfant-mort-dans-la-nuit|un des enfants]] est mort dans la nuit. Chacune dit : [[L-enfant-vivant-que-deux-femmes-reclament|le vivant]] est le mien. « *Aucun étranger n'était avec nous dans la maison* » (*1 Rois* 3:18). Pas de témoin. Deux paroles, exactement contraires.
 
 Peu avant, en songe, [[Shelomoh|Shəlomoh]] avait pu demander ce qu'il voulait. Il n'avait voulu ni de longs jours, ni la richesse, ni la mort de ses ennemis. Il avait demandé « *un **lév** qui écoute […] pour discerner entre le **tōv** et le **řaʿ*** » (*lə-hāvīn bén tōv lə-řāʿ* / לְהָבִין בֵּין טוֹב לְרָע), *1 Rois* 3:9.
 

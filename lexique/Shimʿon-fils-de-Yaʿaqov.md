@@ -23,7 +23,7 @@ Avec son frère [[Lewi-fils-de-Yaʿaqov|Léwī]], il venge leur sœur Dinah. Le 
 
 ## Celui qu'on lie
 
-Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==entendait==, car il y avait un interprète entre eux (42:23).
+Des années plus tard, en [[Mitsřayim]], les frères se tiennent devant un homme qu'ils ne reconnaissent pas, et se parlent entre eux : « *nous sommes coupables envers notre frère : nous avons vu sa détresse quand il nous suppliait, et nous n'avons pas entendu* » (*Genèse* 42:21). [[Reʾuven-fils-de-Yaʿaqov|Řəʾūvén]] répond : « *ne vous l'avais-je pas dit ? … et vous n'avez pas entendu* » (42:22). Et le texte ajoute qu'ils ne savaient pas que [[Yosef-fils-de-Yaʿaqov|Yōséf]] ==entendait==, car il y avait [[L-interprete-de-Yosef|un interprète]] entre eux (42:23).
 
 Alors [[Yosef-fils-de-Yaʿaqov|Yōséf]] prend Shimʿōn, et le fait lier sous leurs yeux (42:24).
 

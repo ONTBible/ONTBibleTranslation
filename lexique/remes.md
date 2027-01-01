@@ -36,7 +36,7 @@ Ce ne sont pas les bêtes qui font horreur. ==C'est qu'on se cache pour les ador
 
 ## Même les petits
 
-Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *avec la bête des champs, avec l'oiseau des* **shāmayim** *et le* řèmès *de l'* **ʾădāmāh** ». L'arc et l'épée seront brisés, et l'on dormira tranquille (*Osée* 2:20 (2:18)).
+Un jour, dit **YHWH** chez Osée, je couperai pour eux une **bəřīth** « *avec la bête des champs, avec l'oiseau des* **shāmayim** *et le* řèmès *de* l'**ʾădāmāh** ». L'arc et l'épée seront brisés, et l'on dormira tranquille (*Osée* 2:20 (2:18)).
 
 ==Pour que la paix soit entière, il faut que même le ras du sol y entre.==
 

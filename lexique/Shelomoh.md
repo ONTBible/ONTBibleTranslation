@@ -12,7 +12,7 @@
 
 (*Shəlomoh* / שְׁלֹמֹה) — bâti sur la racine ש־ל־ם, celle de **shālōm** : ce qui est entier, à qui rien ne manque. Le corpus lit lui-même le nom ainsi. Avant la naissance, **YHWH** dit à [[Dāwid]] : son fils sera un **ʾīsh** de repos, ==car Shəlomoh sera son nom, et je donnerai **shālōm** et tranquillité à [[Yisraʾel|YisřāʾÉl]] en ses jours== (*1 Chroniques* 22:9).
 
-Une autre lecture a été proposée, à partir du verbe de la même racine, *shillém* — ==restituer, compenser==. L'enfant naît après la mort du premier fils de [[Bat-Shevaʿ|Bath-Shèvaʿ]], et son nom dirait ==ce qui compense== cette perte. Le récit de la naissance ne le dit pas.
+Une autre lecture a été proposée, à partir du verbe de la même racine, *shillém* — ==restituer, compenser==. L'enfant naît après la mort du [[Le-premier-fils-de-Bat-Shevaʿ|premier fils]] de [[Bat-Shevaʿ|Bath-Shèvaʿ]], et son nom dirait ==ce qui compense== cette perte. Le récit de la naissance ne le dit pas.
 
 ## Deux noms, et qui les donne
 
@@ -26,7 +26,7 @@ Puis la phrase la plus courte : ==et **YHWH** l'aima==. **YHWH** envoie [[Natan-
 
 Il est jeune, et il est roi. À [[Givʿōn]], la nuit, **YHWH** lui parle en rêve : « *Demande ce que je dois te donner* » (*1 Rois* 3:5). Il ne demande ni des années, ni des richesses, ni la mort de ses ennemis. Il demande ==un **lév** qui écoute== — *lév shoméaʿ* —, pour juger le peuple et ==distinguer entre **tōv** et **řaʿ**== (3:9). Le verbe est *lə-hāvīn*, celui de **bīnāh** : séparer entre.
 
-Deux femmes arrivent devant lui avec un enfant vivant et un enfant mort. Chacune dit : le vivant est le mien. Il demande une épée et ordonne de couper l'enfant en deux. L'une crie, parce que ==ses entrailles brûlent pour son fils== : donnez-le-lui, mais ne le tuez pas (3:26).
+Deux femmes arrivent devant lui avec [[L-enfant-vivant-que-deux-femmes-reclament|un enfant vivant]] et [[L-enfant-mort-dans-la-nuit|un enfant mort]]. Chacune dit : le vivant est le mien. Il demande une épée et ordonne de couper l'enfant en deux. L'une crie, parce que ==ses entrailles brûlent pour son fils== : donnez-le-lui, mais ne le tuez pas (3:26).
 
 Tout [[Yisraʾel|YisřāʾÉl]] l'apprend, et voit ==que la **ḥokhmāh** d'**ʾĔlohīm** est en lui pour faire le **mishpāt**== (3:28). La **ḥokhmāh** n'y est pas un savoir : c'est ==ce qui fait aboutir un jugement==.
 

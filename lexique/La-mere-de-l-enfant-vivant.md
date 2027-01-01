@@ -2,7 +2,7 @@
 
 ## Deux femmes devant le roi
 
-Deux prostituées viennent devant le roi [[Shelomoh|Shəlomoh]]. Elles vivent dans la même maison. Chacune a eu un fils, à trois jours d'écart. L'un des deux est mort. Le texte ne donne aucun nom, ni aux mères, ni aux enfants.
+Deux prostituées viennent devant le roi [[Shelomoh|Shəlomoh]]. Elles vivent dans la même maison. Chacune a eu un fils, l'une au troisième jour après l'autre. [[L-enfant-mort-dans-la-nuit|L'un des deux]] est mort. Le texte ne donne aucun nom, ni aux mères, ni aux enfants.
 
 L'une raconte. La nuit, l'autre s'est couchée sur son enfant, et il est mort. Elle s'est levée et a échangé les bébés. « *Au matin, je me suis levée pour allaiter mon fils, et voici, il était mort. Je l'ai bien regardé : ce n'était pas le fils que j'avais mis au monde* » (*1 Rois* 3:21).
 
@@ -10,7 +10,7 @@ L'une raconte. La nuit, l'autre s'est couchée sur son enfant, et il est mort. E
 
 ## L'épée
 
-Le roi fait apporter une épée : « *Coupez en deux l'enfant vivant* » (*1 Rois* 3:25), une moitié pour chacune.
+Le roi fait apporter une épée : « *Coupez en deux* [[L-enfant-vivant-que-deux-femmes-reclament|l'enfant vivant]] » (*1 Rois* 3:25), une moitié pour chacune.
 
 Alors seulement on la reconnaît. « *Ses entrailles brûlaient pour son fils* » (*1 Rois* 3:26). Elle dit : « *Je t'en prie, mon seigneur, donnez-lui l'enfant vivant, ne le faites pas mourir !* » ==Elle préfère le perdre que le voir tué.==
 

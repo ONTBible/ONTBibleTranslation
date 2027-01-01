@@ -34,7 +34,7 @@ Il restera vingt ans loin de chez lui (31:41).
 
 ## La nuit où il change de nom
 
-Au retour, il est seul au bord d'un gué. Un homme lutte avec lui jusqu'à l'aube, et le frappe à la hanche. Yaʿăqov ne lâche pas : je ne te laisserai pas partir si tu ne me bénis pas.
+Au retour, il est seul au bord d'un gué. [[L-homme-qui-lutte-avec-Yaʿaqov|Un homme]] lutte avec lui jusqu'à l'aube, et le frappe à la hanche. Yaʿăqov ne lâche pas : je ne te laisserai pas partir si tu ne me bénis pas.
 
 Quel est ton nom ? demande l'autre. Il doit le dire : *Yaʿăqov*. ==Celui qui supplante.==
 

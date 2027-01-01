@@ -30,7 +30,7 @@ Sa propre fille descend se laver au fleuve. Elle voit une caisse dans les roseau
 
 ==L'enfant que l'ordre de Pařʿoh condamnait grandit ainsi comme le fils de sa fille.==
 
-Devenu homme, [[Mosheh|Moshèh]] tue un [[Mitsri|Mitsřī]] qui frappait un de ses frères. Pařʿoh l'apprend et veut le faire mourir. [[Mosheh|Moshèh]] s'enfuit au pays de [[Midyan|Midyān]] (*Exode* 2:15).
+Devenu homme, [[Mosheh|Moshèh]] tue [[Le-Mitsri-tue-par-Mosheh|un]] [[Mitsri|Mitsřī]] qui frappait [[L-ʿIvri-frappe-par-le-Mitsri|un de ses frères]]. Pařʿoh l'apprend et veut le faire mourir. [[Mosheh|Moshèh]] s'enfuit au pays de [[Midyan|Midyān]] (*Exode* 2:15).
 
 Le **mèlèkh** meurt longtemps après. Les fils de [[Yisraʾel|YisřāʾÉl]], eux, sont toujours esclaves, et ils crient (*Exode* 2:23).
 

@@ -30,7 +30,7 @@ On y offrait encore des sacrifices bien plus tard. [[ʿAmos-naviʾ-venu-de-Teqoa
 
 ## Plusieurs Gilgāl
 
-Le nom était porté par plusieurs lieux. [[ʾEliyyahu|ʾÉliYYāhū]] et [[ʾElishaʿ|ʾĔlīshāʿ]] partent d'un Gilgāl et *descendent* à [[Bet-ʾEl|Béth-ʾÉl]] (*2 Rois* 2:1-2) : ce n'est sans doute pas celui du [[Yarden|Yařdén]], qui est beaucoup plus bas. *Josué* 12:23 parle d'un « *roi de gōyim, à Gilgāl* ». C'est peut-être un troisième lieu.
+Le nom était porté par plusieurs lieux. [[ʾEliyyahu|ʾÉliYYāhū]] et [[ʾElishaʿ|ʾĔlīshāʿ]] partent d'un Gilgāl et *descendent* à [[Bet-ʾEl|Béth-ʾÉl]] (*2 Rois* 2:1-2) : ce n'est sans doute pas celui du [[Yarden|Yařdén]], qui est beaucoup plus bas. *Josué* 12:23 parle d'un « [[Le-roi-des-Goyim-de-Gilgal|roi]] *de gōyim, à Gilgāl* ». C'est peut-être un troisième lieu.
 
 Pour le Gilgāl du [[Yarden|Yařdén]], on a proposé un endroit à environ cinq kilomètres de l'ancienne [[Yeriḥo|Yəřīḥō]], près d'un bassin au nom ressemblant, Jiljuliyeh. Ce n'est pas prouvé.
 

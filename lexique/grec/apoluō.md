@@ -26,7 +26,7 @@ Devant [[Pilatos]], le mot devient celui du prisonnier. « *C'est une coutume c
 
 Une maladie aussi peut tenir quelqu'un attaché. À une femme courbée depuis dix-huit ans, [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] dit : « *femme, tu es* apolelusai *de ta faiblesse* » (*Luc* 13:12). Peu après, il compare cette femme au bœuf et à l'âne que l'on détache de la mangeoire pour les mener boire (*Luc* 13:15) ; le verbe y est *luō*, sans *apo*.
 
-### Renvoyer son **ʾishshāh**
+### Renvoyer sa **ʾishshāh**
 
 C'est enfin le verbe du divorce. [[Yosef-epoux-de-Miryam|Yōséf]], qui est **tsaddīq** et ne veut pas exposer [[Miryam-mère-de-Yeshuaʿ|Miřyām]] en public, « *résolut de* l'apolusai *en secret* » (*Matthieu* 1:19).
 

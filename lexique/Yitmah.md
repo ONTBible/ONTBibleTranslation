@@ -15,7 +15,7 @@
 
 Yithmāh est « *le [[Moʾav|Mōʾāvī]]* » : il est de [[Moʾav|Mōʾāv]], le pays de l'autre côté de la mer Morte (*1 Chroniques* 11:46). La liste compte d'autres étrangers, comme [[Tseleq|Tsèlèq]] l'[[ʿAmmon|ʿAmmōnī]] et [[ʾUriyyah-le-Ḥitti|ʾŪřiYYāh]] le [[Ḥitti|Ḥittī]].
 
-[[Dawid|Dāwid]] a des liens avec [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], son arrière-grand-mère, en venait. Il y a caché son père et sa mère quand [[Shaʾul-fils-de-Qish|Shāʾūl]] le cherchait (*1 Samuel* 22:3-4). Plus tard, il a battu ce peuple (*2 Samuel* 8:2). Yithmāh est entre les deux.
+[[Dawid|Dāwid]] a des liens avec [[Moʾav|Mōʾāv]]. [[Rut|Řūth]], son arrière-grand-mère, en venait. Il y a caché son père et [[La-mere-de-Dawid|sa mère]] quand [[Shaʾul-fils-de-Qish|Shāʾūl]] le cherchait (*1 Samuel* 22:3-4). Plus tard, il a battu ce peuple (*2 Samuel* 8:2). Yithmāh est entre les deux.
 
 ## D'où nous le savons
 

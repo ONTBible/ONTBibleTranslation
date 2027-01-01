@@ -9,7 +9,7 @@
 
 ## Ce que le mot dit
 
-[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], orfèvre à [[Efesos]], ameute les gens de son métier. Si [[Shaʾul-de-Tarsos|Shāʾūl]] continue, dit-il, la grande déesse [[Artemis|Artémis]] risque d'être dépouillée « *de sa* megaleiotētos, *elle que toute* l'[[Asia]] *et le monde habité vénèrent* » (*Actes* 19:27). La (*megaleiotēs* / μεγαλειότης) est la grandeur qui en impose, la majesté. On en a fait un titre, et les Grecs ont nommé ainsi la majesté du peuple romain.
+[[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], orfèvre à [[Efesos]], ameute les gens de son métier. Si [[Shaʾul-de-Tarsos|Shāʾūl]] continue, dit-il, la grande déesse [[Artemis|Artemis]] risque d'être dépouillée « *de sa* megaleiotētos, *elle que toute* l'[[Asia]] *et le monde habité vénèrent* » (*Actes* 19:27). La (*megaleiotēs* / μεγαλειότης) est la grandeur qui en impose, la majesté. On en a fait un titre, et les Grecs ont nommé ainsi la majesté du peuple romain.
 
 Ces textes ne l'emploient que trois fois, pour trois porteurs différents. [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]] vient de guérir un enfant, « *et tous étaient frappés de la* megaleiotēti d'**ʾĔlohīm** » (*Luc* 9:43).
 

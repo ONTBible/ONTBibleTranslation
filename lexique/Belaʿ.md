@@ -14,7 +14,7 @@ Les mêmes lettres font le verbe *bālaʿ*, ==avaler, engloutir==. *Bereshit Rab
 
 ## La ville sans roi nommé
 
-Cinq rois se révoltent. Quatre ont un nom. ==Le cinquième n'est que « *le roi de Bèlaʿ* »== (*Genèse* 14:2 et 14:8). Le récit a donné deux noms à la ville, et aucun à son roi.
+Cinq rois se révoltent. Quatre ont un nom. ==[[Le-roi-de-Belaʿ|Le cinquième]] n'est que « *le roi de Bèlaʿ* »== (*Genèse* 14:2 et 14:8). Le récit a donné deux noms à la ville, et aucun à son roi.
 
 Pourquoi deux noms ? Parce que le lecteur en aura besoin. Cinq chapitres plus loin, [[Lōt]] fuit [[Sedom|Sədom]] à l'aube. Il n'ira pas jusqu'à la montagne, il le sait. Alors il montre une ville du doigt : elle est toute proche, elle est petite, *mitsʿāř*. Il demande de s'y sauver, et on le lui accorde. « *C'est pourquoi on a appelé la ville [[Tsoʿař]]* » (19:22), la petite.
 

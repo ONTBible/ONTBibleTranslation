@@ -10,7 +10,7 @@
 
 ## Deux hommes se battent
 
-[[Mosheh|Moshèh]] sort, et il voit deux Hébreux qui se battent. Il s'adresse à celui qui a tort, et le texte l'appelle d'un mot : « *Il dit au **řāshāʿ** : pourquoi frappes-tu ton compagnon ?* » (*Exode* 2:13)
+[[Mosheh|Moshèh]] sort, et il voit deux Hébreux qui se battent. Il s'adresse à [[L-ʿIvri-qui-repond-a-Mosheh|celui qui a tort]], et le texte l'appelle d'un mot : « *Il dit au **řāshāʿ** : pourquoi frappes-tu* [[L-ʿIvri-frappe-par-son-compagnon|ton compagnon]] *?* » (*Exode* 2:13)
 
 Voilà le sens de base. **Řāshāʿ** (רָשָׁע), ==c'est celui qui est dans son tort==. Pas un monstre. Un homme qui a levé la main sur un autre.
 

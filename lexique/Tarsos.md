@@ -19,7 +19,7 @@ Tarsos est la grande ville de [[Kilikia]], au midi de la Turquie d'aujourd'hui. 
 
 [[Shaʾul-de-Tarsos|Shāʾūl]] y est né (*Actes* 22:3). À [[Dammeseq|Dammèsèq]], un disciple, [[Ḥananyah-de-Dammaseq|ḤănanYāh]], doit aller le trouver. On le lui désigne ainsi : « *cherche un nommé* [[Shaʾul-de-Tarsos|Shāʾūl]], *de Tarsos* » (*Actes* 9:11).
 
-Plus tard, des soldats l'arrêtent à [[Yerushalayim|Yəřūshālayim]] et le prennent pour un autre. Il répond : « *Je suis un [[Ioudaioi|Yəhūdī]], de Tarsos en [[Kilikia]], citoyen d'une ville qui n'est pas sans renom* » (*Actes* 21:39).
+Plus tard, des soldats l'arrêtent à [[Yerushalayim|Yəřūshālayim]] et le prennent pour [[Le-Mitsri-qui-mena-quatre-mille-hommes-au-desert|un autre]]. Il répond : « *Je suis un [[Ioudaioi|Yəhūdī]], de Tarsos en [[Kilikia]], citoyen d'une ville qui n'est pas sans renom* » (*Actes* 21:39).
 
 ## Les années dont on ne sait rien
 

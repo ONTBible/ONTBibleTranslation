@@ -2,7 +2,7 @@
 
 ## Attendue à bord
 
-**ʾĔlohīm** annonce les eaux à [[Noaḥ]] et lui dit qui montera dans la grande caisse de bois : « *toi, tes fils, ton **ʾishshāh** et les femmes de tes fils avec toi* » (*Genèse* 6:18). Elle a donc sa place avant que rien ne commence. C'est à [[Noaḥ]] qu'on le dit. Le récit ne raconte pas comment elle l'apprend.
+**ʾĔlohīm** annonce les eaux à [[Noaḥ]] et lui dit qui montera dans la grande caisse de bois : « *toi, tes fils, ta **ʾishshāh** et les **nāshīm** de tes fils avec toi* » (*Genèse* 6:18). Elle a donc sa place avant que rien ne commence. C'est à [[Noaḥ]] qu'on le dit. Le récit ne raconte pas comment elle l'apprend.
 
 Son nom n'est jamais donné. Les trois fils, eux, sont nommés à chaque étape. Le livre des Jubilés, bien plus tardif, l'appelle Emzara.
 
@@ -12,7 +12,7 @@ Elle entre le jour même où les eaux arrivent, avec son mari, ses trois fils et
 
 ## Dehors
 
-Quand la terre est sèche, **ʾĔlohīm** dit de sortir. Cette fois, il parle d'elle juste après son mari : « *toi, ton **ʾishshāh**, tes fils et les femmes de tes fils* » (*Genèse* 8:16). Elle sort avec les autres. ==D'après le récit, tous les peuples de la terre viennent des trois fils sortis avec elle== (*Genèse* 9:19). Est-elle leur mère ? On le suppose, mais ce n'est pas écrit. Elle ne paraît plus ensuite.
+Quand la terre est sèche, **ʾĔlohīm** dit de sortir. Cette fois, il parle d'elle juste après son mari : « *toi, ta **ʾishshāh**, tes fils et les **nāshīm** de tes fils* » (*Genèse* 8:16). Elle sort avec les autres. ==D'après le récit, tous les peuples de la terre viennent des trois fils sortis avec elle== (*Genèse* 9:19). Est-elle leur mère ? On le suppose, mais ce n'est pas écrit. Elle ne paraît plus ensuite.
 
 ## D'où nous le savons
 

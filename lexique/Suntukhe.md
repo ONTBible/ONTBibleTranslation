@@ -14,7 +14,7 @@
 
 ## Elle a combattu avec Shāʾūl
 
-Suntukhē ne s'entend plus avec [[Euodia]] (*Philippiens* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] demande à quelqu'un, qu'il appelle « *vrai compagnon* » sans donner son nom, de les aider toutes les deux.
+Suntukhē ne s'entend plus avec [[Euodia]] (*Philippiens* 4:2). [[Shaʾul-de-Tarsos|Shāʾūl]] demande à [[Le-compagnon-de-joug-de-Filippoi|quelqu'un]], qu'il appelle « *vrai compagnon* » sans donner son nom, de les aider toutes les deux.
 
 Il dit aussi pourquoi elles comptent : « *Elles ont combattu avec moi pour l'annonce* » (*Philippiens* 4:3). Le verbe grec est celui des athlètes qui luttent côte à côte. Il ajoute que les noms de ceux qui travaillent avec lui « *sont dans le livre de la vie* ».
 

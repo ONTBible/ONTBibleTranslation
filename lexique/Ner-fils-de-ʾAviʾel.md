@@ -22,7 +22,7 @@ Mais on lit dans *1 Chroniques* 8:33 : « *Néř engendra [[Qish|Qīsh]], et [[
 
 Néř lui-même ne fait rien et ne dit rien. On le connaît parce que son fils est célèbre : [[ʾAvner|ʾAvnéř]], le chef de l'armée de [[Shaʾul-fils-de-Qish|Shāʾūl]]. En hébreu, on présente un homme par son père. Le nom de Néř revient donc aux moments graves de la vie de son fils.
 
-[[Dawid|Dāwid]] le crie dans la nuit, quand il réveille le camp endormi : il appelle « [[ʾAvner|ʾAvnéř]]*, fils de Néř* » (*1 Samuel* 26:14). [[Yoʾav|Yōʾāv]] l'entend quand on lui annonce que son ennemi est venu voir [[Dawid|Dāwid]] et qu'il est reparti en **shālōm** (*2 Samuel* 3:23).
+On le lit la nuit où [[Dawid|Dāwid]] réveille le camp endormi : il appelle « [[ʾAvner|ʾAvnéř]]*, fils de Néř* » (*1 Samuel* 26:14). [[Yoʾav|Yōʾāv]] l'entend quand on lui annonce que son ennemi est venu voir [[Dawid|Dāwid]] et qu'il est reparti en **shālōm** (*2 Samuel* 3:23).
 
 ## Après le meurtre
 

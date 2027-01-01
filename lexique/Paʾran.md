@@ -18,7 +18,7 @@ Où commence-t-il, où finit-il ? Le texte n'en trace pas les bords. Il le nomme
 
 Il paraît d'abord dans un nom de lieu, [[ʾÉl Pāʾřān]], où s'arrête l'armée des rois (*Genèse* 14:6). Puis des gens viennent y vivre.
 
-[[Hāgāř]] est renvoyée avec son fils. L'eau manque, l'enfant va mourir, et une source se montre. Alors [[YishmāʿÉʾl]] grandit là, tireur à l'arc. « *Il habita dans le désert de Pāʾřān, et sa mère prit pour lui une **ʾishshāh** du pays de [[Mitsřayim]]* » (*Genèse* 21:21).
+[[Hāgāř]] est renvoyée avec son fils. L'eau manque, l'enfant va mourir, et une source se montre. Alors [[YishmāʿÉʾl]] grandit là, tireur à l'arc. « *Il habita dans le désert de Pāʾřān, et sa mère prit pour lui* [[La-femme-de-Yishmaʿeʾl|une]] **ʾishshāh** *du pays de [[Mitsřayim]]* » (*Genèse* 21:21).
 
 D'autres y passent après lui :
 

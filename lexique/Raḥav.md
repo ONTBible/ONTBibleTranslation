@@ -26,7 +26,7 @@ Puis elle monte au toit et parle.
 
 *Je sais que **YHWH** vous a donné le pays.* Elle a entendu ce qui s'est passé à la mer des Joncs, et ce qui est arrivé aux deux rois de l'[[ʾĔmořī]], [[Siḥon|Sīḥōn]] et [[ʿŌg]]. *Notre **lév** a fondu*, dit-elle. Et elle conclut : « car **YHWH** votre **ʾĔlohīm**, il est **ʾĔlohīm** dans les **shāmayim** en haut et sur l'**ʾèřèts** en bas ». ==C'est la formule même que *Deutéronome* 4:39 met dans la bouche de [[Moshèh]]==, prononcée ici par une femme du pays qu'on vient prendre.
 
-Et elle demande ==ce qu'elle a donné== : *j'ai fait avec vous du **ḥèsèd** ; faites, vous aussi, du **ḥèsèd** avec la maison de mon père*. Une *zōnāh* de [[Kenaʿan|Kənaʿan]] parle aux envoyés d'[[YisřāʾÉl]] ==dans la langue de la **bəřīth**==.
+Et elle demande ==ce qu'elle a donné== : *j'ai fait avec vous du **ḥèsèd** ; faites, vous aussi, du **ḥèsèd** avec la maison de* [[Le-pere-de-Raḥav|mon père]]. Une *zōnāh* de [[Kenaʿan|Kənaʿan]] parle aux envoyés d'[[YisřāʾÉl]] ==dans la langue de la **bəřīth**==.
 
 ### Le cordon
 

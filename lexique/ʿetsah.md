@@ -14,7 +14,7 @@ Le roi [[Dawid|Dāwid]] fuit sa ville. Il monte la colline pieds nus, en pleuran
 
 [[Dawid|Dāwid]] ne maudit pas l'homme. Il prie contre ce que cet homme va dire : « *Rends folle, je t'en prie, la **ʿétsāh** d'[[ʾAḥitofel|ʾĂḥīthofèl]],* **YHWH** » (*2 Samuel* 15:31).
 
-Il avait de quoi trembler. Le récit dit que la **ʿétsāh** de cet homme valait « *comme si l'on interrogeait la parole d'* **ʾĔlohīm** » (*2 Samuel* 16:23). ==Une seule phrase de lui pouvait décider de la guerre.==
+Il avait de quoi trembler. Le récit dit que la **ʿétsāh** de cet homme valait « *comme si l'on interrogeait la parole* d'**ʾĔlohīm** » (*2 Samuel* 16:23). ==Une seule phrase de lui pouvait décider de la guerre.==
 
 ## Ce que le mot dit
 

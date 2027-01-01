@@ -19,7 +19,7 @@ L'ancien nom était *Qiřyath ʾAřbaʿ*, et le texte le rappelle plusieurs fois
 
 [[Lōt]] est parti vers la plaine. [[ʾAvřām]] reçoit l'ordre de parcourir le pays, en long et en large. Il déplace sa tente, et il s'arrête « *aux chênes de [[Mamřéʾ]], qui sont à Ḥèvřōn* ». Il y bâtit un *mizbéaḥ* (*Genèse* 13:18).
 
-C'est là qu'il se lie avec ses voisins, là qu'on vient lui dire que [[Lōt]] est prisonnier. ==Le nom de la ville va bien avec ce qui s'y passe==, même si le texte ne fait pas le rapprochement.
+C'est là qu'il se lie avec ses voisins, là qu'[[Le-rescape-qui-previent-ʾAvram|on]] vient lui dire que [[Lōt]] est prisonnier. ==Le nom de la ville va bien avec ce qui s'y passe==, même si le texte ne fait pas le rapprochement.
 
 Bien plus tard, il y achète un champ et une grotte, à [[Makhpelah|Makhpélāh]], pour enterrer [[Sāřāh]] (23:19). Il y sera couché à son tour (25:9), puis [[Yitsḥāq]], [[Rivqah|Řivqāh]], [[Leʾah|Léʾāh]] et [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]]. ==L'homme à qui tout le pays était promis y possède d'abord une tombe.==
 

@@ -13,7 +13,7 @@
 
 ## Un fil rouge à la main
 
-[[Tamar-belle-fille-de-Yehudah|Tāmāř]] attend des jumeaux. Leur père est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Pendant l'accouchement, l'un des deux enfants sort une main. La sage-femme y attache un fil rouge, pour le reconnaître : « *Celui-ci est sorti le premier* » (*Genèse* 38:28).
+[[Tamar-belle-fille-de-Yehudah|Tāmāř]] attend des jumeaux. Leur père est [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]]. Pendant l'accouchement, l'un des deux enfants sort une main. [[L-accoucheuse-de-Tamar|La sage-femme]] y attache un fil rouge, pour le reconnaître : « *Celui-ci est sorti le premier* » (*Genèse* 38:28).
 
 Mais l'enfant rentre sa main, et son frère passe devant. On appelle ce frère [[Perets-fils-de-Yehudah|Pèřèts]], « brèche », à cause du passage qu'il s'est ouvert. Zèřaḥ naît ensuite, le fil rouge encore à la main (*Genèse* 38:30).
 

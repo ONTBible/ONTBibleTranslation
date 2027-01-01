@@ -17,7 +17,7 @@ Pèqaḥ, fils de [[Remalyahu|ŘəmalYāhū]], est officier de [[Peqaḥyah|Pəq
 
 ## Deux bouts de bois qui fument
 
-Il s'allie avec [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]]. Ensemble, ils marchent contre [[Yerushalayim|Yəřūshālayim]], où règne [[ʾAḥaz|ʾĀḥāz]]. Ils veulent mettre à sa place un homme à eux, le fils de [[Taveʾal|Tāvəʾal]] (*Ésaïe* 7:6).
+Il s'allie avec [[Retsin-roi-d-ʾAram|Řətsīn]], **mèlèkh** d'[[ʾAram|ʾĂřām]]. Ensemble, ils marchent contre [[Yerushalayim|Yəřūshālayim]], où règne [[ʾAḥaz|ʾĀḥāz]]. Ils veulent mettre à sa place [[Le-fils-de-Taveʾal|un homme à eux]], le fils de [[Taveʾal|Tāvəʾal]] (*Ésaïe* 7:6).
 
 Dans la ville, on tremble comme les arbres de la forêt sous le vent. Le **nāvīʾ** [[Yeshaʿyahu|YəshaʿYāhū]] dit à [[ʾAḥaz|ʾĀḥāz]] de rester calme. ==Il appelle les deux rois « *deux queues de tisons qui fument* »==, des bouts de bois presque éteints (*Ésaïe* 7:4). Ils assiègent la ville et ne la prennent pas (*2 Rois* 16:5).
 

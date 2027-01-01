@@ -13,7 +13,7 @@
 
 Il travaille l'argent au marteau. Le nom de son métier, (*argurokopos* / ἀργυροκόπος), réunit *arguros*, « argent », et *koptō*, « frapper ». Le mot désigne l'orfèvre, et aussi celui qui frappe la monnaie.
 
-Un seul est nommé ici, à [[Efesos]] : « *un certain* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *qui faisait des temples d'argent* d'[[Artemis|Artémis]], *procurait aux artisans un gain qui n'était pas mince* » (*Actes* 19:24). Il les réunit pour leur parler de [[Shaʾul-de-Tarsos|Shāʾūl]], et commence par leur rappeler que leur aisance vient de ce travail.
+Un seul est nommé ici, à [[Efesos]] : « *un certain* [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]], argurokopos, *qui faisait des temples d'argent* d'[[Artemis|Artemis]], *procurait aux artisans un gain qui n'était pas mince* » (*Actes* 19:24). Il les réunit pour leur parler de [[Shaʾul-de-Tarsos|Shāʾūl]], et commence par leur rappeler que leur aisance vient de ce travail.
 
 ## D'où nous le savons
 

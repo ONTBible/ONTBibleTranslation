@@ -34,7 +34,7 @@ Mais [[ʾAvshalom|ʾAvshālōm]] veut aussi entendre [[Ḥushay|Ḥūshay]]. Cel
 
 ## Le retour à Giloh
 
-ʾĂḥīthofèl voit qu'on ne l'a pas suivi. Il selle son âne et rentre chez lui, dans sa ville. Il met de l'ordre dans les affaires de sa maison. Puis il se pend. On l'enterre dans le tombeau de son père (*2 Samuel* 17:23).
+ʾĂḥīthofèl voit qu'on ne l'a pas suivi. Il selle son âne et rentre chez lui, dans sa ville. Il donne ses ordres à sa maison. Puis il se pend. On l'enterre dans le tombeau de [[Le-pere-d-ʾAḥitofel|son père]] (*2 Samuel* 17:23).
 
 Le texte n'explique pas son geste. Peut-être avait-il compris que la révolte était perdue et que [[Dawid|Dāwid]] reviendrait. Son fils [[ʾEliʿam-fils-d-ʾAḥitofel|ʾĔlīʿām]] est compté parmi les combattants d'élite de [[Dawid|Dāwid]] (*2 Samuel* 23:34).
 

@@ -10,7 +10,7 @@
 
 ## Le **Shém**
 
-(*ʿIvřī* / עִבְרִי) veut dire « Hébreu ». C'est le mot qui désigne [[ʾAvram|ʾAvřām]] quand un fugitif vient le trouver (*Genèse* 14:13).
+(*ʿIvřī* / עִבְרִי) veut dire « Hébreu ». C'est le mot qui désigne [[ʾAvram|ʾAvřām]] quand [[Le-rescape-qui-previent-ʾAvram|un fugitif]] vient le trouver (*Genèse* 14:13).
 
 ## Un Hébreu nommé Hébreu
 

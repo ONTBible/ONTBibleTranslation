@@ -27,7 +27,7 @@ Son fils [[Yitsḥaq|Yitsḥāq]] retrouve de l'eau au même endroit, et jure lu
 
 ==Ici finit la terre où l'on sème.== Après, il n'y a plus que le désert, et plusieurs y entrent par là, seuls.
 
-[[Hagar|Hāgāř]] s'y perd avec son fils [[Yishmaʿeʾl|YishmāʿÉʾl]]. Elle a une outre d'eau sur l'épaule, et l'outre se vide (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], menacé par [[ʾIzevel|ʾĪzèvèl]], laisse son serviteur à Bəʾéř Shèvaʿ et continue seul, une journée de marche, pour demander à mourir (*1 Rois* 19:3-4).
+[[Hagar|Hāgāř]] s'y perd avec son fils [[Yishmaʿeʾl|YishmāʿÉʾl]]. Elle a une outre d'eau sur l'épaule, et l'outre se vide (21:14-15). [[ʾEliyyahu|ʾÉliYYāhū]], menacé par [[ʾIzevel|ʾĪzèvèl]], laisse [[Le-serviteur-d-ʾEliyyahu|son serviteur]] à Bəʾéř Shèvaʿ et continue seul, une journée de marche, pour demander à mourir (*1 Rois* 19:3-4).
 
 [[Yaʿaqov-fils-de-Yitsḥaq|Yaʿăqov]] s'y arrête aussi, déjà vieux, avant de quitter le pays. La nuit, une voix l'appelle : « *Ne crains pas de descendre en [[Mitsrayim|Mitsřayim]]* » (*Genèse* 46:3).
 

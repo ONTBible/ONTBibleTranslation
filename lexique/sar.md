@@ -24,7 +24,7 @@ Regarde le verbe qui fait le **sař** dans ces quatre versets de la *Tōřāh*. 
 
 - En [[Mitsřayim]], quelques années plus tard : « *ils posèrent sur lui des **sāřīm** de corvée* » (*wa-yāsīmū ʿālāw sāřé missīm* / וַיָּשִׂימוּ עָלָיו שָׂרֵי מִסִּים), *Exode* 1:11. « Lui », c'est le peuple.
 
-- Un Hébreu lance à [[Moshèh]] : « *qui t'a posé, **ʾīsh** **sař** et **shofét**, sur nous ?* » (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exode* 2:14.
+- [[L-ʿIvri-qui-repond-a-Mosheh|Un Hébreu]] lance à [[Moshèh]] : « *qui t'a posé, **ʾīsh** **sař** et **shofét**, sur nous ?* » (*mī sāməkhā lə-ʾīsh sař wə-shofét ʿālénū* / מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ), *Exode* 2:14.
 
 - [[Yitro|Yithřō]] conseille à [[Moshèh]] : « *pose sur eux des **sāřīm** de mille, des **sāřīm** de cent, des **sāřīm** de cinquante et des **sāřīm** de dix* » (*wə-samtā ʿăléhèm sāřé ʾălāfīm* / וְשַׂמְתָּ עֲלֵהֶם שָׂרֵי אֲלָפִים), *Exode* 18:21.
 
@@ -40,7 +40,7 @@ En akkadien, la langue de Babylone et de l'Assyrie, *šarru* est ==le mot ordina
 
 Le mot appelle presque toujours ce sur quoi il porte. Sur ses 421 emplois, ==323 sont à l'état construit ou portent un suffixe== : **sař** de quelque chose, **sař** de quelqu'un. On ne demande pas qui est **sař** ; on demande ==de quoi==.
 
-Le récit de [[Yosef-fils-de-Yaʿaqov|Yōséf]] en aligne toute une cour. Le **sař** des égorgeurs, qui achète [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genèse* 37:36. Le **sař** de la maison de détention, *Genèse* 39:21. Le **sař** des échansons et le **sař** des panetiers, *Genèse* 40:2. Le **sař** de l'armée de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genèse* 21:22.
+Le récit de [[Yosef-fils-de-Yaʿaqov|Yōséf]] en aligne toute une cour. Le **sař** des égorgeurs, qui achète [[Yosef-fils-de-Yaʿaqov|Yōséf]] (*sař ha-tabbāḥīm* / שַׂר הַטַּבָּחִים), *Genèse* 37:36. Le **sař** [[Le-chef-de-la-prison-de-Yosef|de la maison de détention]], *Genèse* 39:21. Le **sař** des échansons et le **sař** des panetiers, *Genèse* 40:2. Le **sař** de l'armée de [[ʾAvimelekh|ʾĂvīmèlèkh]], *Genèse* 21:22.
 
 Le mot ne dit donc pas une hauteur. Il dit ==un domaine, et quelqu'un qui en répond==. Le domaine peut être un four à pain ou une armée : le mot ne change pas.
 

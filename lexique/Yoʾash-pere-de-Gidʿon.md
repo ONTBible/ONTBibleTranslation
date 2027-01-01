@@ -25,7 +25,7 @@ L'autel était à lui, et pourtant il prend le parti de son fils. Est-ce à vous
 
 ## La tombe du père
 
-On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même un soldat ennemi, qui explique un rêve à son camarade, parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
+On ne revoit plus Yōʾāsh, mais on continue d'appeler [[Gidʿon|Gidʿōn]] par son nom. Même [[Le-compagnon-qui-explique-le-songe|un soldat ennemi]], qui explique un rêve à [[Le-soldat-au-songe-du-pain|son camarade]], parle de « *l'épée de [[Gidʿon|Gidʿōn]], fils de Yōʾāsh* » (*Juges* 7:14). À la fin de sa vie, [[Gidʿon|Gidʿōn]] est enterré à [[ʿOfrah-ville-de-Gidʿon|ʿOfřāh]], dans la tombe de son père (*Juges* 8:32).
 
 ## Voir aussi
 

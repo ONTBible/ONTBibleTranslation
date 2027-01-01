@@ -14,7 +14,7 @@ La (*fōnē* / φωνή) est d'abord le son qui sort d'une gorge, d'homme ou de 
 
 La Septante, la traduction grecque de la Bible hébraïque, y met presque toujours le même mot : 434 des 469 emplois comparés rendent (*qōl* / קוֹל | *fōnē* / φωνή). Le *qōl* est aussi large. C'est la voix, le bruit, et même le tonnerre.
 
-Au jardin, l'**ʾādām** et son **ʾishshāh** entendent « *le* qōl *de* **YHWH** **ʾĔlohīm** » qui va et vient (*Genèse* 3:8). Bruit de pas ou voix ? L'hébreu ne choisit pas.
+Au jardin, l'**ʾādām** et sa **ʾishshāh** entendent « *le* qōl *de* **YHWH** **ʾĔlohīm** » qui va et vient (*Genèse* 3:8). Bruit de pas ou voix ? L'hébreu ne choisit pas.
 
 Quand on interroge [[Yoḥanan-fils-de-Zekharyah|Yōḥānān]] sur lui-même, il répond avec *Ésaïe* 40:3, où l'hébreu a *qōl* : « *Moi, je suis la* fōnē *de celui qui crie dans le désert* » (*Jean* 1:23).
 

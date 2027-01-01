@@ -14,7 +14,7 @@
 
 ## La seule femme nommée du livre
 
-Shəlomīth est de la tribu de [[Dan|Dān]]. Elle a eu un fils avec un homme de [[Mitsrayim|Mitsřayim]]. Un jour, dans le camp, ce fils se bat avec un homme de [[Yisraʾel|YisřāʾÉl]]. Il prononce le **shém** de **YHWH** et maudit (*Lévitique* 24:11).
+Shəlomīth est de la tribu de [[Dan|Dān]]. Elle a eu un fils avec [[Le-pere-Mitsri-du-fils-de-Shelomit|un homme]] de [[Mitsrayim|Mitsřayim]]. Un jour, dans le camp, ce fils se bat avec [[Le-Yisreʾeli-qui-se-bat-au-camp|un homme]] de [[Yisraʾel|YisřāʾÉl]]. Il prononce le **shém** de **YHWH** et maudit (*Lévitique* 24:11).
 
 On le garde enfermé, le temps de savoir ce que **YHWH** décide. Puis on le conduit hors du camp, et le peuple le tue à coups de pierres (*Lévitique* 24:23). Le récit tait le nom du fils et donne celui de la mère. Il ne dit pas ce qu'elle devient.
 

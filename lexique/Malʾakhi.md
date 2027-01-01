@@ -23,7 +23,7 @@ La Septante a choisi la seconde : elle ne lit pas un nom, elle lit « *par la m
 
 ## Ce que le livre porte
 
-On l'entend ==après le retour==. La maison de **YHWH** est rebâtie, l'autel fonctionne, et le peuple demande en quoi **YHWH** l'aime. Le livre avance par questions — *en quoi ?*, *en quoi ?* — que le peuple pose et que **YHWH** lui rend. Les **kohănīm** offrent sur l'autel des bêtes aveugles et boiteuses. ==Allez donc les offrir à votre gouverneur==, dit **YHWH** (*Malachie* 1:8).
+On l'entend ==après le retour==. La maison de **YHWH** est rebâtie, l'autel fonctionne, et le peuple demande en quoi **YHWH** l'aime. Le livre avance par questions — *en quoi ?*, *en quoi ?* — que le peuple pose et que **YHWH** lui rend. Les **kohănīm** offrent sur l'autel des bêtes aveugles et boiteuses. ==Présente donc cela à [[Le-gouverneur-au-temps-de-Malʾakhi|ton gouverneur]]==, dit **YHWH** (*Malachie* 1:8).
 
 Puis l'annonce : un envoyé qui prépare le chemin, et soudain viendra à son *hékhāl* le maître qu'on cherche, et ==le **malʾākh** de la **bəřīth**== (*Malachie* 3:1).
 

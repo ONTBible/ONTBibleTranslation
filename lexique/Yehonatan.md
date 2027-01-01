@@ -25,7 +25,7 @@ Le même jour, son père a fait jurer au peuple de ne rien manger. Yəhōnāthā
 
 Quand [[Dāwid]] revient de la vallée, « *la **nèfèsh** de Yəhōnāthān se lia à la **nèfèsh** de [[Dawid|Dāwid]]* ». Ils font une **bəřīth**. Yəhōnāthān ôte son manteau et le lui donne, avec ses vêtements, son épée, ==son arc== et sa ceinture (*1 Samuel* 18:1-4). Le fils du **mèlèkh** remet au berger ce qui fait un fils de **mèlèkh**.
 
-Quand [[Shaʾul-fils-de-Qish|Shāʾūl]] veut la mort de [[Dawid|Dāwid]], Yəhōnāthān lui demande une seule chose : « *ne retranche pas ton **ḥèsèd** de ma maison, **ʿad-ʿōlām*** » (*1 Samuel* 20:15). Le signe convenu entre eux se fait avec l'arc : des flèches tirées au-delà de l'enfant qui les ramasse, et [[Dawid|Dāwid]] sait qu'il doit fuir (*1 Samuel* 20:35-42).
+Quand [[Shaʾul-fils-de-Qish|Shāʾūl]] veut la mort de [[Dawid|Dāwid]], Yəhōnāthān lui demande une seule chose : « *ne retranche pas ton **ḥèsèd** de ma maison, **ʿad-ʿōlām*** » (*1 Samuel* 20:15). Le signe convenu entre eux se fait avec l'arc : des flèches tirées au-delà de [[Le-garcon-aux-fleches-de-Yehonatan|l'enfant qui les ramasse]], et [[Dawid|Dāwid]] sait qu'il doit fuir (*1 Samuel* 20:35-42).
 
 Une dernière fois, il le rejoint au désert. « *Il fortifia sa main en **ʾĔlohīm*** », et il lui dit : « *Tu régneras sur [[YisřāʾÉl]], et moi je serai ton second* » (*1 Samuel* 23:16-17). Il ne le sera pas. Il meurt avec son père et deux de ses frères, sur le [[Gilboaʿ]] (*1 Samuel* 31:2).
 

@@ -20,7 +20,7 @@ Une femme prie, et seules ses lèvres bougent. Il la croit ivre et la gronde : �
 
 Ses deux fils, [[Ḥofni|Ḥofnī]] et [[Pineḥas-fils-de-ʿEli|Pīnəḥās]], sont **kohănīm** eux aussi. Ils prennent de force la viande des sacrifices et couchent avec les femmes qui servent à l'entrée de la tente. ʿÉlī, très âgé, leur parle : « *Pourquoi faites-vous de telles choses ?* » (*1 Samuel* 2:23). Ils ne l'écoutent pas.
 
-Un homme de **ʾĔlohīm** vient alors le trouver. ʿÉlī, dit-il, a honoré ses fils plus que **YHWH**. Sa famille perdra sa place, et ses deux fils mourront le même jour.
+[[L-homme-d-ʾElohim-venu-vers-ʿEli|Un homme]] de **ʾĔlohīm** vient alors le trouver. ʿÉlī, dit-il, a honoré ses fils plus que **YHWH**. Sa famille perdra sa place, et ses deux fils mourront le même jour.
 
 ## La voix dans la nuit
 

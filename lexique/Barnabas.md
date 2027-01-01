@@ -27,7 +27,7 @@ Plus tard, le **qāhāl** de [[Yerushalayim|Yəřūshālayim]], l'assemblée des
 
 La **Řūaḥ ha-Qodèsh** les fait mettre à part tous les deux pour une tâche (*Actes* 13:2). Ils prennent la mer vers [[Kupros]], puis vont de ville en ville.
 
-À [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] fait lever un homme qui n'avait jamais marché. La foule crie que les dieux sont descendus. Elle appelle Barnabas « *Zeus* », et [[Shaʾul-de-Tarsos|Shāʾūl]] « *Hermès* », parce que c'est lui qui parle (*Actes* 14:12). On amène déjà des taureaux pour les leur offrir. Les deux hommes déchirent leurs vêtements et se jettent dans la foule : « *Nous aussi, nous sommes des hommes, comme vous* » (*Actes* 14:15).
+À [[Lustra]], [[Shaʾul-de-Tarsos|Shāʾūl]] fait lever un homme qui n'avait jamais marché. La foule crie que les dieux sont descendus. Elle appelle Barnabas « [[Zeus]] », et [[Shaʾul-de-Tarsos|Shāʾūl]] « [[Hermes-dieu-des-Grecs|Hermēs]] », parce que c'est lui qui parle (*Actes* 14:12). On amène déjà des taureaux pour les leur offrir. Les deux hommes déchirent leurs vêtements et se jettent dans la foule : « *Nous aussi, nous sommes des hommes, comme vous* » (*Actes* 14:15).
 
 ## La dispute
 

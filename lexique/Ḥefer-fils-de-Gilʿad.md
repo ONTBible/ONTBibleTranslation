@@ -9,7 +9,7 @@
 
 ## Le **Shém**
 
-(*Ḥéfèř* / חֵפֶר). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi : son **mèlèkh**, son roi, est vaincu par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:17).
+(*Ḥéfèř* / חֵפֶר). On ne sait pas ce que ce nom veut dire. Une ville de [[Kenaʿan|Kənaʿan]] le porte aussi : son **mèlèkh**, [[Le-roi-de-Ḥefer|son roi]], est vaincu par [[Yehoshuaʿ-fils-de-Nun|Yəhōshuaʿ]] (*Josué* 12:17).
 
 ## Un fils, cinq petites-filles
 

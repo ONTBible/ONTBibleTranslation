@@ -27,7 +27,7 @@ Puis vient [[Naʿămān]]. Il a plongé sept fois dans le [[Yařdén]], il est r
 
 Le verdict prend le mal du guéri : « la *tsāřaʿath* de [[Naʿaman|Naʿămān]] s'attachera à toi et à ta semence, **lə-ʿolām** ». Le verbe est **dāvaq**, l'adhérence qu'on ne défait pas. La *tsāřaʿath* n'est pas la lèpre des médecins, dont elle n'a pas les signes : c'est un nom large pour des maux de la peau. Elle rend **loʾ tāhōř**, et fait habiter seul, ==hors du camp== (*Lévitique* 13:46). Et il sort de devant lui ==blanc comme la neige== (5:27).
 
-Un dernier passage le montre à la cour : le roi lui demande de raconter les grands actes d'[[ʾElishaʿ|ʾĔlīshāʿ]], et pendant qu'il dit comment un mort fut rendu à la vie, ==la mère de cet enfant entre== pour réclamer sa terre. « *C'est elle, et voici son fils* » (8:4-5). Le récit vient après sa *tsāřaʿath*, et Géḥăzī parle pourtant au roi. Le texte ne s'en explique pas.
+Un dernier passage le montre à la cour : [[Le-roi-d-Yisraʾel-au-temps-d-ʾElishaʿ|le roi]] lui demande de raconter les grands actes d'[[ʾElishaʿ|ʾĔlīshāʿ]], et pendant qu'il dit comment un mort fut rendu à la vie, ==la mère de cet enfant entre== pour réclamer sa terre. « *C'est elle, et voici son fils* » (8:4-5). Le récit vient après sa *tsāřaʿath*, et Géḥăzī parle pourtant au roi. Le texte ne s'en explique pas.
 
 ## Voir aussi
 

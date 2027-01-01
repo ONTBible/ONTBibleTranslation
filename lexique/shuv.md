@@ -18,7 +18,7 @@
 
 Le même mot porte parfois beaucoup plus lourd.
 
-À l'**ʾādām**, dans le Jardin : tu mangeras ton pain « *jusqu'à ce que tu retournes à l'* **ʾădāmāh**, *car c'est d'elle que tu as été pris* » (*Genèse* 3:19). ==Mourir, c'est refaire le chemin à l'envers.==
+À l'**ʾādām**, dans le Jardin : tu mangeras ton pain « *jusqu'à ce que tu retournes à* l'**ʾădāmāh**, *car c'est d'elle que tu as été pris* » (*Genèse* 3:19). ==Mourir, c'est refaire le chemin à l'envers.==
 
 À [[Hagar|Hāgāř]], enceinte, qui s'est enfuie de chez sa maîtresse : « *Retourne* » (16:9). Un seul mot, le mot de la colombe. Il demande à une femme de rentrer là où elle a souffert.
 

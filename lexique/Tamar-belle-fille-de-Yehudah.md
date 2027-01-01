@@ -14,7 +14,7 @@
 
 [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] donne Tāmāř à son fils aîné, [[ʿEr-fils-de-Yehudah|ʿÉř]]. Il meurt. Le deuxième, [[ʾOnan|ʾŌnān]], doit lui donner un enfant au nom de son frère. Il s'arrange pour ne pas le faire, et meurt aussi.
 
-[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] la renvoie chez son père. Qu'elle attende que le troisième, [[Shelah|Shélāh]], soit grand (*Genèse* 38:11). Tāmāř attend. [[Shelah|Shélāh]] grandit, et personne ne vient la chercher.
+[[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] la renvoie chez [[Le-pere-de-Tamar|son père]]. Qu'elle attende que le troisième, [[Shelah|Shélāh]], soit grand (*Genèse* 38:11). Tāmāř attend. [[Shelah|Shélāh]] grandit, et personne ne vient la chercher.
 
 ## Le voile, le sceau et le bâton
 
@@ -44,7 +44,9 @@ L'arbre, lui, ne s'entend plus : en grec, *thamar* ne dit pas « palmier ».
 
 ## Voir aussi
 
-Ses maris : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]] et [[ʿEr-fils-de-Yehudah|ʿÉř]].
+Son mari : [[ʿEr-fils-de-Yehudah|ʿÉř]], puis le frère de celui-ci, [[ʾOnan|ʾŌnān]].
+
+Le père de ses enfants : [[Yehudah-fils-de-Yaʿaqov|Yəhūdāh]].
 
 Ses enfants : [[Perets-fils-de-Yehudah|Pèřèts]] et [[Zeraḥ-fils-de-Yehudah|Zèřaḥ]].
 

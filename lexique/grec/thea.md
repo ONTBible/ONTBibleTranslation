@@ -8,7 +8,7 @@
 
 ## Ce que le mot dit
 
-À [[Efesos]], un orfèvre s'inquiète. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des temples d'argent, et [[Shaʾul-de-Tarsos|Shāʾūl]] dit que les **ʾĕlohīm** faits à la main n'en sont pas. L'orfèvre avertit ses confrères : le métier est menacé, et avec lui « *le temple de la grande* theas [[Artemis|Artémis]] » (*Actes* 19:27).
+À [[Efesos]], un orfèvre s'inquiète. [[Demetrios-l-orfevre-d-Efesos|Dēmētrios]] fabrique des temples d'argent, et [[Shaʾul-de-Tarsos|Shāʾūl]] dit que les **ʾĕlohīm** faits à la main n'en sont pas. L'orfèvre avertit ses confrères : le métier est menacé, et avec lui « *le temple de la grande* theas [[Artemis|Artemis]] » (*Actes* 19:27).
 
 (*thea* / θεά) est la déesse, le féminin de *theos*. C'est le seul emploi ici.
 

@@ -18,7 +18,7 @@ Le peuple le reconnaît : c'est l'homme qui mendiait à la Belle Porte. On accou
 
 ## Debout devant les juges
 
-[[Kefaʾ|Kéfāʾ]] parle à la foule de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. Les gardes du Temple l'arrêtent avec [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], et ils passent la nuit enfermés. Le lendemain, les chefs leur demandent au nom de qui ils ont fait cela.
+[[Kefaʾ|Kéfāʾ]] parle à la foule de [[Yeshuaʿ-de-Natsrat|Yéshūaʿ]]. [[Le-commandant-du-Temple|Le commandant du Temple]] arrive avec des **kohanim|kohănīm**. On arrête [[Kefaʾ|Kéfāʾ]] et [[Yoḥanan-fils-de-Zavdai|Yōḥānān]], et ils passent la nuit enfermés. Le lendemain, les chefs leur demandent au nom de qui ils ont fait cela.
 
 L'homme est là aussi. ==« *Voyant debout avec eux l'homme guéri, ils n'avaient rien à répondre* »== (*Actes* 4:14). Il ne dit pas un mot, et on ne lui en demande pas. Les chefs finissent par relâcher les deux disciples. De lui, le livre ne parle plus.
 

@@ -19,7 +19,7 @@ Yimlāh n'est connu que par son fils, [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]]. 
 
 ## « Vite, Mīkhāyhū fils de Yimlāh »
 
-[[ʾAḥʾav|ʾAḥʾāv]] envoie quand même un serviteur du palais le chercher, et vite (*1 Rois* 22:9). *2 Chroniques* 18:7-8 raconte la même scène. Chaque fois, le nom du père sert à dire de quel [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] il s'agit. La Bible ne donne ni la ville de Yimlāh, ni son métier.
+[[ʾAḥʾav|ʾAḥʾāv]] envoie quand même [[Le-saris-envoye-chercher-Mikhayehu|un serviteur du palais]] le chercher, et vite (*1 Rois* 22:9). *2 Chroniques* 18:7-8 raconte la même scène. Chaque fois, le nom du père sert à dire de quel [[Mikhayehu-fils-de-Yimlah|Mīkhāyhū]] il s'agit. La Bible ne donne ni la ville de Yimlāh, ni son métier.
 
 ## Voir aussi
 

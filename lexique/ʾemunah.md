@@ -16,7 +16,7 @@ C'est la première fois que le mot paraît dans la Bible, et il ne parle d'aucun
 
 ## Ce que la racine porte
 
-Tout ce qui vient de la même racine que ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) porte ou tient. Celle qui garde le petit garçon de [[Yehonatan|Yəhōnāthān]] et l'emporte dans sa fuite est son *ʾomèneth*, sa nourrice (*2 Samuel* 4:4). Les montants de la porte du Temple sont des *ʾomənōth* (*2 Rois* 18:16). Et le piquet qu'on plante dans un endroit *nèʾĕmān* ne s'arrachera pas : on peut y suspendre tout le poids d'une maison (*Ésaïe* 22:23).
+Tout ce qui vient de la même racine que ==**ʾĕmūnāh**== (*ʾĕmūnāh* / אֱמוּנָה) porte ou tient. Celle qui garde le petit garçon de [[Yehonatan|Yəhōnāthān]] et l'emporte dans sa fuite est son *ʾomèneth*, [[La-nourrice-de-Mefivoshet|sa nourrice]] (*2 Samuel* 4:4). Les montants de la porte du Temple sont des *ʾomənōth* (*2 Rois* 18:16). Et le piquet qu'on plante dans un endroit *nèʾĕmān* ne s'arrachera pas : on peut y suspendre tout le poids d'une maison (*Ésaïe* 22:23).
 
 De là vient aussi *ʾāmén*, le mot qui répond : ==c'est solide, je m'appuie là-dessus==.
 

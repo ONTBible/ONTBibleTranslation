@@ -43,7 +43,7 @@ C'est lui qui dit : « *voici, des jours viennent… et je trancherai avec la m
 
 Après la chute, on l'emmène de force en [[Mitsřayim]], avec [[Bāřūkh]] (*Jérémie* 43:6). Le texte s'arrête là. ==Il ne dit ni où ni comment il meurt.==
 
-Mais on ne l'oublie pas. [[DāniyyÉʾl]] lit dans les livres ==les soixante-dix ans== qu'il avait annoncés (*Daniel* 9:2). Ben Sira se souvient d'un **nāvīʾ** consacré dès le ventre de sa mère (*Siracide* 49:7). Et *Matthieu* 2:17-18 reprend sa [[Řāḥél]] qui pleure ses fils (*Jérémie* 31:15).
+Mais on ne l'oublie pas. [[DāniyyÉʾl]] lit dans les livres ==les soixante-dix ans== qu'il avait annoncés (*Daniel* 9:2). Ben Sira se souvient d'un **nāvīʾ** consacré dès le ventre de [[La-mere-de-Yirmeyahu|sa mère]] (*Siracide* 49:7). Et *Matthieu* 2:17-18 reprend sa [[Řāḥél]] qui pleure ses fils (*Jérémie* 31:15).
 
 ## Le livre qui porte son nom
 

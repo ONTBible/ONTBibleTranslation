@@ -26,7 +26,7 @@ Le même nom revient bien plus tard, porté par un autre homme : le chef de la g
 
 Les quatre rois de la coalition : [[ʾAmřāfèl]], [[ʾAřyōkh]], [[Kedorlaʿomer|Kədořlāʿomèř]], [[Tidʿāl]].
 
-Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et le roi de [[Bèlaʿ]].
+Les cinq rois révoltés : [[Bèřaʿ]], [[Biřshaʿ]], [[Shinʾāv]], [[Shèmʾévèř]], et [[Le-roi-de-Belaʿ|le roi]] de [[Bèlaʿ]].
 
 ## Le même nom
 

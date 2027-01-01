@@ -26,7 +26,7 @@ Le serviteur a encore une réponse : « *Il se trouve dans ma main un quart de 
 
 Le lendemain à l'aube, ils descendent vers la sortie de la ville. [[Shemuʾel|ShəmūʾÉl]] demande à [[Shaʾul-fils-de-Qish|Shāʾūl]] : « *Dis au serviteur de passer devant nous* » (*1 Samuel* 9:27). Il passe devant. Derrière lui, [[Shemuʾel|ShəmūʾÉl]] verse l'huile sur la tête de [[Shaʾul-fils-de-Qish|Shāʾūl]]. Le serviteur ne voit donc pas ce qu'il a rendu possible.
 
-Au retour, un oncle les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Shāʾūl]] qui répond. Il parle des ânesses, et se tait sur la royauté (*1 Samuel* 10:14-16). Le texte ne dit pas si le serviteur a appris un jour le reste. Il ne reparaît pas.
+Au retour, [[L-oncle-de-Shaʾul|un oncle]] les interroge tous les deux. C'est [[Shaʾul-fils-de-Qish|Shāʾūl]] qui répond. Il parle des ânesses, et se tait sur la royauté (*1 Samuel* 10:14-16). Le texte ne dit pas si le serviteur a appris un jour le reste. Il ne reparaît pas.
 
 ## D'où nous le savons
 
